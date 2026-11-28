@@ -174,3 +174,28 @@ section.cl-newsletter-section { background:var(--bg2); padding:4rem 0; border-to
 .cl-newsletter-lede { max-width:640px; line-height:1.7; margin-bottom:1.75rem; }
 .cl-newsletter-section .list-signup { max-width:640px; }
 @media print { .vn-start-section, .cl-newsletter-section, .vn-jump { display:none !important; } }
+
+/* ---------- PINNED STRIP ON PHONES ---------- */
+/* Village Notes unpins its strip below 900px. Here it stays pinned, kept to
+   one row: search, sort, print and a Filters button that opens the rest. */
+.cl-filters-toggle-wrap { display:none; }
+.cl-filters-toggle { padding:.6rem 1rem; white-space:nowrap; }
+@media (max-width:900px) {
+  section.vn-searchbar-section { position:sticky; top:var(--header-h); }
+  .vn-searchbar { grid-template-columns:1fr auto auto; gap:.5rem .6rem; }
+  .vn-searchbar .vn-field-search { grid-column:1 / -1; }
+  .cl-filters-toggle-wrap { display:flex; align-self:end; }
+  .vn-field-print .vn-print-btn, .cl-filters-toggle { padding:.55rem .75rem; font-size:.7rem; }
+  .cl-filter-panel { display:none; }
+  .cl-filters-open .cl-filter-panel {
+    display:block; max-height:calc(100vh - var(--header-h) - 9rem); overflow:auto;
+    overscroll-behavior:contain;
+  }
+}
+
+/* ---------- PRINT ---------- */
+@media print {
+  .cl-activefilters, .cl-surprise, .cl-detail, .cl-detail-backdrop,
+  .cl-newsletter-section, .vn-about-section { display:none !important; }
+  .cl-card-link { text-decoration:none !important; }
+}

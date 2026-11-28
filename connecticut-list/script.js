@@ -19,7 +19,7 @@
 
   var state = { all: [], search: '', terms: [], region: '', types: [], towns: [],
                 categories: [], audiences: [], seasons: [], months: [], ages: [],
-                sort: 'name', shown: 0, open: null };
+                sort: 'name', shown: 0, open: null, printing: false };
 
   // Cards are built as HTML strings. Rendering a screenful and extending on
   // demand keeps the first paint quick without hiding anything -- the count
@@ -812,7 +812,7 @@
     state._shown = shown;
 
     if (!keepShown) state.shown = PAGE;
-    var page = shown.slice(0, state.shown);
+    var page = state.printing ? shown : shown.slice(0, state.shown);
 
     if (!shown.length) {
       el.results.innerHTML = '';
@@ -828,7 +828,7 @@
       el.empty.hidden = true;
       el.results.innerHTML = page.map(card).join('');
       var left = shown.length - page.length;
-      el.showMore.hidden = left <= 0;
+      el.showMore.hidden = left <= 0 || state.printing;
       el.showMore.textContent = 'Show ' + Math.min(left, PAGE) + ' more of ' + left;
     }
 
@@ -1078,9 +1078,38 @@
     var jumpOn = document.getElementById('cl-jump-on');
     if (moreOn) moreOn.textContent = more ? more + ' on' : '';
     if (jumpOn) jumpOn.textContent = all ? ' (' + all + ' on)' : '';
+    var toggleOn = document.getElementById('cl-toggle-on');
+    if (toggleOn) toggleOn.textContent = all ? ' (' + all + ' on)' : '';
   }
 
   function bindExtras() {
+    // Print or save as PDF: every match for the current filters, not just the
+    // first screenful, then back to the page as it was.
+    var printBtn = document.getElementById('cl-print');
+    if (printBtn) {
+      printBtn.addEventListener('click', function () {
+        state.printing = true;
+        render(true);
+        window.print();
+      });
+      window.addEventListener('afterprint', function () {
+        if (!state.printing) return;
+        state.printing = false;
+        render(true);
+      });
+    }
+
+    // Phones: the pinned strip shows search and this button; the button opens
+    // the rest of the filters under it.
+    var toggle = document.getElementById('cl-filters-toggle');
+    var strip = document.querySelector('.vn-searchbar-section');
+    if (toggle && strip) {
+      toggle.addEventListener('click', function () {
+        var open = strip.classList.toggle('cl-filters-open');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    }
+
     var listEl = document.getElementById('cl-events-list');
     if (listEl) listEl.addEventListener('click', function (event) {
       var a = event.target.closest('.cl-event-name');

@@ -97,7 +97,20 @@
               <option value="added">Recently added</option>
             </select>
           </div>
+
+          <div class="vn-field vn-field-print">
+            <button type="button" id="cl-print" class="btn-ghost vn-print-btn">Print / save list</button>
+          </div>
+
+          <!-- Phones only: the pinned strip stays one row tall there, and this
+               opens the rest of the filters under it. -->
+          <div class="vn-field cl-filters-toggle-wrap">
+            <button type="button" id="cl-filters-toggle" class="btn-ghost cl-filters-toggle"
+                    aria-expanded="false" aria-controls="cl-filter-panel">Filters<span class="vn-jump-on" id="cl-toggle-on"></span></button>
+          </div>
         </form>
+
+        <div id="cl-filter-panel" class="cl-filter-panel">
 
         <h2 id="cl-filters-heading" class="vn-visually-hidden">Narrow the results</h2>
         <form class="vn-controls" onsubmit="return false;">
@@ -171,6 +184,7 @@
             </fieldset>
           </div>
         </details>
+        </div>
       </div>
     </section>
 
@@ -189,14 +203,12 @@
       </div>
     </section>
 
-    <!-- Phones do not pin the strip, so once it scrolls away this button
-         brings the filters back. It says how many are switched on. -->
-    <button type="button" class="vn-jump" id="cl-jump" hidden>Filters<span class="vn-jump-on" id="cl-jump-on"></span></button>
 
     <section class="vn-results-section">
       <div class="container">
         <p class="vn-source-note">Details like hours and pricing change, so the official link on each card is the one to trust on the day you go.</p>
 
+        <p class="vn-print-title">Darice&rsquo;s Connecticut List &middot; daricecorey.com/connecticut-list &middot; Check each official website for hours, prices, and dates before you go.</p>
         <div id="cl-results" class="vn-grid"></div>
 
         <div class="vn-more-wrap">
