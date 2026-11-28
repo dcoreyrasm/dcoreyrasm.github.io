@@ -199,3 +199,11 @@ section.cl-newsletter-section { background:var(--bg2); padding:4rem 0; border-to
   .cl-newsletter-section, .vn-about-section { display:none !important; }
   .cl-card-link { text-decoration:none !important; }
 }
+
+/* ---------- TOWN SUGGESTIONS UNDER SEARCH ---------- */
+.cl-town-suggest { display:flex; flex-wrap:wrap; align-items:center; gap:.4rem; margin-top:.45rem; }
+.cl-town-suggest[hidden] { display:none; }
+.cl-town-suggest-label { font-size:.75rem; color:var(--muted); }
+.cl-town-suggest .cl-chip { min-height:32px; }
+.cl-town-suggest .cl-chip:focus-visible { outline:3px solid var(--coral); outline-offset:2px; }
+@media print { .cl-town-suggest { display:none !important; } }

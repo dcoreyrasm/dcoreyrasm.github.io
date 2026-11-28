@@ -859,6 +859,21 @@
     el.search.addEventListener('input', function () {
       state.search = this.value.trim().toLowerCase();
       apply();
+      suggestTowns();
+    });
+
+    var suggest = document.getElementById('cl-town-suggest');
+    if (suggest) suggest.addEventListener('click', function (event) {
+      var b = event.target.closest('button[data-town]');
+      if (!b) return;
+      var town = b.dataset.town;
+      if (state.towns.indexOf(town) === -1) state.towns.push(town);
+      state.search = '';
+      el.search.value = '';
+      suggestTowns();
+      syncTownUI();
+      apply();
+      el.search.focus();
     });
 
     el.region.addEventListener('change', function () {
@@ -1080,6 +1095,30 @@
     if (jumpOn) jumpOn.textContent = all ? ' (' + all + ' on)' : '';
     var toggleOn = document.getElementById('cl-toggle-on');
     if (toggleOn) toggleOn.textContent = all ? ' (' + all + ' on)' : '';
+  }
+
+  // Town names that start with (or contain a word starting with) what is
+  // typed, most places first. Offered as one-tap Town filters under the box.
+  function suggestTowns() {
+    var box = document.getElementById('cl-town-suggest');
+    if (!box) return;
+    var q = (el.search.value || '').trim().toLowerCase();
+    if (q.length < 2 || !state.all.length) { box.hidden = true; box.innerHTML = ''; return; }
+    var counts = {};
+    state.all.forEach(function (r) {
+      townsOf(r).forEach(function (t) { counts[t] = (counts[t] || 0) + 1; });
+    });
+    var hits = Object.keys(counts).filter(function (t) {
+      if (state.towns.indexOf(t) !== -1) return false;
+      var low = t.toLowerCase();
+      return low.indexOf(q) === 0 || low.split(/[\s\/-]+/).some(function (w) { return w.indexOf(q) === 0; });
+    }).sort(function (a, b) { return counts[b] - counts[a] || a.localeCompare(b); }).slice(0, 5);
+    if (!hits.length) { box.hidden = true; box.innerHTML = ''; return; }
+    box.hidden = false;
+    box.innerHTML = '<span class="cl-town-suggest-label">Filter by town:</span>' + hits.map(function (t) {
+      return '<button type="button" class="cl-chip" data-town="' + esc(t) + '">' +
+               esc(t) + ' (' + counts[t] + ')</button>';
+    }).join('');
   }
 
   function bindExtras() {

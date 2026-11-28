@@ -85,7 +85,12 @@
         <form class="vn-searchbar" role="search" onsubmit="return false;">
           <div class="vn-field vn-field-search">
             <label for="cl-search">Search</label>
-            <input type="search" id="cl-search" placeholder="Try: holiday train, hiking, Mystic" autocomplete="off" />
+            <input type="search" id="cl-search" placeholder="Try: holiday train, hiking, Mystic" autocomplete="off"
+                   aria-describedby="cl-town-suggest" />
+            <!-- Towns whose name matches what is typed. Tapping one applies the
+                 Town filter, which finds only places in that town, rather than
+                 every note that happens to mention it. -->
+            <div class="cl-town-suggest" id="cl-town-suggest" aria-live="polite" hidden></div>
           </div>
 
           <div class="vn-field">
