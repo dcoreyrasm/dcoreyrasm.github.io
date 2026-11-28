@@ -186,11 +186,23 @@ section.cl-newsletter-section { background:var(--bg2); padding:4rem 0; border-to
   .vn-searchbar .vn-field-search { grid-column:1 / -1; }
   .cl-filters-toggle-wrap { display:flex; align-self:end; }
   .vn-field-print .vn-print-btn, .cl-filters-toggle { padding:.55rem .75rem; font-size:.7rem; }
-  .cl-filter-panel { display:none; }
+  /* Closed: search, Print and Filters, and Town, the filter people reach for
+     most, as on Village Notes. Filters opens sort, region, type and the rest. */
+  .vn-searchbar { grid-template-columns:1fr 1fr; }
+  .cl-field-sort { display:none; }
+  .cl-filters-open .cl-field-sort { display:flex; grid-column:1 / -1; }
+  .vn-field-print .vn-print-btn, .cl-filters-toggle { width:100%; }
+  .cl-filter-panel .vn-controls > :not(.cl-field-town),
+  .cl-filter-panel .vn-morefilters { display:none; }
+  .cl-filter-panel .vn-controls { margin-top:.5rem; }
+  .cl-filters-open .cl-filter-panel .vn-controls > :not(.cl-field-town) { display:flex; }
+  .cl-filters-open .cl-filter-panel .vn-controls > .vn-reset { display:inline-flex; }
+  .cl-filters-open .cl-filter-panel .vn-morefilters { display:block; }
   .cl-filters-open .cl-filter-panel {
-    display:block; max-height:calc(100vh - var(--header-h) - 9rem); overflow:auto;
+    max-height:calc(100vh - var(--header-h) - 9rem); overflow:auto;
     overscroll-behavior:contain;
   }
+  .cl-field-town { order:-1; }
 }
 
 /* ---------- PRINT ---------- */
