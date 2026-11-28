@@ -54,6 +54,7 @@
         <p class="section-label" style="color:var(--coral);">Things to Do in Connecticut</p>
         <h1 class="section-heading" style="color:#fff;">Darice&rsquo;s Connecticut List</h1>
         <p class="vn-hero-lede">These are things worth doing, seeing, tasting, and exploring across Connecticut, from familiar favorites to small-town finds, free outings, seasonal experiences, and places you might otherwise miss.</p>
+        <p class="vn-hero-lede cl-hero-signup">Want festivals, holiday trains, shows, and other dated events in your inbox? <a href="#cl-newsletter">Get upcoming events by email</a>.</p>
         <div class="vn-hero-meta">
           <span id="cl-count-badge" class="vn-badge">Loading the list&hellip;</span>
           <span id="cl-updated" class="vn-updated"></span>
@@ -61,13 +62,30 @@
       </div>
     </div>
 
+    <!-- Upcoming events. Built from the dated listings, soonest first, and
+         gone once a date passes. Folded so the page still opens on the search. -->
+    <section class="vn-start-section" aria-label="Upcoming events">
+      <div class="container">
+        <details class="vn-fold" id="cl-events" hidden>
+          <summary><h2 class="vn-fold-title" id="cl-events-heading">Upcoming events</h2><span class="vn-fold-hint" id="cl-events-hint"></span></summary>
+          <div class="cl-events-body">
+            <ul class="cl-events-list" id="cl-events-list"></ul>
+            <p class="cl-events-cta"><a href="#cl-newsletter">Get upcoming events by email</a> or <button type="button" class="vn-doorway-link" id="cl-events-show">show every event in the list</button></p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Search, sort and the main filters are pinned, the same strip Village
+         Notes uses, so the list can be narrowed again from anywhere on the page.
+         The smaller choices sit behind More filters. -->
     <section class="vn-searchbar-section" aria-labelledby="cl-search-heading">
       <div class="container">
         <h2 id="cl-search-heading" class="vn-visually-hidden">Search the list</h2>
         <form class="vn-searchbar" role="search" onsubmit="return false;">
           <div class="vn-field vn-field-search">
             <label for="cl-search">Search</label>
-            <input type="search" id="cl-search" placeholder="Search things to do, towns, places, or experiences&hellip;" autocomplete="off" />
+            <input type="search" id="cl-search" placeholder="Try: holiday train, hiking, Mystic" autocomplete="off" />
           </div>
 
           <div class="vn-field">
@@ -80,14 +98,9 @@
             </select>
           </div>
         </form>
-      </div>
-    </section>
 
-    <section class="vn-controls-section" aria-labelledby="cl-filters-heading">
-      <div class="container">
-        <h2 id="cl-filters-heading" class="vn-visually-hidden">Find something to do</h2>
-
-        <form class="vn-controls" role="search" onsubmit="return false;">
+        <h2 id="cl-filters-heading" class="vn-visually-hidden">Narrow the results</h2>
+        <form class="vn-controls" onsubmit="return false;">
           <div class="vn-field">
             <label for="cl-region">Region</label>
             <select id="cl-region">
@@ -133,31 +146,36 @@
           <button type="button" id="cl-reset" class="btn-ghost vn-reset">Reset</button>
         </form>
 
-        <div class="vn-toggles cl-audience-row" role="group" aria-label="Who you are planning for" id="cl-audience-row" hidden>
-          <span class="vn-toggles-label">Planning for</span>
-          <div id="cl-audience-list" class="cl-audience-list"></div>
-        </div>
+        <details class="vn-morefilters" id="cl-more">
+          <summary><span class="vn-mf-title">More filters</span><span class="vn-mf-hint">Who it&rsquo;s for, free, ages, month and season</span><span class="vn-group-on" id="cl-more-on" aria-live="polite"></span></summary>
+          <div class="vn-mf-body">
+            <fieldset class="vn-check-group" id="cl-audience-row" hidden>
+              <legend>Planning for</legend>
+              <div class="vn-check-list" id="cl-audience-list"></div>
+            </fieldset>
+            <fieldset class="vn-check-group" id="cl-quick-row" hidden>
+              <legend>Only show</legend>
+              <div class="vn-check-list" id="cl-quick-list"></div>
+            </fieldset>
+            <fieldset class="vn-check-group" id="cl-month-row" hidden>
+              <legend>Event month</legend>
+              <div class="vn-check-list" id="cl-month-list"></div>
+            </fieldset>
+            <fieldset class="vn-check-group" id="cl-season-row" hidden>
+              <legend>Best time</legend>
+              <div class="vn-check-list" id="cl-season-list"></div>
+            </fieldset>
+            <fieldset class="vn-check-group" id="cl-age-row" hidden>
+              <legend>Ages</legend>
+              <div class="vn-check-list" id="cl-age-list"></div>
+            </fieldset>
+          </div>
+        </details>
+      </div>
+    </section>
 
-        <div class="vn-toggles" role="group" aria-label="Quick filters" id="cl-quick-row" hidden>
-          <span class="vn-toggles-label">Only show</span>
-          <div id="cl-quick-list" class="cl-audience-list"></div>
-        </div>
-
-        <div class="vn-toggles" role="group" aria-label="Ages the experience suits" id="cl-age-row" hidden>
-          <span class="vn-toggles-label">Ages</span>
-          <div id="cl-age-list" class="cl-audience-list"></div>
-        </div>
-
-        <div class="vn-toggles" role="group" aria-label="Month the event falls in" id="cl-month-row" hidden>
-          <span class="vn-toggles-label">Month</span>
-          <div id="cl-month-list" class="cl-audience-list"></div>
-        </div>
-
-        <div class="vn-toggles" role="group" aria-label="Best time to visit" id="cl-season-row" hidden>
-          <span class="vn-toggles-label">Best time</span>
-          <div id="cl-season-list" class="cl-audience-list"></div>
-        </div>
-
+    <section class="vn-controls-section" aria-label="Results">
+      <div class="container">
         <div class="cl-resultbar">
           <p class="vn-resultline" id="cl-resultline" role="status" aria-live="polite"></p>
           <button type="button" id="cl-surprise" class="vn-multi-clear cl-surprise" hidden>Surprise me</button>
@@ -170,6 +188,10 @@
         </div>
       </div>
     </section>
+
+    <!-- Phones do not pin the strip, so once it scrolls away this button
+         brings the filters back. It says how many are switched on. -->
+    <button type="button" class="vn-jump" id="cl-jump" hidden>Filters<span class="vn-jump-on" id="cl-jump-on"></span></button>
 
     <section class="vn-results-section">
       <div class="container">
@@ -190,6 +212,15 @@
             <button type="button" class="btn-primary" id="cl-empty-clear">Clear filters</button>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="cl-newsletter-section" id="cl-newsletter" aria-labelledby="cl-newsletter-heading">
+      <div class="container">
+        <p class="section-label">Free Email Updates</p>
+        <h2 class="section-heading" id="cl-newsletter-heading">Upcoming Connecticut events, in your inbox.</h2>
+        <p class="cl-newsletter-lede">Every event with a date on this list, soonest first: festivals, holiday trains, shows, walks, and seasonal tours. Each one links to its official page, so you can check details before you go.</p>
+        {% include list-signup.html key="cl" primary="ct-events" button="Send Me Events" %}
       </div>
     </section>
 

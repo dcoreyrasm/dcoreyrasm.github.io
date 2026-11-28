@@ -141,3 +141,36 @@ body.cl-detail-open { overflow:hidden; }
   font-size:.76rem; color:var(--muted); line-height:1.7;
   margin:0 0 1.25rem; opacity:.85;
 }
+
+/* ---------- UPCOMING EVENTS FOLD ---------- */
+/* Village Notes' .vn-fold, holding a short dated list. Date first, because
+   the date is what a visitor is scanning for. */
+.vn-fold[hidden] { display:none; }
+.cl-events-body { padding:0 1rem 1rem; }
+.cl-events-list { list-style:none; margin:0; padding:0; }
+.cl-event-item {
+  display:grid; grid-template-columns:8.5rem minmax(0,1fr) auto; gap:.25rem 1rem;
+  align-items:baseline; padding:.55rem 0; border-bottom:1px solid var(--line);
+}
+.cl-event-when { font-size:.85rem; font-weight:600; color:var(--coral); }
+.cl-event-name { color:var(--cream); font-weight:500; text-decoration:none; }
+.cl-event-name:hover { text-decoration:underline; }
+.cl-event-name:focus-visible { outline:3px solid var(--coral); outline-offset:2px; }
+.cl-event-town { font-size:.85rem; color:var(--muted); }
+.cl-events-cta { margin:.9rem 0 0; font-size:.95rem; }
+.cl-events-cta a { color:var(--coral); }
+@media (max-width:600px) {
+  .cl-event-item { grid-template-columns:1fr; }
+}
+
+/* ---------- MORE FILTERS ---------- */
+/* Five groups instead of Village Notes' three; the grid already wraps. */
+.vn-check-group[hidden] { display:none; }
+
+/* ---------- HERO + NEWSLETTER ---------- */
+.cl-hero-signup { margin-top:-.5rem; }
+.cl-hero-signup a { color:#fff; text-decoration-color:var(--coral); text-underline-offset:3px; }
+section.cl-newsletter-section { background:var(--bg2); padding:4rem 0; border-top:1px solid var(--line); scroll-margin-top:calc(var(--header-h) + 1rem); }
+.cl-newsletter-lede { max-width:640px; line-height:1.7; margin-bottom:1.75rem; }
+.cl-newsletter-section .list-signup { max-width:640px; }
+@media print { .vn-start-section, .cl-newsletter-section, .vn-jump { display:none !important; } }

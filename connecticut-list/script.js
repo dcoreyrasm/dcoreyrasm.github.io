@@ -843,6 +843,7 @@
     }
 
     renderActive();
+    countActive();
   }
 
   // One entry point for "state changed": re-render, then rewrite the URL so a
@@ -1038,6 +1039,87 @@
     });
   }
 
+  /* ---------- upcoming events, More filters count, Filters button ---------- */
+
+  // Every live dated listing, soonest first. The same records the newsletter
+  // sends, so the fold and the email never disagree about what is coming up.
+  function upcoming() {
+    return state.all.filter(liveEvent).sort(function (a, b) {
+      return eventWindow(a).start - eventWindow(b).start ||
+             eventWindow(a).end - eventWindow(b).end || a.name.localeCompare(b.name);
+    });
+  }
+
+  function buildEvents() {
+    var box = document.getElementById('cl-events');
+    var listEl = document.getElementById('cl-events-list');
+    var hint = document.getElementById('cl-events-hint');
+    if (!box || !listEl) return;
+    var items = upcoming();
+    box.hidden = !items.length;
+    if (!items.length) return;
+    hint.textContent = items.length + ' ' + plural(items.length, 'event', 'events') + ' with dates still ahead';
+    listEl.innerHTML = items.map(function (r) {
+      return '<li class="cl-event-item">' +
+               '<span class="cl-event-when">' + esc(eventLabel(r)) + '</span>' +
+               '<a class="cl-event-name" data-slug="' + esc(r.slug) + '" href="/connecticut-list/?place=' +
+                 encodeURIComponent(r.slug) + '">' + esc(r.name) + '</a>' +
+               '<span class="cl-event-town">' + esc(r.town || '') + '</span>' +
+             '</li>';
+    }).join('');
+  }
+
+  // How many choices are narrowing the list: shown on More filters while it
+  // is closed, and on the floating Filters button on phones.
+  function countActive() {
+    var more = state.audiences.length + state.seasons.length + state.months.length + state.ages.length;
+    var all = more + (state.region ? 1 : 0) + state.types.length + state.categories.length + state.towns.length;
+    var moreOn = document.getElementById('cl-more-on');
+    var jumpOn = document.getElementById('cl-jump-on');
+    if (moreOn) moreOn.textContent = more ? more + ' on' : '';
+    if (jumpOn) jumpOn.textContent = all ? ' (' + all + ' on)' : '';
+  }
+
+  function bindExtras() {
+    var listEl = document.getElementById('cl-events-list');
+    if (listEl) listEl.addEventListener('click', function (event) {
+      var a = event.target.closest('.cl-event-name');
+      if (!a || event.metaKey || event.ctrlKey || event.shiftKey) return;
+      event.preventDefault();
+      openDetail(a.dataset.slug, true);
+    });
+
+    var showAll = document.getElementById('cl-events-show');
+    if (showAll) showAll.addEventListener('click', function () {
+      clearAll();
+      var months = [];
+      upcoming().forEach(function (r) {
+        monthsOf(r).forEach(function (m) { if (months.indexOf(m) === -1) months.push(m); });
+      });
+      state.months = months;
+      syncChipRows();
+      apply();
+      var line = document.getElementById('cl-resultline');
+      if (line) { line.setAttribute('tabindex', '-1'); line.scrollIntoView({ block: 'center', behavior: 'smooth' }); line.focus({ preventScroll: true }); }
+    });
+
+    // Phones: the strip is not pinned there, so a small button appears once it
+    // has scrolled out of view and brings it back. Same as Village Notes.
+    var btn = document.getElementById('cl-jump');
+    var bar = document.querySelector('.vn-searchbar-section');
+    if (!btn || !bar || !('IntersectionObserver' in window)) return;
+    var small = window.matchMedia('(max-width: 900px)');
+    new IntersectionObserver(function (entries) {
+      var e = entries[0];
+      btn.hidden = !(small.matches && !e.isIntersecting && e.boundingClientRect.top < 0);
+    }).observe(bar);
+    btn.addEventListener('click', function () {
+      bar.scrollIntoView({ block: 'start', behavior: 'smooth' });
+      var heading = document.getElementById('cl-search-heading');
+      if (heading) { heading.setAttribute('tabindex', '-1'); heading.focus({ preventScroll: true }); }
+    });
+  }
+
   /* ---------- boot ---------- */
 
   function load() {
@@ -1065,6 +1147,7 @@
         }, [])));
         buildTypeList();
         buildChipRows();
+        buildEvents();
 
         // Filters restored from the URL before the first paint, so a shared
         // link renders its filtered view rather than flashing the full list.
@@ -1101,5 +1184,6 @@
   }
 
   bind();
+  bindExtras();
   load();
 })();
