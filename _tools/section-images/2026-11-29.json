@@ -1,0 +1,29 @@
+{
+  "outdir": "assets/blog/2026-11-29",
+  "sections": [
+    {
+      "platform": "Claude",
+      "accent": "#d97757",
+      "icon": "doc_stack",
+      "label": "Find It Again in the Artifacts Tab"
+    },
+    {
+      "platform": "ChatGPT",
+      "accent": "#10a37f",
+      "icon": "doc_stack",
+      "label": "Reuse a File From Your Library"
+    },
+    {
+      "platform": "Copilot",
+      "accent": "#2e7df6",
+      "icon": "doc_stack",
+      "label": "Find Your Images and Pages in Copilot Library"
+    },
+    {
+      "platform": "Gemini",
+      "accent": "#9168e8",
+      "icon": "doc_stack",
+      "label": "Search Your Chats Before You Delete Anything"
+    }
+  ]
+}
