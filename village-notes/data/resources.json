@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-29T06:08:21.304Z",
+  "generated": "2026-11-29T12:06:42.844Z",
   "source": {
     "base": "appxUByKs5ULrDZQp",
     "table": "tbltzLo6IdBIfjkL7",
     "filter": "OR({Moderation Status} = \"Published\",AND({Submitted By} = \"Village Notes Research\",{Source Type} != \"\",{Moderation Status} != \"Flagged\",{Moderation Status} != \"Removed\"))"
   },
-  "count": 1185,
+  "count": 1196,
   "tracks": [
     "Elder Care",
     "Family & Childcare",
@@ -135,6 +135,7 @@
     "Ansonia and listed Naugatuck Valley, New Haven County and Fairfield County towns",
     "Ansonia and listed Route 8 and I-95 corridor towns",
     "Ansonia and other listed Connecticut towns; placements are offered nationwide",
+    "Ansonia and other Xfinity service areas",
     "Ansonia and participating Valley towns; classes are held in Shelton and other regional locations",
     "Ansonia and seven nearby towns",
     "Ansonia and the Greater Valley area; confirm current service boundaries",
@@ -146,6 +147,8 @@
     "Ansonia, Beacon Falls, Bethany, Derby, Milford, Orange, Oxford, Seymour, Shelton and Woodbridge",
     "Ansonia, Derby, Oxford, Seymour and Shelton",
     "Ansonia, Derby, Seymour and Shelton",
+    "Ansonia; Housing Choice Vouchers also administered in Seymour and Shelton",
+    "Ansonia; Valley service area includes Derby, Oxford, Seymour and Shelton",
     "Ashford",
     "Ashford; Northeast and Mid-Atlantic applicants including Connecticut",
     "Ashford;Canterbury;Chaplin;Eastford;Hampton;Killingly;Brooklyn;Plainfield;Pomfret;Putnam;Scotland;Thompson;Woodstock",
@@ -204,6 +207,8 @@
     "Darien, New Canaan, Norwalk, Stamford, Weston, Westport and Wilton",
     "Deep River",
     "Derby",
+    "Derby site; also listed in Milford and Beacon Falls",
+    "Derby; no town residency restriction is stated",
     "Derby; shared Ansonia-Derby facility",
     "Durham",
     "East Granby",
@@ -270,6 +275,7 @@
     "Listed Connecticut service towns; Ansonia is not currently named",
     "Litchfield",
     "Litchfield, Litchfield County",
+    "Lower Naugatuck Valley; community events and participating congregations",
     "Lyme",
     "Madison",
     "Manchester",
@@ -351,6 +357,7 @@
     "Shelton; nearby regional option for Ansonia",
     "Shelton; nearby regional option for Ansonia families",
     "Shelton; nearby regional option for Ansonia residents",
+    "Shelton; serves Lower Naugatuck Valley residents, including Ansonia",
     "Sherman",
     "Simsbury",
     "Somers",
@@ -365,18 +372,21 @@
     "Statewide",
     "Statewide (all of Connecticut)",
     "Statewide (national program)",
+    "Statewide advice and self-help; full representation is limited to currently listed towns and special eligibility groups. Ansonia is not in the current covered-town list.",
     "Statewide Connecticut",
     "Statewide Connecticut eligibility",
     "Statewide Connecticut information and application routes",
     "Statewide Connecticut school districts",
     "Statewide Connecticut; online and selected library or virtual clinics",
     "Statewide Connecticut; use the locator to confirm a current stop near Ansonia",
+    "Statewide for Connecticut DSS clients, including Ansonia",
     "Statewide groups; local/online schedules vary",
     "Statewide online information",
     "Statewide participating libraries",
-    "Statewide remote written translation; provider based in New Haven",
+    "Statewide remote written translation, including Ansonia; provider based in New Haven",
+    "Statewide, including Ansonia",
+    "Statewide, including Ansonia through the regional Coordinated Access Network",
     "Statewide; Andover applications are handled through ACCESS Community Action",
-    "Statewide; Andover is listed among covered towns",
     "Statewide; Ansonia is assigned to CT DVA District 3 in Milford",
     "Statewide; eight-county site links",
     "Statewide; local post office authorization required",
@@ -1800,6 +1810,47 @@
       "tags": "public high school, grades 9-12, college credit classes, student activities, ansonia, lower naugatuck valley, 2026-2027 school year"
     },
     {
+      "id": "rechxeHaZ3s4r1vaI",
+      "name": "Ansonia Housing Authority Public Housing and Vouchers",
+      "track": "Food & Basic Needs",
+      "specificType": "Public housing and Housing Choice Voucher administration",
+      "town": "Ansonia; Housing Choice Vouchers also administered in Seymour and Shelton",
+      "ages": "Income-eligible families, older adults and people with disabilities, subject to program rules and waitlist status",
+      "availability": "All Ansonia Housing Authority waitlists are currently closed. People who applied during the September 2025 opening can check their account or contact the published waitlist support number. No current vacancy or application opportunity is claimed.",
+      "cost": "Public housing rent is income-based under HUD rules. Current applicant costs and deposits are not published on the reviewed pages.",
+      "website": "https://www.ansoniahousing.com/",
+      "contact": "General program information: 203-736-8888 ext. 300; waitlist account assistance: 866-466-7328",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-29",
+      "notes": "The authority manages public housing for eligible families, older adults and people with disabilities and administers Housing Choice Vouchers in Ansonia, Seymour and Shelton. Public housing and voucher waitlists are closed. The public housing page lists elderly and disability units at John J. Stevens and Monsignor Hynes properties, but no available unit is confirmed. Accessibility by unit, pets, household composition, language and ASL access, application alternatives, reopening date and appeal process are not fully published.",
+      "financialAid": "Not Confirmed",
+      "lastVerified": "2026-11-29",
+      "tags": "public housing, affordable housing, housing choice voucher, section 8, elderly housing, disability housing, income based rent, closed waitlist, ansonia, seymour, shelton"
+    },
+    {
+      "id": "reci2eshlziZXEOzp",
+      "name": "Ansonia Library: Books, Digital Resources and Public Technology",
+      "track": "Family & Childcare",
+      "category": "Literacy / Reading Program",
+      "specificType": "Physical and digital borrowing, public computers, Wi-Fi, printing, copying, scanning, language learning and online resources.",
+      "town": "Ansonia",
+      "address": "53 South Cliff Street, Ansonia, CT 06401",
+      "ages": "Ansonia residents; Connecticut residents with a valid hometown library card may use reciprocal physical borrowing under library rules.",
+      "hours": "Monday and Friday 9 a.m.-4 p.m.; Tuesday-Thursday 9 a.m.-7 p.m.; Saturday 9 a.m.-1 p.m. Online resources are available 24/7.",
+      "availability": "Public computers are available by half-hour reservation. Free Wi-Fi does not require a library card. Most digital resources require an Ansonia Library card. Staff can help with library equipment and access.",
+      "cost": "Wi-Fi and scanning are free; users must bring a USB drive for scanning. Black-and-white printing/copying is $0.10 per page and color is $0.25. U.S. faxing is $1 per page; international faxing is $4 per page.",
+      "website": "https://ansonialibrary.org/",
+      "contact": "203-734-6275",
+      "townsServed": [
+        "Ansonia"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-29",
+      "notes": "The official library site confirms physical borrowing, public computers, free Wi-Fi, printing, copying, scanning, Hoopla, Libby, Palace, Transparent Language and other online resources. Reciprocal physical borrowing does not establish access to Ansonia-only digital subscriptions. Laptop lending through Laptop ConneCT was not confirmed for this library, so this listing does not claim a take-home laptop program.",
+      "lastVerified": "2026-11-29",
+      "tags": "public library, books, ebooks, audiobooks, libby, hoopla, palace app, language learning, transparent language, public computers, free wifi, printing, scanning, digital help, curbside pickup, ansonia"
+    },
+    {
       "id": "recPkMpGAjNGQAd53",
       "name": "Ansonia Nature Center Summer Day Camp",
       "track": "Family & Childcare",
@@ -1877,6 +1928,28 @@
       "accessibility": "The uniform policy provides a written accommodation request process for disability, health and bona fide religious needs.",
       "lastVerified": "2026-11-29",
       "tags": "school uniform assistance, clothing assistance, financial need, temporary uniform loan, written request, superintendent, board review, disability accommodation, ansonia public schools, ansonia"
+    },
+    {
+      "id": "rec97aLQO7wtPLXXd",
+      "name": "Ansonia Public Schools: Homeless Student Education Stability",
+      "track": "Family & Childcare",
+      "category": "Legal/HR Resource",
+      "specificType": "District enrollment, school-stability, transportation and dispute-resolution support for homeless children, youth and unaccompanied youth.",
+      "town": "Ansonia",
+      "address": "District McKinney-Vento Coordinator, 42 Grove Street, Ansonia, CT 06401",
+      "ages": "Ansonia students who lack a fixed, regular and adequate nighttime residence, including families staying with others, in shelters, motels, cars or similar temporary settings.",
+      "availability": "Contact the district McKinney-Vento Coordinator. Enrollment may not be denied or delayed because normally required records are missing. The district may use affidavits for residency or guardianship and must help remove enrollment barriers.",
+      "cost": "No cost for district support described in the policy.",
+      "website": "https://resources.finalsite.net/images/v1760966239/ansoniaorg/qo3wmza6fg77rq5gu94u/5400HomelessStudentsPolicy.pdf",
+      "contact": "203-736-5095",
+      "townsServed": [
+        "Ansonia"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-29",
+      "notes": "The district policy covers immediate enrollment during disputes, transportation to the school of origin, referrals to health, housing and other services, language assistance, and help with appeal paperwork. The policy gives the coordinator role and district telephone number but does not publish a direct email, evening or weekend contact, current response time or transportation schedule.",
+      "lastVerified": "2026-11-29",
+      "tags": "homeless students, school stability, mckinney vento, immediate enrollment, school transportation, unaccompanied youth, enrollment documents, appeal help, language assistance, ansonia"
     },
     {
       "id": "recJQq1qQUeNex3Cx",
@@ -2399,10 +2472,10 @@
       "name": "BESB – Blind and Low Vision Services",
       "track": "Family & Childcare",
       "category": "Disability & Accessibility Services",
-      "specificType": "State services for blind/visually impaired residents: independent-living training/devices, children’s education and employment support; low-vision consultant information.",
-      "town": "Statewide",
+      "specificType": "State services for eligible blind, DeafBlind and low-vision residents, including independent-living training, devices, children's education, employment support and low-vision referrals.",
+      "town": "Statewide, including Ansonia",
       "ages": "Legally blind or visually impaired CT residents; confirm program-specific criteria.",
-      "availability": "Contact intake for eligibility; not every low-vision program accepts all levels of vision loss. Current capacity/waitlist unconfirmed unless stated.",
+      "availability": "Contact BESB for intake and program-specific eligibility. Not every service accepts every level of vision loss, and current capacity or wait time is not published.",
       "cost": "Costs and financial eligibility vary or unconfirmed; contact BESB.",
       "website": "https://portal.ct.gov/ads/knowledge-base/articles/about-ads/ads-service-bureaus/about-the-bureau-of-education-and-services-for-the-blind",
       "contact": "860-602-4000; ads.besb@ct.gov",
@@ -2411,9 +2484,9 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-25",
-      "notes": "Official source checked November 25, 2026: https://portal.ct.gov/ads/knowledge-base/articles/about-ads/ads-service-bureaus/about-the-bureau-of-education-and-services-for-the-blind. Contact intake for eligibility; not every low-vision program accepts all levels of vision loss. Detailed language availability, disability accommodations, fees and intake must be confirmed where unknown. Existing closest category used; no new categories created.",
-      "lastVerified": "2026-11-25",
-      "tags": "blind, low vision, assistive technology, independent living, employment support"
+      "notes": "BESB coordinates services for Connecticut residents who are legally blind or have significant visual impairments. Low-vision consultant services may cover children, adults, people with multiple disabilities, DeafBlind people, nonverbal clients and some Spanish or Portuguese speakers when program eligibility is met. Fees, home visits and local appointment timing vary.",
+      "lastVerified": "2026-11-29",
+      "tags": "blind, low vision, deafblind, assistive technology, independent living, employment support, low vision assessment, children, adults, ansonia, statewide"
     },
     {
       "id": "recw4Z6Of3uNyTYv5",
@@ -2435,6 +2508,33 @@
       "accessDetails": [
         "Walk-ins Welcome"
       ]
+    },
+    {
+      "id": "recpMM841eWO9VlpJ",
+      "name": "BHcare Valley: Mental Health and Substance Use Services",
+      "track": "Health & Dental",
+      "category": "Free / Low-Cost Medical Clinic",
+      "specificType": "Outpatient mental health and substance use treatment, intensive outpatient care, medication treatment and recovery support.",
+      "town": "Ansonia; Valley service area includes Derby, Oxford, Seymour and Shelton",
+      "address": "435 East Main Street, Ansonia, CT 06401",
+      "ages": "Adults seeking mental health or substance use care; some services have separate age or clinical criteria.",
+      "hours": "Monday 8:30 a.m.-5 p.m.; Tuesday-Thursday 8:30 a.m.-8 p.m.; Friday 8:30 a.m.-5 p.m. Walk-in assessments begin at 8:30 a.m. weekdays.",
+      "availability": "No appointment is needed for adult walk-in intake. Official pages differ on the intake cutoff, listing 12:30 p.m. or 1 p.m.; call to confirm. Follow-up services are scheduled after assessment. Current wait times are not published.",
+      "cost": "Commercial insurance, HUSKY/Medicaid and Medicare are accepted for listed outpatient services; a sliding fee scale is available. Exact patient cost is not published.",
+      "website": "https://bhcare.org/locations/bhcare-valley/",
+      "contact": "203-736-2601",
+      "townsServed": [
+        "Ansonia",
+        "Derby",
+        "Oxford",
+        "Seymour",
+        "Shelton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-29",
+      "notes": "The official provider confirms outpatient mental health and substance use services at this Ansonia clinic, including walk-in assessments. Separate provider pages confirm medication treatment, intensive outpatient care and recovery support. Current appointment capacity, wait time, required documents, transportation, childcare, language or ASL support, disability accommodations and alternatives when a program is full were not published.",
+      "lastVerified": "2026-11-29",
+      "tags": "mental health, substance use treatment, addiction recovery, outpatient therapy, intensive outpatient, medication treatment, recovery support, walk in assessment, sliding fee, husky, medicaid, medicare, ansonia, lower naugatuck valley"
     },
     {
       "id": "rec6P4XU8pzUyTJx3",
@@ -2555,7 +2655,7 @@
       "website": "https://www.boltonct.gov/services/senior-and-social-services",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official provider/municipal source checked2026-11-26: https://www.boltonct.gov/services/senior-and-social-services. County: Tolland. New result Pending Review. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.\n\nReviewed and explicitly approved by Darice on2026-11-26, for the19newresources from full-scope search02. Set to Published. Eligibility,availability and access qualifications retained. This approval does not certify the unfinished town/category audit complete.",
+      "notes": "Official provider/municipal source checked2026-11-26: https://www.boltonct.gov/services/senior-and-social-services. County: Tolland. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.",
       "lastVerified": "2026-11-26",
       "tags": "food pantry, delivery by arrangement, senior rides, disability transportation, benefits, bolton"
     },
@@ -2570,7 +2670,7 @@
       "cost": "Adoption fees and any assistance unknown; confirm directly.",
       "website": "https://boomersbestbuddies.com/",
       "submittedBy": "Village Notes Research",
-      "notes": "Queue cell 1. Official homepage inspected, adoption application linked; About page describes cat foster program and small-animal fostering. Andover CT identity supported by provider page title and search cross-check. No street address published here. Access questions: Address/ID/phone/internet/bank requirements unknown; self-referral versus required agency referral unknown; children accompanying visitors unknown; tonight/weekend availability unknown; paperwork assistance unknown; alternative when no spaces/funds unknown. Transit routes, languages and physical accessibility not verified. Contact provider before visiting. No availability or free-service guarantee.",
+      "notes": "Official homepage inspected, adoption application linked; About page describes cat foster program and small-animal fostering. Andover CT identity supported by provider page title and search cross-check. No street address published here. Access questions: Address/ID/phone/internet/bank requirements unknown; self-referral versus required agency referral unknown; children accompanying visitors unknown; tonight/weekend availability unknown; paperwork assistance unknown; alternative when no spaces/funds unknown. Transit routes, languages and physical accessibility not verified. Contact provider before visiting. No availability or free-service guarantee.",
       "lastVerified": "2026-11-26",
       "tags": "animal adoption, pet rescue, fostering, andover"
     },
@@ -2582,8 +2682,9 @@
       "town": "Ansonia",
       "address": "Joel E. Smilow Clubhouse, 28 Howard Avenue, Ansonia, CT 06401",
       "ages": "Grades K–8 and high school students; program and fee vary by grade",
-      "availability": "The 2026-2027 page lists selected full-day school-closure care and spring recess care. Registration, required documents and advance payment are required. Current capacity must be confirmed.",
-      "cost": "Selected non-school days are listed at $30 per day. Spring recess, April 12-16, 2027, is listed at $175 for members or $225 for non-members. Regular program charges vary by grade and schedule.",
+      "hours": "Morning program 6:30-8:30 a.m. After school: grades K-2 until 6 p.m.; grades 3-8 until 6:30 p.m. High school: 2:30-6 p.m.; free Ansonia/Derby evening program 6-9 p.m.",
+      "availability": "The 2026-27 page lists selected full-day school-closure care from 8 a.m.-6 p.m. and spring recess care April 12-16, 2027. Registration, required forms and payment must be completed in advance. Current openings must be confirmed.",
+      "cost": "2026-27 listed rates: before school K-8 $135/month; after school K-2 $220/month; before and after K-2 $310/month; grades 3-8 after school $550/year; high school 2:30-6 p.m. $100/year; Ansonia/Derby high school 6-9 p.m. free. Selected no-school days are $30/day. Spring recess is $175 members or $225 non-members.",
       "website": "https://bgc-lnv.org/ansonia-school-year/",
       "contact": "203-735-1200",
       "townsServed": [
@@ -2591,7 +2692,7 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-28",
-      "notes": "The Ansonia Club offers before-school, after-school and high-school programs plus selected school-closure care. The current calendar lists several 8 a.m. to 6 p.m. closure days and spring recess care for April 12-16, 2027. It is closed for winter break and some holidays, so this is not coverage for every school vacation day. Registration, payment and required forms must be completed in advance. Current openings, disability accommodations beyond medication forms, transportation, language access and an alternative when full require confirmation.",
+      "notes": "Regular rates vary by grade and schedule. The program is closed for winter break and some holidays, so it does not cover every school vacation day. A medication form is required when applicable. Transportation, language access, disability accommodations beyond the published medication process and alternatives when full are not stated.",
       "registrationStatus": "Rolling / Ongoing",
       "financialAid": "Not Confirmed",
       "servicesOffered": [
@@ -2602,8 +2703,8 @@
         "Teen Program"
       ],
       "programYear": "2026–2027",
-      "lastVerified": "2026-11-28",
-      "tags": "afterschool enrichment, before school care, after school care, school vacation care, school closure care, spring recess care, homework help, teen program, high school program, ansonia, 2026-2027"
+      "lastVerified": "2026-11-29",
+      "tags": "afterschool enrichment, before school care, after school care, evening teen program, school vacation care, school closure care, spring recess care, homework help, teen program, high school program, ansonia, derby, 2026-2027"
     },
     {
       "id": "reciWjpYAUpNr2A3H",
@@ -2931,7 +3032,7 @@
       "website": "https://www.branford-ct.gov/207/Branford-Social-Services",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official provider/municipal source checked2026-11-26: https://www.branford-ct.gov/207/Branford-Social-Services. County: New Haven. New result Pending Review. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.\n\nReviewed and explicitly approved by Darice on2026-11-26, for the19newresources from full-scope search02. Set to Published. Eligibility,availability and access qualifications retained. This approval does not certify the unfinished town/category audit complete.",
+      "notes": "Official provider/municipal source checked2026-11-26: https://www.branford-ct.gov/207/Branford-Social-Services. County: New Haven. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.",
       "lastVerified": "2026-11-26",
       "tags": "emergency assistance, rent, utilities, food cards, gas cards, branford"
     },
@@ -2972,7 +3073,7 @@
       "contact": "Organizer link on dated partner listing",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Source checked2026-11-26. Access/identity/address/phone/internet/bank barriers, self-referral, children, paperwork help, no-stock/no-slot alternatives, languages/ASL and exact transit/holiday return routes unknown unless specified. Independently found lead Pending Review. Existing closest category; precise role in description/tags.\n\nApproved by Darice on 2026-11-26 and set to Published. Call-before-travel note retained.",
+      "notes": "Source checked2026-11-26. Access/identity/address/phone/internet/bank barriers, self-referral, children, paperwork help, no-stock/no-slot alternatives, languages/ASL and exact transit/holiday return routes unknown unless specified. Existing closest category; precise role in description/tags.",
       "lastVerified": "2026-11-26",
       "event": "Thanksgiving meal today noon–2PM; confirm before travel",
       "eventDate": "2026-11-26",
@@ -4284,21 +4385,21 @@
       "name": "CAFAF – Foster, Adoptive and Kinship Caregiver Support",
       "track": "Family & Childcare",
       "category": "Parenting Support/Classes",
-      "specificType": "Caregiver support groups, area support liaisons, buddy support, training, Children's Hope Fund and open-adoption support resources. Confirm individual-program eligibility and funding.",
-      "town": "Statewide",
+      "specificType": "Statewide helpline, peer support, caregiver liaisons, support groups, training, a limited family-support fund and open-adoption legal help for qualifying foster or pre-adoptive families.",
+      "town": "Statewide, including Ansonia",
       "ages": "Foster, adoptive and kinship caregivers; eligibility varies.",
-      "availability": "24-hour caregiver support described; grant/fund awards and matches not guaranteed. Current wait/capacity unknown.",
-      "cost": "Service fees vary or unconfirmed; do not assume every program is free.",
+      "availability": "The caregiver helpline is available 24 hours a day. Office hours are Monday-Friday, 9 a.m.-5 p.m. Support-group schedules should be confirmed with the listed contact. Funding, a peer match and current capacity are not guaranteed.",
+      "cost": "Helpline and qualifying open-adoption legal service are free. Other services and fund availability vary.",
       "website": "https://cafafct.org/resources/",
-      "contact": "Official contact page; 24-hour caregiver support available per provider.",
+      "contact": "24-hour caregiver helpline: 1-888-223-2780; office: 860-258-3400 or 800-861-8838; info@cafafct.org",
       "townsServed": [
         "Statewide (all of Connecticut)"
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-25",
-      "notes": "Official source checked November 25, 2026: https://cafafct.org/resources/. 24-hour caregiver support described; grant/fund awards and matches not guaranteed. Language/disability access, documents, alternatives if denied, off-hours and remote options unknown unless specified. Existing closest category used.",
-      "lastVerified": "2026-11-25",
-      "tags": "foster care, adoption support, kinship care, peer support, caregiver support"
+      "notes": "Support is for foster, adoptive and kinship caregivers, with program-specific rules. Free open-adoption attorneys are limited to foster or pre-adoptive parents considering an agreement for a child in DCF custody; that service does not cover the adoption proceeding or other legal matters. Current language, disability access and response time should be confirmed.",
+      "lastVerified": "2026-11-29",
+      "tags": "foster care, adoption support, kinship care, peer support, caregiver support, support groups, caregiver helpline, open adoption, legal help, ansonia, statewide"
     },
     {
       "id": "recm33ccmKUtds7u6",
@@ -5638,7 +5739,7 @@
       "website": "https://www.chesterct.gov/1378/Social-Services",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official provider/municipal source checked2026-11-26: https://www.chesterct.gov/1378/Social-Services. County: Middlesex. New result Pending Review. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.\n\nReviewed and explicitly approved by Darice on2026-11-26, for the19newresources from full-scope search02. Set to Published. Eligibility,availability and access qualifications retained. This approval does not certify the unfinished town/category audit complete.",
+      "notes": "Official provider/municipal source checked2026-11-26: https://www.chesterct.gov/1378/Social-Services. County: Middlesex. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.",
       "lastVerified": "2026-11-26",
       "tags": "food pantry, toiletries, benefits, eyeglasses assistance, chester"
     },
@@ -5961,7 +6062,7 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Access review 2026-11-26: Intake/capacity, exact documents beyond published requirements, interpreter/ASL availability, accessible forms, evening access, transport/childcare, denied-applicant alternatives and hands-on application completion/follow-up remain unconfirmed unless specifically stated. Source is official provider page. Online forms alone are not evidence of personal application help.\nUser review approval 2026-11-26: Darice instructed that requests to add identified resources count as reviewed. Applied to this explicitly accepted five-resource batch. Published is the existing approved moderation state; source/access unknowns retained.",
+      "notes": "Access review 2026-11-26: Intake/capacity, exact documents beyond published requirements, interpreter/ASL availability, accessible forms, evening access, transport/childcare, denied-applicant alternatives and hands-on application completion/follow-up remain unconfirmed unless specifically stated. Source is official provider page. Online forms alone are not evidence of personal application help.",
       "lastVerified": "2026-11-26",
       "tags": "rural access, home support, minor repairs, transportation, technology help, older adults, disability support"
     },
@@ -6489,7 +6590,7 @@
       "website": "https://www.communitykitchensnect.org/our-sites.html",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official provider/municipal source checked2026-11-26: https://www.communitykitchensnect.org/our-sites.html. County: Windham. New result Pending Review. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.\n\nReviewed and explicitly approved by Darice on2026-11-26, for the19newresources from full-scope search02. Set to Published. Eligibility,availability and access qualifications retained. This approval does not certify the unfinished town/category audit complete.",
+      "notes": "Official provider/municipal source checked2026-11-26: https://www.communitykitchensnect.org/our-sites.html. County: Windham. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.",
       "lastVerified": "2026-11-26",
       "tags": "free meals, no kitchen needed, woodstock, canterbury, killingly, danielson, thompson"
     },
@@ -6581,7 +6682,7 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Access review 2026-11-26: Intake/capacity, exact documents beyond published requirements, interpreter/ASL availability, accessible forms, evening access, transport/childcare, denied-applicant alternatives and hands-on application completion/follow-up remain unconfirmed unless specifically stated. Source is official provider page. Online forms alone are not evidence of personal application help.\nUser review approval 2026-11-26: Darice instructed that requests to add identified resources count as reviewed. Applied to this explicitly accepted five-resource batch. Published is the existing approved moderation state; source/access unknowns retained.",
+      "notes": "Access review 2026-11-26: Intake/capacity, exact documents beyond published requirements, interpreter/ASL availability, accessible forms, evening access, transport/childcare, denied-applicant alternatives and hands-on application completion/follow-up remain unconfirmed unless specifically stated. Source is official provider page. Online forms alone are not evidence of personal application help.",
       "lastVerified": "2026-11-26",
       "tags": "advance directives, healthcare representative, living will, end of life planning"
     },
@@ -6809,7 +6910,7 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Access review 2026-11-26: Intake/capacity, exact documents beyond published requirements, interpreter/ASL availability, accessible forms, evening access, transport/childcare, denied-applicant alternatives and hands-on application completion/follow-up remain unconfirmed unless specifically stated. Source is official provider page. Online forms alone are not evidence of personal application help. Do not send identity/account details to general unsecured email; use official secure assistance form.\nUser review approval 2026-11-26: Darice instructed that requests to add identified resources count as reviewed. Applied to this explicitly accepted five-resource batch. Published is the existing approved moderation state; source/access unknowns retained.",
+      "notes": "Access review 2026-11-26: Intake/capacity, exact documents beyond published requirements, interpreter/ASL availability, accessible forms, evening access, transport/childcare, denied-applicant alternatives and hands-on application completion/follow-up remain unconfirmed unless specifically stated. Source is official provider page. Online forms alone are not evidence of personal application help. Do not send identity/account details to general unsecured email; use official secure assistance form.",
       "lastVerified": "2026-11-26",
       "tags": "identity theft, scam recovery, consumer complaints, financial exploitation"
     },
@@ -6829,7 +6930,7 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Access review 2026-11-26: Intake/capacity, exact documents beyond published requirements, interpreter/ASL availability, accessible forms, evening access, transport/childcare, denied-applicant alternatives and hands-on application completion/follow-up remain unconfirmed unless specifically stated. Source is official provider page. Online forms alone are not evidence of personal application help.\nUser review approval 2026-11-26: Darice instructed that requests to add identified resources count as reviewed. Applied to this explicitly accepted five-resource batch. Published is the existing approved moderation state; source/access unknowns retained.",
+      "notes": "Access review 2026-11-26: Intake/capacity, exact documents beyond published requirements, interpreter/ASL availability, accessible forms, evening access, transport/childcare, denied-applicant alternatives and hands-on application completion/follow-up remain unconfirmed unless specifically stated. Source is official provider page. Online forms alone are not evidence of personal application help.",
       "lastVerified": "2026-11-26",
       "tags": "hoarding support, home safety, voluntary treatment, treatment referrals"
     },
@@ -6904,7 +7005,7 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Access review 2026-11-26: Intake/capacity, exact documents beyond published requirements, interpreter/ASL availability, accessible forms, evening access, transport/childcare, denied-applicant alternatives and hands-on application completion/follow-up remain unconfirmed unless specifically stated. Source is official provider page. Online forms alone are not evidence of personal application help.\nUser review approval 2026-11-26: Darice instructed that requests to add identified resources count as reviewed. Applied to this explicitly accepted five-resource batch. Published is the existing approved moderation state; source/access unknowns retained.",
+      "notes": "Access review 2026-11-26: Intake/capacity, exact documents beyond published requirements, interpreter/ASL availability, accessible forms, evening access, transport/childcare, denied-applicant alternatives and hands-on application completion/follow-up remain unconfirmed unless specifically stated. Source is official provider page. Online forms alone are not evidence of personal application help.",
       "lastVerified": "2026-11-26",
       "tags": "birth certificate replacement, identity documents, document recovery, vital records"
     },
@@ -6914,8 +7015,8 @@
       "track": "Family & Childcare",
       "category": "Disability & Accessibility Services",
       "specificType": "Free, private language help for people working with the Connecticut Department of Social Services (DSS). It covers benefits calls and letters, interviews, notices and forms, by phone, video or in person. Sign language help is available by video. Tell DSS staff which language you prefer when you call, visit or make an appointment.",
-      "town": "Statewide",
-      "availability": "Not a general-purpose document translation service for all community needs. Confirm interpreter format and scheduling for specific appointment; service eligibility remains separate from language access.",
+      "town": "Statewide for Connecticut DSS clients, including Ansonia",
+      "availability": "Ask DSS staff for language help when calling, visiting or scheduling an appointment. Phone, video and some in-person interpretation are available. The service is for DSS matters, not unrelated community appointments.",
       "cost": "Free for DSS clients.",
       "website": "https://portal.ct.gov/dss/interpreter-services",
       "contact": "Request through DSS staff or local Resource Center",
@@ -6924,13 +7025,13 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official source checked 2026-11-26 during full broad search rerun. Current openings/funds, documents beyond listed requirements, ASL/languages/physical accessibility, remote/off-hours/childcare/transport, denied-applicant alternatives and coordinated follow-up unconfirmed unless explicitly stated. Independently found new lead, Pending Review.",
+      "notes": "DSS states that interpretation is private and free for clients. It can support benefits calls, interviews, notices and forms, and video sign-language interpretation. Current in-person scheduling, specific language availability, tactile or DeafBlind support, evening hours and complaint routes should be confirmed with DSS.",
       "languages": [
         "American Sign Language",
         "Interpreter / Translation Available"
       ],
-      "lastVerified": "2026-11-26",
-      "tags": "dss benefits, interpreters, language access, sign language, benefits forms, application help",
+      "lastVerified": "2026-11-29",
+      "tags": "dss benefits, free interpreters, language access, sign language, video interpretation, benefits forms, application help, ansonia, statewide",
       "accessDetails": [
         "Free"
       ]
@@ -6976,9 +7077,10 @@
       "category": "Veterans Benefits Counseling",
       "specificType": "Accredited Veterans Service Officers help veterans and eligible family members access benefits and file disability, compensation, and pension claims",
       "town": "Statewide; Ansonia is assigned to CT DVA District 3 in Milford",
-      "address": "287 West Street, Rocky Hill, CT 06067",
+      "address": "Statewide office: 287 West Street, Rocky Hill, CT; Ansonia district office: 70 West River Street, Milford, CT",
       "ages": "Connecticut veterans and eligible family members",
-      "availability": "Regional Veteran Service Officers provide assistance by district. Appointment method and current capacity must be confirmed with the assigned office.",
+      "availability": "Ansonia is assigned to District 3 in Milford. Call or email the district office to confirm appointment method, documents and current response time.",
+      "cost": "Accredited benefit and claims assistance is free.",
       "website": "https://portal.ct.gov/dva/advocacy-and-assistance",
       "contact": "Statewide office: 860-616-3685, oaa.dva@ct.gov. District 3: 203-874-6711, oaa-d3.dva@ct.gov.",
       "townsServed": [
@@ -6986,14 +7088,14 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-08-31",
-      "notes": "Accredited Veteran Service Officers help with state and federal veterans benefits, disability compensation, pensions, survivor benefits, healthcare enrollment, education, employment and discharge-upgrade matters. Ansonia is served by District 3 in Milford. Eligibility, required documents, fees, language access, disability accommodations and help after a denial must be confirmed.",
+      "notes": "Accredited Veteran Service Officers help with state and federal veterans benefits, disability compensation, pensions, survivor benefits, healthcare enrollment, education, employment and discharge-upgrade matters. Ansonia is served by District 3 in Milford. The official page lists phone and email contacts. Required documents, language access, disability accommodations, evening or weekend service and current capacity were not published.",
       "servicesOffered": [
         "Disability Support",
         "Veterans Benefits Counseling"
       ],
       "residency": "Statewide",
-      "lastVerified": "2026-11-28",
-      "tags": "veterans, military families, veterans benefits counseling, accredited claims assistance, va claims, disability compensation, pensions, survivor benefits, healthcare enrollment, discharge upgrades, statewide, ansonia, district 3"
+      "lastVerified": "2026-11-29",
+      "tags": "veterans, military families, veterans benefits counseling, accredited claims assistance, va claims, disability compensation, pensions, survivor benefits, healthcare enrollment, discharge upgrades, free assistance, statewide, ansonia, district 3"
     },
     {
       "id": "rec1ow42gJJzdi07g",
@@ -7577,7 +7679,7 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official source checked 2026-11-26 during full broad search rerun. Current openings/funds, documents beyond listed requirements, ASL/languages/physical accessibility, remote/off-hours/childcare/transport, denied-applicant alternatives and coordinated follow-up unconfirmed unless explicitly stated. Independently found new lead, Pending Review.",
+      "notes": "Official source checked 2026-11-26. Current openings/funds, documents beyond listed requirements, ASL/languages/physical accessibility, remote/off-hours/childcare/transport, denied-applicant alternatives and coordinated follow-up unconfirmed unless explicitly stated.",
       "lastVerified": "2026-11-26",
       "tags": "military families, emergency financial help, guard and reserve, hardship grants"
     },
@@ -7877,9 +7979,9 @@
       "name": "Connecticut Security Deposit Guarantee Program",
       "track": "Food & Basic Needs",
       "specificType": "Connecticut Security Deposit Guarantee Program",
-      "town": "Statewide",
+      "town": "Statewide, including Ansonia through the regional Coordinated Access Network",
       "ages": "Eligible people documented as chronically homeless or leaving shelters; also Section 8 Mobility Program participants",
-      "availability": "Referral only through a Coordinated Access Network. Allow 4–6 weeks for processing. Eligibility and issuance are not guaranteed.",
+      "availability": "A Coordinated Access Network must refer the applicant. People cannot apply directly. Allow 4-6 weeks for processing. Eligibility, funding and issuance are not guaranteed.",
       "cost": "Provides a landlord guarantee for up to two months' rent as a security deposit. It is not a cash payment to the tenant and does not cover general moving or storage costs.",
       "website": "https://portal.ct.gov/doh/doh-1/programs/security-deposit-program",
       "contact": "Coordinated Access Network referral; contact 211 for housing access",
@@ -7888,10 +7990,10 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-25",
-      "notes": "Official Connecticut Department of Housing page checked November 28, 2026. The program is for eligible people documented as chronically homeless or leaving shelters, and for participants in the Section 8 Mobility Program. All referrals must come through a Coordinated Access Network; people cannot apply directly. The benefit is a landlord guarantee, not cash to the household. The page advises allowing 4–6 weeks. This does not establish help with first month's rent, moving, storage or current funding. Documents, language/ASL access, disability accommodations, transport, denial alternatives and follow-up are not fully stated.",
+      "notes": "For eligible people documented as chronically homeless or leaving shelters, and Section 8 Mobility Program participants. The benefit is a landlord guarantee, not cash to the household. It does not establish help with first month's rent, moving or storage. Contact 211 for the current regional housing-access route.",
       "registrationStatus": "Not Confirmed",
-      "lastVerified": "2026-11-28",
-      "tags": "security deposit, deposit guarantee, housing assistance, homelessness, coordinated access network, referral required, landlord guarantee, up to two months rent, not cash, statewide"
+      "lastVerified": "2026-11-29",
+      "tags": "security deposit, deposit guarantee, housing assistance, homelessness, coordinated access network, referral required, landlord guarantee, up to two months rent, not cash, ansonia, statewide"
     },
     {
       "id": "recANgRyQcMQtJToA",
@@ -7949,14 +8051,15 @@
       "name": "Connecticut Tech Act Project",
       "track": "Family & Childcare",
       "category": "Disability & Accessibility Services",
-      "specificType": "Assistive technology demonstrations, short-term loans, equipment reuse and financing support",
-      "town": "Statewide",
+      "specificType": "Assistive-technology demonstrations, short-term device loans, lower-cost equipment reuse, financing support and referrals.",
+      "town": "Statewide, including Ansonia",
       "ages": "People with disabilities, older adults, family members, educators, employers",
+      "availability": "Contact the program for demonstrations, loans, reuse inventory and application steps. Device availability, eligibility, loan length, fees and local pickup or delivery vary by service.",
       "website": "https://cttechact.com/",
       "submittedBy": "Village Notes Research",
-      "notes": "Official CT Tech Act website and CT Aging and Disability Services information reviewed October 27 2026. Specific program eligibility and costs vary.",
-      "lastVerified": "2026-10-27",
-      "tags": "assistive technology, disability, equipment loans, accessibility, adaptive equipment"
+      "notes": "The program serves people with disabilities and older adults, plus families, educators, employers and professionals. Access Through Technology provides free telecommunications equipment, evaluation and training for eligible DeafBlind Connecticut residents; that program has separate hearing, vision and income requirements.",
+      "lastVerified": "2026-11-29",
+      "tags": "assistive technology, disability, equipment loans, device demonstrations, equipment reuse, adaptive equipment, deafblind communication, older adults, ansonia, statewide"
     },
     {
       "id": "recuM2X9dc0S5CJab",
@@ -8017,7 +8120,7 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official source checked 2026-11-26. New lead independently found during approved search-area expansion; Pending Review, not approval of this previously unidentified provider. Guard/Reserve/spouse/survivor/discharge eligibility, languages/ASL/accessibility, documents, current openings and transport unknown unless specifically stated. Online referral is not guarantee of placement or representation.\nApproval update 2026-11-26: Darice explicitly stated 'Reviewed. Publish these' for this four-resource veterans/military-family batch. Status changed Pending Review to Published. Prior pending note is historical; eligibility/access caveats retained.",
+      "notes": "Official source checked 2026-11-26. Guard/Reserve/spouse/survivor/discharge eligibility, languages/ASL/accessibility, documents, current openings and transport unknown unless specifically stated. Online referral is not guarantee of placement or representation.",
       "lastVerified": "2026-11-26",
       "tags": "veterans, legal representation, discharge upgrades, va benefits, housing legal help",
       "accessDetails": [
@@ -8226,6 +8329,27 @@
       "tags": "center-based daycare, childcare, bridgeport"
     },
     {
+      "id": "rec529qqkljPcYonZ",
+      "name": "Cornell Scott-Hill Health Center Adult Medicine, Ansonia",
+      "track": "Health & Dental",
+      "category": "Free / Low-Cost Medical Clinic",
+      "specificType": "Adult medicine, primary care, women's health and related outpatient services",
+      "town": "Ansonia and Greater New Haven",
+      "address": "121 Wakelee Avenue, Ansonia, CT 06401",
+      "ages": "Adults; anyone may seek care. Sliding-fee eligibility is based on household income and family size.",
+      "hours": "Monday-Friday, 8:30 a.m.-5 p.m.; closed Saturday-Sunday. Individual departments may have different hours.",
+      "availability": "Call or visit to request an appointment. Current new-patient capacity, wait time and same-day access are not published.",
+      "cost": "Not free. Fees vary. Insurance is accepted, and eligible patients may receive reduced sliding-fee rates.",
+      "website": "https://www.cornellscott.org/our-locations/121-wakelee-avenue",
+      "contact": "203-503-3000",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-29",
+      "notes": "The official Ansonia location page confirms adult medicine, women's health, behavioral health and addiction treatment at this address. The provider states that anyone may seek care, but it is not a free clinic. Cost depends on the service, insurance and sliding-fee eligibility. Required documents, transportation, childcare, language and ASL arrangements, accessibility details, evening appointments and denial alternatives are not fully published.",
+      "financialAid": "Yes",
+      "lastVerified": "2026-11-29",
+      "tags": "adult medicine, primary care, low cost medical care, sliding fee, uninsured patients, husky, medicare, medicaid, women's health, behavioral health, addiction treatment, ansonia"
+    },
+    {
       "id": "recYjk6YPTsC5PAjO",
       "name": "Cornell Scott-Hill Health Center Dental Care",
       "track": "Health & Dental",
@@ -8382,7 +8506,7 @@
       "website": "https://www.coventry-ct.gov/126/Human-Services",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official provider/municipal source checked2026-11-26: https://www.coventry-ct.gov/126/Human-Services. County: Tolland. New result Pending Review. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.\n\nReviewed and explicitly approved by Darice on2026-11-26, for the19newresources from full-scope search02. Set to Published. Eligibility,availability and access qualifications retained. This approval does not certify the unfinished town/category audit complete.",
+      "notes": "Official provider/municipal source checked2026-11-26: https://www.coventry-ct.gov/126/Human-Services. County: Tolland. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.",
       "lastVerified": "2026-11-26",
       "tags": "case management, benefits, food pantry, fuel assistance, camperships, coventry"
     },
@@ -8942,26 +9066,26 @@
       "name": "CT Deaf, DeafBlind and Hard of Hearing Services Bureau",
       "track": "Family & Childcare",
       "category": "Disability & Accessibility Services",
-      "specificType": "State information hub and registered-interpreter resources, including sign/tactile communication and links to independent living, housing and family services.",
-      "town": "Statewide",
+      "specificType": "State information and referral for Deaf, DeafBlind and hard-of-hearing residents, including counseling referrals, communication-access advocacy, employment counselors and the interpreter registry.",
+      "town": "Statewide, including Ansonia",
       "ages": "Deaf, DeafBlind and hard-of-hearing CT residents.",
-      "availability": "Statewide counseling referrals and communication-access advocacy are available. Interpreter availability and fees depend on the requested service and are not guaranteed by the registry.",
+      "availability": "Counseling requests may be submitted by email, fax or mail. A Human Services Advocate has email and video-phone contacts. Interpreter availability, setting qualifications and fees depend on the requested service and are not guaranteed by the registry.",
       "cost": "Information hub; individual provider costs vary or unknown.",
       "website": "https://portal.ct.gov/ads/knowledge-base/articles/advocacy-services/deaf-hard-of-hearing-deafblind-services/resources-for-people-who-are-deaf-deafblind-and-hard-of-hearing",
-      "contact": "Interpreter finding: CT 211; see bureau page.",
+      "contact": "Counseling: ADS.DHOHcounseling@ct.gov; Human Services Advocate: Alvin.Chege@ct.gov or video phone 860-899-1551; interpreter listings: 211",
       "townsServed": [
         "Statewide (all of Connecticut)"
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-25",
-      "notes": "Official Connecticut ADS resource page checked November 28, 2026. The page lists counseling referral routes, a Human Services Advocate for communication-access issues, vocational rehabilitation counselors and the state interpreter registry. It covers people who are Deaf, DeafBlind or hard of hearing and their families. The registry is not a promise that an interpreter is available or free. The current bureau page also directs people to 211 for sign-language interpretation listings. Eligibility, wait time, interpreter setting qualifications, tactile/CART availability, costs, nonphone intake beyond the published email/video phone, evening/weekend access, denial alternatives and coordinated follow-up vary or are not fully stated.",
+      "notes": "The bureau page directs people to Connecticut 211 for sign-language interpretation listings and provides communication-access and employment contacts. It does not promise a free interpreter for every medical, legal, school or private appointment. Confirm ASL, CDI, tactile interpretation, CART, advance notice, cost and current availability for the specific setting.",
       "registrationStatus": "Rolling / Ongoing",
       "languages": [
         "American Sign Language",
         "Interpreter / Translation Available"
       ],
-      "lastVerified": "2026-11-28",
-      "tags": "deaf, deafblind, hard of hearing, asl interpreting, tactile interpreting, communication access, counseling, human services advocate, interpreter registry, vocational rehabilitation, statewide"
+      "lastVerified": "2026-11-29",
+      "tags": "deaf, deafblind, hard of hearing, asl interpreting, cdi, tactile interpreting, communication access, counseling, human services advocate, interpreter registry, vocational rehabilitation, ansonia, statewide"
     },
     {
       "id": "rec19Xg3ETanxMaiu",
@@ -9544,7 +9668,7 @@
       "contact": "203-624-6426;info@deskct.org",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Source checked2026-11-26. Access/identity/address/phone/internet/bank barriers, self-referral, children, paperwork help, no-stock/no-slot alternatives, languages/ASL and exact transit/holiday return routes unknown unless specified. Independently found lead Pending Review. Existing closest category; precise role in description/tags.\n\nApproved by Darice on 2026-11-26 and set to Published. Conflicting meal times retained; call to confirm.",
+      "notes": "Source checked2026-11-26. Access/identity/address/phone/internet/bank barriers, self-referral, children, paperwork help, no-stock/no-slot alternatives, languages/ASL and exact transit/holiday return routes unknown unless specified. Existing closest category; precise role in description/tags.",
       "lastVerified": "2026-11-26",
       "event": "Thanksgiving Day meal; call for time, conflicting partner listings",
       "eventDate": "2026-11-26",
@@ -10209,7 +10333,7 @@
       "website": "https://eastgranbyct.org/social-services/",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official provider/municipal source checked2026-11-26: https://eastgranbyct.org/social-services/. County: Hartford. New result Pending Review. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.\n\nReviewed and explicitly approved by Darice on2026-11-26, for the19newresources from full-scope search02. Set to Published. Eligibility,availability and access qualifications retained. This approval does not certify the unfinished town/category audit complete.",
+      "notes": "Official provider/municipal source checked2026-11-26: https://eastgranbyct.org/social-services/. County: Hartford. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.",
       "lastVerified": "2026-11-26",
       "tags": "food pantry, homebound delivery, pantry rides, emergency assistance, east granby"
     },
@@ -10321,7 +10445,7 @@
       "website": "https://www.eastwindsor-ct.gov/1314/Food-Fuel-Clothes-Assistance",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official provider/municipal source checked2026-11-26: https://www.eastwindsor-ct.gov/1314/Food-Fuel-Clothes-Assistance. County: Hartford. New result Pending Review. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.\n\nReviewed and explicitly approved by Darice on2026-11-26, for the19newresources from full-scope search02. Set to Published. Eligibility,availability and access qualifications retained. This approval does not certify the unfinished town/category audit complete.",
+      "notes": "Official provider/municipal source checked2026-11-26: https://www.eastwindsor-ct.gov/1314/Food-Fuel-Clothes-Assistance. County: Hartford. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.",
       "lastVerified": "2026-11-26",
       "tags": "prepared meals, takeout meals, food pantry, fuel assistance, east windsor"
     },
@@ -10931,10 +11055,10 @@
       "id": "reccGK6qRc6Zv5FIZ",
       "name": "Eviction Help CT – Right to Counsel",
       "track": "Food & Basic Needs",
-      "specificType": "Eviction Help CT – Right to Counsel. Who is covered, and where, can vary.",
-      "town": "Statewide; Andover is listed among covered towns",
-      "ages": "Tenants facing eviction or housing subsidy loss; eligibility depends on location, circumstances and provider capacity",
-      "availability": "Advice, self-help and form tools are available. Full representation depends on town, household eligibility, case facts and current program capacity.",
+      "specificType": "Free eviction legal advice, self-help and form tools statewide. Full representation is limited to eligible tenants in currently covered towns or special qualifying groups.",
+      "town": "Statewide advice and self-help; full representation is limited to currently listed towns and special eligibility groups. Ansonia is not in the current covered-town list.",
+      "ages": "Connecticut tenants facing eviction or housing subsidy loss. Full representation depends on the current town list, household eligibility, case facts and program capacity.",
+      "availability": "Ansonia residents may use the hotline, self-help materials and form filler. The current site says full representation is temporarily unavailable for towns not listed, and Ansonia is not listed. Call for case-specific advice and rental-assistance referral.",
       "cost": "Free legal representation for eligible tenants; not a rent-payment program.",
       "website": "https://evictionhelpct.org/",
       "contact": "1-800-559-1565",
@@ -10943,10 +11067,10 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-25",
-      "notes": "Official program site checked November 28, 2026. Andover appears in the site's covered-town list. Eligible tenants facing eviction or loss of a housing subsidy may qualify for free legal representation. The site also provides a hotline, online self-help and an eviction form filler. Representation is not guaranteed and depends on eligibility, case details and capacity. Text application is available through Statewide Legal Services. Income, documents, language/ASL access, disability accommodations, court costs, evening/weekend help, transport, denial alternatives and follow-up must be confirmed for the applicant's case.",
+      "notes": "Representation is not guaranteed. The program checks location, income or special eligibility, case facts and capacity. The site offers an online form filler and an application route through Statewide Legal Services. Language access, disability accommodations, court costs, evening or weekend help and case follow-up should be confirmed for the individual matter.",
       "registrationStatus": "Rolling / Ongoing",
-      "lastVerified": "2026-11-28",
-      "tags": "eviction prevention, tenant legal help, right to counsel, housing subsidy, rental assistance referrals, free legal representation, legal advice, court forms, text application, andover",
+      "lastVerified": "2026-11-29",
+      "tags": "eviction prevention, tenant legal help, right to counsel, housing subsidy, rental assistance referrals, free legal advice, court forms, text application, self help, ansonia, statewide",
       "accessDetails": [
         "Free"
       ]
@@ -11617,7 +11741,7 @@
       "website": "https://www.focusna.org/bridgeport/help/",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official provider/municipal source checked2026-11-26: https://www.focusna.org/bridgeport/help/. County: Fairfield. New result Pending Review. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.\n\nReviewed and explicitly approved by Darice on2026-11-26, for the19newresources from full-scope search02. Set to Published. Eligibility,availability and access qualifications retained. This approval does not certify the unfinished town/category audit complete.",
+      "notes": "Official provider/municipal source checked2026-11-26: https://www.focusna.org/bridgeport/help/. County: Fairfield. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.",
       "lastVerified": "2026-11-26",
       "tags": "community meals, homebound delivery, clothing, family essentials, bridgeport"
     },
@@ -12702,6 +12826,50 @@
       "tags": "home daycare licensed, childcare, new britain"
     },
     {
+      "id": "recfTsTl7IkcLZ4r1",
+      "name": "Griffin Health Center for Cancer Care: Navigation and Support",
+      "track": "Health & Dental",
+      "category": "Disability & Accessibility Services",
+      "specificType": "Cancer care navigation, patient and family support, breast and prostate support groups, wellness services and wig consultation.",
+      "town": "Derby; no town residency restriction is stated",
+      "address": "350 Seymour Avenue, Derby, CT 06418",
+      "ages": "People receiving cancer care and their families; individual programs may have diagnosis or treatment requirements.",
+      "hours": "Clinical and navigation services are by appointment. The breast cancer support group is scheduled for the second Tuesday of each month from 12-1 p.m., subject to change.",
+      "availability": "Call the Center for current clinical appointments. The breast cancer support group requests an RSVP. Current treatment capacity, navigator response time and support-group capacity are not published.",
+      "cost": "Support-service costs are not stated. Little Wonders tickets are free for Center patients in active treatment and their loved ones.",
+      "website": "https://www.griffinhealth.org/care/center-for-cancer-care/",
+      "contact": "Center: 203-732-1260; breast support group: 203-732-1408",
+      "townsServed": [
+        "Derby"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-29",
+      "notes": "The official Center page confirms a patient care navigator who coordinates treatment information, appointments, tests and follow-up and discusses transportation needs. It also lists breast and prostate support groups, nutrition and wellness services, wig consultation and free event tickets for eligible Center patients. The source does not establish universal free care, transportation funding, town eligibility, interpreter or ASL access, childcare or current appointment openings.",
+      "lastVerified": "2026-11-29",
+      "event": "Breast Cancer Support Group, 12-1 p.m.; RSVP requested",
+      "eventDate": "2026-12-08",
+      "tags": "cancer support, patient navigator, caregiver support, breast cancer support group, prostate cancer support group, wig consultation, nutrition support, wellness programs, treatment coordination, derby, lower naugatuck valley"
+    },
+    {
+      "id": "recVhh7TlilYuG0cF",
+      "name": "Griffin Health Valley Parish Nurse Program",
+      "track": "Health & Dental",
+      "category": "Health Screening Program",
+      "specificType": "Community health screenings, education, counseling and referrals",
+      "town": "Lower Naugatuck Valley; community events and participating congregations",
+      "ages": "Community members reached through participating congregations, senior centers, neighborhoods, workplaces and public events",
+      "availability": "The program is active, but screenings occur through participating sites and dated outreach events. Call for current Ansonia-area sites and schedules; no on-demand screening appointment is promised.",
+      "cost": "Cost is not stated for individual screenings or consultations. Confirm for each event or participating congregation.",
+      "website": "https://www.griffinhealth.org/prevention-lifestyle/valley-parish-nurse-program/",
+      "contact": "Community Outreach and Valley Parish Nurse Program: 203-732-7584",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-29",
+      "notes": "Griffin Health describes licensed registered nurses who provide screenings, education, personal consultation and referrals through congregations and community outreach. Official 2026 event pages show recent Ansonia activity, but those dates have passed and are not listed as current events. Exact tests, cost, eligibility, registration, current schedule, language and ASL support, disability access, transportation, evening or weekend options and follow-up vary or are not published.",
+      "financialAid": "Not Confirmed",
+      "lastVerified": "2026-11-29",
+      "tags": "health screenings, blood pressure screening, health education, parish nurse, registered nurse, health counseling, community outreach, senior centers, community events, care referrals, lower naugatuck valley, ansonia"
+    },
+    {
       "id": "recMNSpJyKqdRGuDb",
       "name": "Griswold Boe At Griswold Early Education Program",
       "track": "Family & Childcare",
@@ -12736,7 +12904,7 @@
       "website": "https://www.grotonmeals.org/",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official provider/municipal source checked2026-11-26: https://www.grotonmeals.org/. County: New London. New result Pending Review. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.\n\nReviewed and explicitly approved by Darice on2026-11-26, for the19newresources from full-scope search02. Set to Published. Eligibility,availability and access qualifications retained. This approval does not certify the unfinished town/category audit complete.",
+      "notes": "Official provider/municipal source checked2026-11-26: https://www.grotonmeals.org/. County: New London. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.",
       "lastVerified": "2026-11-26",
       "tags": "free meals, evening meals, family meals, no id, senior rides, groton"
     },
@@ -13600,7 +13768,7 @@
       "contact": "Ask the treating practice/care team to arrange interpretation; official source has request details.",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official provider source checked2026-11-26. Provider-arranged access for its own services; not a general public interpreter for unrelated calls. Individual appointment availability, exact language, notice and DeafBlind/CDI arrangements require confirmation. Independently found new lead Pending Review; existing source-verification caveats retained.\nApproval2026-11-26: Darice stated Approved for this three-resource interpreting batch. Pending Review changed to Published; earlier pending note historical; source/access caveats retained.",
+      "notes": "Provider-arranged language access for Hartford HealthCare services; it is not a general public interpreter service for unrelated calls. Confirm the requested language, format, advance notice, accessibility needs and current appointment arrangements with the care team.",
       "languages": [
         "Interpreter / Translation Available"
       ],
@@ -13939,7 +14107,7 @@
       "contact": "Annex 203-275-0600; One Lafayette Circle Suite 100 Bridgeport",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official source checked 2026-11-26. New lead independently found during approved search-area expansion; Pending Review, not approval of this previously unidentified provider. Guard/Reserve/spouse/survivor/discharge eligibility, languages/ASL/accessibility, documents, current openings and transport unknown unless specifically stated. Online referral is not guarantee of placement or representation.\nApproval update 2026-11-26: Darice explicitly stated 'Reviewed. Publish these' for this four-resource veterans/military-family batch. Status changed Pending Review to Published. Prior pending note is historical; eligibility/access caveats retained.",
+      "notes": "Official source checked 2026-11-26. Guard/Reserve/spouse/survivor/discharge eligibility, languages/ASL/accessibility, documents, current openings and transport unknown unless specifically stated. Online referral is not guarantee of placement or representation.",
       "lastVerified": "2026-11-26",
       "tags": "veterans, military families, bridgeport, housing support, job training, mental health, case management"
     },
@@ -14302,9 +14470,9 @@
       "track": "Family & Childcare",
       "category": "Disability & Accessibility Services",
       "specificType": "Assessment, distance-communication equipment and specialized training for eligible residents with combined hearing and vision loss. English/Spanish and screen-reader application resources.",
-      "town": "Statewide",
+      "town": "Statewide, including Ansonia",
       "ages": "Combined significant hearing/vision loss and income requirements.",
-      "availability": "Not a general hearing-aid or low-vision device entitlement. Current capacity/waitlist unconfirmed unless stated.",
+      "availability": "Apply through Connecticut Tech Act. The program requires combined significant hearing and vision loss and income eligibility. Application resources are available in English and Spanish, including screen-reader versions. Current processing time and equipment availability are not published.",
       "cost": "Free qualifying program; income guidelines apply.",
       "website": "https://www.icanconnect.org/how-to-apply/connecticut/",
       "contact": "860-424-5619; Muriel.Aparo@ct.gov",
@@ -14313,13 +14481,13 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-25",
-      "notes": "Official source checked November 25, 2026: https://www.icanconnect.org/how-to-apply/connecticut/. Not a general hearing-aid or low-vision device entitlement. Detailed language availability, disability accommodations, fees and intake must be confirmed where unknown. Existing closest category used; no new categories created.",
+      "notes": "Provides assessment, distance-communication equipment and specialized training. It is not a general hearing-aid, vision-device or computer-giveaway program. Eligibility and equipment selection require individual review.",
       "languages": [
         "English",
         "Spanish"
       ],
-      "lastVerified": "2026-11-25",
-      "tags": "deafblind, communication equipment, assistive technology, training",
+      "lastVerified": "2026-11-29",
+      "tags": "deafblind, combined hearing and vision loss, communication equipment, assistive technology, equipment assessment, technology training, income eligible, ansonia, statewide",
       "accessDetails": [
         "Free"
       ]
@@ -14441,7 +14609,7 @@
       "website": "https://www.ihspputnam.org/ihsp-diaper-bank-of-nect",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official provider/municipal source checked2026-11-26: https://www.ihspputnam.org/ihsp-diaper-bank-of-nect. County: Windham. New result Pending Review. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.\n\nReviewed and explicitly approved by Darice on2026-11-26, for the19newresources from full-scope search02. Set to Published. Eligibility,availability and access qualifications retained. This approval does not certify the unfinished town/category audit complete.",
+      "notes": "Official provider/municipal source checked2026-11-26: https://www.ihspputnam.org/ihsp-diaper-bank-of-nect. County: Windham. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.",
       "lastVerified": "2026-11-26",
       "tags": "diapers, wipes, baby supplies, low income families, northeastern connecticut, putnam"
     },
@@ -14761,9 +14929,9 @@
       "track": "Family & Childcare",
       "category": "Legal/HR Resource",
       "specificType": "Paid document translation for individuals; interpreting for organizations. Certified/notarized document options; telephone/video and in-person interpreting. Confirm language and quotation. Also offers services remotely.",
-      "town": "Statewide remote written translation; provider based in New Haven",
+      "town": "Statewide remote written translation, including Ansonia; provider based in New Haven",
       "ages": "Individuals: written translation only. Organizations: translation and interpreting.",
-      "availability": "Individual interpreter bookings not currently offered. Current capacity/waitlist unconfirmed unless stated.",
+      "availability": "Individuals may request written document translation. Spoken interpretation is not currently available for individual clients; organizations may request in-person, phone or video interpretation. Ask for a quotation and current timing.",
       "cost": "Paid service. Exact rates are not published. IRIS says individual translation fees are kept below standard market rates.",
       "website": "https://irisct.org/language-services/",
       "contact": "languageservices@irisct.org; (475) 267-5995",
@@ -14772,13 +14940,13 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-25",
-      "notes": "Official provider page checked November 28, 2026. Individuals may request written document translation, including certified and notarized translations for immigration, legal, health, education and personal records. IRIS does not currently offer individual clients spoken interpretation. Interpretation is offered to organizations, businesses, social-service agencies and nonprofits in person, by phone and by video. Services are paid; exact rates and financial assistance are not published. Remote services are available, but intake time, document requirements, cancellation terms, ASL/tactile interpreting, accessible formats, evening/weekend individual help, denial alternatives and follow-up are not fully stated.",
+      "notes": "Written services include certified and notarized translations for immigration, legal, health, education and personal records. IRIS supports more than 300 languages. Services are paid. Exact rates, financial assistance, turnaround time, cancellation terms, ASL or tactile interpretation and accessible document formats are not fully published.",
       "registrationStatus": "Rolling / Ongoing",
       "languages": [
         "Interpreter / Translation Available"
       ],
-      "lastVerified": "2026-11-28",
-      "tags": "document translation, certified translation, notarized translation, immigration documents, legal documents, health records, education records, interpreting for organizations, immigrant support, language access, paid service, remote service, statewide"
+      "lastVerified": "2026-11-29",
+      "tags": "document translation, certified translation, notarized translation, immigration documents, legal documents, health records, education records, interpreting for organizations, immigrant support, language access, paid service, remote service, ansonia, statewide"
     },
     {
       "id": "recYdTgnTM4EMp12J",
@@ -15796,7 +15964,7 @@
       "website": "https://www.ledyardct.gov/services/ledyard-food-pantry/",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official provider/municipal source checked2026-11-26: https://www.ledyardct.gov/services/ledyard-food-pantry/. County: New London. New result Pending Review. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.\n\nReviewed and explicitly approved by Darice on2026-11-26, for the19newresources from full-scope search02. Set to Published. Eligibility,availability and access qualifications retained. This approval does not certify the unfinished town/category audit complete.",
+      "notes": "Official provider/municipal source checked2026-11-26: https://www.ledyardct.gov/services/ledyard-food-pantry/. County: New London. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.",
       "lastVerified": "2026-11-26",
       "tags": "food pantry, household supplies, application help, ledyard, gales ferry"
     },
@@ -17927,7 +18095,7 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official eligibility page reviewed 2026-11-26; eligibility varies by household relationship/status/service. Do not infer all partners/extended family or all veterans qualify. Current personal eligibility, interpreter booking, ASL, documents and local referral capacity require confirmation. Independently found new provider, Pending Review.\nApproval update 2026-11-26: Darice explicitly stated 'Reviewed. Publish these' for this four-resource veterans/military-family batch. Status changed Pending Review to Published. Prior pending note is historical; eligibility/access caveats retained.",
+      "notes": "Official eligibility page reviewed 2026-11-26; eligibility varies by household relationship/status/service. Do not infer all partners/extended family or all veterans qualify. Current personal eligibility, interpreter booking, ASL, documents and local referral capacity require confirmation. Independently found new provider, Pending Review.",
       "languages": [
         "Interpreter / Translation Available"
       ],
@@ -18902,7 +19070,7 @@
       "cost": "Fees, funding eligibility and referral requirements not published on reviewed pages.",
       "website": "https://www.networkhumanservices.org/day-support",
       "submittedBy": "Village Notes Research",
-      "notes": "Queue cell 2. Official /services page explicitly names Andover day program; /day-support details activities. Manchester on-site nursing does not establish Andover nursing. Specific age limits and medical adult-day classification remain unresolved. Access questions: Address/ID/phone/internet/bank requirements unknown; self-referral versus required agency referral unknown; children accompanying visitors unknown; tonight/weekend availability unknown; paperwork assistance unknown; alternative when no spaces/funds unknown. Transit routes, languages and physical accessibility not verified. Contact provider before visiting. No availability or free-service guarantee.",
+      "notes": "Official /services page explicitly names Andover day program; /day-support details activities. Manchester on-site nursing does not establish Andover nursing. Specific age limits and medical adult-day classification remain unresolved. Access questions: Address/ID/phone/internet/bank requirements unknown; self-referral versus required agency referral unknown; children accompanying visitors unknown; tonight/weekend availability unknown; paperwork assistance unknown; alternative when no spaces/funds unknown. Transit routes, languages and physical accessibility not verified. Contact provider before visiting. No availability or free-service guarantee.",
       "lastVerified": "2026-11-26",
       "tags": "day support, disability services, sensory activities, computer skills, andover"
     },
@@ -19365,28 +19533,28 @@
     },
     {
       "id": "rec0uLSDRKbhis3Yy",
-      "name": "New Haven Legal Assistance Elder Law Services",
-      "track": "Elder Care",
-      "category": "Elder Law / Financial Planning",
-      "specificType": "Civil legal advice and representation for seniors, including an Elder Law Unit supported through Older Americans Act funding.",
+      "name": "New Haven Legal Assistance: Civil Legal Advice and Representation",
+      "track": "Food & Basic Needs",
+      "category": "Legal/HR Resource",
+      "specificType": "Free civil legal advice, brief service and possible full representation for housing, family, education, employment, benefits and selected immigration matters.",
       "town": "New Haven County and Lower Naugatuck Valley, including Ansonia",
       "address": "205 Orange Street, New Haven, CT 06510",
-      "ages": "Seniors and other eligible residents who need civil legal help",
-      "availability": "Current case acceptance and response time depend on eligibility, legal issue and limited capacity. NHLAA states it cannot assist everyone who requests help.",
-      "cost": "Free legal advice, brief service or full representation for eligible people living in poverty. Case acceptance is not guaranteed.",
+      "ages": "Eligible low-income residents of New Haven County and the Lower Naugatuck Valley, including Ansonia.",
+      "availability": "Call for screening. Case acceptance depends on income, legal issue, priorities, conflicts and capacity. Full representation is not guaranteed. Criminal cases are not handled.",
+      "cost": "Free for eligible clients.",
       "website": "https://nhlegal.org/",
-      "contact": "203-946-4811",
+      "contact": "203-946-4811; info@nhlegal.org",
       "townsServed": [
         "Ansonia"
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-08-29",
-      "notes": "Official source rechecked November 25, 2026: https://nhlegal.org/. Organization provides free advice, brief services and full representation to eligible people in poverty in New Haven County and Lower Naugatuck Valley. organization also lists housing, family, benefits, employment and immigration services. Confirm case type, eligibility and capacity. The current official provider page explicitly lists Ansonia in the service area and says NHLAA represents seniors and other residents who cannot hire counsel. It provides legal advice, brief service and full representation, but states that limited resources prevent it from assisting everyone. It does not handle criminal matters and may provide advice or referrals for matters it cannot handle. Income and case eligibility, intake documents, current response time, language or interpreter request process, disability access, evening or remote appointments, denial alternatives and application follow-up require confirmation.",
+      "notes": "The provider explicitly lists Ansonia in its service area. Services include advice, brief service and full representation. Limited resources mean not every request can be accepted. The provider does not handle criminal matters and may offer advice or referrals when it cannot take a case. Current income rules, required documents, response time, interpreter request process, disability access, remote or evening appointments and next steps after a denial were not fully published.",
       "servicesOffered": [
         "Elder Care"
       ],
-      "lastVerified": "2026-11-28",
-      "tags": "elder law, senior services, free legal help, legal advice, legal representation, civil legal aid, low income, ansonia, lower naugatuck valley, new haven county",
+      "lastVerified": "2026-11-29",
+      "tags": "free legal help, civil legal aid, legal advice, legal representation, housing law, family law, education law, employment law, public benefits, immigration help, low income, ansonia, lower naugatuck valley, new haven county",
       "accessDetails": [
         "Free"
       ]
@@ -20017,7 +20185,7 @@
       "website": "https://www.norwalkct.gov/4068/Community-Resource-Hub",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official provider/municipal source checked2026-11-26: https://www.norwalkct.gov/4068/Community-Resource-Hub. County: Fairfield. New result Pending Review. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.\n\nReviewed and explicitly approved by Darice on2026-11-26, for the19newresources from full-scope search02. Set to Published. Eligibility,availability and access qualifications retained. This approval does not certify the unfinished town/category audit complete.",
+      "notes": "Official provider/municipal source checked2026-11-26: https://www.norwalkct.gov/4068/Community-Resource-Hub. County: Fairfield. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.",
       "lastVerified": "2026-11-26",
       "tags": "benefits assistance, resource referrals, spanish, creole, veterans, families, norwalk"
     },
@@ -21384,7 +21552,7 @@
       "website": "https://www.plainvillefoodpantry.org/programs/",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official provider/municipal source checked2026-11-26: https://www.plainvillefoodpantry.org/programs/. County: Hartford. New result Pending Review. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.\n\nReviewed and explicitly approved by Darice on2026-11-26, for the19newresources from full-scope search02. Set to Published. Eligibility,availability and access qualifications retained. This approval does not certify the unfinished town/category audit complete.",
+      "notes": "Official provider/municipal source checked2026-11-26: https://www.plainvillefoodpantry.org/programs/. County: Hartford. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.",
       "lastVerified": "2026-11-26",
       "tags": "clothing assistance, plus size, maternity, food pantry, family support, plainville"
     },
@@ -22898,7 +23066,7 @@
       "website": "https://www.shermanct.gov/entities/social-services",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official provider/municipal source checked2026-11-26: https://www.shermanct.gov/entities/social-services. County: Fairfield. New result Pending Review. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.\n\nReviewed and explicitly approved by Darice on2026-11-26, for the19newresources from full-scope search02. Set to Published. Eligibility,availability and access qualifications retained. This approval does not certify the unfinished town/category audit complete.",
+      "notes": "Official provider/municipal source checked2026-11-26: https://www.shermanct.gov/entities/social-services. County: Fairfield. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.",
       "lastVerified": "2026-11-26",
       "tags": "benefits, veterans, camp vouchers, preschool assistance, medical rides, sherman"
     },
@@ -23323,6 +23491,30 @@
       "tags": "food bank / food pantry, food pantry, shelton"
     },
     {
+      "id": "recR8X2gsn0vpEAoA",
+      "name": "Spooner House Warming Center, Winter 2026-27",
+      "track": "Food & Basic Needs",
+      "category": "Household Help",
+      "specificType": "Seasonal overnight warming center with cots and chairs, light dinner, breakfast and a to-go lunch.",
+      "town": "Shelton; serves Lower Naugatuck Valley residents, including Ansonia",
+      "address": "30 Todd Road, Shelton, CT",
+      "ages": "Lower Naugatuck Valley residents; proof of Valley residency is required. People under 18 who are alone should use 211 for youth shelter access.",
+      "hours": "November 15, 2026 through March 31, 2027, nightly 9 p.m.-6:30 a.m.",
+      "availability": "Walk in after 9 p.m. No referral is required. After 10:30 p.m., new guests need a police escort. Shelter beds are separate and are accessed through 211. Current nightly capacity is not published.",
+      "cost": "Free.",
+      "website": "https://www.nhvnavigator.com/resources/spooner-house-warming-center-shelton-winter-2026-27",
+      "contact": "203-225-0453 ext. 107",
+      "townsServed": [
+        "Ansonia",
+        "Shelton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-29",
+      "notes": "Wheelchair accessible. Guests cannot leave and return during the same night. No pets. People listed on a sex offender registry cannot stay. Food availability is part of the overnight program and is not a general walk-in meal service. The provider website was not accessible during this check; the current season details were confirmed through New Haven Navigator and Connecticut 211.",
+      "lastVerified": "2026-11-29",
+      "tags": "warming center, overnight shelter, winter shelter, no kitchen meals, light dinner, breakfast, lunch, wheelchair accessible, ansonia, shelton, lower naugatuck valley, 2026-2027"
+    },
+    {
       "id": "recR9W2hxz8xiKJFq",
       "name": "Sprague Boe At Sayles School",
       "track": "Family & Childcare",
@@ -23562,7 +23754,7 @@
       "contact": "860-889-7374; info@svdpp.org",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official source checked 2026-11-26 during full broad search rerun. Current openings/funds, documents beyond listed requirements, ASL/languages/physical accessibility, remote/off-hours/childcare/transport, denied-applicant alternatives and coordinated follow-up unconfirmed unless explicitly stated. Independently found new lead, Pending Review.",
+      "notes": "Official source checked 2026-11-26. Current openings/funds, documents beyond listed requirements, ASL/languages/physical accessibility, remote/off-hours/childcare/transport, denied-applicant alternatives and coordinated follow-up unconfirmed unless explicitly stated.",
       "scheduleWindow": [
         "Weekend"
       ],
@@ -23987,7 +24179,7 @@
       "website": "https://www.sterlingcommunitycenter.org/our-services",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official provider/municipal source checked2026-11-26: https://www.sterlingcommunitycenter.org/our-services. County: Fairfield. New result Pending Review. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.\n\nReviewed and explicitly approved by Darice on2026-11-26, for the19newresources from full-scope search02. Set to Published. Eligibility,availability and access qualifications retained. This approval does not certify the unfinished town/category audit complete.",
+      "notes": "Official provider/municipal source checked2026-11-26: https://www.sterlingcommunitycenter.org/our-services. County: Fairfield. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.",
       "lastVerified": "2026-11-26",
       "tags": "food pantry, diapers, pet food, evening appointments, school food, stratford"
     },
@@ -24094,7 +24286,7 @@
       "website": "https://suffieldcommunityaid.org/how-we-help/",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official provider/municipal source checked2026-11-26: https://suffieldcommunityaid.org/how-we-help/. County: Hartford. New result Pending Review. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.\n\nReviewed and explicitly approved by Darice on2026-11-26, for the19newresources from full-scope search02. Set to Published. Eligibility,availability and access qualifications retained. This approval does not certify the unfinished town/category audit complete.",
+      "notes": "Official provider/municipal source checked2026-11-26: https://suffieldcommunityaid.org/how-we-help/. County: Hartford. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.",
       "lastVerified": "2026-11-26",
       "tags": "medical equipment loans, medical transport, caregiver support, food assistance, home repair, suffield"
     },
@@ -24337,6 +24529,25 @@
       ]
     },
     {
+      "id": "recvmjgt3zhic3fAm",
+      "name": "TEAM Housing Assistance and Landlord Mediation",
+      "track": "Food & Basic Needs",
+      "specificType": "Housing search, housing retention, landlord communication, mediation, budgeting and case management",
+      "town": "Ansonia, Beacon Falls, Bethany, Derby, Milford, Orange, Oxford, Seymour, Shelton and Woodbridge",
+      "address": "30 Elizabeth Street, Derby, CT 06418",
+      "ages": "Individuals and families in TEAM's service area who complete an assessment and meet applicable program requirements",
+      "availability": "Contact TEAM for an appointment and full assessment. The current page says financial resources for rental arrears, security deposits and mortgage assistance are exhausted.",
+      "cost": "Service cost is not stated. TEAM currently reports no financial assistance for rental arrears, security deposits or mortgage assistance.",
+      "website": "https://teaminc.org/housing-assistance/",
+      "contact": "203-736-5420; supportservices@teaminc.org",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-29",
+      "notes": "TEAM confirms help locating, obtaining and retaining housing through case management, landlord communication, mediation, budgeting and planning. This is not housing placement and does not guarantee a unit, shelter bed or funds. Self-referral appears possible by phone or email. Required documents, response time, language and ASL access, disability accommodations, transportation, childcare, evening or weekend appointments, appeal routes and length of follow-up are not fully published.",
+      "financialAid": "No",
+      "lastVerified": "2026-11-29",
+      "tags": "housing assistance, housing search, housing retention, eviction prevention, landlord mediation, landlord communication, budgeting help, case management, application assistance, rent arrears funds exhausted, security deposit funds exhausted, ansonia, greater valley"
+    },
+    {
       "id": "recv08dIJQ7aCj2tn",
       "name": "TEAM Meals on Wheels: Lower Naugatuck Valley",
       "track": "Elder Care",
@@ -24444,6 +24655,26 @@
       "tags": "center-based daycare, childcare, shelton"
     },
     {
+      "id": "recuYP2pvzUroJqD1",
+      "name": "TEAM VITA Free Tax Preparation",
+      "track": "Food & Basic Needs",
+      "category": "Legal/HR Resource",
+      "specificType": "Free in-person preparation and electronic filing of eligible basic federal and state tax returns by IRS-trained volunteers.",
+      "town": "Derby site; also listed in Milford and Beacon Falls",
+      "address": "30 Elizabeth Street, Derby, CT 06418",
+      "ages": "Low- to moderate-income taxpayers with annual household income of $68,000 or less; return complexity limits apply.",
+      "hours": "In person and by appointment only. The official page does not identify the current filing-season opening or closing dates.",
+      "availability": "Schedule through Connecticut 211 for the TEAM Derby site. Appointment availability and the current tax-year cycle must be confirmed before going.",
+      "cost": "Free preparation and electronic filing for eligible basic returns.",
+      "website": "https://teaminc.org/income-tax-assistance/",
+      "contact": "Schedule TEAM Derby through 211 or 211ct.org",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-29",
+      "notes": "The provider lists required identity, Social Security or ITIN, income, health-insurance and credit documents. The service is tax preparation, not representation for audits, disputes or tax debt. The page does not confirm current appointments, language or ASL support, disability access, bank-account alternatives, help after an ineligible return or support for amended and prior-year returns.",
+      "lastVerified": "2026-11-29",
+      "tags": "free tax preparation, vita, tax filing, electronic filing, eitc, child tax credit, low income, tax documents, appointment required, derby, lower naugatuck valley"
+    },
+    {
       "id": "recwS0oNVLMHLndmm",
       "name": "TEAM Volunteer Caregivers",
       "track": "Elder Care",
@@ -24512,7 +24743,7 @@
       "website": "https://www.teegonline.org/current-programs",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official provider/municipal source checked2026-11-26: https://www.teegonline.org/current-programs. County: Windham. New result Pending Review. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.\n\nReviewed and explicitly approved by Darice on2026-11-26, for the19newresources from full-scope search02. Set to Published. Eligibility,availability and access qualifications retained. This approval does not certify the unfinished town/category audit complete.",
+      "notes": "Official provider/municipal source checked2026-11-26: https://www.teegonline.org/current-programs. County: Windham. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.",
       "lastVerified": "2026-11-26",
       "tags": "food pantry, mobile market, family programs, youth arts, recovery support, thompson, pomfret, woodstock"
     },
@@ -26042,7 +26273,7 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official provider source checked2026-11-26. Provider-arranged access for its own services; not a general public interpreter for unrelated calls. Individual appointment availability, exact language, notice and DeafBlind/CDI arrangements require confirmation. Independently found new lead Pending Review; existing source-verification caveats retained.\nApproval2026-11-26: Darice stated Approved for this three-resource interpreting batch. Pending Review changed to Published; earlier pending note historical; source/access caveats retained.",
+      "notes": "Provider-arranged language access for UConn Health services; it is not a general public interpreter service for unrelated calls. Confirm the requested language, format, advance notice, accessibility needs and current appointment arrangements with the care team.",
       "languages": [
         "Interpreter / Translation Available"
       ],
@@ -26069,7 +26300,7 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official source checked 2026-11-26 during full broad search rerun. Current openings/funds, documents beyond listed requirements, ASL/languages/physical accessibility, remote/off-hours/childcare/transport, denied-applicant alternatives and coordinated follow-up unconfirmed unless explicitly stated. Independently found new lead, Pending Review.",
+      "notes": "Official source checked 2026-11-26. Current openings/funds, documents beyond listed requirements, ASL/languages/physical accessibility, remote/off-hours/childcare/transport, denied-applicant alternatives and coordinated follow-up unconfirmed unless explicitly stated.",
       "languages": [
         "Interpreter / Translation Available"
       ],
@@ -26529,7 +26760,7 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official source checked 2026-11-26. New lead independently found during approved search-area expansion; Pending Review, not approval of this previously unidentified provider. Guard/Reserve/spouse/survivor/discharge eligibility, languages/ASL/accessibility, documents, current openings and transport unknown unless specifically stated. Online referral is not guarantee of placement or representation.\nApproval update 2026-11-26: Darice explicitly stated 'Reviewed. Publish these' for this four-resource veterans/military-family batch. Status changed Pending Review to Published. Prior pending note is historical; eligibility/access caveats retained.",
+      "notes": "Official source checked 2026-11-26. Guard/Reserve/spouse/survivor/discharge eligibility, languages/ASL/accessibility, documents, current openings and transport unknown unless specifically stated. Online referral is not guarantee of placement or representation.",
       "lastVerified": "2026-11-26",
       "tags": "women veterans, primary care, maternity care, mental health, mammograms"
     },
@@ -26538,11 +26769,11 @@
       "name": "Valley Regional Adult Education: Free Academic and Literacy Classes",
       "track": "Family & Childcare",
       "category": "Literacy / Reading Program",
-      "specificType": "Free regional adult education, including adult high school diploma, citizenship, ESL, GED, NEDP and digital literacy.",
+      "specificType": "Free regional adult education with English as a Second Language, citizenship preparation, adult high school diploma, GED, NEDP and digital literacy.",
       "town": "Ansonia and participating Valley towns; classes are held in Shelton and other regional locations",
       "address": "54 Grove Street, Shelton, CT 06484",
       "ages": "Adults; residents of Ansonia, Derby, Monroe, Seymour and Shelton",
-      "availability": "Day and evening classes are offered. Current class placement and openings must be confirmed with the program.",
+      "availability": "Day and evening classes are offered. Ansonia residents are eligible for free academic classes. Registration and current class placement must be confirmed with the program.",
       "cost": "Free for residents of participating towns. The provider states there are no registration, textbook or materials fees for mandated academic programs.",
       "website": "https://www.vrae.org/academic-classes/",
       "contact": "203-924-6651",
@@ -26555,9 +26786,9 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-28",
-      "notes": "The provider lists state-certified teachers and counselors, free parking and access near CTtransit Route 255. Reasonable accommodations are available; contact the program for the request process and current class placement.",
-      "lastVerified": "2026-11-28",
-      "tags": "adult education, literacy classes, english classes, esl, ged preparation, citizenship classes, digital literacy, free classes, ansonia, shelton, reasonable accommodations"
+      "notes": "Classes are taught by state-certified teachers, with school counselors, free parking and access near CTtransit Route 255. Reasonable accommodations are available. This is an education program, not immigration legal representation or general refugee case management.",
+      "lastVerified": "2026-11-29",
+      "tags": "adult education, literacy classes, english classes, esl, citizenship preparation, immigrant support, ged preparation, digital literacy, free classes, day classes, evening classes, ansonia, shelton, reasonable accommodations"
     },
     {
       "id": "recJRXlti6eYNWbyr",
@@ -27322,7 +27553,7 @@
       "website": "https://www.warrenct.gov/community-services",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official provider/municipal source checked2026-11-26: https://www.warrenct.gov/community-services. County: Litchfield. New result Pending Review. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.\n\nReviewed and explicitly approved by Darice on2026-11-26, for the19newresources from full-scope search02. Set to Published. Eligibility,availability and access qualifications retained. This approval does not certify the unfinished town/category audit complete.",
+      "notes": "Official provider/municipal source checked2026-11-26: https://www.warrenct.gov/community-services. County: Litchfield. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.",
       "lastVerified": "2026-11-26",
       "tags": "benefits paperwork help, food pantry, family support, warren"
     },
@@ -28195,7 +28426,7 @@
       "website": "https://www.willingtonct.gov/1216/Human-Services",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official provider/municipal source checked2026-11-26: https://www.willingtonct.gov/1216/Human-Services. County: Tolland. New result Pending Review. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.\n\nReviewed and explicitly approved by Darice on2026-11-26, for the19newresources from full-scope search02. Set to Published. Eligibility,availability and access qualifications retained. This approval does not certify the unfinished town/category audit complete.",
+      "notes": "Official provider/municipal source checked2026-11-26: https://www.willingtonct.gov/1216/Human-Services. County: Tolland. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.",
       "lastVerified": "2026-11-26",
       "tags": "food pantry, evening pantry, fuel assistance, mobile food, willington"
     },
@@ -28490,6 +28721,27 @@
       "tags": "job training program, teen resources, transportation, high school, job training, new haven"
     },
     {
+      "id": "recCiAjF6m0h11qHB",
+      "name": "Xfinity Internet Essentials",
+      "track": "Food & Basic Needs",
+      "category": "Household Help",
+      "specificType": "Lower-cost home internet, Wi-Fi equipment, online training and an optional discounted computer purchase for qualifying households.",
+      "town": "Ansonia and other Xfinity service areas",
+      "ages": "Households in an Xfinity service area that meet income or qualifying-assistance rules and the provider's account-history requirements.",
+      "availability": "The provider says completed applications generally receive a decision in 1-3 business days and connection generally takes 7-10 business days after approval. Address availability, approval and installation timing are not guaranteed.",
+      "cost": "Internet Essentials is $14.95/month for up to 75/10 Mbps; Plus is $29.95/month for up to 100/20 Mbps. Equipment rental and activation fees are listed as $0. Enrolled customers may buy a laptop or Chromebook for $149.99 plus tax. Confirm taxes and any installation charge for the address.",
+      "website": "https://www.xfinity.com/learn/internet-service/internet-essentials",
+      "contact": "1-855-846-8376",
+      "townsServed": [
+        "Ansonia"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-29",
+      "notes": "An official Connecticut page lists Ansonia in the program service area. The provider requires Xfinity availability and either qualifying public assistance or household income at or below 200% of the federal poverty level. Applicants generally must not have had Xfinity Internet in the previous 90 days or recent Comcast debt. Proof may be required. This is a paid reduced-cost plan, not free service, and the laptop is an optional purchase, not a free device.",
+      "lastVerified": "2026-11-29",
+      "tags": "affordable internet, low cost broadband, home wifi, internet essentials, xfinity, comcast, low income internet, snap, medicaid, housing assistance, discounted laptop, ansonia"
+    },
+    {
       "id": "recVzyaEI3sYVoYc1",
       "name": "Yale Day of Immunology 2026",
       "track": "Teens & High School",
@@ -28546,7 +28798,7 @@
       "contact": "Ask the treating practice/care team to arrange interpretation; official source has request details.",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official provider source checked2026-11-26. Provider-arranged access for its own services; not a general public interpreter for unrelated calls. Individual appointment availability, exact language, notice and DeafBlind/CDI arrangements require confirmation. Independently found new lead Pending Review; existing source-verification caveats retained.\nApproval2026-11-26: Darice stated Approved for this three-resource interpreting batch. Pending Review changed to Published; earlier pending note historical; source/access caveats retained.",
+      "notes": "Provider-arranged language access for Yale New Haven Health services; it is not a general public interpreter service for unrelated calls. Confirm the requested language, format, advance notice, accessibility needs and current appointment arrangements with the care team.",
       "languages": [
         "American Sign Language",
         "Interpreter / Translation Available"

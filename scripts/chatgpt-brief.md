@@ -1052,7 +1052,6 @@ now.
   savvyswapconsign.com               1  2026-10-14   Family & Childcare
   yourclosetormine.com               1  2026-10-14   Family & Childcare
   cpacinc.org                        1  2026-10-27   Family & Childcare
-  cttechact.com                      1  2026-10-27   Family & Childcare
   kidsignmentsct.com                 2  2026-10-31   Family & Childcare
   accessinct.org                     1  2026-10-31   Family & Childcare
   homeforgoodct.org                  1  2026-10-31   Family & Childcare
@@ -1106,7 +1105,6 @@ now.
   asdcommunityinterpreting.com       1  2026-11-25   Family & Childcare
   b1c.org                            1  2026-11-25   Family & Childcare
   burnhamlibrary.org                 1  2026-11-25   Family & Childcare
-  cafafct.org                        1  2026-11-25   Family & Childcare
   thecarolinehouse.org               1  2026-11-25   Family & Childcare
   catalystct.org                     1  2026-11-25   Teens & High School
   ccp-ct.org                         1  2026-11-25   Family & Childcare
@@ -1125,7 +1123,6 @@ now.
   havenlynhv.org                     1  2026-11-25   Family & Childcare
   hwhct.org                          1  2026-11-25   Food & Basic Needs
   hranbct.org                        1  2026-11-25   Family & Childcare
-  icanconnect.org                    1  2026-11-25   Family & Childcare
   literacycentral.org                1  2026-11-25   Family & Childcare
   lvsct.org                          1  2026-11-25   Family & Childcare
   soundcommunitiesct.org             1  2026-11-25   Food & Basic Needs
@@ -1251,7 +1248,6 @@ now.
   smalltalkct.com                    1  2026-11-27   Family & Childcare
   everyanimalmatters.org             1  2026-11-27   Pet Care & Resources
   westsidecarectr.com                1  2026-11-27   Elder Care
-  portal.ct.gov                     58  2026-11-28   Elder Care, Family & Childcare, Food & Basic Needs, Health & Dental, Pet Care & Resources, Teens & High School
   cccymca.org                        9  2026-11-28   Family & Childcare, Teens & High School
   cthumane.org                       8  2026-11-28   Pet Care & Resources
   mozaicsl.org                       7  2026-11-28   Elder Care
@@ -1261,7 +1257,6 @@ now.
   benchmarkseniorliving.com          4  2026-11-28   Elder Care
   ahmyouth.org                       3  2026-11-28   Elder Care, Family & Childcare, Teens & High School
   cityofansonia.com                  3  2026-11-28   Elder Care, Pet Care & Resources
-  bgc-lnv.org                        3  2026-11-28   Family & Childcare
   coventry-ct.gov                    3  2026-11-28   Elder Care, Family & Childcare, Food & Basic Needs
   genhealth.org                      3  2026-11-28   Health & Dental
   stores.savers.com                  3  2026-11-28   Family & Childcare
@@ -1270,7 +1265,6 @@ now.
   ctfoodshare.org                    2  2026-11-28   Food & Basic Needs
   petsafetyct.org                    2  2026-11-28   Pet Care & Resources
   cuvs.org                           2  2026-11-28   Pet Care & Resources
-  irisct.org                         2  2026-11-28   Family & Childcare
   justlikehomellc.com                2  2026-11-28   Elder Care
   lifehw.org                         2  2026-11-28   Food & Basic Needs, Teens & High School
   loavesandfishesnh.com              2  2026-11-28   Food & Basic Needs
@@ -1303,7 +1297,6 @@ now.
   coventrypublicschools.org          1  2026-11-28   Food & Basic Needs
   ehhd.org                           1  2026-11-28   Health & Dental
   obrien.cttech.org                  1  2026-11-28   Teens & High School
-  evictionhelpct.org                 1  2026-11-28   Food & Basic Needs
   goldcoastmobilevet.com             1  2026-11-28   Pet Care & Resources
   habitat.org                        1  2026-11-28   Food & Basic Needs
   holeinthewallgang.org              1  2026-11-28   Family & Childcare
@@ -1311,7 +1304,6 @@ now.
   bluebrookproperties.com            1  2026-11-28   Pet Care & Resources
   lifelinesupport.org                1  2026-11-28   Food & Basic Needs
   supportumbrella.org                1  2026-11-28   Food & Basic Needs
-  nhlegal.org                        1  2026-11-28   Elder Care
   ncaaact.org                        1  2026-11-28   Elder Care
   notredamehs.com                    1  2026-11-28   Teens & High School
   ourcompanions.org                  1  2026-11-28   Pet Care & Resources
@@ -1326,14 +1318,29 @@ now.
   nannypoppinsagency.com             1  2026-11-28   Family & Childcare
   eccvalley.org                      1  2026-11-28   Family & Childcare
   newhaven.edu                       1  2026-11-28   Teens & High School
-  vrae.org                           1  2026-11-28   Family & Childcare
   camphirock.org                     1  2026-11-28   Family & Childcare
+  portal.ct.gov                     58  2026-11-29   Elder Care, Family & Childcare, Food & Basic Needs, Health & Dental, Pet Care & Resources, Teens & High School
   onceuponachild.com                 8  2026-11-29   Family & Childcare
+  teaminc.org                        7  2026-11-29   Elder Care, Food & Basic Needs
   hartfordhealthcare.org             5  2026-11-29   Elder Care, Health & Dental
-  teaminc.org                        5  2026-11-29   Elder Care, Food & Basic Needs
+  bgc-lnv.org                        3  2026-11-29   Family & Childcare
   ansonia.org                        2  2026-11-29   Family & Childcare
+  cornellscott.org                   2  2026-11-29   Health & Dental
+  griffinhealth.org                  2  2026-11-29   Health & Dental
+  irisct.org                         2  2026-11-29   Family & Childcare
   freecycle.org                      1  2026-11-29   Food & Basic Needs
-  cornellscott.org                   1  2026-11-29   Health & Dental
+  ansoniahousing.com                 1  2026-11-29   Food & Basic Needs
+  ansonialibrary.org                 1  2026-11-29   Family & Childcare
+  resources.finalsite.net            1  2026-11-29   Family & Childcare
+  bhcare.org                         1  2026-11-29   Health & Dental
+  cafafct.org                        1  2026-11-29   Family & Childcare
+  cttechact.com                      1  2026-11-29   Family & Childcare
+  evictionhelpct.org                 1  2026-11-29   Food & Basic Needs
+  icanconnect.org                    1  2026-11-29   Family & Childcare
+  nhlegal.org                        1  2026-11-29   Food & Basic Needs
+  nhvnavigator.com                   1  2026-11-29   Food & Basic Needs
+  vrae.org                           1  2026-11-29   Family & Childcare
+  xfinity.com                        1  2026-11-29   Food & Basic Needs
 
 HUBS AND DIRECTORIES — check these every run regardless of the dates above.
 
@@ -1358,7 +1365,7 @@ not have yet shows up. Most will not become a listing themselves.
 
 WHAT THIS LIST DOES NOT COVER
 
-Only 779 of 1185 listings (66%) carry a Website, so
+Only 790 of 1196 listings (66%) carry a Website, so
 everything above is built from that third of the directory. The other
 406 have no URL recorded at all, which means nobody -- not you,
 not Darice, not a parent -- can go back and check them. They are permanently
@@ -1368,7 +1375,7 @@ So when you deepen an existing listing, recording its Website is worth more
 than almost anything else you could add. It is what makes a listing checkable
 ever again, and it is what puts the site into this queue.
 
-32 of the 512 domains here have never had a Last Verified on
+32 of the 519 domains here have never had a Last Verified on
 any of their listings. Those sit at the top of the list for a reason: we do
 not know whether they were ever right, only that they were right once.
 
@@ -1386,17 +1393,17 @@ between sessions: read them fresh from this section each time this brief is
 given to you, and if you are working from a remembered figure you are working
 from a gap that has already moved.
 
-1185 listings across 306 Connecticut towns of 169.
+1196 listings across 313 Connecticut towns of 169.
 
 That breadth is real. The depth behind it is the problem:
 
-  a website              779 / 1185   66%   the single most valuable gap: without a URL nobody can ever re-check the listing
-  operating hours        253 / 1185   21%   the specific promise on the front of the page
-  a real cost note       470 / 1185   40%   excludes the state-fee boilerplate
-  a real waitlist note   325 / 1185   27%   excludes the "contact the program directly" boilerplate
-  a verified date        725 / 1185   61%   without one we cannot tell fresh from forgotten
-  a phone or email       968 / 1185   82%
-  services tagged        727 / 1185   61%   what makes a listing findable beyond its one category
+  a website              790 / 1196   66%   the single most valuable gap: without a URL nobody can ever re-check the listing
+  operating hours        260 / 1196   22%   the specific promise on the front of the page
+  a real cost note       482 / 1196   40%   excludes the state-fee boilerplate
+  a real waitlist note   337 / 1196   28%   excludes the "contact the program directly" boilerplate
+  a verified date        736 / 1196   62%   without one we cannot tell fresh from forgotten
+  a phone or email       979 / 1196   82%
+  services tagged        727 / 1196   61%   what makes a listing findable beyond its one category
 
 A listing can carry a value and still say nothing. Two boilerplate lines were
 written onto hundreds of records by the original state import -- "Contact the
@@ -1409,12 +1416,12 @@ that sounds more specific than what you actually know.
 
 WEBSITE COVERAGE BY TRACK
 
-  Family & Childcare      714 listings, 308 with a website (43%)
-  Food & Basic Needs      154 listings, 154 with a website (100%)
+  Family & Childcare      716 listings, 310 with a website (43%)
+  Food & Basic Needs      160 listings, 160 with a website (100%)
   Teens & High School     104 listings, 104 with a website (100%)
   Pet Care & Resources     82 listings,  82 with a website (100%)
-  Elder Care               77 listings,  77 with a website (100%)
-  Health & Dental          54 listings,  54 with a website (100%)
+  Elder Care               76 listings,  76 with a website (100%)
+  Health & Dental          58 listings,  58 with a website (100%)
 
 WHY THE WEBSITE COLUMN COMES FIRST
 
@@ -1427,8 +1434,8 @@ AND THE GAP IS NOT WHERE IT LOOKS
 
 406 listings have no website. 406 of them -- every single one -- came from the
 one bulk import of Connecticut Office of Early Childhood childcare providers,
-which arrived without URLs. Of the 657 records written by
-research, 657 carry a website: 100%.
+which arrived without URLs. Of the 668 records written by
+research, 668 carry a website: 100%.
 
 So this is not a habit to correct. It is a bounded backfill of a known set,
 and the set is licensed childcare providers whose details came from the state.

@@ -253,7 +253,6 @@ now.
   savvyswapconsign.com               1  2026-10-14   Family & Childcare
   yourclosetormine.com               1  2026-10-14   Family & Childcare
   cpacinc.org                        1  2026-10-27   Family & Childcare
-  cttechact.com                      1  2026-10-27   Family & Childcare
   kidsignmentsct.com                 2  2026-10-31   Family & Childcare
   accessinct.org                     1  2026-10-31   Family & Childcare
   homeforgoodct.org                  1  2026-10-31   Family & Childcare
@@ -307,7 +306,6 @@ now.
   asdcommunityinterpreting.com       1  2026-11-25   Family & Childcare
   b1c.org                            1  2026-11-25   Family & Childcare
   burnhamlibrary.org                 1  2026-11-25   Family & Childcare
-  cafafct.org                        1  2026-11-25   Family & Childcare
   thecarolinehouse.org               1  2026-11-25   Family & Childcare
   catalystct.org                     1  2026-11-25   Teens & High School
   ccp-ct.org                         1  2026-11-25   Family & Childcare
@@ -326,7 +324,6 @@ now.
   havenlynhv.org                     1  2026-11-25   Family & Childcare
   hwhct.org                          1  2026-11-25   Food & Basic Needs
   hranbct.org                        1  2026-11-25   Family & Childcare
-  icanconnect.org                    1  2026-11-25   Family & Childcare
   literacycentral.org                1  2026-11-25   Family & Childcare
   lvsct.org                          1  2026-11-25   Family & Childcare
   soundcommunitiesct.org             1  2026-11-25   Food & Basic Needs
@@ -452,7 +449,6 @@ now.
   smalltalkct.com                    1  2026-11-27   Family & Childcare
   everyanimalmatters.org             1  2026-11-27   Pet Care & Resources
   westsidecarectr.com                1  2026-11-27   Elder Care
-  portal.ct.gov                     58  2026-11-28   Elder Care, Family & Childcare, Food & Basic Needs, Health & Dental, Pet Care & Resources, Teens & High School
   cccymca.org                        9  2026-11-28   Family & Childcare, Teens & High School
   cthumane.org                       8  2026-11-28   Pet Care & Resources
   mozaicsl.org                       7  2026-11-28   Elder Care
@@ -462,7 +458,6 @@ now.
   benchmarkseniorliving.com          4  2026-11-28   Elder Care
   ahmyouth.org                       3  2026-11-28   Elder Care, Family & Childcare, Teens & High School
   cityofansonia.com                  3  2026-11-28   Elder Care, Pet Care & Resources
-  bgc-lnv.org                        3  2026-11-28   Family & Childcare
   coventry-ct.gov                    3  2026-11-28   Elder Care, Family & Childcare, Food & Basic Needs
   genhealth.org                      3  2026-11-28   Health & Dental
   stores.savers.com                  3  2026-11-28   Family & Childcare
@@ -471,7 +466,6 @@ now.
   ctfoodshare.org                    2  2026-11-28   Food & Basic Needs
   petsafetyct.org                    2  2026-11-28   Pet Care & Resources
   cuvs.org                           2  2026-11-28   Pet Care & Resources
-  irisct.org                         2  2026-11-28   Family & Childcare
   justlikehomellc.com                2  2026-11-28   Elder Care
   lifehw.org                         2  2026-11-28   Food & Basic Needs, Teens & High School
   loavesandfishesnh.com              2  2026-11-28   Food & Basic Needs
@@ -504,7 +498,6 @@ now.
   coventrypublicschools.org          1  2026-11-28   Food & Basic Needs
   ehhd.org                           1  2026-11-28   Health & Dental
   obrien.cttech.org                  1  2026-11-28   Teens & High School
-  evictionhelpct.org                 1  2026-11-28   Food & Basic Needs
   goldcoastmobilevet.com             1  2026-11-28   Pet Care & Resources
   habitat.org                        1  2026-11-28   Food & Basic Needs
   holeinthewallgang.org              1  2026-11-28   Family & Childcare
@@ -512,7 +505,6 @@ now.
   bluebrookproperties.com            1  2026-11-28   Pet Care & Resources
   lifelinesupport.org                1  2026-11-28   Food & Basic Needs
   supportumbrella.org                1  2026-11-28   Food & Basic Needs
-  nhlegal.org                        1  2026-11-28   Elder Care
   ncaaact.org                        1  2026-11-28   Elder Care
   notredamehs.com                    1  2026-11-28   Teens & High School
   ourcompanions.org                  1  2026-11-28   Pet Care & Resources
@@ -527,14 +519,29 @@ now.
   nannypoppinsagency.com             1  2026-11-28   Family & Childcare
   eccvalley.org                      1  2026-11-28   Family & Childcare
   newhaven.edu                       1  2026-11-28   Teens & High School
-  vrae.org                           1  2026-11-28   Family & Childcare
   camphirock.org                     1  2026-11-28   Family & Childcare
+  portal.ct.gov                     58  2026-11-29   Elder Care, Family & Childcare, Food & Basic Needs, Health & Dental, Pet Care & Resources, Teens & High School
   onceuponachild.com                 8  2026-11-29   Family & Childcare
+  teaminc.org                        7  2026-11-29   Elder Care, Food & Basic Needs
   hartfordhealthcare.org             5  2026-11-29   Elder Care, Health & Dental
-  teaminc.org                        5  2026-11-29   Elder Care, Food & Basic Needs
+  bgc-lnv.org                        3  2026-11-29   Family & Childcare
   ansonia.org                        2  2026-11-29   Family & Childcare
+  cornellscott.org                   2  2026-11-29   Health & Dental
+  griffinhealth.org                  2  2026-11-29   Health & Dental
+  irisct.org                         2  2026-11-29   Family & Childcare
   freecycle.org                      1  2026-11-29   Food & Basic Needs
-  cornellscott.org                   1  2026-11-29   Health & Dental
+  ansoniahousing.com                 1  2026-11-29   Food & Basic Needs
+  ansonialibrary.org                 1  2026-11-29   Family & Childcare
+  resources.finalsite.net            1  2026-11-29   Family & Childcare
+  bhcare.org                         1  2026-11-29   Health & Dental
+  cafafct.org                        1  2026-11-29   Family & Childcare
+  cttechact.com                      1  2026-11-29   Family & Childcare
+  evictionhelpct.org                 1  2026-11-29   Food & Basic Needs
+  icanconnect.org                    1  2026-11-29   Family & Childcare
+  nhlegal.org                        1  2026-11-29   Food & Basic Needs
+  nhvnavigator.com                   1  2026-11-29   Food & Basic Needs
+  vrae.org                           1  2026-11-29   Family & Childcare
+  xfinity.com                        1  2026-11-29   Food & Basic Needs
 
 HUBS AND DIRECTORIES — check these every run regardless of the dates above.
 
@@ -559,7 +566,7 @@ not have yet shows up. Most will not become a listing themselves.
 
 WHAT THIS LIST DOES NOT COVER
 
-Only 779 of 1185 listings (66%) carry a Website, so
+Only 790 of 1196 listings (66%) carry a Website, so
 everything above is built from that third of the directory. The other
 406 have no URL recorded at all, which means nobody -- not you,
 not Darice, not a parent -- can go back and check them. They are permanently
@@ -569,7 +576,7 @@ So when you deepen an existing listing, recording its Website is worth more
 than almost anything else you could add. It is what makes a listing checkable
 ever again, and it is what puts the site into this queue.
 
-32 of the 512 domains here have never had a Last Verified on
+32 of the 519 domains here have never had a Last Verified on
 any of their listings. Those sit at the top of the list for a reason: we do
 not know whether they were ever right, only that they were right once.
 ```
