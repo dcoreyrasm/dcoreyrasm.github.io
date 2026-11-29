@@ -152,6 +152,37 @@
       </div>
     </section>
 
+        <!-- Need help now: crisis numbers, always open and above the search so
+         nobody has to look for them. Numbers checked against official CT
+         sources 2026-11-28. -->
+    <section class="vn-crisis-section" aria-labelledby="vn-crisis-heading">
+      <style>
+        .vn-crisis { margin:0 0 .5rem; padding:.9rem 1rem; border:1px solid var(--line); border-left:4px solid var(--coral); border-radius:8px; background:var(--bg2); }
+        .vn-crisis h2 { font-family:var(--sans); font-size:1.05rem; font-weight:700; color:var(--cream); margin:0 0 .25rem; }
+        .vn-crisis-lede { font-size:.9rem; color:var(--muted); margin:0 0 .6rem; }
+        .vn-crisis ul { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:.5rem 1.25rem; }
+        .vn-crisis li { font-size:.9rem; line-height:1.45; color:var(--muted); }
+        .vn-crisis li a { display:inline-block; font-weight:700; color:var(--coral); text-decoration:underline; text-underline-offset:2px; }
+      </style>
+      <div class="container">
+        <div class="vn-crisis">
+          <h2 id="vn-crisis-heading">Need help now?</h2>
+          <p class="vn-crisis-lede">These lines are free. Tap a number to call.</p>
+          <ul>
+            <li><a href="tel:911">911</a><br />Someone is in immediate danger</li>
+            <li><a href="tel:988">988</a> (call or text, 24/7)<br />Suicide, mental health or substance use crisis</li>
+            <li><a href="tel:211">211, then press 1</a><br />Mobile crisis team for a child or adult</li>
+            <li><a href="tel:18004673135">1-800-467-3135</a> (or 211)<br />Action Line for adults 18 and older in distress</li>
+            <li><a href="tel:18887742900">1-888-774-2900</a> (call or text)<br />CT Safe Connect, domestic and intimate partner violence</li>
+            <li><a href="tel:18008422288">1-800-842-2288</a> (24 hours)<br />DCF Careline, child abuse or neglect</li>
+            <li><a href="tel:18883854225">1-888-385-4225</a><br />Abuse, neglect or exploitation of someone 60 or older</li>
+            <li><a href="tel:18663881888">1-866-388-1888</a><br />Long Term Care Ombudsman, problems in a nursing home or assisted living</li>
+            <li><a href="tel:211">211</a> (24/7, many languages)<br />Help finding food, housing, utilities and other basic needs</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
     <!-- Before the search: three one-line sections that open when tapped,
          so the search sits close to the top. Holiday meals is fed by
          data/holiday-meals.json and hides itself when nothing is left. Each
