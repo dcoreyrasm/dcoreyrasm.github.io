@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T00:02:18.345Z",
-  "count": 470,
+  "generated": "2026-11-29T18:25:00.864Z",
+  "count": 484,
   "regions": [
     "Central CT",
     "Connecticut Shoreline",
@@ -79,6 +79,7 @@
     "Kent",
     "Killingworth",
     "Lebanon",
+    "Ledyard",
     "Litchfield",
     "Lyme",
     "Madison",
@@ -176,6 +177,7 @@
     "Windsor",
     "Windsor Locks",
     "Winsted",
+    "Woodbridge",
     "Woodbury",
     "Woodstock"
   ],
@@ -487,16 +489,16 @@
       "slug": "angevine-farm-harvest-season-pumpkin-picking"
     },
     {
-      "name": "Annual Quarry Walk Holiday Sip & Stroll 2026",
-      "town": "Oxford",
+      "name": "Annual Tree Lighting 2026",
+      "town": "Woodbury",
       "categories": [
         "Festivals & Events"
       ],
-      "officialWebsite": "https://ctvisit.com/events/annual-quarry-walk-holiday-sip-stroll",
+      "officialWebsite": "https://woodburyct.org/index.asp?DE=B49B07EB-6A0E-4DC0-AD14-419497024C06&SEC=EF1C97A6-95D0-4C1A-A200-79743CB769D9",
       "notes": "Source: user-provided @grub.couple December events screenshot.",
       "dateAdded": "2026-11-28",
-      "eventStart": "2026-12-03",
-      "slug": "annual-quarry-walk-holiday-sip-and-stroll-2026"
+      "eventStart": "2026-12-05",
+      "slug": "annual-tree-lighting-2026"
     },
     {
       "name": "Ansonia Nature Center Free Creature Feature & Guided Hike",
@@ -1092,6 +1094,20 @@
       "slug": "book-barn"
     },
     {
+      "name": "Book Trader Cafe",
+      "town": "New Haven",
+      "region": "New Haven Area",
+      "categories": [
+        "Bookstores",
+        "Coffee & Hot Chocolate"
+      ],
+      "whyGo": "Bookshop and café at Chapel and York; provider lists weekday 7:30 AM–7 PM, weekends 9 AM–7 PM; call for current hours.",
+      "officialWebsite": "https://david-duda.squarespace.com/contact",
+      "address": "1140 Chapel Street, New Haven, CT 06511",
+      "dateAdded": "2026-11-29",
+      "slug": "book-trader-cafe"
+    },
+    {
       "name": "Books on the Common Independent Bookstore",
       "town": "Ridgefield",
       "region": "Fairfield County",
@@ -1319,6 +1335,18 @@
       "notes": "Current posted hours through September 7 are Monday-Friday 8 AM-5 PM and Saturday 8 AM-3 PM, closed Sunday. Seasonal hours may change after September 7, so check the farm's official site or call before driving out.",
       "dateAdded": "2026-09-07",
       "slug": "buells-orchard-fall-apple-picking-and-cider-donuts"
+    },
+    {
+      "name": "Buoy Tree Lighting Ceremony at Lisman Landing 2026",
+      "town": "Milford",
+      "categories": [
+        "Festivals & Events"
+      ],
+      "officialWebsite": "https://milfordarts.org/event/buoy-tree-lighting-ceremony-2/",
+      "notes": "Source: user-provided @grub.couple December events screenshot.",
+      "dateAdded": "2026-11-28",
+      "eventStart": "2026-12-06",
+      "slug": "buoy-tree-lighting-ceremony-at-lisman-landing-2026"
     },
     {
       "name": "Butler-McCook House & Victorian Garden",
@@ -2127,10 +2155,12 @@
         "Date Night"
       ],
       "bestTime": "Winter",
-      "officialWebsite": "https://www.ct-trolley.org/events/winterfest-and-the-tunnel-of-lights/",
+      "officialWebsite": "https://www.ct-trolley.org/visitor-s-guide",
       "address": "58 North Road, East Windsor, CT",
       "notes": "2026 Winterfest appears in official museum season list; exact 2026 dates and ticket slots unverified because detailed page shows 2025 schedule. Historic trolley car access varies; call museum for accessibility needs. Do not reuse prior-year hours or ticket rates.",
       "dateAdded": "2026-08-17",
+      "eventStart": "2026-11-27",
+      "eventEnd": "2026-12-30",
       "slug": "connecticut-trolley-museum-winterfest-and-tunnel-of-lights"
     },
     {
@@ -2518,6 +2548,18 @@
       "address": "40 Bridgeport Ave, Milford, CT 06460",
       "dateAdded": "2026-08-21",
       "slug": "dockside-brewery-and-waterfront-biergarten"
+    },
+    {
+      "name": "Downtown Mystic Holiday Stroll 2026",
+      "town": "Mystic",
+      "categories": [
+        "Festivals & Events"
+      ],
+      "officialWebsite": "https://business.mysticchamber.org/holiday-happenings",
+      "notes": "Source: user-provided @grub.couple December events screenshot.",
+      "dateAdded": "2026-11-28",
+      "eventStart": "2026-12-08",
+      "slug": "downtown-mystic-holiday-stroll-2026"
     },
     {
       "name": "Earthplace Craft & Sip Basket Weaving Date Night",
@@ -3209,6 +3251,21 @@
       "address": "1301 Bronson Road, Fairfield, CT 06824",
       "dateAdded": "2026-08-21",
       "slug": "fresh-flower-bar-floral-design-class"
+    },
+    {
+      "name": "Garde Arts Center: The Nutcracker 2026",
+      "town": "New London",
+      "region": "Mystic & Southeastern CT",
+      "categories": [
+        "Theater & Movies",
+        "Festivals & Events"
+      ],
+      "whyGo": "Nautical-themed ballet set in historic New London, Dec 12 at 1:30 and 7 PM and Dec 13 at 1:30 PM; tickets $26–81 plus fees. Accessible orchestra seating, restrooms, elevators and listening devices; balcony/loge not wheelchair accessible. https://gardearts.org/accessibility/",
+      "officialWebsite": "https://gardearts.org/events/the-nutcracker/",
+      "dateAdded": "2026-11-29",
+      "eventStart": "2026-12-12",
+      "eventEnd": "2026-12-13",
+      "slug": "garde-arts-center-the-nutcracker-2026"
     },
     {
       "name": "Gay City State Park Linked Hiking Trails",
@@ -4126,6 +4183,33 @@
       "slug": "jessicas-garden-and-lobster-shack"
     },
     {
+      "name": "Jones Family Farms",
+      "town": "Shelton",
+      "experienceTypes": [
+        "Corn Maze",
+        "Fall & Seasonal",
+        "Food & Treats"
+      ],
+      "categories": [
+        "Orchards & Farms",
+        "Corn Mazes",
+        "Food & Treats",
+        "Date Night"
+      ],
+      "audiences": [
+        "Date Night"
+      ],
+      "bestTime": "Fall",
+      "whyGo": "Choose a fresh-cut tree or harvest your own; wreaths, gift shop, farm snacks and cider.",
+      "officialWebsite": "https://www.jonesfamilyfarms.com/tree-season-2026",
+      "address": "606 Walnut Tree Hill Road, Shelton, CT",
+      "notes": "Previous pumpkin harvest ended October 31, 2026. Current tree season: check daily farm updates and reservation requirements.",
+      "dateAdded": "2026-08-17",
+      "eventStart": "2026-11-21",
+      "eventEnd": "2026-12-24",
+      "slug": "jones-family-farms"
+    },
+    {
       "name": "Jones Winery",
       "town": "Shelton",
       "audiences": [
@@ -4272,6 +4356,7 @@
         "Festivals & Events"
       ],
       "officialWebsite": "https://www.downtownmilfordct.com/events/lamplight-stroll-26",
+      "address": "84 S Broad St, Milford, CT",
       "notes": "Source: user-provided @grub.couple December events screenshot.",
       "dateAdded": "2026-11-28",
       "eventStart": "2026-12-04",
@@ -4509,6 +4594,22 @@
       "tryThis": "Choose the room or design detail you would borrow for a dream house and explain why.",
       "dateAdded": "2026-08-17",
       "slug": "lockwood-mathews-mansion-museum"
+    },
+    {
+      "name": "Logee's Big Holiday Greenhouse 2026",
+      "town": "Danielson",
+      "region": "Quiet Corner & Northeastern CT",
+      "categories": [
+        "Gardens & Arboretums",
+        "Festivals & Events"
+      ],
+      "whyGo": "Holiday lights in the greenhouse, Dec 4–6, 11–13 and 18–20, 4:30–7 PM. Historic greenhouse has narrow aisles and steps and is not wheelchair accessible per https://www.logees.com/pages/plan-your-visit. Admission not stated.",
+      "officialWebsite": "https://www.logees.com/pages/retailstore",
+      "address": "141 North Street, Danielson, CT 06239",
+      "dateAdded": "2026-11-29",
+      "eventStart": "2026-12-04",
+      "eventEnd": "2026-12-20",
+      "slug": "logees-big-holiday-greenhouse-2026"
     },
     {
       "name": "Logee's Historic Greenhouses",
@@ -4863,6 +4964,24 @@
       "notes": "Related record store identified from statewide music-shop research. Verify hours and events before visiting.",
       "dateAdded": "2026-10-09",
       "slug": "merles-record-rack"
+    },
+    {
+      "name": "Merry Market Weekend at New England Brewing Co. 2026",
+      "town": "Branford / Woodbridge",
+      "region": "New Haven Area",
+      "categories": [
+        "Festivals & Events"
+      ],
+      "officialWebsite": "https://www.newenglandbrewing.com/event-details/merry-market-weekend",
+      "notes": "Source: user-provided @grub.couple December events screenshot.",
+      "dateAdded": "2026-11-28",
+      "eventStart": "2026-12-04",
+      "eventEnd": "2026-12-06",
+      "towns": [
+        "Branford",
+        "Woodbridge"
+      ],
+      "slug": "merry-market-weekend-at-new-england-brewing-co-2026"
     },
     {
       "name": "Mianus River & Natural Park River Trail",
@@ -5685,6 +5804,18 @@
       "slug": "old-new-gate-prison-and-copper-mine"
     },
     {
+      "name": "Old Saybrook Torchlight Parade 2026",
+      "town": "Old Saybrook",
+      "categories": [
+        "Festivals & Events"
+      ],
+      "officialWebsite": "https://www.oldsaybrooktorchlight.com/",
+      "notes": "Source: user-provided @grub.couple December events screenshot.",
+      "dateAdded": "2026-11-28",
+      "eventStart": "2026-12-12",
+      "slug": "old-saybrook-torchlight-parade-2026"
+    },
+    {
       "name": "Old Saybrook Winter Shoreline + Fresh Salt",
       "town": "Old Saybrook",
       "region": "Connecticut Shoreline",
@@ -5767,6 +5898,24 @@
       "address": "219 Ekonk Hill Road, Voluntown, CT 06384",
       "dateAdded": "2026-08-21",
       "slug": "pachaug-state-forest-mount-misery-and-rhododendron-sanctuary"
+    },
+    {
+      "name": "Pachaug Trail",
+      "town": "Voluntown / Sterling / Griswold",
+      "region": "Mystic & Southeastern CT",
+      "categories": [
+        "Longer Hikes",
+        "Parks & Preserves"
+      ],
+      "whyGo": "24.4-mile woodland trail system with ponds and connecting trails; check bridge-out and relocation notices before choosing a route.",
+      "officialWebsite": "https://ctwoodlands.org/trails/pachaug-trail/",
+      "dateAdded": "2026-11-29",
+      "towns": [
+        "Voluntown",
+        "Sterling",
+        "Griswold"
+      ],
+      "slug": "pachaug-trail"
     },
     {
       "name": "Palace Theater Waterbury",
@@ -5904,6 +6053,23 @@
       "notes": "Year-round walking, hiking, and biking.",
       "dateAdded": "2026-08-13",
       "slug": "pequonnock-river-valley-park-rails-to-trails"
+    },
+    {
+      "name": "Pequot Trail",
+      "town": "Preston / Ledyard",
+      "region": "Mystic & Southeastern CT",
+      "categories": [
+        "Longer Hikes",
+        "Parks & Preserves"
+      ],
+      "whyGo": "8-mile trail system with Thames River valley views; choose an appropriate section. Check relocation notice; wear orange in hunting season.",
+      "officialWebsite": "https://ctwoodlands.org/trails/pequot-trail/",
+      "dateAdded": "2026-11-29",
+      "towns": [
+        "Preston",
+        "Ledyard"
+      ],
+      "slug": "pequot-trail"
     },
     {
       "name": "Perkatory Coffee Roasters",
@@ -6496,6 +6662,20 @@
       "tryThis": "Play a round and let the winner choose the next stop around Saybrook Point.",
       "dateAdded": "2026-09-17",
       "slug": "saybrook-point-mini-golf"
+    },
+    {
+      "name": "Saybrook Starlight Festival 2026",
+      "town": "Old Saybrook",
+      "region": "Connecticut Shoreline",
+      "categories": [
+        "Festivals & Events",
+        "Free / Low-Cost"
+      ],
+      "whyGo": "Dec 5: Town Green activities 1–4 PM, shopping stroll 4–7 PM, Heroes Tree Lighting 5:30–6 PM; free admission per CTvisit, food and purchases may cost extra.",
+      "officialWebsite": "https://www.oldsaybrookct.gov/m/NewsFlash/Home/Detail/237",
+      "dateAdded": "2026-11-29",
+      "eventStart": "2026-12-05",
+      "slug": "saybrook-starlight-festival-2026"
     },
     {
       "name": "SCAN Painting Workshop & Plein Air Experience",
@@ -8013,6 +8193,21 @@
       "slug": "wadsworth-falls-state-park"
     },
     {
+      "name": "Wadsworth Mansion Holiday Bazaar 2026",
+      "town": "Middletown",
+      "region": "Central CT",
+      "categories": [
+        "Festivals & Events",
+        "Free / Low-Cost"
+      ],
+      "whyGo": "Dec 6, 10 AM–3 PM; $2 admission, handmade goods, refreshments available, guest parking only; no shuttle.",
+      "officialWebsite": "https://www.wadsworthmansion.com/event-calendar/holiday-bazaar/",
+      "address": "421 Wadsworth Street, Middletown, CT 06457",
+      "dateAdded": "2026-11-29",
+      "eventStart": "2026-12-06",
+      "slug": "wadsworth-mansion-holiday-bazaar-2026"
+    },
+    {
       "name": "Wall to Wall: New London Mural Walk",
       "town": "New London",
       "region": "Mystic & Southeastern CT",
@@ -8396,6 +8591,20 @@
       "slug": "windsor-meadows-bissell-bridge-river-walk"
     },
     {
+      "name": "Winter Market & Tree Lighting at Two Roads 2026",
+      "town": "Stratford",
+      "categories": [
+        "Festivals & Events",
+        "Free / Low-Cost"
+      ],
+      "officialWebsite": "https://tworoadsbrewing.com/event/winter-market-tree-lighting/",
+      "address": "1700 Stratford Ave, Stratford, CT",
+      "notes": "Source: user-provided @grub.couple December events screenshot.",
+      "dateAdded": "2026-11-28",
+      "eventStart": "2026-12-05",
+      "slug": "winter-market-and-tree-lighting-at-two-roads-2026"
+    },
+    {
       "name": "Winterfest Hartford 2026",
       "town": "Hartford",
       "categories": [
@@ -8406,6 +8615,18 @@
       "dateAdded": "2026-11-28",
       "eventStart": "2026-12-01",
       "slug": "winterfest-hartford-2026"
+    },
+    {
+      "name": "Winterfest Light Parade 2026",
+      "town": "Norwich",
+      "categories": [
+        "Festivals & Events"
+      ],
+      "officialWebsite": "https://www.gonorwichct.com/winterfest-parade",
+      "notes": "Source: user-provided @grub.couple December events screenshot.",
+      "dateAdded": "2026-11-28",
+      "eventStart": "2026-12-05",
+      "slug": "winterfest-light-parade-2026"
     },
     {
       "name": "Wolf Den at Mohegan Sun",
