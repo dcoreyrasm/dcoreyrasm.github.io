@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-22T18:23:43.012Z",
-  "count": 446,
+  "generated": "2026-11-29T00:02:18.345Z",
+  "count": 470,
   "regions": [
     "Central CT",
     "Connecticut Shoreline",
@@ -487,6 +487,18 @@
       "slug": "angevine-farm-harvest-season-pumpkin-picking"
     },
     {
+      "name": "Annual Quarry Walk Holiday Sip & Stroll 2026",
+      "town": "Oxford",
+      "categories": [
+        "Festivals & Events"
+      ],
+      "officialWebsite": "https://ctvisit.com/events/annual-quarry-walk-holiday-sip-stroll",
+      "notes": "Source: user-provided @grub.couple December events screenshot.",
+      "dateAdded": "2026-11-28",
+      "eventStart": "2026-12-03",
+      "slug": "annual-quarry-walk-holiday-sip-and-stroll-2026"
+    },
+    {
       "name": "Ansonia Nature Center Free Creature Feature & Guided Hike",
       "town": "Ansonia",
       "audiences": [
@@ -790,6 +802,17 @@
       "tryThis": "Choose one tree, flower, or garden spot that best represents Connecticut to you and explain why.",
       "dateAdded": "2026-08-13",
       "slug": "bartlett-arboretum-and-gardens"
+    },
+    {
+      "name": "Bear's Smokehouse BBQ",
+      "town": "Hartford",
+      "categories": [
+        "Food & Treats"
+      ],
+      "officialWebsite": "https://bearsbbq.com/hartford",
+      "notes": "Lead: @mommypoppinsct screenshot.",
+      "dateAdded": "2026-11-28",
+      "slug": "bears-smokehouse-bbq"
     },
     {
       "name": "Beardsley's Cider Mill & Orchard",
@@ -1409,6 +1432,17 @@
       "slug": "c-p-huntington-state-park-bear-sculptures-pond-walk"
     },
     {
+      "name": "Caffé Social",
+      "town": "Norwalk",
+      "categories": [
+        "Food & Treats"
+      ],
+      "officialWebsite": "https://caffesocial.com/contact",
+      "notes": "Lead: @mommypoppinsct screenshot.",
+      "dateAdded": "2026-11-28",
+      "slug": "caffe-social"
+    },
+    {
       "name": "Calf Pasture & Shady Beach",
       "town": "Norwalk",
       "region": "Fairfield County",
@@ -1718,6 +1752,18 @@
       "officialWebsite": "https://artsucation.org/",
       "dateAdded": "2026-08-22",
       "slug": "community-african-drum-and-dance-class"
+    },
+    {
+      "name": "Community Tree Lighting & Holiday Market 2026",
+      "town": "Shelton",
+      "categories": [
+        "Festivals & Events"
+      ],
+      "officialWebsite": "https://www.celebrateshelton.com/christmas-tree-lighting",
+      "notes": "Source: user-provided @grub.couple December events screenshot.",
+      "dateAdded": "2026-11-28",
+      "eventStart": "2026-12-04",
+      "slug": "community-tree-lighting-and-holiday-market-2026"
     },
     {
       "name": "Compo Beach",
@@ -2157,6 +2203,17 @@
       "slug": "coventry-farmers-market"
     },
     {
+      "name": "Creative Jam Art Co.",
+      "town": "Bristol",
+      "categories": [
+        "Something Different"
+      ],
+      "officialWebsite": "https://www.creativejamartco.com/",
+      "notes": "Lead: @mommypoppinsct screenshot.",
+      "dateAdded": "2026-11-28",
+      "slug": "creative-jam-art-co"
+    },
+    {
       "name": "Crisp Serenity Candle & Fragrance Bar Experience",
       "town": "New London",
       "audiences": [
@@ -2417,6 +2474,19 @@
       "slug": "devils-hopyard-state-park-chapman-falls"
     },
     {
+      "name": "Dino Lights Winter Holiday Festival 2026",
+      "town": "Montville",
+      "categories": [
+        "Festivals & Events"
+      ],
+      "officialWebsite": "https://ctvisit.com/events/dino-lights-winter-holiday-festival",
+      "notes": "Lead: @mommypoppinsct screenshot.",
+      "dateAdded": "2026-11-28",
+      "eventStart": "2026-12-04",
+      "eventEnd": "2027-01-03",
+      "slug": "dino-lights-winter-holiday-festival-2026"
+    },
+    {
       "name": "Dinosaur State Park",
       "town": "Rocky Hill",
       "audiences": [
@@ -2535,6 +2605,17 @@
       "officialWebsite": "https://www.etflea.com/",
       "dateAdded": "2026-08-17",
       "slug": "elephants-trunk-flea-market"
+    },
+    {
+      "name": "Elicit Brewing Fairfield",
+      "town": "Fairfield",
+      "categories": [
+        "Food & Treats"
+      ],
+      "officialWebsite": "https://www.elicitbrewing.com/fairfield/location",
+      "notes": "Lead: @mommypoppinsct screenshot.",
+      "dateAdded": "2026-11-28",
+      "slug": "elicit-brewing-fairfield"
     },
     {
       "name": "Elizabeth Park Rose Garden",
@@ -2904,6 +2985,18 @@
       "slug": "fenwick-golf-course"
     },
     {
+      "name": "Festival of Lights at Olde Mistick Village 2026",
+      "town": "Mystic",
+      "categories": [
+        "Festivals & Events"
+      ],
+      "officialWebsite": "https://oldemistickvillage.com/new-england-christmas-villages-markets/",
+      "notes": "Source: user-provided @grub.couple December events screenshot.",
+      "dateAdded": "2026-11-28",
+      "eventStart": "2026-12-11",
+      "slug": "festival-of-lights-at-olde-mistick-village-2026"
+    },
+    {
       "name": "Floral Notes Farm Flower Arranging Class",
       "town": "Clinton",
       "audiences": [
@@ -2980,6 +3073,17 @@
       "address": "991 S. Main St., Plantsville, CT 06479",
       "dateAdded": "2026-08-21",
       "slug": "foodology-adult-cooking-workshop"
+    },
+    {
+      "name": "Fork+Band Slingshot",
+      "town": "Bristol",
+      "categories": [
+        "Something Different"
+      ],
+      "officialWebsite": "https://www.forkplusbandslingshot.com/",
+      "notes": "Lead: @mommypoppinsct screenshot.",
+      "dateAdded": "2026-11-28",
+      "slug": "fork-band-slingshot"
     },
     {
       "name": "Fort Griswold Battlefield State Park",
@@ -3407,6 +3511,19 @@
       "slug": "greenwich-point-park-shoreline-and-historic-buildings-walk"
     },
     {
+      "name": "Greenwich Reindeer Festival 2026",
+      "town": "Greenwich",
+      "categories": [
+        "Festivals & Events"
+      ],
+      "officialWebsite": "https://www.greenwichreindeerfestival.com/greenwich-reindeer-festival",
+      "notes": "Lead: @mommypoppinsct screenshot.",
+      "dateAdded": "2026-11-28",
+      "eventStart": "2026-11-27",
+      "eventEnd": "2026-12-24",
+      "slug": "greenwich-reindeer-festival-2026"
+    },
+    {
       "name": "Guilford Art Center Specialty Workshop Challenge",
       "town": "Guilford",
       "region": "Connecticut Shoreline",
@@ -3472,6 +3589,17 @@
       "officialWebsite": "https://www.weavingcenter.org/",
       "dateAdded": "2026-08-22",
       "slug": "hartford-artisans-beginner-weaving-workshop"
+    },
+    {
+      "name": "Hartford Baking Co.",
+      "town": "West Hartford",
+      "categories": [
+        "Food & Treats"
+      ],
+      "officialWebsite": "https://hartfordbaking.com/",
+      "notes": "Lead: @mommypoppinsct screenshot.",
+      "dateAdded": "2026-11-28",
+      "slug": "hartford-baking-co"
     },
     {
       "name": "Hartford HealthCare Amphitheater",
@@ -3672,6 +3800,43 @@
       "notes": "Check the current site or call for mini-golf and mill hours before driving out, because operating hours can vary by season.",
       "dateAdded": "2026-08-31",
       "slug": "hogans-cider-mill-mini-golf-cider-donut"
+    },
+    {
+      "name": "Holiday Carnival at Olde Mistick Village 2026",
+      "town": "Mystic",
+      "categories": [
+        "Festivals & Events"
+      ],
+      "officialWebsite": "https://oldemistickvillage.com/new-england-christmas-villages-markets/",
+      "notes": "Source: user-provided @grub.couple December events screenshot.",
+      "dateAdded": "2026-11-28",
+      "eventStart": "2026-12-05",
+      "slug": "holiday-carnival-at-olde-mistick-village-2026"
+    },
+    {
+      "name": "Holiday Stroll 2026",
+      "town": "Wallingford",
+      "categories": [
+        "Festivals & Events"
+      ],
+      "officialWebsite": "https://www.wallingfordcenterinc.com/holiday-stroll",
+      "notes": "Source: user-provided @grub.couple December events screenshot.",
+      "dateAdded": "2026-11-28",
+      "eventStart": "2026-12-04",
+      "slug": "holiday-stroll-2026"
+    },
+    {
+      "name": "Holiday Wish Express 2026",
+      "town": "Stamford",
+      "categories": [
+        "Festivals & Events"
+      ],
+      "officialWebsite": "https://theholidaywish.com/",
+      "notes": "Lead: @mommypoppinsct screenshot.",
+      "dateAdded": "2026-11-28",
+      "eventStart": "2026-11-21",
+      "eventEnd": "2026-12-24",
+      "slug": "holiday-wish-express-2026"
     },
     {
       "name": "Hollister House Garden",
@@ -3903,6 +4068,17 @@
       "slug": "isham-terry-house-mid-century-christmas-2026"
     },
     {
+      "name": "IT Ropes Course",
+      "town": "New Haven",
+      "categories": [
+        "Something Different"
+      ],
+      "officialWebsite": "https://www.itatjordans.com/",
+      "notes": "Lead: @mommypoppinsct screenshot.",
+      "dateAdded": "2026-11-28",
+      "slug": "it-ropes-course"
+    },
+    {
       "name": "Ivoryton Playhouse",
       "town": "Ivoryton",
       "region": "Connecticut Shoreline",
@@ -4088,6 +4264,18 @@
         "New Preston"
       ],
       "slug": "lake-waramaug-state-park"
+    },
+    {
+      "name": "Lamplight Stroll 2026",
+      "town": "Milford",
+      "categories": [
+        "Festivals & Events"
+      ],
+      "officialWebsite": "https://www.downtownmilfordct.com/events/lamplight-stroll-26",
+      "notes": "Source: user-provided @grub.couple December events screenshot.",
+      "dateAdded": "2026-11-28",
+      "eventStart": "2026-12-04",
+      "slug": "lamplight-stroll-2026"
     },
     {
       "name": "Lapsley Orchard Fall Pick-Your-Own",
@@ -4386,6 +4574,17 @@
       "tryThis": "Try a boat or board you have not used before, then identify one skill you improved during the outing.",
       "dateAdded": "2026-09-17",
       "slug": "longshore-sailing-school-rentals-and-lessons"
+    },
+    {
+      "name": "Louis’ Lunch",
+      "town": "New Haven",
+      "categories": [
+        "Food & Treats"
+      ],
+      "officialWebsite": "https://louislunch.com/",
+      "notes": "Lead: @mommypoppinsct screenshot.",
+      "dateAdded": "2026-11-28",
+      "slug": "louis-lunch"
     },
     {
       "name": "Lovers Leap State Park Iron Bridge & Gorge Views",
@@ -4748,6 +4947,17 @@
       "slug": "moca-ct"
     },
     {
+      "name": "Modern Apizza",
+      "town": "New Haven",
+      "categories": [
+        "Food & Treats"
+      ],
+      "officialWebsite": "https://www.modernapizza.com/",
+      "notes": "Lead: @mommypoppinsct screenshot.",
+      "dateAdded": "2026-11-28",
+      "slug": "modern-apizza"
+    },
+    {
       "name": "Mohawk Blue-Blazed Trail: Litchfield Hills Long Hikes",
       "town": "Cornwall / Goshen / Canaan",
       "region": "Litchfield Hills",
@@ -4871,6 +5081,17 @@
       "officialWebsite": "https://www.mustangmeadow.com/products/trail-ride",
       "dateAdded": "2026-08-21",
       "slug": "mustang-meadow-horseback-trail-ride"
+    },
+    {
+      "name": "Mykonos Kouzina",
+      "town": "Norwalk",
+      "categories": [
+        "Food & Treats"
+      ],
+      "officialWebsite": "https://mykonoskouzina.com/",
+      "notes": "Lead: @mommypoppinsct screenshot.",
+      "dateAdded": "2026-11-28",
+      "slug": "mykonos-kouzina"
     },
     {
       "name": "Mystic Dark Room Intimate Dance Theatre Night",
@@ -5352,6 +5573,17 @@
         "East Lyme"
       ],
       "slug": "niantic-bay-boardwalk-sunset-main-street"
+    },
+    {
+      "name": "Niantic Children's Museum",
+      "town": "Niantic",
+      "categories": [
+        "Museums & Culture"
+      ],
+      "officialWebsite": "https://www.nianticchildrensmuseum.org/",
+      "notes": "Lead: @mommypoppinsct screenshot.",
+      "dateAdded": "2026-11-28",
+      "slug": "niantic-childrens-museum"
     },
     {
       "name": "Niantic Farmers Market",
@@ -6707,6 +6939,17 @@
       "slug": "southford-falls-state-park"
     },
     {
+      "name": "Sparrow Pizza Bar",
+      "town": "West Hartford",
+      "categories": [
+        "Food & Treats"
+      ],
+      "officialWebsite": "https://www.sparrowpizzabar.com/",
+      "notes": "Lead: @mommypoppinsct screenshot.",
+      "dateAdded": "2026-11-28",
+      "slug": "sparrow-pizza-bar"
+    },
+    {
       "name": "StageOne at Fairfield Theatre Company",
       "town": "Fairfield",
       "region": "Fairfield County",
@@ -7117,6 +7360,17 @@
       "slug": "talcott-mountain-state-park-and-heublein-tower"
     },
     {
+      "name": "Taquerio",
+      "town": "Mystic",
+      "categories": [
+        "Food & Treats"
+      ],
+      "officialWebsite": "https://www.taquerio-mystic.com/",
+      "notes": "Lead: @mommypoppinsct screenshot.",
+      "dateAdded": "2026-11-28",
+      "slug": "taquerio"
+    },
+    {
       "name": "Taste of New Haven Food & Pizza Tours",
       "town": "New Haven",
       "region": "New Haven Area",
@@ -7513,6 +7767,18 @@
       "officialWebsite": "https://ctrivermuseum.org/events/tree-swallow-sunset-trips-on-onrust-riverquest-2/",
       "dateAdded": "2026-08-21",
       "slug": "tree-swallow-sunset-trips-on-the-connecticut-river"
+    },
+    {
+      "name": "Trees in the Rigging 2026",
+      "town": "Essex",
+      "categories": [
+        "Festivals & Events"
+      ],
+      "officialWebsite": "https://ctrivermuseum.org/events/trees-in-the-rigging-2026/",
+      "notes": "Lead: @mommypoppinsct screenshot.",
+      "dateAdded": "2026-11-28",
+      "eventStart": "2026-11-29",
+      "slug": "trees-in-the-rigging-2026"
     },
     {
       "name": "Trout Brook Valley Preserve Sunset & Orchard Hike",
@@ -8128,6 +8394,18 @@
       "notes": "The Windsor River Trail is ADA accessible. Pets are allowed on leash.",
       "dateAdded": "2026-08-24",
       "slug": "windsor-meadows-bissell-bridge-river-walk"
+    },
+    {
+      "name": "Winterfest Hartford 2026",
+      "town": "Hartford",
+      "categories": [
+        "Festivals & Events"
+      ],
+      "officialWebsite": "https://www.winterfesthartford.com/",
+      "notes": "Lead: @mommypoppinsct screenshot.",
+      "dateAdded": "2026-11-28",
+      "eventStart": "2026-12-01",
+      "slug": "winterfest-hartford-2026"
     },
     {
       "name": "Wolf Den at Mohegan Sun",
