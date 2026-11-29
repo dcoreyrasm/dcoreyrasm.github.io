@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-28T18:05:45.608Z",
+  "generated": "2026-11-29T01:53:22.385Z",
   "source": {
     "base": "appxUByKs5ULrDZQp",
     "table": "tbltzLo6IdBIfjkL7",
     "filter": "OR({Moderation Status} = \"Published\",AND({Submitted By} = \"Village Notes Research\",{Source Type} != \"\",{Moderation Status} != \"Flagged\",{Moderation Status} != \"Removed\"))"
   },
-  "count": 1101,
+  "count": 1141,
   "tracks": [
     "Elder Care",
     "Family & Childcare",
@@ -99,6 +99,7 @@
     "Summer Sleepaway Camp",
     "Teen Program",
     "Teen/CIT Program",
+    "Training & Behavior Support",
     "Tutoring / Academic Support",
     "Utility & Heating Assistance",
     "Veterans Benefits Counseling",
@@ -108,13 +109,20 @@
   ],
   "towns": [
     "Andover",
+    "Andover and Eastern Highlands Health District member towns",
     "Andover and listed Hartford/Tolland-area towns",
     "Andover and listed NECCOG partner towns",
     "Andover and other listed Connecticut towns",
+    "Andover Elementary School",
+    "Andover residents only",
+    "Andover service region; central and eastern Connecticut locations",
+    "Andover, Columbia, Hebron, Marlborough and RHAM schools",
     "Andover, Hebron, Marlborough and Columbia",
     "Andover, Hebron, Marlborough; Columbia TASKs",
     "Andover; other listed Connecticut towns; teletherapy",
     "Ansonia",
+    "Ansonia High School students; University of New Haven campus",
+    "Ansonia, Derby, Oxford, Seymour and Shelton",
     "Ashford",
     "Ashford; Northeast and Mid-Atlantic applicants including Connecticut",
     "Ashford;Canterbury;Chaplin;Eastford;Hampton;Killingly;Brooklyn;Plainfield;Pomfret;Putnam;Scotland;Thompson;Woodstock",
@@ -131,9 +139,11 @@
     "Branford",
     "Bridgeport",
     "Bridgeport and listed surrounding catchment towns",
+    "Bridgeport library locations; confirm session branch",
     "Bridgeport, Danbury, Norwalk and Stamford",
     "Bridgeport, Danbury, Stamford, Torrington and Waterbury",
     "Bridgeport, Fairfield County",
+    "Bridgeport, Fairfield, Stratford, Trumbull",
     "Bridgeport, Stamford, Norwalk and New Haven",
     "Bridgewater",
     "Bristol",
@@ -153,8 +163,10 @@
     "Colebrook",
     "Columbia",
     "Connecticut inquiry service; Andover placement coverage unconfirmed",
+    "Connecticut sites; role-specific locations",
     "Connecticut-accessible national/online program",
     "Connecticut; Andover matches unconfirmed",
+    "Connecticut; Andover residents may contact the helpline",
     "Connecticut; Danbury and remote services",
     "Connecticut; program-specific geography and eligibility",
     "Cornwall",
@@ -181,11 +193,13 @@
     "Eligible Connecticut households; federal program",
     "Ellington",
     "Enfield",
+    "Enfield/surrounding community",
     "Essex",
     "Fairfield",
     "Fairfield and Bridgeport",
     "Fairfield County",
     "Fairfield, Fairfield County",
+    "Fairfield, Hartford and New Haven counties",
     "Farmington",
     "Franklin",
     "Glastonbury",
@@ -205,6 +219,7 @@
     "Hampton",
     "Hartford",
     "Hartford and East Hartford",
+    "Hartford and Tolland counties",
     "Hartford County and immediate surrounding areas",
     "Hartford, Hartford County",
     "Hartford, New Haven, Middlesex and New London counties",
@@ -223,11 +238,13 @@
     "Ledyard",
     "Ledyard; Gales Ferry",
     "Lisbon",
+    "Listed Coastal Fairfield towns incl Bridgeport, Stratford, Fairfield, Trumbull",
     "Litchfield",
     "Litchfield, Litchfield County",
     "Lyme",
     "Madison",
     "Manchester",
+    "Manchester; regional option",
     "Mansfield",
     "Marlborough",
     "Meriden",
@@ -241,6 +258,9 @@
     "Moodus",
     "Morris",
     "Mystic",
+    "National locator including Connecticut",
+    "National online program; confirm CT delivery at ordering",
+    "National program; confirm CT shipping and internet address coverage",
     "National programs potentially available to eligible CT residents",
     "Naugatuck",
     "New Britain",
@@ -260,7 +280,9 @@
     "North Branford",
     "North Canaan",
     "North Haven",
+    "North Haven office; serves Ansonia and South Central Connecticut",
     "North Stonington",
+    "Northeastern Connecticut; referrals include Andover through the regional response system",
     "Northwest Connecticut",
     "Norwalk",
     "Norwalk, Fairfield County",
@@ -286,10 +308,12 @@
     "Roxbury",
     "Salem",
     "Salisbury",
+    "Scheduled eastern Connecticut locations including Willimantic, Putnam, Norwich and Killingly",
     "Scotland",
     "Seymour",
     "Sharon",
     "Shelton",
+    "Shelton; nearby regional option for Ansonia families",
     "Sherman",
     "Simsbury",
     "Somers",
@@ -306,10 +330,16 @@
     "Statewide (national program)",
     "Statewide Connecticut",
     "Statewide Connecticut eligibility",
+    "Statewide Connecticut information and application routes",
     "Statewide Connecticut school districts",
+    "Statewide Connecticut; online and selected library or virtual clinics",
     "Statewide groups; local/online schedules vary",
     "Statewide online information",
     "Statewide participating libraries",
+    "Statewide remote written translation; provider based in New Haven",
+    "Statewide; Andover applications are handled through ACCESS Community Action",
+    "Statewide; Andover is listed among covered towns",
+    "Statewide; eight-county site links",
     "Statewide; local post office authorization required",
     "Statewide; online and telephone options",
     "Statewide/national",
@@ -317,6 +347,7 @@
     "Stonington",
     "Storrs",
     "Stratford",
+    "Stratford; association directory lists Ansonia in service area",
     "Suffield",
     "Thomaston",
     "Thompson",
@@ -329,6 +360,7 @@
     "Varies by event",
     "Varies by location",
     "Vernon",
+    "Vernon; public resale store",
     "Vernon/Tolland and14-town region, Tolland County and neighboring counties",
     "Voluntown",
     "Wallingford",
@@ -351,6 +383,7 @@
     "Willimantic",
     "Willimantic and Danielson, Windham County",
     "Willimantic and Danielson, Windham County; online",
+    "Willimantic area; confirm recipient/pickup towns",
     "Willimantic, Windham County",
     "Willington",
     "Willington; regional option, not Andover location",
@@ -358,8 +391,8 @@
     "Winchester",
     "Windham",
     "Windham and Tolland counties",
+    "Windham and Tolland counties, including Andover",
     "Windham, New London, Middlesex and New Haven counties",
-    "Windham, Putnam and Norwich",
     "Windsor",
     "Windsor Locks",
     "Winsted",
@@ -579,22 +612,25 @@
       "specificType": "A child care center in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 11 infant and toddler spots and 2 school-age spots here. These are funded spots, not current openings.",
       "town": "Ansonia",
       "address": "195 North Main Street, Ansonia, CT, 06401",
-      "ages": "Infant/Toddler; School age",
-      "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
+      "ages": "Ages 6 weeks through school age",
+      "hours": "Monday-Friday, 7:30 a.m.-6 p.m. on the official provider site; confirm before visiting",
+      "availability": "Contact the program directly for current openings, schedule, eligibility and family cost. An application or contact route does not confirm an available space.",
       "cost": "Reduced state-set fee for eligible families in a funded space.",
-      "contact": "Leslie Youngblood | (203) 258-9462",
+      "website": "https://www.abundanceofjoylearningcenter.com/",
+      "contact": "475-777-5901; abundancejoy199@gmail.com",
       "townsServed": [
         "Ansonia"
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 11 infant/toddler and 2 school-age. An allocation, not current openings. Licence/registry: DCCC.70593; Registry 9472. Local partner: Valley Early Childhood Regional Council -- Alyson Stanici | astanisci@ansonia.org | 203-736-5080 ext. 5143. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "Batch039 queue153. Official provider site checked November 28, 2026 and added to the record, replacing the prior missing-website note. The provider states it serves children from 6 weeks through school age at 195 North Main Street and lists weekday hours of 7:30 a.m.-6 p.m. The Valley Early Childhood Collaborative also lists this program and state-funded early-care options. Prior FY26 allocation information described 11 infant or toddler and 2 school-age funded spaces, but those allocations are not current openings. Current license status should still be checked through OEC, and current openings, exact rates, funded-space availability, Care4Kids acceptance, meals, required documents, languages, interpreter or ASL access, disability accommodations, transport, evening or weekend care, denial alternatives and staff follow-up remain unconfirmed. Existing Published status preserved.",
       "servicesOffered": [
         "Child Care",
         "Infant Care",
         "Toddler Care"
       ],
-      "tags": "center-based daycare, childcare, ansonia"
+      "lastVerified": "2026-11-28",
+      "tags": "center-based daycare, childcare, infant care, toddler care, preschool, school age care, play based learning, ansonia, current openings unknown"
     },
     {
       "id": "reclM8jR5TVV5ud4P",
@@ -663,6 +699,49 @@
       "tags": "free classes, life skills, financial education, adults, windham"
     },
     {
+      "id": "recElapoLddsaoVU0",
+      "name": "ACCESS Case Management and Benefits Application Assistance",
+      "track": "Food & Basic Needs",
+      "category": "Legal/HR Resource",
+      "town": "Windham and Tolland counties, including Andover",
+      "address": "1315 Main Street, Suite 2, Willimantic, CT 06226; 231 Broad Street, Danielson, CT 06239",
+      "availability": "Income-eligible individuals and families in Windham and Tolland counties. Call for an appointment at a Willimantic or Danielson office. Community outreach schedules vary.",
+      "cost": "Cost is not stated on the official program page. Rent payments, bus passes and incentives are only available when funds permit.",
+      "website": "https://accessagency.org/case-management/",
+      "contact": "860-450-7400, press 2; access@accessagency.org",
+      "townsServed": [
+        "Andover"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-28",
+      "notes": "Batch035 queue139. Official provider page checked November 28, 2026. ACCESS serves income-eligible individuals and families in Windham and Tolland counties. Case managers offer intake, assessment, service planning, benefit coordination and application help for Child Support, Social Security, Access Health CT, HUSKY, TANF, SAGA and SNAP. The page also lists budgeting, customer advocacy and referrals. Bus passes, incentives and rent payments depend on available funds. An appointment is requested for office service. The source does not fully confirm cost, exact documents, languages or interpreters, ASL, accessible forms, transport, childcare, evening or weekend appointments, denial alternatives, intake capacity or the length of follow-up.\nPublication approved by Darice on November 28, 2026. Existing factual limits retained.",
+      "registrationStatus": "Rolling / Ongoing",
+      "financialAid": "Yes",
+      "lastVerified": "2026-11-28",
+      "tags": "benefits application help, case management, snap help, medicaid help, husky help, cash assistance, social security help, child support help, budgeting help, customer advocacy, andover, tolland county, user approved, approved november 28 2026"
+    },
+    {
+      "id": "rec0VwlIVm8VXwRex",
+      "name": "ACCESS Community Action Emergency Shelter",
+      "track": "Food & Basic Needs",
+      "category": "Household Help",
+      "town": "Northeastern Connecticut; referrals include Andover through the regional response system",
+      "hours": "Emergency shelter staffed 24 hours a day, 7 days a week; enrollment begins through Hub Services or 211",
+      "availability": "Referral required through Hub Services or 211. Current bed availability is unknown and not guaranteed.",
+      "cost": "Cost is not stated.",
+      "website": "https://accessagency.org/emergency-shelter/",
+      "contact": "860-450-7400 ext. 3505; rhiannon.mccabe@accessagency.org; enrollment begins through Hub Services or 211",
+      "townsServed": [
+        "Andover"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-28",
+      "notes": "Batch028 queue110. Official provider page checked November 28, 2026. The 50-bed emergency shelter serves homeless families and single adults, provides three meals and basic-needs items, and includes adult case management. The source says individuals and families must call Hub Services or 211 for referral. Andover is in ACCESS's documented broader service area. This record does not claim an available bed. Couples, fathers with children, larger households, child age/custody rules, pets or service animals, documents, fees, languages/ASL access, physical accessibility, transport, nonphone enrollment, no-bed alternatives and current capacity are not fully stated. Publication approved by Darice on November 28, 2026.",
+      "registrationStatus": "Not Confirmed",
+      "lastVerified": "2026-11-28",
+      "tags": "emergency shelter, family shelter, single adults, homelessness, three meals, basic needs, case management, coordinated access, referral required, andover, northeastern connecticut, user approved, approved november 28 2026"
+    },
+    {
       "id": "recKCZqFzjEuliXNy",
       "name": "Access Employment Services – Windham and Tolland Counties",
       "track": "Family & Childcare",
@@ -709,6 +788,26 @@
       "notes": "Official source checked November 25, 2026: https://accessagency.org/access-to-employment/. Bilingual staff listing does not establish availability of professional interpreting. Detailed language availability, disability accommodations, fees and intake must be confirmed where unknown. Existing closest category used; no new categories created.",
       "lastVerified": "2026-11-25",
       "tags": "employment support, bilingual services, windham county, tolland county"
+    },
+    {
+      "id": "rectVc77AkLcJfrxU",
+      "name": "ACCESS Homelessness Prevention and Hub Services",
+      "track": "Food & Basic Needs",
+      "category": "Household Help",
+      "town": "Windham and Tolland counties, including Andover",
+      "availability": "Hub assessment and referral are available by phone. Program eligibility, funding and current placement capacity vary and are not guaranteed.",
+      "cost": "Cost is not stated.",
+      "website": "https://accessagency.org/homelessness-prevention-services/",
+      "contact": "Willimantic Hub: 860-450-7400, press 5; rhiannon.mccabe@accessagency.org",
+      "townsServed": [
+        "Andover"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-28",
+      "notes": "Batch027 queue106. Official provider pages and the Connecticut Association for Community Action service-area listing checked November 28, 2026. ACCESS lists Andover in its service area. Its homelessness response programs serve individuals and families and include Hub assessment/diversion, housing-location help, case management and rapid rehousing. Individuals and families must contact Hub Services or 211 for referral. This is not a housing guarantee; current funds, vacancies and program eligibility are not confirmed. Documents, nonphone intake beyond the listed email, evening/weekend access, childcare, transport, language/ASL access, disability accommodations, denial alternatives and ongoing follow-up vary or are not fully stated. Publication approved by Darice on November 28, 2026.",
+      "registrationStatus": "Not Confirmed",
+      "lastVerified": "2026-11-28",
+      "tags": "homelessness prevention, housing help, rapid rehousing, housing locator, coordinated access, hub services, case management, families, single adults, andover, tolland county, windham county, user approved, approved november 28 2026"
     },
     {
       "id": "recvMNNdPTCSIGTSc",
@@ -886,11 +985,11 @@
       "track": "Elder Care",
       "category": "Geriatric Care Manager",
       "specificType": "Area Agency on Aging service navigation, CHOICES counseling, caregiver support, home-care planning, and home-modification funding assistance",
-      "town": "North Haven",
+      "town": "North Haven office; serves Ansonia and South Central Connecticut",
       "address": "117 Washington Avenue, Suite 17, North Haven, CT 06473",
       "ages": "Older adults, individuals with disabilities, and their caregivers",
       "hours": "Contact for current office hours",
-      "availability": "Call and ask for 'Aging Answers' or service navigation to get started.",
+      "availability": "Call or email for service navigation. The caregiver support group meets by Zoom on the second Tuesday of each month from 3:30-5 p.m.; registration is required for the link.",
       "cost": "Service coordination is free for all Connecticut residents; costs for other services vary.",
       "website": "https://www.aoascc.org/",
       "contact": "(203) 785-8533",
@@ -918,14 +1017,15 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-08-08",
-      "notes": "The Agency on Aging of South Central Connecticut serves Greater New Haven and the lower Naugatuck Valley. Information counselors help older adults and caregivers access state, federal, and community programs, including CHOICES Medicare counseling, caregiver respite and training, in-home assessment, Connecticut Home Care Program for Elders case management, and home-modification help. A Yale-supported service coordination program is free for all Connecticut residents and has served older adults, people with disabilities, and caregivers since 2022. Home-modification page: https://www.aoascc.org/Services/Support-to-Live-at-Home/Home-Modification-and-Repair-Services/. Service coordination source: https://medicine.yale.edu/news-article/service-navigation-program-helps-older-adults-age-in-place/",
+      "notes": "The Agency on Aging of South Central Connecticut serves Ansonia and other Greater New Haven and lower Valley towns. Information counselors help older adults, people with disabilities and caregivers locate state, federal and community programs. The official caregiver page checked November 28, 2026 confirms a virtual caregiver support group on the second Tuesday monthly from 3:30-5 p.m., with phone or email registration. It also describes respite and caregiver-support programs. The public page does not confirm a support-group fee, capacity, documents, all caregiver eligibility rules, languages or interpreters, ASL, accessible meeting features, evening or weekend alternatives, denial alternatives or follow-up duration. Batch039 queue152. Existing Published status preserved.",
+      "registrationStatus": "Rolling / Ongoing",
       "servicesOffered": [
         "Caregiver Support",
         "Disability Support",
         "Elder Care"
       ],
-      "lastVerified": "2026-09-09",
-      "tags": "geriatric care manager, senior services, caregiver support, north haven",
+      "lastVerified": "2026-11-28",
+      "tags": "geriatric care manager, senior services, caregiver support, virtual caregiver support group, caregiver respite, service navigation, older adults, disability support, ansonia, south central connecticut",
       "accessDetails": [
         "Free"
       ]
@@ -942,9 +1042,15 @@
       "website": "https://ahmyouth.org/programs-services/youth-employment-chores-tasks/",
       "contact": "Coordinator Kristina Smith860-324-1820; KristinaS@ahmyouth.org",
       "submittedBy": "Village Notes Research",
-      "notes": "Batch009 queue33. Official source with2026forms checked. Light yard/property tasks, not skilled repairs or medical/personal care. CHOREs supports Andover/Hebron/Marlborough; TASKs Columbia. Program-specific paperwork required; no-ID/address/phone/internet/bank alternatives unknown. Children accompanying, tonight/weekend help, paperwork assistance, no-worker/funds alternative and language/access arrangements confirm. Service at home; no transit implied. No application made. Dedupe domain/name found no matching record.\nReviewed and approved by Darice: All approved, proceed. November26,2026; batch009 only.",
-      "lastVerified": "2026-11-26",
-      "tags": "senior chores, yard help, raking, gardening, teen employment, andover, hebron, marlborough, columbia"
+      "notes": "Batch009 queue33. Official source with2026forms checked. Light yard/property tasks, not skilled repairs or medical/personal care. CHOREs supports Andover/Hebron/Marlborough; TASKs Columbia. Program-specific paperwork required; no-ID/address/phone/internet/bank alternatives unknown. Children accompanying, tonight/weekend help, paperwork assistance, no-worker/funds alternative and language/access arrangements confirm. Service at home; no transit implied. No application made. Dedupe domain/name found no matching record.\nReviewed and approved by Darice: All approved, proceed. November26,2026; batch009 only.\nBatch022 queue85 rechecked November28,2026. Official provider page confirms teens ages14–18 who reside in Andover, Hebron, Marlborough or Columbia may apply and are paid through program funding. The page lists required student forms, signatures and W-9. Current assignments and available funding are not guaranteed. Published status preserved.",
+      "servicesOffered": [
+        "Youth Employment"
+      ],
+      "lastVerified": "2026-11-28",
+      "teenOpportunity": [
+        "Paid Youth Employment"
+      ],
+      "tags": "senior chores, yard help, raking, gardening, teen employment, paid youth employment, andover, hebron, marlborough, columbia"
     },
     {
       "id": "reca1e7ph1sxfmsC7",
@@ -962,6 +1068,40 @@
       "notes": "Batch014 queue54. Official provider page inspected November 27, 2026. Parent/child participation described. School group page asks first-time visitors for license and check-in; confirm ID alternative and whether visit-specific. Screening is not therapy or diagnosis. Unless stated, address/ID/phone/internet/bank requirements, tonight/weekend help, paperwork assistance, languages/ASL/disability accommodations, transit and alternatives when full remain unverified.\nDarice approved publication November 27, 2026. Existing limits retained.",
       "lastVerified": "2026-11-27",
       "tags": "parenting support, home visits, free screening, child development, andover, early childhood"
+    },
+    {
+      "id": "recmWKQCbrhDrXxXE",
+      "name": "AHM School Student Support Services",
+      "track": "Teens & High School",
+      "category": "Youth Development Program",
+      "specificType": "School-based counseling, assessment, crisis intervention, parent support, peer mediation, referrals and positive youth development. Tutoring is not confirmed.",
+      "town": "Andover, Columbia, Hebron, Marlborough and RHAM schools",
+      "address": "AHM Youth & Family Services, 25 Pendleton Drive, Hebron, CT 06248",
+      "ages": "Elementary, middle and high school students; provider also lists outpatient therapy through age 26.",
+      "hours": "School counselor availability varies. AHM main office hours: Monday–Thursday 9:00 a.m.–5:00 p.m.; Friday 9:00 a.m.–2:00 p.m.",
+      "availability": "A student, parent or school staff member may request or refer for school support. Parental consent is sought for therapeutic services. Current capacity is not stated.",
+      "cost": "Not stated by provider.",
+      "website": "https://ahmyouth.org/school-student-support-services/",
+      "contact": "Andover Elementary: Shauna Farris, 860-742-7339, farriss@andoverelementaryct.org; AHM: 860-228-9488",
+      "townsServed": [
+        "Andover",
+        "Columbia",
+        "Hebron",
+        "Marlborough"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-28",
+      "notes": "Batch022 queue84. Official provider page checked November 28, 2026. The source supports school-based student support and positive youth development in Andover and partner towns. It mentions help when students have difficulty with school work, but it does not confirm tutoring, so queue80 remains unresolved. Language/ASL access, disability accommodations, fees, evening/weekend support, transport, documents, application follow-through and a denial or no-capacity alternative are not stated. Publication approved by Darice on November 28, 2026.",
+      "registrationStatus": "Rolling / Ongoing",
+      "servicesOffered": [
+        "Parent / Family Support",
+        "Youth Leadership"
+      ],
+      "lastVerified": "2026-11-28",
+      "specializedSupport": [
+        "Behavioral Support"
+      ],
+      "tags": "school student support, youth development, school counseling, parent support, peer mediation, andover, columbia, hebron, marlborough, grades k-12, user approved, approved november 28 2026"
     },
     {
       "id": "recvBfqW3mePW0YRh",
@@ -1330,6 +1470,32 @@
       "tags": "preschool, pre k, childcare, reduced tuition, early start ct, andover"
     },
     {
+      "id": "recCTBrwVAxYBtRQM",
+      "name": "Andover Community and Senior Center Transportation",
+      "track": "Elder Care",
+      "category": "Elder Transportation",
+      "town": "Andover residents only",
+      "address": "25 School Road, Andover, CT 06232",
+      "hours": "Monday-Friday; driving shift ends at 5PM. School delays and closures may affect service.",
+      "availability": "Andover seniors and eligible residents with disabilities must register with the center, complete paperwork and reserve at least one week ahead. Rides are first come, first served.",
+      "cost": "No fee is listed for eligible registered Andover riders.",
+      "website": "https://www.andoverconnecticut.org/sites/g/files/vyhlif5346/f/uploads/1_acsc_transportation_policy.pdf",
+      "contact": "860-798-6862",
+      "townsServed": [
+        "Andover"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-28",
+      "notes": "Batch034 queue132. Official Town of Andover transportation policy, municipal packet and current transportation directory listing checked November 28, 2026. Service is for registered Andover seniors and eligible residents with disabilities. Reservations require at least one week. Rides include medical appointments, center activities, shopping, voting, pharmacy and bank trips. Riders carry their own items. Wheelchairs can be secured, and an adult aide or companion may ride when arranged. This is not door-through-door service and does not by itself satisfy an outpatient discharge escort requirement. Current ride capacity, language or ASL access, online or email scheduling, weekend service, denial alternatives and follow-up are not stated.\nUser approval November 28, 2026: Darice approved publication. Verification limits and unknowns remain unchanged.",
+      "registrationStatus": "Rolling / Ongoing",
+      "transportation": "Curb-to-curb service. Riders must be independent or bring a companion. Outpatient procedures require a companion.",
+      "servicesOffered": [
+        "Transportation"
+      ],
+      "lastVerified": "2026-11-28",
+      "tags": "senior transportation, disability transportation, medical rides, grocery rides, pharmacy rides, curb to curb, wheelchair accessible, andover, user approved, approved november 28 2026"
+    },
+    {
       "id": "recuOMEuW0FQNTNzP",
       "name": "Andover Elementary C.O.O.L. Before and After School Care",
       "track": "Family & Childcare",
@@ -1345,6 +1511,77 @@
       "notes": "Batch003 queue10, also resolves batch001 current-cycle source gap for afterschool activities. Official2026–2027 packet page17 visually inspected. Activities include arts/crafts, sensory play, building, stories, games, science and music. Parent may email for fees/registration updates. Address/ID/phone/internet/bank requirements unknown; accompanying siblings unknown; no weekend/holiday care stated; paperwork help and no-seat alternative unknown. Transit, language and disability accommodations unknown. No current seat guaranteed. No duplicate COOL/Latchkey record found.\nReviewed and approved for publication by Darice in this conversation, November26,2026: All approved, proceed. Batch001–004 approval only; later new results require review.\nBatch017 queue67: school-hosted COOL PDF explicitly says closed on school vacation/snow/in-service days. Tuition labeled2024–25, not current. Source https://www.andoverelementaryct.org/images/forms/AES%20COOL%20Program.pdf . Existing2026–27 packet remains primary. No vacation-week care verified.",
       "lastVerified": "2026-11-27",
       "tags": "before school care, after school care, preschool, school age childcare, arts and crafts, sensory activities, andover"
+    },
+    {
+      "id": "recOM1lC9MmH4OXJa",
+      "name": "Andover Food Pantry and Mobile Foodshare Site",
+      "track": "Food & Basic Needs",
+      "category": "Food Bank / Food Pantry",
+      "specificType": "Local food pantry with a Monday distribution and rotating Wednesday Mobile Foodshare and senior pantry service.",
+      "town": "Andover",
+      "address": "Historic Meeting House, 359 Route 6, Andover, CT 06232",
+      "ages": "General pantry and a separately scheduled senior pantry; senior age threshold is not stated.",
+      "hours": "Church page lists Monday 5:00–7:00 p.m.; Mobile Foodshare every other Wednesday at 9:00 a.m.; senior pantry on opposing Wednesdays at 9:00 a.m. Confirm the rotating schedule before travel.",
+      "availability": "Current operation is supported by the provider page and 2026 town directory. Stock, weather changes, residency, identification, referral and current capacity are not stated.",
+      "cost": "Cost not stated.",
+      "website": "https://www.andoverctchurch.org/community.html",
+      "contact": "860-742-7696",
+      "townsServed": [
+        "Andover"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-28",
+      "notes": "Batch022 queue87 and Batch023 queues89/91. Official church page and current 2026 Town of Andover directory checked November 28, 2026. The church page lists Monday general pantry hours and alternating Wednesday mobile and senior services. The town family-resource page describes a rotating Wednesday pantry/Foodshare schedule. Confirm the specific Wednesday service before travel. No claim is made about stock, walk-in eligibility, documents, cost, delivery, diet accommodations, language/ASL access, transport or assistance when food is unavailable. Publication approved by Darice on November 28, 2026.",
+      "registrationStatus": "Not Confirmed",
+      "lastVerified": "2026-11-28",
+      "tags": "food pantry, groceries, mobile food distribution, senior food assistance, food assistance, monday evening, wednesday food distribution, andover, user approved, approved november 28 2026"
+    },
+    {
+      "id": "recpab6G3zZunlMhD",
+      "name": "Andover Municipal Veterans Representative",
+      "track": "Elder Care",
+      "category": "Veterans Benefits Counseling",
+      "specificType": "Municipal veterans representative and initial local contact for veterans seeking assistance; not separately verified as an accredited claims representative.",
+      "town": "Andover",
+      "address": "53 Jurovaty Road, Andover, CT 06232",
+      "availability": "Current municipal representative is listed by Connecticut DVA. Appointment method, response time and current capacity are not stated.",
+      "cost": "Not verified.",
+      "website": "https://portal.ct.gov/dva/pages/where-to-get-help",
+      "contact": "Susan M. Camoroda; 703-472-3209; susancamoroda@hotmail.com",
+      "townsServed": [
+        "Andover"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-28",
+      "notes": "Batch021 queue82. Official Connecticut DVA municipal-representative listing checked November 28, 2026. CT DVA describes a municipal representative as an initial local point of contact. This record does not claim accredited VA representation. Eligibility, documents, fees, appointment method, language/ASL access, remote service, evening/weekend access and current capacity are not stated. CT DVA Office of Advocacy and Assistance remains the verified statewide alternative for accredited benefits and claims help. Publication approved by Darice on November 28, 2026.",
+      "registrationStatus": "Not Confirmed",
+      "servicesOffered": [
+        "Veterans Benefits Counseling"
+      ],
+      "lastVerified": "2026-11-28",
+      "tags": "veterans benefits, municipal veterans representative, veterans, military families, benefits referrals, andover, user approved, approved november 28 2026"
+    },
+    {
+      "id": "recpLnUu7fo0IZcnY",
+      "name": "Andover Public Library Services",
+      "track": "Family & Childcare",
+      "category": "Literacy / Reading Program",
+      "town": "Andover",
+      "address": "355 Route 6, Andover, CT 06232",
+      "hours": "Monday-Thursday 10AM-7PM; Saturday 10AM-2PM; closed Friday and Sunday. Verify holiday closures.",
+      "availability": "Official town page lists the catalog, OverDrive/Libby, researchIT CT and a department calendar. Current event registration and capacity vary.",
+      "cost": "Physical and digital borrowing is generally free with applicable library access. Fees, card rules and program costs must be confirmed.",
+      "website": "https://www.andoverconnecticut.org/library",
+      "contact": "860-742-7428; andoverctpubliclibrary@gmail.com",
+      "townsServed": [
+        "Andover"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-28",
+      "notes": "Batch031 queues120 and123 and Batch032 queue124. Official Town of Andover library page and town directory checked November 28, 2026. The record uses the Connecticut municipal page, not the unrelated Andover, Kansas library site. The town page confirms address, phone, hours, catalog, OverDrive/Libby, researchIT CT and an events calendar. Card eligibility, reciprocal and digital limits, computer or printing services, current class dates, registration, accessibility, languages, home delivery and device loans were not fully confirmed.\nUser approval November 28, 2026: Darice approved publication. Verification limits and unknowns remain unchanged.",
+      "registrationStatus": "Rolling / Ongoing",
+      "lastVerified": "2026-11-28",
+      "tags": "public library, books, ebooks, audiobooks, libby, research databases, reading programs, library events, digital access, andover, user approved, approved november 28 2026"
     },
     {
       "id": "recFrJ92tpGSTp4fj",
@@ -1392,13 +1629,64 @@
       "category": "Disability & Accessibility Services",
       "specificType": "Free counseling, support groups, wellness and educational support for people living with cancer and loved ones. Online/in-person services; contact Client Services about intake. Not oncology treatment or guaranteed financial aid.",
       "town": "Connecticut; Danbury and remote services",
+      "availability": "Client-services contact is published for support. In-person and remote options are described. Current group openings, appointment timing and capacity vary.",
       "website": "https://www.annsplace.org/",
       "contact": "203-790-6568 ext109; clientservices@annsplace.org",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official source checked2026-11-26. Six access questions: address/ID/phone/internet/bank barriers unknown; contact/self-referral as described; children/paperwork/timing/alternatives as stated, otherwise confirm. Transit route/accessibility/return rides, interpreter/ASL and current capacity/funding require confirmation. Independently found lead Pending Review.\nUser approval2026-11-26: Darice Approved the six-resource addiction/mental-health/cancer batch. Pending Review changed to Published; prior pending wording historical, all source/access caveats preserved.",
-      "lastVerified": "2026-11-26",
-      "tags": "cancer support, family caregivers, counseling, support groups, remote support, danbury"
+      "notes": "Batch030 queue119. Official Ann's Place website rechecked November 28, 2026. Ann's Place provides free cancer support for people with cancer and their families, including counseling and groups in Danbury and remote formats, and publishes Spanish-language information. Exact age or diagnosis rules, documents, current openings, wait times, transit, interpreter or ASL routes, accessibility, denial alternatives and follow-up must be confirmed. Darice approved publication November 26, 2026; Published status retained.",
+      "lastVerified": "2026-11-28",
+      "tags": "cancer support, family caregivers, counseling, support groups, remote support, spanish information, danbury, statewide connecticut"
+    },
+    {
+      "id": "recV9epB7SjYU9ZBJ",
+      "name": "Ansonia Animal Control and Shelter",
+      "track": "Pet Care & Resources",
+      "category": "Adoption & Rescue",
+      "town": "Ansonia",
+      "address": "1 North Division Street, Ansonia, CT 06401",
+      "availability": "The municipal page is under construction. Call Animal Control to ask about current shelter services, animals, appointments and adoption procedures.",
+      "cost": "Adoption fees and other costs are not confirmed on the municipal page.",
+      "website": "https://cityofansonia.com/content/8132/8142/8146/default.aspx",
+      "contact": "Animal Control Officer: 203-410-7716; shelter building: 203-922-3175; Ansonia Police: 203-735-1885",
+      "townsServed": [
+        "Ansonia"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-28",
+      "notes": "Batch036 queue141. Official City of Ansonia Animal Control page checked November 28, 2026. It confirms the municipal shelter address, Animal Control contact and police contact, but the page is under construction. A third-party adoption platform was treated only as a lead. The official page does not confirm current adoptable animals, adoption steps or fees, appointment requirements, public hours, surrender intake, rescue partnerships, veterinary services, languages, accessibility, transport, weekend access or what happens when the shelter is full. Call before visiting.\nPublication approved by Darice on November 28, 2026. Existing factual limits retained.",
+      "registrationStatus": "Not Confirmed",
+      "financialAid": "Not Confirmed",
+      "servicesOffered": [
+        "Adoption & Rescue"
+      ],
+      "lastVerified": "2026-11-28",
+      "tags": "animal control, municipal animal shelter, pet adoption information, pet shelter, ansonia, current animals not confirmed, user approved, approved november 28 2026"
+    },
+    {
+      "id": "recPkMpGAjNGQAd53",
+      "name": "Ansonia Nature Center Summer Day Camp",
+      "track": "Family & Childcare",
+      "category": "Academic/Enrichment Camp",
+      "town": "Ansonia",
+      "address": "10 Deerfield Lane, Ansonia, CT 06401",
+      "availability": "The official page describes a recurring educational nature camp. The 2027 schedule, registration opening, age groups and capacity have not been announced.",
+      "cost": "2027 cost not announced. Past 2026 prices are not treated as current.",
+      "website": "https://ansonianaturecenter.org/summer-camp/",
+      "contact": "203-736-1053; ansnaturectr@ansoniact.org",
+      "townsServed": [
+        "Ansonia"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-28",
+      "notes": "Batch036 queue140. Official provider page checked November 28, 2026. The recurring week-long educational day camp uses hikes, games, crafts, cooking and habitat study. The page still displays a past 2026 cycle and says information may change during an administrative transition. No 2027 dates, ages, registration link, price, capacity, scholarship, Care4Kids acceptance, transportation, meals, extended care, language access, disability accommodations, denied-registration alternative or staff follow-up are confirmed. The record is held as Not Yet Announced and does not revive the 2026 dates.\nPublication approved by Darice on November 28, 2026. Existing factual limits retained.",
+      "registrationStatus": "Not Yet Announced",
+      "financialAid": "Not Confirmed",
+      "servicesOffered": [
+        "Summer Day Camp"
+      ],
+      "lastVerified": "2026-11-28",
+      "tags": "academic enrichment camp, nature camp, wildlife education, outdoor learning, summer day camp, crafts, ansonia, 2027 not announced, user approved, approved november 28 2026"
     },
     {
       "id": "recdZdIdulJA5kK1f",
@@ -1780,6 +2068,32 @@
       "tags": "assisted living, senior services, transportation, caregiver support, middletown"
     },
     {
+      "id": "rec4eZUGztIBvkDWB",
+      "name": "Benchmark Senior Living at Split Rock",
+      "track": "Elder Care",
+      "category": "Assisted Living",
+      "town": "Shelton; nearby regional option for Ansonia families",
+      "address": "708A Bridgeport Avenue, Shelton, CT 06484",
+      "availability": "Official provider page confirms assisted living, respite care and memory care. Current vacancy and acceptance are not shown; contact the provider for assessment and availability.",
+      "cost": "Current total price, deposits, care-level charges and financial assistance are not confirmed on the public page.",
+      "website": "https://www.benchmarkseniorliving.com/senior-living/ct/shelton/benchmark-senior-living-at-split-rock/",
+      "contact": "203-301-8866",
+      "townsServed": [
+        "Shelton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-28",
+      "notes": "Batch037 queue146. Official provider page checked November 28, 2026. The Shelton residence offers assisted living, needs-based 24/7 care, respite care, memory care, meals, housekeeping, laundry, activities and transportation assistance. It is a nearby regional option, but the page does not explicitly state an Ansonia service area. Current vacancy, total cost, deposit, Medicaid or other financial assistance, assessment criteria, waitlist, move-in timing, pet rules, language support, accessibility details, denial alternatives and application follow-up are not confirmed. This is not a claim of an available bed.\nPublication approved by Darice on November 28, 2026. Existing factual limits retained.",
+      "registrationStatus": "Not Confirmed",
+      "financialAid": "Not Confirmed",
+      "servicesOffered": [
+        "Assisted Living",
+        "Transportation"
+      ],
+      "lastVerified": "2026-11-28",
+      "tags": "assisted living, memory care, respite care, senior housing, transportation assistance, shelton, ansonia area, paid senior living, vacancy unknown, user approved, approved november 28 2026"
+    },
+    {
       "id": "recOrH2cqN6hL7O1u",
       "name": "BESB – Blind and Low Vision Services",
       "track": "Family & Childcare",
@@ -1958,6 +2272,35 @@
       "notes": "Batch 001, queue cell 1. Official homepage inspected, adoption application linked; About page describes cat foster program and small-animal fostering. Andover CT identity supported by provider page title and search cross-check. No street address published here. Access questions: Address/ID/phone/internet/bank requirements unknown; self-referral versus required agency referral unknown; children accompanying visitors unknown; tonight/weekend availability unknown; paperwork assistance unknown; alternative when no spaces/funds unknown. Transit routes, languages and physical accessibility not verified. Contact provider before visiting. No availability or free-service guarantee.\nReviewed and approved for publication by Darice in this conversation, November26,2026: All approved, proceed. Batch001–004 approval only; later new results require review.",
       "lastVerified": "2026-11-26",
       "tags": "animal adoption, pet rescue, fostering, andover"
+    },
+    {
+      "id": "recsQxV7patbbnUyB",
+      "name": "Boys & Girls Club Ansonia School-Year Programs",
+      "track": "Family & Childcare",
+      "category": "Afterschool Enrichment",
+      "town": "Ansonia",
+      "address": "Joel E. Smilow Clubhouse, 28 Howard Avenue, Ansonia, CT 06401",
+      "ages": "Grades K–8 and high school students; program and fee vary by grade",
+      "availability": "Current official page lists the 2026–2027 school-year calendar and grade-based before-school, after-school and high-school options. Contact the Club to confirm space and registration.",
+      "cost": "Official page lists paid K–8 options, a $100 high-school program from 2:30–6 p.m., and a free 6–9 p.m. high-school program for Ansonia and Derby students. Confirm current charges and eligibility.",
+      "website": "https://bgc-lnv.org/ansonia-school-year/",
+      "contact": "203-735-1200",
+      "townsServed": [
+        "Ansonia"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-28",
+      "notes": "Batch036 queue143 and Batch038 queue150. Official Boys & Girls Club school-year and academic-program pages checked November 28, 2026. The 2026-2027 page lists before-school and after-school options for grades K-8 and two high-school time blocks. Academic programming includes Power Hour homework help in Ansonia and Team LEGO for grades 3-6. The calendar also lists selected school-closure days with 8 a.m.-6 p.m. care for eligible members at a stated daily charge. The Ansonia Public Schools resource page says Care4Kids is accepted and other aid may be available, but provider confirmation of current aid terms is still needed. Current openings, registration documents, transportation, meals, disability accommodations, languages, nonphone access, weekend care, denied-registration alternatives and coordinated follow-up are not fully confirmed.\nPublication approved by Darice on November 28, 2026. Existing factual limits retained.",
+      "registrationStatus": "Rolling / Ongoing",
+      "financialAid": "Not Confirmed",
+      "servicesOffered": [
+        "Before-School Care",
+        "After-School Care",
+        "Afterschool Enrichment"
+      ],
+      "programYear": "2026–2027",
+      "lastVerified": "2026-11-28",
+      "tags": "afterschool enrichment, before school care, after school care, homework help, power hour, team lego, high school program, free teen program, ansonia, 2026-2027, school closure care, user approved, approved november 28 2026"
     },
     {
       "id": "rec08eX7f1jYsaUfj",
@@ -2761,6 +3104,22 @@
       "tags": "flu shot, vaccination, vaccines, seniors, homebound, public health, bridgeport clinic"
     },
     {
+      "id": "reck0j0yQvO8TZxap",
+      "name": "Bridgeport Homeowner Rehabilitation Program",
+      "track": "Food & Basic Needs",
+      "category": "Disability & Accessibility Services",
+      "specificType": "City repair financing for qualifying owner-occupied homes, prioritizing seniors/disability, code issues and emergencies. HUD income, insured property, current city taxes/WPCA required. Repairs may include roof/heating/plumbing/accessibility. Year-round applications; funds limited.",
+      "town": "Bridgeport",
+      "cost": "No-interest forgivable loan subject to program terms; not automatically free labor.",
+      "website": "https://www.bridgeportct.gov/government/departments/housing-community-development/homeowner-rehabilitation-program",
+      "contact": "City Housing and Community Development; official application/contact links",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-26",
+      "notes": "Official sources checked2026-11-26. Six access questions: owner/residency/income documents required per provider, alternative if no ID/phone/internet/bank unknown; self-application route available, referral support confirm; children irrelevant to at-home repair but visit rules confirm; immediate/weekend repair not established; paperwork completion and no-funds alternative ask provider. Home service area verified, office transit unknown. Independently found lead Pending Review.",
+      "lastVerified": "2026-11-26",
+      "tags": "home repair assistance, repair loans, roof repairs, furnace repairs, accessibility, bridgeport"
+    },
+    {
       "id": "reco5JmJlEADKvnS7",
       "name": "Bridgeport Hospital Connecticut Foodshare Mobile Pantry",
       "track": "Food & Basic Needs",
@@ -2827,6 +3186,21 @@
       "notes": "Official source checked2026-11-26. Current stock, intake, documents, disability/language access, denied-applicant alternatives, off-hours/transport and application follow-up unknown unless specifically confirmed. Independently found lead, Pending Review. Existing closest category; description/tags specify precise service.",
       "lastVerified": "2026-11-26",
       "tags": "library apps, hoopla, bookflix, ebooks, audiobooks, bridgeport"
+    },
+    {
+      "id": "recYC9rhf83weBITC",
+      "name": "Bridgeport Public Library: One-to-One Technology Help",
+      "track": "Family & Childcare",
+      "category": "Literacy / Reading Program",
+      "specificType": "Individual help with affordable internet signup, internet skills, online doctor/family/work connections, job applications, resumes and spreadsheets. Official intake form or phone; session hours/location/fees/eligibility confirm.",
+      "town": "Bridgeport library locations; confirm session branch",
+      "website": "https://bportlibrary.org/digital-navigator/",
+      "contact": "203-576-7400 ext440; official intake form",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-26",
+      "notes": "Official provider page checked2026-11-26. One-to-one technology assistance confirmed. No guarantee hardware repair/free devices. ID/address/card requirements, child attendance, evening/weekend sessions, interpreters/ASL, transit routes and no-slot alternative unknown. Independently found lead Pending Review.",
+      "lastVerified": "2026-11-26",
+      "tags": "technology help, computer basics, internet signup help, job applications, telehealth help, bridgeport"
     },
     {
       "id": "recokakJq7XyeH5YT",
@@ -5202,14 +5576,14 @@
       "category": "Home Modification / Fall Prevention",
       "specificType": "State information page for disability-related ramps, lifts and home modifications through CIL. Funding information, not confirmed immediate contractor assistance.",
       "town": "Connecticut; program-specific geography and eligibility",
-      "availability": "State resource page describes waitlist and periodic application openings; current intake not confirmed.",
+      "availability": "The official CIL page states that funds are available and invites applications. Eligibility depends on disability, household income and property or project factors. An application does not guarantee an award.",
       "cost": "Grant/loan options have eligibility and possible lien/repayment terms; not universal free repairs. Confirm current terms directly.",
-      "website": "https://www.myplacect.org/services-and-supports/financial-options/corporation-for-independent-living-accessolutions/",
+      "website": "https://www.cil.org/tools-resources/All-About-LFA",
       "contact": "CIL860-563-6011",
       "submittedBy": "Village Notes Research",
-      "notes": "Batch008 queue31. MyPlaceCT official state-resource information inspected; direct CIL current intake and Andover-specific terms unresolved. Income/disability and other-funding requirements vary; dollar figures not repeated because page lists differing categories. Application help after approval described; no guaranteed award. Address/ID/phone/internet/bank requirements, children accompanying, nights/weekends, no-funds alternatives, transport and language accommodations unknown. Homeowner/renter/landlord permission confirm. Dedupe CIL/AccesSolutions found no existing program.\nReviewed and approved by Darice: All approved, proceed, November26,2026. Batch008 approval only.",
-      "lastVerified": "2026-11-26",
-      "tags": "home accessibility, ramps, grab bars, disability, home modifications, funding, waitlist"
+      "notes": "Batch032 queue125. Official Corporation for Independent Living page and Connecticut Department of Housing guidance checked November 28, 2026. The Grants for Accessibility program supports eligible Connecticut homeowners with disabilities and low-to-moderate household income for ramps, bathroom changes and other critical accessibility work. CIL states that current funds are available and assists with design, contractor selection and payments after eligibility. Grant amount, property requirements, landlord or ownership issues, documents, wait time, project urgency, languages, accessible application routes, denial alternatives and follow-up must be confirmed. Published status retained.",
+      "lastVerified": "2026-11-28",
+      "tags": "home accessibility, ramps, grab bars, bathroom modifications, disability, home modifications, accessibility grant, low to moderate income, connecticut"
     },
     {
       "id": "recKXJeRNC5OEHHxP",
@@ -5588,6 +5962,23 @@
       "tags": "dental, mobile dental, seniors, children"
     },
     {
+      "id": "recwIkD7HMI6Lp80m",
+      "name": "Community Health Resources Behavioral Health and Addiction Services",
+      "track": "Health & Dental",
+      "category": "Free / Low-Cost Medical Clinic",
+      "town": "Andover service region; central and eastern Connecticut locations",
+      "availability": "Request services by phone. Program, age, location, referral and appointment requirements vary. Current openings and wait times are not stated.",
+      "cost": "Insurance and patient responsibility vary. CHR states that no one is denied access due to inability to pay and offers a sliding-fee schedule based on family size and income.",
+      "website": "https://www.chrhealth.org/programs-services/",
+      "contact": "877-884-3571",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-28",
+      "notes": "Batch030 queue118. Official CHR and Connecticut DMHAS pages checked November 28, 2026. DMHAS assigns Andover to the CHR local mental-health service region. CHR lists mental-health, addiction, trauma, housing and related services for children, families and adults. CHR accepts HUSKY, Medicaid, Medicare and many insurance plans and publishes a sliding-fee policy. Specific program fit, intake status, documents, languages, ASL, telehealth, transport, childcare, denial alternatives and continuing follow-up must be confirmed.\nUser approval November 28, 2026: Darice approved publication. Verification limits and unknowns remain unchanged.",
+      "registrationStatus": "Registration Varies",
+      "lastVerified": "2026-11-28",
+      "tags": "mental health services, addiction treatment, substance use treatment, children, teens, adults, families, sliding fee, husky, medicare, andover, user approved, approved november 28 2026"
+    },
+    {
       "id": "recLjP1WQgLQSVSH7",
       "name": "Community Kitchens of Northeastern Connecticut: Free Lunch Sites",
       "track": "Food & Basic Needs",
@@ -5616,6 +6007,22 @@
       "lastVerified": "2026-11-26",
       "foodType": "Community Meals / Soup Kitchen",
       "tags": "community meals, prepared meals, saturday breakfast, no kitchen needed, new haven"
+    },
+    {
+      "id": "recsr4DDDgmrni5DN",
+      "name": "Connecticut 211: Free Tax Preparation Finder",
+      "track": "Food & Basic Needs",
+      "category": "Legal/HR Resource",
+      "specificType": "Find VITA and virtual tax preparation for qualifying returns. Page describes2026 filing season; next-season dates/income/site scope must be checked. Documents and appointment required by site; not year-round guaranteed preparation.",
+      "town": "Statewide; eight-county site links",
+      "cost": "Free qualifying returns; self-employment/rental/complexity restrictions vary.",
+      "website": "https://uwc.211ct.org/taxhelp/",
+      "contact": "211; official county/site and virtual intake links",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-26",
+      "notes": "Official source checked2026-11-26. Access requirements as described; no-address/ID/phone/internet/bank alternatives, children, evening/weekend availability, paperwork follow-through and no-stock/no-slot alternatives require confirmation. Transit unknown for local pickup/site; remote purchase/filing needs distinct eligibility. Independently found lead Pending Review. Existing closest category, precise service in notes/tags.",
+      "lastVerified": "2026-11-26",
+      "tags": "free tax preparation, vita, virtual tax help, tax documents, low income taxes"
     },
     {
       "id": "recMpyHaxFeOOjsKI",
@@ -5680,6 +6087,23 @@
       "tags": "advance directives, healthcare representative, living will, end of life planning"
     },
     {
+      "id": "recjwUEFz2VZga362",
+      "name": "Connecticut Bar Association Free Legal Help",
+      "track": "Food & Basic Needs",
+      "category": "Legal/HR Resource",
+      "town": "Statewide Connecticut; online and selected library or virtual clinics",
+      "availability": "CT Free Legal Answers is online for income-screened Connecticut adults. Advice clinics and Lawyers in Libraries require advance registration and have scheduled dates or locations.",
+      "cost": "Free limited legal advice for eligible or registered participants. Full representation is not included except when a separate program accepts the case.",
+      "website": "https://www.ctbar.org/public/pro-bono-legal-aid-services",
+      "contact": "877-410-7221; FreeLegalAdviceClinic@ctbar.org",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-28",
+      "notes": "Batch030 queue117. Official Connecticut Bar Association pages checked November 28, 2026. Programs include income-screened online civil legal questions, periodic 30-minute clinics, 20-minute Lawyers in Libraries appointments and a separate bankruptcy referral program. The CBA states that these services do not generally provide a lawyer for full representation or court appearances. Exact income rules, documents, languages, disability access, current appointment capacity, denial alternatives and follow-up vary by program. No Andover library clinic was confirmed.\nUser approval November 28, 2026: Darice approved publication. Verification limits and unknowns remain unchanged.",
+      "registrationStatus": "Registration Varies",
+      "lastVerified": "2026-11-28",
+      "tags": "free legal advice, civil legal help, online legal questions, lawyers in libraries, legal clinics, limited scope, low income, statewide connecticut, user approved, approved november 28 2026"
+    },
+    {
       "id": "recDzBQwGDgwuAxTG",
       "name": "Connecticut Birth to Three System",
       "track": "Family & Childcare",
@@ -5696,9 +6120,9 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-08-25",
-      "notes": "Previous note retained: Official State of Connecticut eligibility/referral page verified2026-08-25. Batch003 queue11: official birth23 referral, costs and eligibility pages checked. Anyone including parent may refer; family consent needed. Telephone referral help and free interpretation confirmed; online/fax routes also listed. Eligibility page directs children within45days of third birthday toward school-district preschool supports; this is more precise than older DDS summary. Children participate in evaluation, generally at home; sibling attendance unknown. Address/ID/bank requirements and phone-free/internet-free route details unknown. Nights/weekends unknown; holiday closure stated. Ask211 Child Development for other supports if ineligible. Appointment availability, transit and exact paperwork needs unknown. Published preserved; no duplicate.",
-      "lastVerified": "2026-11-26",
-      "tags": "birth to three, early intervention, developmental delays, infant support, toddler support, parent referral, statewide"
+      "notes": "Official Connecticut Birth to Three eligibility, referral and Ansonia program pages checked through November 28, 2026. Anyone, including a parent, may refer; family consent is required. Telephone referral help, online and fax routes, and free interpretation are confirmed. Evaluation and eligible services have no out-of-pocket family cost. The Ansonia town search lists Benchmark Infant and Toddler Services, Rehabilitation Associates of Connecticut and statewide specialized Deaf or Hard of Hearing programs; program choice is based on town residency. Referral leads to evaluation, not automatic eligibility or an immediate appointment. Children close to age three may be directed to school-district preschool special-education supports. Exact paperwork, current appointment capacity, language availability by assigned provider, ASL or tactile access, evening or weekend service, transport, denial appeal steps and child-care coverage are not fully confirmed. Batch038 queue151. Existing Published status preserved.",
+      "lastVerified": "2026-11-28",
+      "tags": "birth to three, early intervention, developmental delays, infant support, toddler support, parent referral, statewide, ansonia, town-based provider choice, autism support, deaf and hard of hearing support"
     },
     {
       "id": "recUdPyUoBIp0qteq",
@@ -6062,13 +6486,13 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-08-31",
-      "notes": "Official CT DVA advocacy page rechecked November 25, 2026: https://portal.ct.gov/dva/advocacy-and-assistance. Accredited Veteran Service Officers assist with state/federal benefits and VA claims/compensation; district offices include Rocky Hill, Norwich, Milford, Fairfield and Waterbury. Confirm eligibility, appointment and current capacity. Existing Published status retained.",
+      "notes": "Official CT DVA advocacy and Andover municipal veterans pages rechecked November 28, 2026. Accredited Veteran Service Officers assist with state and federal benefits, VA claims and compensation. Andover is assigned to District 2, and the town also lists a municipal veterans representative. Eligibility, appointment, documents, Guard or Reserve and spouse or survivor rules, language or disability access, current capacity, denial alternatives and follow-up must be confirmed. Existing Published status retained.",
       "servicesOffered": [
         "Disability Support"
       ],
       "residency": "Statewide",
-      "lastVerified": "2026-11-25",
-      "tags": "veterans, military families, veterans benefits counseling, accredited claims assistance, education, housing, employment"
+      "lastVerified": "2026-11-28",
+      "tags": "veterans, military families, veterans benefits counseling, accredited claims assistance, va claims, education, housing, employment, andover, district 2"
     },
     {
       "id": "rec1ow42gJJzdi07g",
@@ -6095,21 +6519,24 @@
       "track": "Food & Basic Needs",
       "category": "Utility & Heating Assistance",
       "specificType": "Home heating and utility assistance, 2026–2027",
-      "town": "Statewide",
+      "town": "Statewide; Andover applications are handled through ACCESS Community Action",
       "ages": "Income-eligible Connecticut households; priority for older adults, families with young children, and people with disabilities",
       "hours": "2026–2027 heating season. Apply by May 31, 2027. First program-paid fuel deliveries November 2, 2026.",
-      "cost": "Income-based heating assistance; amount depends on household circumstances and program rules.",
-      "website": "https://portal.ct.gov/governor/news/press-releases/2026/10-2026/governor-lamont-releases-state-aid-for-home-heating-assistance",
-      "contact": "Apply at ct.gov/heatinghelp; call 2-1-1 for help locating your community action agency.",
+      "availability": "Applications are open for the 2026–2027 season through May 31, 2027.",
+      "cost": "Income-qualified heating assistance. Official benefit amounts are $355–$705 for 2026–2027, based on household size, income and heating source. Benefits are usually paid to the utility or fuel vendor.",
+      "website": "https://portal.ct.gov/heatinghelp/connecticut-energy-assistance-program-ceap",
+      "contact": "Andover CAA: ACCESS Greater Willimantic, 860-450-7400; cathy.whitehead@accessagency.org",
       "townsServed": [
         "Statewide (all of Connecticut)"
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-10-28",
-      "notes": "Official Connecticut DSS CEAP 2026–2027 season. Applications open. Annual gross household income up to 60% of state median; example $93,681 for household of four. SNAP, TFA or SSI households may qualify categorically. Apply online, by phone, email, mail or appointment with local community action agency. CEAP requires a new application each year. Source: official state press release dated October 13, 2026. Benefit amounts depend on eligibility and fuel type. Do not promise an award.",
+      "notes": "Batch026 queue101. Official Connecticut CEAP page checked November 28, 2026. Applications opened September 1, 2026 and close May 31, 2027. Andover's listed community action agency is ACCESS Greater Willimantic. Applications can be submitted online, and ACCESS can help by phone or appointment. Signed applications and supporting documents are required for mailed, emailed or in-person routes. Benefit eligibility and amount are not guaranteed. Spanish forms are available. ASL access, transport, childcare, evening/weekend appointment access, denial alternatives and exact follow-up are not fully stated.",
+      "registrationStatus": "Open",
+      "financialAid": "Yes",
       "programYear": "2026–2027 heating season",
-      "lastVerified": "2026-10-28",
-      "tags": "ceap, heating assistance, energy assistance, utility bills, oil, fuel, winter heating, low income, older adults, disability, connecticut"
+      "lastVerified": "2026-11-28",
+      "tags": "ceap, heating assistance, energy assistance, utility bills, oil, fuel, winter heating, low income, older adults, disability, connecticut, 2026-2027, application help, access community action, andover"
     },
     {
       "id": "recOiWpeyvcpJllMZ",
@@ -6135,6 +6562,22 @@
       "lastVerified": "2026-10-13",
       "foodType": "Mobile Food Distribution",
       "tags": "mobile food distribution, manchester"
+    },
+    {
+      "id": "recRBHdU1ZDVHybRM",
+      "name": "Connecticut Foodshare: Volunteer Signup",
+      "track": "Food & Basic Needs",
+      "category": "Food Bank / Food Pantry",
+      "specificType": "Official volunteer signup entry point. Confirm available shifts, age/supervision, training, physical/access needs, transport and service-hour requirements. General signup is not confirmation of a Thanksgiving shift.",
+      "town": "Connecticut sites; role-specific locations",
+      "cost": "Volunteer expenses/requirements role-specific.",
+      "website": "https://www.ctfoodshare.org/volunteer",
+      "contact": "Official volunteer calendar/signup",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-26",
+      "notes": "Source checked2026-11-26. Access/identity/address/phone/internet/bank barriers, self-referral, children, paperwork help, no-stock/no-slot alternatives, languages/ASL and exact transit/holiday return routes unknown unless specified. Independently found lead Pending Review. Existing closest category; precise role in description/tags.",
+      "lastVerified": "2026-11-26",
+      "tags": "volunteer opportunities, food security volunteers, community service, foodshare"
     },
     {
       "id": "recxPfBTqM5HysaN4",
@@ -6195,8 +6638,8 @@
       "town": "Newington",
       "address": "701 Russell Road, Newington, CT 06111",
       "hours": "Monday–Friday by appointment only. Closed 1:00–2:00 PM for lunch. Appointments begin at 9:00 AM; last appointment at 3:30 PM.",
-      "availability": "Appointment availability is extremely limited. Current operations page says new clients are accepted for medical care, not routine wellness visits; limited vaccine appointments are available.",
-      "cost": "Discounted veterinary services, typically 20–30% below other local veterinary clinics.",
+      "availability": "Appointment availability is extremely limited. Current provider page says appointments are required and walk-ins are not accepted. New-client and service availability must be confirmed.",
+      "cost": "Reduced-fee veterinary services are typically 20–30% below many local clinics. Specific current prices, deposits and eligibility must be confirmed.",
       "website": "https://cthumane.org/veterinary-care/clinic-basics/",
       "contact": "860-594-4500; fax 860-665-1241",
       "townsServed": [
@@ -6204,14 +6647,14 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-08-27",
-      "notes": "The Newington CHS campus also offers the Pet Food Pantry Program for dogs and cats. The pantry requires an application, a recent pet photo, and proof of current rabies vaccination. Program page: https://cthumane.org/pet-food-pantry-program/",
+      "notes": "Official Connecticut Humane Society clinic page rechecked November28,2026 for Batch021 queues81 and83. The Newington clinic offers wellness exams, vaccinations, parasite care, diagnostic testing, microchipping, limited surgery, radiology, lab testing and end-of-life care by appointment. It does not offer emergency care or walk-ins. Appointment availability is described as extremely limited. Andover residency eligibility, transport, language/ASL access, disability accommodations, documents, payment assistance and current appointment openings are not stated. Existing Published status preserved.",
       "servicesOffered": [
         "Low-Cost Veterinary Clinic",
         "Vaccination & Microchip Clinic",
         "Veterinary Care",
         "Pet Food Assistance"
       ],
-      "lastVerified": "2026-08-31",
+      "lastVerified": "2026-11-28",
       "animals": [
         "Dogs",
         "Cats"
@@ -6219,7 +6662,7 @@
       "petRequirements": [
         "Rabies Certificate Required"
       ],
-      "tags": "low-cost veterinary clinic, pet services, newington"
+      "tags": "low-cost veterinary clinic, veterinary care, vaccinations, microchips, wellness exams, cats, dogs, appointment only, reduced fee, newington"
     },
     {
       "id": "reczqL8eArAXPnlGG",
@@ -6813,17 +7256,33 @@
       "availability": "Listed sponsors may be hiring, waitlisting or not hiring. Contact each employer before applying.",
       "website": "https://portal.ct.gov/dol/knowledge-base/articles/employment-and-training/apprenticeship/how-do-i-become-a-registered-apprentice?language=en_US",
       "submittedBy": "Village Notes Research",
-      "notes": "Batch 002, Andover cell4: statewide guidance checked against official CTDOL page. Existing Published status preserved; no duplicate. Self-directed employer inquiry precedes hiring and employer registration. Individual age/trade/ID, cost, documentation, paperwork assistance, accompanying children, evening/weekend help, transit and no-opening alternatives depend on employer and remain unknown. No promised job or enrollment.",
+      "notes": "Batch 002, Andover cell4: statewide guidance checked against official CTDOL page. Existing Published status preserved; no duplicate. Self-directed employer inquiry precedes hiring and employer registration. Individual age, trade, identification, cost, documentation, paperwork assistance, accompanying children, evening or weekend help, transit and no-opening alternatives depend on the employer and remain unknown. Batch 037 queue index 144 review on November 28, 2026 confirmed the current statewide program. No current Ansonia sponsor or opening, and no specific Ansonia regional contact, was verified. No job or enrollment guarantee.",
       "registrationStatus": "Rolling / Ongoing",
       "servicesOffered": [
         "Youth Employment"
       ],
       "programYear": "Ongoing",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-11-28",
       "teenOpportunity": [
         "Apprenticeship"
       ],
-      "tags": "apprenticeship, teen resources, job training, paid on the job training, employer sponsor, statewide"
+      "tags": "apprenticeship, teen resources, job training, paid on the job training, employer sponsor, statewide, ansonia"
+    },
+    {
+      "id": "rec2SIrCb68ocymUa",
+      "name": "Connecticut Replacement ID and Vital Records Information",
+      "track": "Food & Basic Needs",
+      "category": "Legal/HR Resource",
+      "town": "Statewide Connecticut information and application routes",
+      "availability": "The state page links replacement routes for Social Security cards, birth certificates, driver licenses, non-driver IDs and Medicare cards. This is information and application routing, not confirmed fee assistance or secure document storage.",
+      "cost": "Fees vary. A duplicate Connecticut non-driver ID is listed at $30; express offices may add up to $8. Vital-record and other replacement costs differ.",
+      "website": "https://portal.ct.gov/ltcop/obtain-important-discharge-documents",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-28",
+      "notes": "Batch033 queue131. Official Connecticut pages checked November 28, 2026. The directory links to replacement processes for several important documents. The birth-certificate page states that a government photo ID or specified alternative documents may be accepted. The duplicate non-driver ID page lists online, in-person and mail routes with limits and fees. This record does not claim fee waivers, hands-on application completion, safe storage, evening or weekend help, language or ASL support, transportation or an appeal route.\nUser approval November 28, 2026: Darice approved publication. Verification limits and unknowns remain unchanged.",
+      "registrationStatus": "Rolling / Ongoing",
+      "lastVerified": "2026-11-28",
+      "tags": "replacement id, non-driver id, birth certificate, social security card, medicare card, vital records, document replacement, statewide connecticut, user approved, approved november 28 2026"
     },
     {
       "id": "recRMsdacElIMoVkl",
@@ -6897,8 +7356,8 @@
       "specificType": "Connecticut Security Deposit Guarantee Program",
       "town": "Statewide",
       "ages": "Eligible people documented as chronically homeless or leaving shelters; also Section 8 Mobility Program participants",
-      "availability": "Referrals must come through the Coordinated Access Network. Funding/intake availability and approval require confirmation.",
-      "cost": "Guarantee to landlords for up to two months rent as security deposit; not a cash grant paid to the tenant.",
+      "availability": "Referral only through a Coordinated Access Network. Allow 4–6 weeks for processing. Eligibility and issuance are not guaranteed.",
+      "cost": "Provides a landlord guarantee for up to two months' rent as a security deposit. It is not a cash payment to the tenant and does not cover general moving or storage costs.",
       "website": "https://portal.ct.gov/doh/doh-1/programs/security-deposit-program",
       "contact": "Coordinated Access Network referral; contact 211 for housing access",
       "townsServed": [
@@ -6906,9 +7365,10 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-25",
-      "notes": "Official source reviewed November 25, 2026. Official DOH program page. Landlord guarantee covers qualifying damages/back rent under program terms. Not general moving-cost or first-month-rent assistance.",
-      "lastVerified": "2026-11-25",
-      "tags": "security deposit, deposit guarantee, housing assistance, homelessness, coordinated access network"
+      "notes": "Batch028 queue109. Official Connecticut Department of Housing page checked November 28, 2026. The program is for eligible people documented as chronically homeless or leaving shelters, and for participants in the Section 8 Mobility Program. All referrals must come through a Coordinated Access Network; people cannot apply directly. The benefit is a landlord guarantee, not cash to the household. The page advises allowing 4–6 weeks. This does not establish help with first month's rent, moving, storage or current funding. Documents, language/ASL access, disability accommodations, transport, denial alternatives and follow-up are not fully stated.",
+      "registrationStatus": "Not Confirmed",
+      "lastVerified": "2026-11-28",
+      "tags": "security deposit, deposit guarantee, housing assistance, homelessness, coordinated access network, referral required, landlord guarantee, up to two months rent, not cash, statewide"
     },
     {
       "id": "recANgRyQcMQtJToA",
@@ -7294,6 +7754,24 @@
       "tags": "emergency veterinary care, pet services, stamford"
     },
     {
+      "id": "recAjxMNXrPrTN6Ks",
+      "name": "Covenant Soup Kitchen and Food Pantry Cooperative",
+      "track": "Food & Basic Needs",
+      "category": "Food Bank / Food Pantry",
+      "specificType": "No-charge breakfast and lunch seven days per week, limited dinner schedule, and emergency grocery pantry with alternate appointments by phone.",
+      "town": "Willimantic",
+      "hours": "Breakfast daily 8:30–9:30 a.m.; lunch daily 12:00–1:00 p.m.; dinner Friday and Saturday 4:00–4:30 p.m. Provider pages differ about Monday dinner/grab-and-go, so confirm Monday service. Pantry Mon/Wed/Fri 10:00 a.m.–3:00 p.m., Tue/Thu 10:00 a.m.–2:00 p.m., Saturday 10:00 a.m.–1:00 p.m. if volunteers are available, or by appointment.",
+      "availability": "Regular service is current. Pantry Saturday hours depend on volunteers; weather and staffing can change hours. Call for an appointment if regular pantry hours do not work.",
+      "cost": "Meals are provided at no charge. Pantry cost is not separately stated on the current page.",
+      "website": "https://www.covenantsoupkitchen.org/",
+      "contact": "860-423-1643; pantryext13",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-26",
+      "notes": "Official source checked2026-11-26. Regular schedule not Thanksgiving confirmation. Six access questions: ID/address/phone/internet/bank rules, self-referral/children, paperwork and no-capacity alternatives unknown unless stated. Language/ASL/physical access/transit route and return-trip details unconfirmed. Independently found lead Pending Review.\nBatch023 queue88 rechecked November28,2026. Official provider pages confirm daily breakfast and lunch, Friday/Saturday dinner, emergency groceries, vegetarian options and ramp/automatic-door access. Pages conflict on Monday dinner versus grab-and-go, so Monday service must be confirmed. Current Andover service-area eligibility, ID/residency rules, language/ASL support, children accompanying, transport and current capacity are not stated. Pending Review status preserved.",
+      "lastVerified": "2026-11-28",
+      "tags": "community meals, daily breakfast, daily lunch, weekend meals, food pantry, emergency groceries, vegetarian options, accessible entrance, willimantic"
+    },
+    {
       "id": "recYGhaZyuHojf2ME",
       "name": "Coventry Senior Transportation Program",
       "track": "Elder Care",
@@ -7330,6 +7808,31 @@
       "accessDetails": [
         "Free"
       ]
+    },
+    {
+      "id": "recehAmZzHGPhuZF6",
+      "name": "Coventry-Andover School Nutrition Program at Andover Elementary",
+      "track": "Food & Basic Needs",
+      "category": "School / Family Food Support",
+      "specificType": "Daily school breakfast and lunch, plus current free and reduced-price meal applications for Andover Elementary students.",
+      "town": "Andover Elementary School",
+      "address": "35 School Road, Andover, CT 06232",
+      "ages": "Students enrolled in the participating school; meal-benefit eligibility follows current school nutrition rules.",
+      "hours": "Breakfast and lunch are offered on school days. Exact Andover meal times are not stated on the current source.",
+      "availability": "2026–2027 applications are accepted throughout the school year online or through the school. Direct certification may apply. Approval is not guaranteed.",
+      "cost": "School year 2026–2027: breakfast at no cost for all students; students with reduced-price eligibility receive lunch at no cost. Other current lunch prices were not verified on this source.",
+      "website": "https://www.coventrypublicschools.org/o/cps/article/3091860",
+      "contact": "Courtney Haines, Food Service Director; 860-742-4535; chaines@coventryct.org",
+      "townsServed": [
+        "Andover"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-28",
+      "notes": "Batch023 queue90. Official Coventry Public Schools notice dated August 25, 2026 identifies the service director for Coventry and Andover Public Schools and supports the 2026–2027 meal and application details. The current application may be submitted during the school year. Current Andover-specific lunch price for students without free/reduced eligibility, language/ASL help, disability accommodations, nonphone help beyond the online/front-office routes, and application follow-up are not fully stated. Publication approved by Darice on November 28, 2026.",
+      "registrationStatus": "Rolling / Ongoing",
+      "financialAid": "Yes",
+      "lastVerified": "2026-11-28",
+      "tags": "school meals, free breakfast, reduced price meals, free lunch eligibility, school nutrition, food assistance, 2026-2027, andover, user approved, approved november 28 2026"
     },
     {
       "id": "rec0bUf7Pif49LdD9",
@@ -7891,9 +8394,12 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-25",
-      "notes": "Official source checked November 25, 2026: https://portal.ct.gov/ads/knowledge-base/articles/independent-living-services/more-independent-living-resources/independent-living-program. Directory rather than one direct-service office. Detailed language availability, disability accommodations, fees and intake must be confirmed where unknown. Existing closest category used; no new categories created.",
-      "lastVerified": "2026-11-25",
-      "tags": "disability services, independent living, peer support, advocacy, transitions"
+      "notes": "Official source checked November 25, 2026: https://portal.ct.gov/ads/knowledge-base/articles/independent-living-services/more-independent-living-resources/independent-living-program. Directory rather than one direct-service office. Detailed language availability, disability accommodations, fees and intake must be confirmed where unknown. Existing closest category used; no new categories created.\nBatch022 queue86 rechecked November28,2026. Current CT state page states the five Centers for Independent Living are open to people with all disabilities and describes peer support, information/referral, transition help, advocacy and independent-living skills. The directory is statewide, but Andover's assigned center, current intake, cost, waitlist, remote service, language/ASL access and application follow-through remain unresolved. Published status preserved.",
+      "servicesOffered": [
+        "Disability Support"
+      ],
+      "lastVerified": "2026-11-28",
+      "tags": "disability services, all disabilities, independent living, peer support, advocacy, skills training, youth transition, nursing home transition, statewide"
     },
     {
       "id": "recRdngDKxFd5lMiv",
@@ -7903,22 +8409,23 @@
       "specificType": "State information hub and registered-interpreter resources, including sign/tactile communication and links to independent living, housing and family services.",
       "town": "Statewide",
       "ages": "Deaf, DeafBlind and hard-of-hearing CT residents.",
-      "availability": "Registry is not a guarantee of an available or free interpreter. Current capacity/waitlist unconfirmed unless stated.",
+      "availability": "Statewide counseling referrals and communication-access advocacy are available. Interpreter availability and fees depend on the requested service and are not guaranteed by the registry.",
       "cost": "Information hub; individual provider costs vary or unknown.",
-      "website": "https://portal.ct.gov/ads/knowledge-base/articles/about-ads/ads-service-bureaus/about-the-bureau-for-persons-who-are-deaf-deafblind-and-hard-of-hearing-services",
+      "website": "https://portal.ct.gov/ads/knowledge-base/articles/advocacy-services/deaf-hard-of-hearing-deafblind-services/resources-for-people-who-are-deaf-deafblind-and-hard-of-hearing",
       "contact": "Interpreter finding: CT 211; see bureau page.",
       "townsServed": [
         "Statewide (all of Connecticut)"
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-25",
-      "notes": "Official source checked November 25, 2026: https://portal.ct.gov/ads/knowledge-base/articles/about-ads/ads-service-bureaus/about-the-bureau-for-persons-who-are-deaf-deafblind-and-hard-of-hearing-services. Registry is not a guarantee of an available or free interpreter. Detailed language availability, disability accommodations, fees and intake must be confirmed where unknown. Existing closest category used; no new categories created.",
+      "notes": "Batch029 queue115. Official Connecticut ADS resource page checked November 28, 2026. The page lists counseling referral routes, a Human Services Advocate for communication-access issues, vocational rehabilitation counselors and the state interpreter registry. It covers people who are Deaf, DeafBlind or hard of hearing and their families. The registry is not a promise that an interpreter is available or free. The current bureau page also directs people to 211 for sign-language interpretation listings. Eligibility, wait time, interpreter setting qualifications, tactile/CART availability, costs, nonphone intake beyond the published email/video phone, evening/weekend access, denial alternatives and coordinated follow-up vary or are not fully stated.",
+      "registrationStatus": "Rolling / Ongoing",
       "languages": [
         "American Sign Language",
         "Interpreter / Translation Available"
       ],
-      "lastVerified": "2026-11-25",
-      "tags": "deaf, deafblind, hard of hearing, asl interpreting, tactile interpreting"
+      "lastVerified": "2026-11-28",
+      "tags": "deaf, deafblind, hard of hearing, asl interpreting, tactile interpreting, communication access, counseling, human services advocate, interpreter registry, vocational rehabilitation, statewide"
     },
     {
       "id": "rec19Xg3ETanxMaiu",
@@ -9342,6 +9849,36 @@
       "tags": "youth employment program, teen resources, job training, franklin"
     },
     {
+      "id": "recISHIHP2Y5zYXJQ",
+      "name": "Eastern Highlands Blood Pressure Screening and Monitor Program",
+      "track": "Health & Dental",
+      "category": "Health Screening Program",
+      "town": "Andover and Eastern Highlands Health District member towns",
+      "availability": "Free screening events are offered during the year. Current future event dates and class openings are not posted. Member-town libraries loan home blood-pressure monitors.",
+      "cost": "Screening events and classes are described as free. Home monitors are available to class completers while supplies last; people qualifying for Medicaid use insurance for a monitor.",
+      "website": "https://ehhd.org/blood-pressure-resources-self-monitoring-class-schedule/",
+      "contact": "860-429-3325",
+      "townsServed": [
+        "Andover",
+        "Ashford",
+        "Bolton",
+        "Chaplin",
+        "Columbia",
+        "Coventry",
+        "Mansfield",
+        "Scotland",
+        "Tolland",
+        "Willington"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-28",
+      "notes": "Batch027 queue105. Official health-district page checked November 28, 2026. The district confirms Andover as a member town, free screening events during the year, blood-pressure self-monitoring classes and monitor loans through member-town libraries. Dates displayed for July and August 2026 are past and are not listed as upcoming. Registration is required for classes; current future dates, remaining monitor supply, exact library borrowing rules, age limits, documents, nonphone access, language/ASL access, physical accessibility, transport, denial alternatives and follow-up are not fully stated. Publication approved by Darice on November 28, 2026.",
+      "registrationStatus": "Registration Varies",
+      "financialAid": "Yes",
+      "lastVerified": "2026-11-28",
+      "tags": "blood pressure screening, hypertension, health screening, blood pressure monitor loan, free class, preventive health, andover, eastern highlands health district, library loan, user approved, approved november 28 2026"
+    },
+    {
       "id": "recjq4Ij2gKvbSshm",
       "name": "Easterseals Children's Academy East Campus",
       "track": "Family & Childcare",
@@ -9780,6 +10317,22 @@
       "tags": "high school public, teen resources, high school, enfield"
     },
     {
+      "id": "recMcncz2ojA4PSHN",
+      "name": "Enfield Loaves & Fishes: Community Meals",
+      "track": "Food & Basic Needs",
+      "category": "Food Bank / Food Pantry",
+      "specificType": "Independent organization, not affiliated with New Haven Loaves & Fishes. Official site describes no-charge meals/companionship7days/week and no-questions approach. Confirm exact meal times/location and holiday hours before travel.",
+      "town": "Enfield/surrounding community",
+      "cost": "Meals described no charge; current capacity unknown.",
+      "website": "https://www.enfieldloavesandfishes.org/",
+      "contact": "Official contact page",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-26",
+      "notes": "Official source checked2026-11-26. Regular schedule not Thanksgiving confirmation. Six access questions: ID/address/phone/internet/bank rules, self-referral/children, paperwork and no-capacity alternatives unknown unless stated. Language/ASL/physical access/transit route and return-trip details unconfirmed. Independently found lead Pending Review.",
+      "lastVerified": "2026-11-26",
+      "tags": "free meals, community kitchen, weekend meals, no kitchen needed, enfield"
+    },
+    {
       "id": "recGSN0fgvmgCVzsD",
       "name": "Esther Vicenty Family Child Care Home",
       "track": "Family & Childcare",
@@ -9836,9 +10389,9 @@
       "name": "Eviction Help CT – Right to Counsel",
       "track": "Food & Basic Needs",
       "specificType": "Eviction Help CT – Right to Counsel. Who is covered, and where, can vary.",
-      "town": "Statewide",
+      "town": "Statewide; Andover is listed among covered towns",
       "ages": "Tenants facing eviction or housing subsidy loss; eligibility depends on location, circumstances and provider capacity",
-      "availability": "Eligibility screening available; free representation is conditional and capacity-dependent. People outside representation coverage may call for advice.",
+      "availability": "Advice, self-help and form tools are available. Full representation depends on town, household eligibility, case facts and current program capacity.",
       "cost": "Free legal representation for eligible tenants; not a rent-payment program.",
       "website": "https://evictionhelpct.org/",
       "contact": "1-800-559-1565",
@@ -9847,9 +10400,10 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-25",
-      "notes": "Official source reviewed November 25, 2026. Official program site lists location and household conditions. Do not promise statewide full representation. Includes referrals to self-help and court-form tools.",
-      "lastVerified": "2026-11-25",
-      "tags": "eviction prevention, tenant legal help, right to counsel, housing subsidy, rental assistance referrals",
+      "notes": "Batch028 queue108. Official program site checked November 28, 2026. Andover appears in the site's covered-town list. Eligible tenants facing eviction or loss of a housing subsidy may qualify for free legal representation. The site also provides a hotline, online self-help and an eviction form filler. Representation is not guaranteed and depends on eligibility, case details and capacity. Text application is available through Statewide Legal Services. Income, documents, language/ASL access, disability accommodations, court costs, evening/weekend help, transport, denial alternatives and follow-up must be confirmed for the applicant's case.",
+      "registrationStatus": "Rolling / Ongoing",
+      "lastVerified": "2026-11-28",
+      "tags": "eviction prevention, tenant legal help, right to counsel, housing subsidy, rental assistance referrals, free legal representation, legal advice, court forms, text application, andover",
       "accessDetails": [
         "Free"
       ]
@@ -10628,6 +11182,22 @@
       "tags": "home daycare licensed, childcare, waterbury"
     },
     {
+      "id": "recmtvSlKKfJWhuXg",
+      "name": "Fresh Start Furniture: Giving and Receiving",
+      "track": "Food & Basic Needs",
+      "category": "Family Thrift Store",
+      "specificType": "Case-manager-linked furniture support; all requests via service form. Donation drop-off/pickup and recipient warehouse/delivery requests available. Pickup demand high; nominal donor pickup fee. Accepted item sizes/condition apply, no clothing.",
+      "town": "Bridgeport, Fairfield, Stratford, Trumbull",
+      "cost": "Donor pickup nominal fee; recipient/delivery charges confirm, not automatically free.",
+      "website": "https://www.ccfairfield.org/project/furniture-ministry/",
+      "contact": "Official donate/request forms; case manager for recipient requests",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-26",
+      "notes": "Source checked2026-11-26. Access/identity/address/phone/internet/bank barriers, self-referral, children, paperwork help, no-stock/no-slot alternatives, languages/ASL and exact transit/holiday return routes unknown unless specified. Independently found lead Pending Review. Existing closest category; precise role in description/tags.",
+      "lastVerified": "2026-11-26",
+      "tags": "furniture donations, furniture assistance, case manager referral, move in supplies, fairfield county"
+    },
+    {
       "id": "recyEAc3PBatF48yn",
       "name": "Friends Center for Children (Blake Street)",
       "track": "Family & Childcare",
@@ -10929,14 +11499,57 @@
       "tags": "skilled nursing / rehab, senior services, north canaan"
     },
     {
+      "id": "recgTgOXD5uiRuZiQ",
+      "name": "Generations Family Health Center – Willimantic Dental Services",
+      "track": "Health & Dental",
+      "category": "Dental Care",
+      "town": "Willimantic",
+      "address": "40 Mansfield Avenue, Willimantic, CT 06226",
+      "ages": "All ages",
+      "hours": "Dental hours listed as 8:00 AM–5:00 PM; verify day and appointment time",
+      "availability": "Appointment required or requested. Current new-patient and urgent-care capacity is not stated.",
+      "cost": "Accepts Medicaid/HUSKY and most private insurance. Sliding-fee discounts may be available based on income and family size. Uninsured patients are accepted. Exact cost depends on treatment and eligibility.",
+      "website": "https://genhealth.org/dental/",
+      "contact": "860-450-7471",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-28",
+      "notes": "Batch026 queue102. Official provider dental, location and billing pages checked November 28, 2026. Services include exams, X-rays, cleanings, fluoride, sealants, fillings, extractions, root canals, crowns, partial and complete dentures, emergency treatment and referrals. Staff are described as trained to work with children with behavioral issues or other special needs. A residence restriction is not stated, but Andover-specific intake, wait time and current new-patient capacity are not confirmed. Documents, nonphone scheduling, evening/weekend options, transport, language/ASL access beyond Spanish at the Willimantic location, physical accessibility, denial alternatives and follow-up are not fully stated. Publication approved by Darice on November 28, 2026.",
+      "registrationStatus": "Not Confirmed",
+      "financialAid": "Yes",
+      "accessibility": "Staff are described as trained to work with children with behavioral issues or other special needs; specific accommodations must be confirmed.",
+      "lastVerified": "2026-11-28",
+      "tags": "dental care, low cost dental, sliding fee, uninsured patients, husky, medicaid, cleanings, fillings, dentures, emergency dental, special needs dental, spanish, willimantic, eastern connecticut, user approved, approved november 28 2026"
+    },
+    {
+      "id": "recythXHIOlegsp6e",
+      "name": "Generations Family Health Center – Willimantic Medical Services",
+      "track": "Health & Dental",
+      "category": "Free / Low-Cost Medical Clinic",
+      "town": "Willimantic",
+      "address": "40 Mansfield Avenue, Willimantic, CT 06226",
+      "ages": "All ages; pediatrics serves birth through age 21",
+      "hours": "Medical hours listed as 7:00 AM–5:00 PM; verify day and appointment time",
+      "availability": "Appointments requested. New and existing patients are welcomed. Current appointment capacity is not stated.",
+      "cost": "Accepts Medicaid/HUSKY and most private insurance. Sliding-fee discounts may be available based on income and family size. Uninsured patients are accepted. Exact cost depends on care and eligibility.",
+      "website": "https://genhealth.org/medical-services/",
+      "contact": "860-450-7471",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-28",
+      "notes": "Batch026 queue104. Official provider medical, location and billing pages checked November 28, 2026. Services include primary and preventive care, routine screenings, immunizations, pediatric care, chronic-condition care and referrals. The provider states that all individuals are welcomed with or without insurance and offers phone, video and in-person care. A residence restriction is not stated, but Andover-specific intake and current appointment capacity are not confirmed. Documents, nonphone scheduling, evening/weekend options, childcare, transport, language/ASL access beyond Spanish at the Willimantic location, disability accommodations, denial alternatives and follow-up are not fully stated. Publication approved by Darice on November 28, 2026.",
+      "registrationStatus": "Rolling / Ongoing",
+      "financialAid": "Yes",
+      "lastVerified": "2026-11-28",
+      "tags": "community health center, primary care, preventive care, uninsured patients, sliding fee, husky, medicaid, pediatrics, health screenings, telehealth, spanish, willimantic, eastern connecticut, user approved, approved november 28 2026"
+    },
+    {
       "id": "recJqgZlp96OchKCt",
       "name": "Generations Mobile Health Unit",
       "track": "Health & Dental",
       "category": "Mobile Health & Dental Clinic",
       "specificType": "Mobile medical care, preventive dental care and support services. Tests include blood pressure, blood sugar, the A1C test of average blood sugar, and others. Cholesterol tests are sent to an outside lab. Open to new and current patients of all ages, by appointment or walk-in. The mobile unit makes scheduled stops in these towns.",
-      "town": "Windham, Putnam and Norwich",
+      "town": "Scheduled eastern Connecticut locations including Willimantic, Putnam, Norwich and Killingly",
       "ages": "All ages; confirm service offered at each stop.",
-      "availability": "Dec 1 Windham stop offers medical/support only; do not advertise onsite dental at that stop. Current capacity/waitlist unconfirmed unless stated.",
+      "availability": "December 2026 events list appointments available and walk-ins welcome. Service type varies by stop.",
       "cost": "Insurance accepted; income/family-size sliding fees. Uninsured accepted, not universally free.",
       "website": "https://genhealth.org/mobilehealthunit/",
       "contact": "860-450-7471 option 2; mobilehealth@genhealth.org",
@@ -10947,11 +11560,12 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-25",
-      "notes": "Official source checked November 25, 2026: https://genhealth.org/mobilehealthunit/. Dec 1 Windham stop offers medical/support only; do not advertise onsite dental at that stop. Detailed language availability, disability accommodations, fees and intake must be confirmed where unknown. Existing closest category used; no new categories created.",
-      "lastVerified": "2026-11-25",
+      "notes": "Batch026 queue103. Official current mobile-unit page checked November 28, 2026. Future December 2026 stops include medical/support services in Putnam on December 1, dental/support services in Norwich on December 9, medical/support services in Willimantic on December 15, and medical/support services in Killingly on December 22. Appointments are available and walk-ins are welcomed at the listed stops. Do not assume dental care is offered at medical-only stops or that the van visits Andover. Cost, age, insurance, language/ASL access, physical accessibility, transport, current capacity and services outside the posted dates must be confirmed.",
+      "registrationStatus": "Open",
+      "lastVerified": "2026-11-28",
       "event": "Medical/support clinic, Windham Heights, 202 Scott Road, Windham; 8:30 AM–3:30 PM; appointments and walk-ins.",
       "eventDate": "2026-12-01",
-      "tags": "mobile health, dental care, blood pressure, diabetes screening, uninsured, eastern connecticut",
+      "tags": "mobile health, mobile dental, medical care, dental care, support services, walk ins, appointments, uninsured, eastern connecticut, willimantic, putnam, norwich, killingly, december 2026",
       "accessDetails": [
         "Walk-ins Welcome"
       ]
@@ -11647,6 +12261,55 @@
         "Paid Youth Employment"
       ],
       "tags": "magnet / specialty school, teen resources, high school, meriden"
+    },
+    {
+      "id": "rec2K73oqJhyliVDb",
+      "name": "Habitat CFC ReStore: Furniture Donation Pickup",
+      "track": "Food & Basic Needs",
+      "category": "Family Thrift Store",
+      "specificType": "Donated furniture/housewares/appliances for RESALE. Approved large-item donor pickup free in listed area; email description/contact details first. Donation criteria apply. Free pickup does not mean free furniture for shoppers.",
+      "town": "Listed Coastal Fairfield towns incl Bridgeport, Stratford, Fairfield, Trumbull",
+      "cost": "Resale purchases charged; approved donor pickup free under terms.",
+      "website": "https://fairfieldcountyrestore.org/donate/",
+      "contact": "donate@restorecfc.org;203-383-4358",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-26",
+      "notes": "Source checked2026-11-26. Access/identity/address/phone/internet/bank barriers, self-referral, children, paperwork help, no-stock/no-slot alternatives, languages/ASL and exact transit/holiday return routes unknown unless specified. Independently found lead Pending Review. Existing closest category; precise role in description/tags.",
+      "lastVerified": "2026-11-26",
+      "tags": "furniture donations, donation pickup, restore, reuse, low cost furniture"
+    },
+    {
+      "id": "recpJL8VifweBD8x6",
+      "name": "Habitat for Humanity ReStore – Vernon",
+      "track": "Food & Basic Needs",
+      "category": "Clothing & Household Resale",
+      "town": "Vernon; public resale store",
+      "address": "369 Talcottville Road, Vernon, CT",
+      "availability": "Open-store status, current hours, inventory, delivery, donor pickup and item-acceptance rules should be confirmed before travel or donation.",
+      "cost": "Low-cost resale, not free furniture assistance. Prices and stock vary.",
+      "website": "https://www.habitat.org/restorestore/37241",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-28",
+      "notes": "Batch032 queue126. Official Habitat for Humanity pages checked November 28, 2026. The Vernon ReStore is listed at 369 Talcottville Road and sells new or gently used furniture, appliances, home accessories and building materials below typical retail prices. It is a resale and donation center, not a free furniture bank. Andover delivery, donor pickup, current hours, exact stock, product condition, accessibility and transport were not confirmed.\nUser approval November 28, 2026: Darice approved publication. Verification limits and unknowns remain unchanged.",
+      "registrationStatus": "Registration Varies",
+      "lastVerified": "2026-11-28",
+      "tags": "furniture resale, household goods, appliances, building materials, reuse store, habitat restore, low cost, vernon, user approved, approved november 28 2026"
+    },
+    {
+      "id": "reczuOtgNbqMMd3MS",
+      "name": "Habitat North Central Connecticut: A Brush with Kindness",
+      "track": "Food & Basic Needs",
+      "category": "Disability & Accessibility Services",
+      "specificType": "Home repair/accessibility for selected low-income homeowners; priority65+, veterans or limited mobility. May include ramps/grab bars/bathroom/roof/window/deck work. Application and partnership required; licensed/insured contractors per provider.",
+      "town": "Hartford and Tolland counties",
+      "cost": "No-interest3–5year loan; occasional subsidy, not universally free.",
+      "website": "https://hfhncc.org/a-brush-with-kindness/",
+      "contact": "860-541-2208; Family Services application links",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-26",
+      "notes": "Official sources checked2026-11-26. Six access questions: owner/residency/income documents required per provider, alternative if no ID/phone/internet/bank unknown; self-application route available, referral support confirm; children irrelevant to at-home repair but visit rules confirm; immediate/weekend repair not established; paperwork completion and no-funds alternative ask provider. Home service area verified, office transit unknown. Independently found lead Pending Review.",
+      "lastVerified": "2026-11-26",
+      "tags": "home repair, ramps, grab bars, accessibility modifications, veterans, seniors, hartford county, tolland county"
     },
     {
       "id": "recOAbBm8ZKeLH1Nu",
@@ -12664,6 +13327,22 @@
       "tags": "nonprofit thrift, furniture resale, household goods, vintage resale, reuse store, homelessness support, journey home, west hartford"
     },
     {
+      "id": "recuEMYq78czHiSck",
+      "name": "HomeFront: Free Repairs for Eligible Homeowners",
+      "track": "Food & Basic Needs",
+      "category": "Disability & Accessibility Services",
+      "specificType": "Volunteer home repairs for qualifying low-income owner-occupants. Need/condition/volunteer capacity assessed. Primary residence, household-income disclosure, taxes current or payment agreement; FAQ says plan to remain5years. Applications year-round, no guaranteed work date.",
+      "town": "Fairfield, Hartford and New Haven counties",
+      "cost": "Free eligible repairs; selection/work scope/capacity conditional.",
+      "website": "https://www.homefrontprogram.org/how-to-get-help",
+      "contact": "800-887-4673; info@homefrontprogram.org",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-26",
+      "notes": "Official sources checked2026-11-26. Six access questions: owner/residency/income documents required per provider, alternative if no ID/phone/internet/bank unknown; self-application route available, referral support confirm; children irrelevant to at-home repair but visit rules confirm; immediate/weekend repair not established; paperwork completion and no-funds alternative ask provider. Home service area verified, office transit unknown. Independently found lead Pending Review.",
+      "lastVerified": "2026-11-26",
+      "tags": "free home repairs, handyman assistance, low income homeowners, home safety"
+    },
+    {
       "id": "recRokfiee2uuPnpz",
       "name": "Homes for the Brave: Bridgeport Veteran Support",
       "track": "Family & Childcare",
@@ -12957,6 +13636,22 @@
         "Preschool / Pre-K"
       ],
       "tags": "center-based daycare, childcare, danbury"
+    },
+    {
+      "id": "recE1ShWZFSoeFJLZ",
+      "name": "Human-I-T: Low-Cost Devices, Internet and Application Help",
+      "track": "Food & Basic Needs",
+      "category": "Legal/HR Resource",
+      "specificType": "Discount eligibility through qualifying benefits or household income at/below200% federal poverty level. Current benefit/income proof and online account required; telephone eligibility help. Devices/5G internet/support terms vary.",
+      "town": "National program; confirm CT shipping and internet address coverage",
+      "cost": "Discounted purchase/service; verify device/shipping/activation/hotspot/monthly charges.",
+      "website": "https://www.human-i-t.org/eligibility-requirements/",
+      "contact": "888-391-7249",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-26",
+      "notes": "Official source checked2026-11-26. Access requirements as described; no-address/ID/phone/internet/bank alternatives, children, evening/weekend availability, paperwork follow-through and no-stock/no-slot alternatives require confirmation. Transit unknown for local pickup/site; remote purchase/filing needs distinct eligibility. Independently found lead Pending Review. Existing closest category, precise service in notes/tags.",
+      "lastVerified": "2026-11-26",
+      "tags": "affordable computers, low income laptops, internet assistance, digital skills, application help"
     },
     {
       "id": "recWXKKlV1HCEyz8M",
@@ -13481,24 +14176,24 @@
       "track": "Family & Childcare",
       "category": "Legal/HR Resource",
       "specificType": "Paid document translation for individuals; interpreting for organizations. Certified/notarized document options; telephone/video and in-person interpreting. Confirm language and quotation. Also offers services remotely.",
-      "town": "New Haven",
+      "town": "Statewide remote written translation; provider based in New Haven",
       "ages": "Individuals: written translation only. Organizations: translation and interpreting.",
       "availability": "Individual interpreter bookings not currently offered. Current capacity/waitlist unconfirmed unless stated.",
-      "cost": "Fees apply; not a free interpreter service.",
+      "cost": "Paid service. Exact rates are not published. IRIS says individual translation fees are kept below standard market rates.",
       "website": "https://irisct.org/language-services/",
       "contact": "languageservices@irisct.org; (475) 267-5995",
       "townsServed": [
-        "New Haven",
         "Statewide (all of Connecticut)"
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-25",
-      "notes": "Official source checked November 25, 2026: https://irisct.org/language-services/. Individual interpreter bookings not currently offered. Detailed language availability, disability accommodations, fees and intake must be confirmed where unknown. Existing closest category used; no new categories created.",
+      "notes": "Batch029 queue114. Official provider page checked November 28, 2026. Individuals may request written document translation, including certified and notarized translations for immigration, legal, health, education and personal records. IRIS does not currently offer individual clients spoken interpretation. Interpretation is offered to organizations, businesses, social-service agencies and nonprofits in person, by phone and by video. Services are paid; exact rates and financial assistance are not published. Remote services are available, but intake time, document requirements, cancellation terms, ASL/tactile interpreting, accessible formats, evening/weekend individual help, denial alternatives and follow-up are not fully stated.",
+      "registrationStatus": "Rolling / Ongoing",
       "languages": [
         "Interpreter / Translation Available"
       ],
-      "lastVerified": "2026-11-25",
-      "tags": "document translation, interpreting, immigrant support, language access"
+      "lastVerified": "2026-11-28",
+      "tags": "document translation, certified translation, notarized translation, immigration documents, legal documents, health records, education records, interpreting for organizations, immigrant support, language access, paid service, remote service, statewide"
     },
     {
       "id": "recYdTgnTM4EMp12J",
@@ -13525,6 +14220,23 @@
         "Toddler Care"
       ],
       "tags": "home daycare licensed, childcare, hartford"
+    },
+    {
+      "id": "rec5dbnS1d83C8oum",
+      "name": "IRS VITA/TCE: Free Tax Help and Site Locator",
+      "track": "Food & Basic Needs",
+      "category": "Legal/HR Resource",
+      "specificType": "Official free basic tax-preparation locator and document checklist. Site-specific income and return-complexity scope; TCE emphasizes older taxpayers/retirement. Seasonal AARP locator included. Does not guarantee current appointments or legal representation.",
+      "town": "National locator including Connecticut",
+      "availability": "Use the official locator or telephone number to find a current participating site. Services and return types vary by site. The 2027 Connecticut site list and Andover-area appointments were not yet confirmed.",
+      "cost": "Free qualifying basic preparation; confirm exact tax year/site terms.",
+      "website": "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers",
+      "contact": "800-906-9887; official VITA/TCE locator",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-26",
+      "notes": "Batch031 queue121. Official IRS and Connecticut DRS pages rechecked November 28, 2026. VITA generally serves people within the published income limit, people with disabilities and people with limited English; TCE focuses on people age 60 and older and pension or retirement issues. IRS announced 2027 grants, but a funded network is not proof that a specific Andover-area site is open. Documents, appointment dates, languages, ASL, virtual options, return-complexity limits, bank-account alternatives, transport, denial alternatives and follow-up vary by site. Pending Review status retained.",
+      "lastVerified": "2026-11-28",
+      "tags": "vita, tce, aarp tax aide, free tax filing, senior tax help, disability tax help, limited english tax help, tax preparation, site locator, connecticut"
     },
     {
       "id": "reccYDV7o4uJlVguG",
@@ -14495,9 +15207,9 @@
       "contact": "800-234-9473; LifelineSupport@usac.org; support daily9AM–9PM Eastern",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official source checked2026-11-26. Current stock, intake, documents, disability/language access, denied-applicant alternatives, off-hours/transport and application follow-up unknown unless specifically confirmed. Independently found lead, Pending Review. Existing closest category; description/tags specify precise service.",
-      "lastVerified": "2026-11-26",
-      "tags": "lifeline, cell phone service, internet discount, application assistance, phone bills"
+      "notes": "Batch031 queue122. Official Lifeline and Connecticut Office of Consumer Counsel pages rechecked November 28, 2026. Lifeline offers a monthly phone or internet discount for qualifying households. It is not the ended Affordable Connectivity Program and does not guarantee a free phone, free device or full bill coverage. Eligibility, one-benefit-per-household rules, documents, provider coverage in Andover, device, activation or tax charges, data limits, disability and language access, denied-application alternatives and follow-up must be confirmed. Published status retained.",
+      "lastVerified": "2026-11-28",
+      "tags": "lifeline, cell phone service, internet discount, affordable broadband, application assistance, phone bills, low income, connecticut"
     },
     {
       "id": "recstUpZs5OnQl5jt",
@@ -16731,18 +17443,20 @@
       "track": "Elder Care",
       "category": "Adult Day Program",
       "specificType": "Medical-model adult day care with nursing, medication management, personal care, therapeutic activities, meals, and accessible transportation",
-      "town": "Stratford",
+      "town": "Stratford; association directory lists Ansonia in service area",
       "address": "720 Barnum Avenue Cutoff, Stratford, CT 06614",
       "ages": "Older adults with physical challenges, chronic health conditions, memory changes, or daytime support needs",
       "hours": "Monday–Friday, 7:30 AM–5:30 PM",
+      "cost": "Daily fee and transportation fee are not publicly listed. Private pay and several public or private funding routes may apply; confirm eligibility.",
       "website": "https://www.mozaicsl.org/services/day-services/adult-day-program",
       "contact": "203-345-0918; adultday@mozaicsl.org",
       "townsServed": [
-        "Stratford"
+        "Stratford",
+        "Ansonia"
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-08-31",
-      "notes": "The program supports continued living at home and gives family caregivers reliable daytime respite.",
+      "notes": "The current provider page describes a medical-model adult day program with nursing, medication management, activities, meals and optional transportation from Bridgeport and Stratford locations. The Connecticut Association of Adult Day Services directory lists Ansonia in the Stratford program's service area. Provider materials note the transition to Mozaic effective January 5, 2026. Current intake, capacity, exact eligibility, daily fee, transportation fee, documents, nonphone access, after-hours access and denial alternatives were not verified. Batch 036 queue index 142 review on November 28, 2026. Existing Published status preserved.",
       "transportation": "Yes",
       "servicesOffered": [
         "Elder Care",
@@ -16751,8 +17465,8 @@
       ],
       "meals": "Breakfast, Lunch, and Snack",
       "accessibility": "Wheelchair-accessible transportation is available.",
-      "lastVerified": "2026-08-31",
-      "tags": "adult day program, senior services, transportation, childcare, stratford"
+      "lastVerified": "2026-11-28",
+      "tags": "adult day program, medical adult day, senior services, caregiver respite, nursing care, medication management, transportation, stratford, ansonia"
     },
     {
       "id": "recN37tyNgrevTRQM",
@@ -18191,6 +18905,30 @@
       ]
     },
     {
+      "id": "recgVLDWxyHbbX26E",
+      "name": "Noah's Closet Children's Resale Shop",
+      "track": "Family & Childcare",
+      "category": "Children's Resale / Consignment",
+      "specificType": "Church-based volunteer children's resale shop using donated merchandise; not a consignor-payout shop.",
+      "town": "Coventry",
+      "address": "Second Congregational Church Community House, 1746 Boston Turnpike, Coventry, CT 06238",
+      "ages": "Merchandise listed for newborn through size 10.",
+      "hours": "Earlier 2026 municipal notices list Tuesday 9:00–11:00 a.m. and Saturday 9:00 a.m.–1:00 p.m. Confirm current hours before visiting.",
+      "availability": "Current operation was confirmed in an October 2026 municipal notice. Stock and item condition vary.",
+      "cost": "Regular prices not verified. Cash and checks accepted. Event-sale prices are not treated as ongoing prices.",
+      "website": "https://www.coventry-ct.gov/CivicSend/ViewMessage/message/301303",
+      "contact": "860-742-1616 on Saturdays",
+      "townsServed": [
+        "Coventry"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-28",
+      "notes": "Batch024 queue94. Current October 2026 municipal notice and 2026 municipal community updates checked November 28, 2026. Merchandise includes children's clothing newborn through size 10, shoes, toys and baby equipment. Items are donated; this is not labeled a consignment or buyback payout program. Exact regular prices, current stock, accessibility, languages, delivery, online sales and weather closures are not fully stated. Past special-sale dates are not listed as current. Publication approved by Darice on November 28, 2026.",
+      "registrationStatus": "Rolling / Ongoing",
+      "lastVerified": "2026-11-28",
+      "tags": "children's resale, church thrift, volunteer thrift, kids clothing, baby gear, toys, donated merchandise, low cost shopping, coventry, user approved, approved november 28 2026"
+    },
+    {
       "id": "rec2mSdcxm52CR3rY",
       "name": "Noble Horizons",
       "track": "Elder Care",
@@ -18251,14 +18989,14 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-08-30",
-      "notes": "Existing scope retained:Regional AAA serving38north-central CTtowns with Medicare counseling, aging assistance, caregiver help and veterans resources. Batch004 queue12/15:homepage explicitly lists Andover. Official /services-for-caregivers/ describes two respite programs using one application, need-based care and supplemental supplies; eligibility and funding restrictions apply. Respite is not proof of a scheduled support group or guaranteed companion assignment. Application online/paper and info@ncaaact.org for guidance. Unknown:ID/address/phone/bank barriers, self-referral documentation, accompanying children, tonight/weekend care, complete paperwork assistance and no-funds alternatives; ask agency. No current grant/slot promised. Sources https://ncaaact.org/ and https://ncaaact.org/services-for-caregivers/ . Prior Published preserved.",
+      "notes": "Existing scope retained: Regional Area Agency on Aging serving 38 north-central Connecticut towns with Medicare counseling, aging assistance, caregiver help and veterans resources. Batch004 queue12/15: homepage explicitly lists Andover. Official caregiver-services page describes two respite programs using one application, need-based care and supplemental supplies; eligibility and funding restrictions apply. Respite is not proof of a scheduled support group or guaranteed companion assignment. Application is available online or on paper, and info@ncaaact.org is listed for guidance. Unknown: ID/address/phone/bank barriers, self-referral documentation, accompanying children, tonight/weekend care, complete paperwork assistance and no-funds alternatives; ask the agency. No current grant or slot is promised. Sources: https://ncaaact.org/ and https://ncaaact.org/services-for-caregivers/. Prior Published status preserved.\nBatch035 queue136 reviewed November 28, 2026. The current provider homepage again lists Andover and current help for family caregivers, respite care, long-term care and aging resources. Connecticut Aging and Disability Services also confirms the Statewide Respite Care Program and National Family Caregiver Support Program, with eligibility and funding limits. Exact intake capacity, respite start date, cost share, transportation, language and disability access, evening or weekend service, denial alternative and ongoing follow-up remain unverified.",
       "servicesOffered": [
         "Elder Care",
         "Caregiver Support",
         "Disability Support"
       ],
-      "lastVerified": "2026-11-26",
-      "tags": "geriatric care manager, senior services, caregiver support, respite care, north central connecticut, andover, hartford"
+      "lastVerified": "2026-11-28",
+      "tags": "geriatric care manager, senior services, caregiver support, respite care, independent living, national family caregiver support program, north central connecticut, andover, hartford"
     },
     {
       "id": "recSV0WMau2Dulavx",
@@ -18856,15 +19594,18 @@
       "name": "Once Upon A Child Manchester",
       "track": "Family & Childcare",
       "category": "Children's Resale / Consignment",
-      "specificType": "Family-focused secondhand shopping",
+      "specificType": "Individually owned resale location that buys and sells gently used children's clothing, shoes, toys, books and baby gear.",
       "town": "Manchester",
       "address": "410C Middle Turnpike W, Manchester, CT 06040",
+      "hours": "Monday–Saturday 10:00 a.m.–8:00 p.m.; Sunday 11:00 a.m.–6:00 p.m.",
+      "availability": "Provider page says buying is offered all seasons during store hours without an appointment. Item acceptance and stock vary.",
+      "cost": "Retail prices vary. Accepted gently used items may receive cash on the spot; acceptance and amount are not guaranteed.",
       "website": "https://onceuponachild.com/locations/manchester-ct/",
       "contact": "860-649-1577",
-      "notes": "Provider/official source reviewed October 14 2026. Children's resale and baby gear. Address and phone confirmed against the Google business listing 2026-10-31.",
-      "lastVerified": "2026-10-31",
+      "notes": "Provider/official source reviewed October 14 2026. Children's resale and baby gear. Address and phone confirmed against the Google business listing 2026-10-31.\nBatch024 queue94 rechecked November28,2026 using the exact official location page. The Manchester location buys and sells gently used children's clothing preemie through youth20, shoes, toys, books and baby gear and pays cash for accepted items. It is individually owned and operated but part of a national franchise. No appointment is stated for selling. Acceptance, payout, stock, prices, accessibility, language support and delivery are not guaranteed. Published status preserved.",
+      "lastVerified": "2026-11-28",
       "shoppingType": "Children's Resale / Consignment",
-      "tags": "children s resale / consignment, secondhand shopping, kids clothing, baby gear, manchester"
+      "tags": "children's resale, secondhand shopping, kids clothing, kids shoes, toys, books, baby gear, cash buyback, locally owned franchise, manchester"
     },
     {
       "id": "recv4HLrwVcEvG4ND",
@@ -19051,6 +19792,32 @@
       "tags": "senior food assistance, senior center, orange"
     },
     {
+      "id": "rec7L3nW3I8loTG5E",
+      "name": "Our Companions Animal Rescue Helpline",
+      "track": "Pet Care & Resources",
+      "category": "Training & Behavior Support",
+      "town": "Connecticut; Andover residents may contact the helpline",
+      "availability": "Helpline accepts messages by online contact form, phone or email. Official page states responses are provided within 24 to 48 hours. Program eligibility and current service capacity are discussed after contact.",
+      "cost": "Official provider page states all helpline services are free of charge. Veterinary assistance eligibility and voucher availability must be confirmed.",
+      "website": "https://www.ourcompanions.org/helpline/",
+      "contact": "860-242-9999; helpline@ourcompanions.org; online Contact Us form",
+      "townsServed": [
+        "Andover"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-28",
+      "notes": "Batch035 queue137. Official provider page checked November 28, 2026. Helpline provides behavioral support, community-cat/TNR help, adoption and rehoming information, training programs, pet food and supply assistance, and access screening for affordable veterinary programs. The provider states all helpline services are free. It does not guarantee food, supplies, a veterinary voucher, adoption, placement, same-day response or eligibility. The page does not fully establish Andover-specific service limits, languages, ASL, transportation, in-person access, appeal routes, weekend staffing or follow-up duration. Contact is available by phone, email and online form.\nPublication approved by Darice on November 28, 2026. Existing factual limits retained.",
+      "registrationStatus": "Rolling / Ongoing",
+      "financialAid": "Yes",
+      "servicesOffered": [
+        "Training & Behavior Support",
+        "Pet Food Assistance",
+        "Veterinary Care"
+      ],
+      "lastVerified": "2026-11-28",
+      "tags": "pet helpline, pet behavior support, pet food assistance, veterinary assistance, community cats, tnr, adoption information, pet rehoming, andover, connecticut, user approved, approved november 28 2026"
+    },
+    {
       "id": "recOg3bQHgJU4cKOF",
       "name": "Our Lady of Fatima Day Care Center",
       "track": "Family & Childcare",
@@ -19096,6 +19863,29 @@
       ],
       "lastVerified": "2026-11-25",
       "tags": "lgbtq, youth, peer support, social connection, life skills"
+    },
+    {
+      "id": "recszr2KRMaOHmqSu",
+      "name": "Over AndOver Barntique Reuse Shop",
+      "track": "Family & Childcare",
+      "category": "Clothing & Household Resale",
+      "specificType": "Local reuse and home décor shop selling flipped furniture, home décor, gifts and handmade goods. Clothing and children's resale are not confirmed.",
+      "town": "Andover",
+      "address": "415 Route 6, Andover, CT 06232",
+      "hours": "Thursday–Friday 11:00 a.m.–5:00 p.m.; Saturday–Sunday 11:00 a.m.–4:00 p.m.",
+      "availability": "Provider site confirms current shop details. Item availability varies.",
+      "cost": "Prices not posted.",
+      "website": "https://www.overandoverct.com/highlights",
+      "contact": "860-306-3858; OverAndOverCT@gmail.com",
+      "townsServed": [
+        "Andover"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-28",
+      "notes": "Batch024 queue95. Shop-owned site checked November 28, 2026. The source supports flipped furniture, home décor, gifts, handmade goods and a furniture-donation route. It does not establish general clothing resale, children's merchandise, consignor payout, buyback terms, donation acceptance for all item types, accessibility, delivery, return policy or price range. Existing broad household-resale category is used without creating a new category. Publication approved by Darice on November 28, 2026.",
+      "registrationStatus": "Rolling / Ongoing",
+      "lastVerified": "2026-11-28",
+      "tags": "reuse shop, furniture resale, home decor, repurposed furniture, household goods, local artisans, furniture donations, andover, user approved, approved november 28 2026"
     },
     {
       "id": "reckWhS1juDN9JEmr",
@@ -19324,6 +20114,22 @@
       ],
       "lastVerified": "2026-09-04",
       "tags": "pet food assistance, pet services, food pantry, pet food, pawcatuck"
+    },
+    {
+      "id": "recEvWmNkgG6Xk8x8",
+      "name": "PCs for People: Discounted Computers and Eligibility Help",
+      "track": "Food & Basic Needs",
+      "category": "Legal/HR Resource",
+      "specificType": "Low-cost refurbished technology. Current eligibility page generally uses80% area median income or qualifying assistance; photo ID and current income/benefit documentation required. Some no-income/DV circumstances may use attestation; not proof of free device.",
+      "town": "National online program; confirm CT delivery at ordering",
+      "cost": "Not universally free; verify item price/shipping/tax/warranty/CT delivery.",
+      "website": "https://www.pcsforpeople.org/eligibility/",
+      "contact": "877-450-8585; support@pcsforpeople.org",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-26",
+      "notes": "Official source checked2026-11-26. Access requirements as described; no-address/ID/phone/internet/bank alternatives, children, evening/weekend availability, paperwork follow-through and no-stock/no-slot alternatives require confirmation. Transit unknown for local pickup/site; remote purchase/filing needs distinct eligibility. Independently found lead Pending Review. Existing closest category, precise service in notes/tags.",
+      "lastVerified": "2026-11-26",
+      "tags": "discounted computers, refurbished laptops, low income technology, eligibility assistance"
     },
     {
       "id": "recilD3L2Cj6wULfW",
@@ -20745,14 +21551,17 @@
       "name": "Savers Manchester",
       "track": "Family & Childcare",
       "category": "Clothing & Household Resale",
-      "specificType": "Family affordable secondhand shopping; clothing and household items vary by store",
+      "specificType": "For-profit secondhand store selling family clothing, shoes, books, housewares, electronics, toys and small furniture; accepts donations for a nonprofit partner.",
       "town": "Manchester",
       "address": "432 Buckland Hills Drive, Manchester, CT",
+      "hours": "Monday–Saturday 9:00 a.m.–9:00 p.m.; Sunday 10:00 a.m.–7:00 p.m.",
+      "availability": "Current store page is active. Stock varies. Donation acceptance rules apply.",
+      "cost": "Paid retail; prices vary. No shopper discount or buyback payout was verified.",
       "website": "https://stores.savers.com/ct/manchester/savers-thrift-store-1147.html",
-      "notes": "Family-focused thrift/resale lead; official brand location verified 2026-10-14. Items and buyback/donation rules vary by location.",
-      "lastVerified": "2026-10-14",
+      "notes": "Family-focused thrift/resale lead; official brand location verified 2026-10-14. Items and buyback/donation rules vary by location.\nBatch024 queues93 and95 rechecked November28,2026. Official location page confirms clothing and shoes for the family, books, housewares, electronics, toys, small appliances and small furniture. Savers is a for-profit paid fundraiser accepting donations for its named nonprofit partner; it is not labeled a charity-operated store and no consignor payout or shopper buyback program is claimed. Published status preserved.",
+      "lastVerified": "2026-11-28",
       "shoppingType": "Clothing & Household Resale",
-      "tags": "clothing household resale, secondhand shopping, thrift store, manchester"
+      "tags": "clothing household resale, secondhand shopping, thrift store, family clothing, shoes, books, housewares, electronics, small furniture, donations, manchester"
     },
     {
       "id": "rech1ZBDhfS6Mudvv",
@@ -22074,14 +22883,14 @@
       "category": "Legal/HR Resource",
       "specificType": "Advice and referrals for eligible Connecticut civil legal problems, including housing, public benefits, family and unemployment. Criminal and immigration matters excluded. Representation not guaranteed.",
       "town": "Statewide",
-      "availability": "Phone or online application. For emergencies, provider directs callers to phone rather than online application. Phone waits and limited capacity possible.",
+      "availability": "Phone and online application routes are published. Some linked programs also offer text intake. For urgent issues, the provider directs applicants to call rather than rely on the online form. Screening, phone waits and limited capacity apply.",
       "cost": "Free for eligible applicants. Most services require household income at or below 125% federal poverty level; older adults may ask their local legal aid office about eligibility.",
       "website": "https://slsct.org/get-help/",
       "contact": "800-453-3320",
       "submittedBy": "Village Notes Research",
-      "notes": "Batch011 queue40. Official get-help page and homepage inspected November26,2026. Dedupe domain and organization name found no existing entry. Self-request intake offered; acceptance depends on screening. Requirements for address, ID, phone, internet or bank account; children attending; paperwork help; languages/ASL/disability accommodations; transit and no-capacity alternatives remain unverified unless stated.\nDarice approved publication November 26, 2026. Existing verification limitations retained.",
-      "lastVerified": "2026-11-26",
-      "tags": "legal aid, civil legal services, housing, public benefits, unemployment, low income, statewide"
+      "notes": "Batch030 queue117. Official Statewide Legal Services get-help page rechecked November 28, 2026. Self-request phone and online intake are available, and acceptance depends on screening, case type and capacity. The service is distinct from guaranteed full representation. Exact address or ID alternatives, children attending, documents, languages, ASL, disability accommodations, evening or weekend access, transport, denial routes and continuing follow-up remain unverified unless the program states them. Darice approved publication November 26, 2026; Published status retained.",
+      "lastVerified": "2026-11-28",
+      "tags": "legal aid, civil legal services, housing, public benefits, unemployment, low income, statewide, phone intake, online application, text application"
     },
     {
       "id": "recPTXpZVXPMhMfwJ",
@@ -22537,6 +23346,37 @@
         "Preschool / Pre-K"
       ],
       "tags": "center-based daycare, childcare, shelton"
+    },
+    {
+      "id": "recwS0oNVLMHLndmm",
+      "name": "TEAM Volunteer Caregivers",
+      "track": "Elder Care",
+      "category": "Companion Services",
+      "town": "Ansonia, Derby, Oxford, Seymour and Shelton",
+      "ages": "Residents who are isolated, frail, disabled or elderly; requests may come from the individual, caregiver, family, friend, neighbor or service organization",
+      "hours": "Service schedule depends on volunteer matching; current availability not published",
+      "availability": "Call to apply. Current intake and volunteer-match capacity are not confirmed.",
+      "cost": "TEAM states services are provided free of charge. Donations are accepted.",
+      "website": "https://teaminc.org/volunteer-caregivers/",
+      "contact": "203-736-5420, option 4",
+      "townsServed": [
+        "Ansonia",
+        "Derby",
+        "Oxford",
+        "Seymour",
+        "Shelton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-28",
+      "notes": "Batch039 queue155. Official TEAM page checked November 28, 2026. Volunteers may provide companionship, telephone reassurance, shopping or errands, transportation and escort to medical appointments or stores, and limited help with forms. Individuals may request for themselves, and caregivers, relatives, friends, neighbors and service organizations may also request. Current volunteer availability, wait time, visit frequency, screening details, required documents, language or interpreter access, ASL, accessibility, evening or weekend availability, child accompaniment, denial alternatives and follow-up length are not published. No immediate or guaranteed match is claimed.",
+      "registrationStatus": "Not Confirmed",
+      "financialAid": "Not Confirmed",
+      "servicesOffered": [
+        "Companion Services",
+        "Transportation"
+      ],
+      "lastVerified": "2026-11-28",
+      "tags": "companion services, telephone reassurance, friendly visits, shopping help, errands, medical appointment escort, transportation, form help, older adults, disability support, ansonia, free service, volunteer support"
     },
     {
       "id": "recxPOZMgsoUuoThT",
@@ -24153,7 +24993,7 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-08-25",
-      "notes": "Batch019 queue74 reviewed November28,2026. Official UConn page supports the 2027 dates, application windows, cost, need-based aid, day and overnight formats, out-of-state access, homeschool eligibility and stated neurodivergent inclusion. Out-of-state access supports statewide Connecticut reach, including Andover, but transportation from Andover is not provided or verified. Airport coordination is described; individual transportation costs are not covered. Address/ID/phone/internet/bank alternatives, language/ASL support, hands-on application help and a denial appeal route are not stated. Published status preserved.",
+      "notes": "Batch019 queue74 reviewed November28,2026. Official UConn page supports the 2027 dates, application windows, cost, need-based aid, day and overnight formats, out-of-state access, homeschool eligibility and stated neurodivergent inclusion. Out-of-state access supports statewide Connecticut reach, including Andover, but transportation from Andover is not provided or verified. Airport coordination is described; individual transportation costs are not covered. Address/ID/phone/internet/bank alternatives, language/ASL support, hands-on application help and a denial appeal route are not stated. Published status preserved.\nBatch020 queue76 reviewed November28,2026. The same official page confirms Summer2027 overnight sessions and that overnight is available only in sessions1and3. This is a verified statewide sleepaway option usable by Andover residents; no local ride is provided or verified.",
       "registrationStatus": "Open",
       "financialAid": "Yes",
       "schoolDayCoverage": "Varies",
@@ -24172,7 +25012,7 @@
       "accessibility": "Provider states neurodivergent students are welcome and it is ready to support them; exact accommodations require individual confirmation.",
       "programYear": "Summer 2027",
       "lastVerified": "2026-11-28",
-      "tags": "stem camp, engineering camp, science camp, middle school, girls, residential camp, day camp, storrs, statewide, financial assistance, neurodivergent students, homeschool"
+      "tags": "stem camp, engineering camp, science camp, middle school, girls, residential camp, summer sleepaway camp, day camp, storrs, statewide, financial assistance, neurodivergent students, homeschool"
     },
     {
       "id": "rec6ITP7HtcY2X3S6",
@@ -24431,20 +25271,45 @@
       "tags": "stem/tech camp, family resources, west hartford"
     },
     {
+      "id": "reclTdp7zGenXeh7C",
+      "name": "University of New Haven College Access Program for Ansonia High School",
+      "track": "Teens & High School",
+      "category": "College Access / Readiness",
+      "town": "Ansonia High School students; University of New Haven campus",
+      "ages": "Current Ansonia High School students in grades 11-12; page lists a minimum 3.0 GPA and C or better in prior precollege courses, subject to current school confirmation",
+      "availability": "The public page labels its Ansonia details as 2024-2025 and subject to renewal. Contact the Ansonia High School counseling office to confirm the current cycle and obtain any application link.",
+      "cost": "The page says tuition is covered for one on-campus course. Students are responsible for textbooks, lab and activity fees, and transportation. Current-cycle terms must be confirmed.",
+      "website": "https://www.newhaven.edu/admissions/pre-college/college-access-programs.php",
+      "contact": "Application link is shared by the Ansonia High School counseling office; public application route not listed",
+      "townsServed": [
+        "Ansonia"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-28",
+      "notes": "Batch039 queue154. Official University of New Haven page checked November 28, 2026. It identifies Ansonia High School as a college-access partner and describes one on-campus course for eligible grades 11-12 students, plus possible admission scholarships. The page also states that the displayed collaboration details reflect the 2024-2025 academic year and may change as partnerships are renewed. A current application, 2026-2027 enrollment period, capacity, scholarship terms, required documents, disability accommodations, language access, transportation, nonphone route, evening or weekend help, denial alternative and staff follow-up are not confirmed. The record is not presented as currently open.",
+      "registrationStatus": "Not Confirmed",
+      "financialAid": "Not Confirmed",
+      "servicesOffered": [
+        "College Access / Readiness"
+      ],
+      "lastVerified": "2026-11-28",
+      "tags": "college access, college readiness, precollege course, college credit, high school students, grades 11-12, ansonia high school, university of new haven, tuition covered, student fees, transportation not included, current cycle not confirmed"
+    },
+    {
       "id": "rec5t9cIuE3YkLcNi",
       "name": "USPS General Delivery: Mail Pickup Without a Home Address",
       "track": "Food & Basic Needs",
       "category": "Household Help",
       "specificType": "Incoming mail pickup at an authorized post office, useful for people without a fixed address. Confirm designated office, address format, identification and holding limits before sending mail.",
       "town": "Statewide; local post office authorization required",
-      "availability": "Ask local postmaster; suitable ID may be required. Not all offices provide service. No particular Bridgeport/NewHaven office confirmed.",
+      "availability": "Contact the intended Post Office before using General Delivery. Not all offices offer it, and suitable identification or local postmaster approval may be required. The Andover Post Office was not confirmed as an authorized General Delivery location.",
       "cost": "General Delivery free where authorized; outbound postage and PO Boxes are separate and may cost money.",
-      "website": "https://pe.usps.com/text/dmm300/508.htm",
+      "website": "https://faq.usps.com/s/article/What-is-General-Delivery",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official source checked2026-11-26: https://pe.usps.com/text/dmm300/508.htm. New result Pending Review. Regular hours are not Thanksgiving confirmation. Unless stated, unknown: address/ID/phone/internet/bank requirements, self-referral, accompanying children, off-hours, paperwork help, alternatives when full, language/ASL/disability access and exact public-transit routes. Statewide service does not mean a local office confirmed in each town.\n\nDarice explicitly reviewed and approved this14-resource meals/mail/work-clothing batch on2026-11-26. Published; availability and access limits retained.",
-      "lastVerified": "2026-11-26",
-      "tags": "mailing address, homeless mail, mail pickup, statewide"
+      "notes": "Batch033 queue129. Official USPS General Delivery and homeless-mail guidance checked November 28, 2026. General Delivery is free where authorized and normally holds addressed mail for pickup. A postmaster may approve indefinite service for a person without housing who cannot meet PO Box conditions. The user must confirm which local office accepts General Delivery, the exact address and identification rules. This does not provide outbound postage, package shipping, secure document storage or a free PO Box. Darice approved publication November 26, 2026; Published status retained.",
+      "lastVerified": "2026-11-28",
+      "tags": "general delivery, mailing address, homeless mail, temporary mail address, mail pickup, no permanent address, statewide"
     },
     {
       "id": "recUnlCRX0CfIx2Pn",
@@ -25071,6 +25936,22 @@
         "Cats"
       ],
       "tags": "dog daycare, pet services, childcare, danbury"
+    },
+    {
+      "id": "recRB3c9U8e3ra7rj",
+      "name": "WAIM: Furniture and Household Donations",
+      "track": "Food & Basic Needs",
+      "category": "Family Thrift Store",
+      "specificType": "Distributes donated household goods free to community members. Donors: approved large-item pickup may be free; at least1week notice, items outside/garage, no home entry. Couches currently not accepted; bedframes/mattresses/boxsprings only new and wrapped. Recipient eligibility/delivery confirm.",
+      "town": "Willimantic area; confirm recipient/pickup towns",
+      "cost": "Goods described free; recipient delivery/eligibility and pickup approval confirm.",
+      "website": "https://waimct.org/material-donations/",
+      "contact": "860-456-7270",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-26",
+      "notes": "Source checked2026-11-26. Access/identity/address/phone/internet/bank barriers, self-referral, children, paperwork help, no-stock/no-slot alternatives, languages/ASL and exact transit/holiday return routes unknown unless specified. Independently found lead Pending Review. Existing closest category; precise role in description/tags.",
+      "lastVerified": "2026-11-26",
+      "tags": "free furniture, furniture donations, donor pickup, household goods, willimantic"
     },
     {
       "id": "rec2KI5TR2vwzuRDH",
@@ -25907,6 +26788,22 @@
       "tags": "high school public, teen resources, technology, high school, stamford"
     },
     {
+      "id": "recA60xykrvlwYGdU",
+      "name": "Westside Care Center: Skilled Nursing and Rehabilitation",
+      "track": "Elder Care",
+      "category": "Skilled Nursing / Rehab",
+      "specificType": "Provider lists skilled nursing and rehabilitation including postsurgical, orthopedic and neurological recovery. Regional facility, not an Andover site. Admission requires individual clinical/financial review.",
+      "town": "Manchester; regional option",
+      "availability": "Contact admissions for eligibility and current beds; no vacancy or immediate admission verified.",
+      "cost": "Paid clinical care. Full costs, insurance participation, prior authorization and copays require confirmation.",
+      "website": "https://www.westsidecarectr.com/services/skilled-nursing/",
+      "contact": "Admissions 860-812-0788; main 860-647-9191",
+      "submittedBy": "Village Notes Research",
+      "notes": "Batch018 queue69. Direct provider service/contact pages inspected November27,2026; name/domain dedupe no match. No quality endorsement, licensing audit or transport guarantee. Address/ID/phone/internet/bank requirements, visitors/children, paperwork help, languages/ASL/disability accommodations and no-bed alternatives unverified.",
+      "lastVerified": "2026-11-27",
+      "tags": "skilled nursing, rehabilitation, post surgical care, paid care, manchester, regional"
+    },
+    {
       "id": "recTbJ0AbjukqGqU5",
       "name": "Westville Community Nursery School",
       "track": "Family & Childcare",
@@ -26666,7 +27563,7 @@
         "Marlborough"
       ],
       "submittedBy": "Village Notes Research",
-      "notes": "Batch014 queue53. Official page inspected November 27, 2026. Health forms required; medication paperwork where applicable. No Andover transport route confirmed. Unless stated, address/ID/phone/internet/bank requirements, tonight/weekend help, paperwork assistance, languages/ASL/disability accommodations, transit and alternatives when full remain unverified.\nDarice approved publication November 27, 2026. Existing limits retained.\nBatch019 queues72,73,75 reviewed November28,2026. Official page confirms Andover in the service area and lists sports, STEM, archery, swimming, nature, day-camp and teen-camp activities. It is not presented as a dedicated sports-only or STEM-only camp. Summer2027 pricing and registration are still coming soon; 2026 dates are past. Published status preserved.",
+      "notes": "Batch014 queue53. Official page inspected November 27, 2026. Health forms required; medication paperwork where applicable. No Andover transport route confirmed. Unless stated, address/ID/phone/internet/bank requirements, tonight/weekend help, paperwork assistance, languages/ASL/disability accommodations, transit and alternatives when full remain unverified.\nDarice approved publication November 27, 2026. Existing limits retained.\nBatch019 queues72,73,75 reviewed November28,2026. Official page confirms Andover in the service area and lists sports, STEM, archery, swimming, nature, day-camp and teen-camp activities. It is not presented as a dedicated sports-only or STEM-only camp. Summer2027 pricing and registration are still coming soon; 2026 dates are past. Published status preserved.\nBatch020 queues77–78 reviewed November28,2026. Teen camp ages12–15 is confirmed as a Teen Program. A counselor-in-training role is not stated, so Teen/CIT queue78 remains unresolved and no CIT tag was added.",
       "registrationStatus": "Opening Soon",
       "financialAid": "Yes",
       "servicesOffered": [
@@ -26678,7 +27575,7 @@
       ],
       "programYear": "Summer 2027 information pending",
       "lastVerified": "2026-11-28",
-      "tags": "outdoor camp, nature camp, summer day camp, teen camp, sports activities, stem activities, archery, swimming, andover, glastonbury, financial assistance, paid camp"
+      "tags": "outdoor camp, nature camp, summer day camp, teen camp, teen program, sports activities, stem activities, archery, swimming, andover, glastonbury, financial assistance, paid camp"
     },
     {
       "id": "recAGbqXMS0M5Umqq",
