@@ -13,17 +13,17 @@ between sessions: read them fresh from this section each time this brief is
 given to you, and if you are working from a remembered figure you are working
 from a gap that has already moved.
 
-1141 listings across 275 Connecticut towns of 169.
+1185 listings across 306 Connecticut towns of 169.
 
 That breadth is real. The depth behind it is the problem:
 
-  a website              735 / 1141   64%   the single most valuable gap: without a URL nobody can ever re-check the listing
-  operating hours        244 / 1141   21%   the specific promise on the front of the page
-  a real cost note       422 / 1141   37%   excludes the state-fee boilerplate
-  a real waitlist note   273 / 1141   24%   excludes the "contact the program directly" boilerplate
-  a verified date        681 / 1141   60%   without one we cannot tell fresh from forgotten
-  a phone or email       925 / 1141   81%
-  services tagged        711 / 1141   62%   what makes a listing findable beyond its one category
+  a website              779 / 1185   66%   the single most valuable gap: without a URL nobody can ever re-check the listing
+  operating hours        253 / 1185   21%   the specific promise on the front of the page
+  a real cost note       470 / 1185   40%   excludes the state-fee boilerplate
+  a real waitlist note   325 / 1185   27%   excludes the "contact the program directly" boilerplate
+  a verified date        725 / 1185   61%   without one we cannot tell fresh from forgotten
+  a phone or email       968 / 1185   82%
+  services tagged        727 / 1185   61%   what makes a listing findable beyond its one category
 
 A listing can carry a value and still say nothing. Two boilerplate lines were
 written onto hundreds of records by the original state import -- "Contact the
@@ -36,12 +36,12 @@ that sounds more specific than what you actually know.
 
 WEBSITE COVERAGE BY TRACK
 
-  Family & Childcare      701 listings, 295 with a website (42%)
-  Food & Basic Needs      146 listings, 146 with a website (100%)
-  Teens & High School      99 listings,  99 with a website (100%)
-  Pet Care & Resources     74 listings,  74 with a website (100%)
-  Elder Care               68 listings,  68 with a website (100%)
-  Health & Dental          53 listings,  53 with a website (100%)
+  Family & Childcare      714 listings, 308 with a website (43%)
+  Food & Basic Needs      154 listings, 154 with a website (100%)
+  Teens & High School     104 listings, 104 with a website (100%)
+  Pet Care & Resources     82 listings,  82 with a website (100%)
+  Elder Care               77 listings,  77 with a website (100%)
+  Health & Dental          54 listings,  54 with a website (100%)
 
 WHY THE WEBSITE COLUMN COMES FIRST
 
@@ -54,8 +54,8 @@ AND THE GAP IS NOT WHERE IT LOOKS
 
 406 listings have no website. 406 of them -- every single one -- came from the
 one bulk import of Connecticut Office of Early Childhood childcare providers,
-which arrived without URLs. Of the 613 records written by
-research, 613 carry a website: 100%.
+which arrived without URLs. Of the 657 records written by
+research, 657 carry a website: 100%.
 
 So this is not a habit to correct. It is a bounded backfill of a known set,
 and the set is licensed childcare providers whose details came from the state.
