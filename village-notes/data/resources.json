@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-29T12:06:42.844Z",
+  "generated": "2026-11-29T18:05:49.615Z",
   "source": {
     "base": "appxUByKs5ULrDZQp",
     "table": "tbltzLo6IdBIfjkL7",
     "filter": "OR({Moderation Status} = \"Published\",AND({Submitted By} = \"Village Notes Research\",{Source Type} != \"\",{Moderation Status} != \"Flagged\",{Moderation Status} != \"Removed\"))"
   },
-  "count": 1196,
+  "count": 1198,
   "tracks": [
     "Elder Care",
     "Family & Childcare",
@@ -377,6 +377,7 @@
     "Statewide Connecticut eligibility",
     "Statewide Connecticut information and application routes",
     "Statewide Connecticut school districts",
+    "Statewide Connecticut; available to eligible Ansonia residents through DMV service locations",
     "Statewide Connecticut; online and selected library or virtual clinics",
     "Statewide Connecticut; use the locator to confirm a current stop near Ansonia",
     "Statewide for Connecticut DSS clients, including Ansonia",
@@ -1975,6 +1976,29 @@
       ],
       "lastVerified": "2026-11-28",
       "tags": "senior center, congregate lunch, senior meals, exercise, bingo, educational programs, senior trips, advance registration, ansonia"
+    },
+    {
+      "id": "recFaLXle55CtPBo3",
+      "name": "Ansonia Town and City Clerk: Certified Vital Records",
+      "track": "Food & Basic Needs",
+      "category": "Household Help",
+      "specificType": "Certified birth, death and marriage certificates",
+      "town": "Ansonia",
+      "address": "253 Main Street, Ansonia, CT 06401",
+      "ages": "Eligible applicants seeking certified Ansonia birth, death or marriage records under the access rules published by the clerk.",
+      "hours": "Monday-Wednesday 8:30 AM-4:30 PM; Thursday 8:30 AM-5:00 PM; Friday 8:30 AM-1:00 PM.",
+      "availability": "In-person and online ordering are available. The official online ordering page says complete requests are processed within two business days.",
+      "cost": "$20 per certified copy. Online orders add a $5 service and card-processing fee and a $1 delivery-order fee; standard shipping is listed as $0.",
+      "website": "https://www.cityofansonia.com/content/8132/8142/8182/default.aspx",
+      "contact": "203-736-5980",
+      "townsServed": [
+        "Ansonia"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-29",
+      "notes": "The clerk provides certified Ansonia vital records under published eligibility rules. The official pages do not establish fee waivers, free copies, hands-on form completion, secure document storage, evening or weekend hours, interpreter availability, disability accommodations or an appeal route if a request is denied.",
+      "lastVerified": "2026-11-29",
+      "tags": "birth certificate, death certificate, marriage certificate, vital records, identification documents, certified copies, ansonia town clerk, ansonia"
     },
     {
       "id": "rec8BGK2BkFm0E3IQ",
@@ -6951,6 +6975,28 @@
       "tags": "addiction treatment, substance use, alcohol recovery, withdrawal care, treatment referrals, intake assistance"
     },
     {
+      "id": "recQVUGFrSdBJPk4Y",
+      "name": "Connecticut DMV Non-Driver ID and No-Fee Eligibility",
+      "track": "Food & Basic Needs",
+      "category": "Household Help",
+      "specificType": "State non-driver identification card, with limited no-fee eligibility for people who are unhoused and blind veterans",
+      "town": "Statewide Connecticut; available to eligible Ansonia residents through DMV service locations",
+      "ages": "Connecticut residents who need a non-driver ID. No-fee eligibility is limited to people who are currently unhoused or living in a shelter with required certification, and blind veterans with required evidence.",
+      "availability": "Application requirements and service-location appointments vary. The card is mailed after processing; the official page says delivery may take up to 20 business days.",
+      "cost": "$28 for a seven-year card. No fee only for the officially listed categories with required proof.",
+      "website": "https://portal.ct.gov/dmv/licenses-permits-ids/get-non-driver-id",
+      "contact": "Connecticut DMV",
+      "townsServed": [
+        "Statewide (all of Connecticut)",
+        "Ansonia"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-29",
+      "notes": "The official page explains identity-document requirements and the limited no-fee categories. It does not establish free IDs for all low-income residents, hands-on application help, secure document storage, evening or weekend service, language support, disability accommodations beyond the listed blind-veteran provision, or an alternative if an application is denied.",
+      "lastVerified": "2026-11-29",
+      "tags": "non-driver id, replacement id, identification documents, no-fee id, homelessness, blind veterans, connecticut dmv, statewide connecticut"
+    },
+    {
       "id": "recnVLPzuSaLtM4bK",
       "name": "Connecticut Donated Dental Services (Dental Lifeline Network)",
       "track": "Health & Dental",
@@ -10154,11 +10200,11 @@
       "name": "Dress for Success Mid-Fairfield County – Career Clothing Referrals",
       "track": "Family & Childcare",
       "category": "Job Training Program",
-      "specificType": "Suiting source adds detail: women referred after an interview is scheduled or when entering internship/training receive interview outfit and accessories; once employed may return for an additional week's work attire. Agency referral and appointment, not open public walk-in. Contact203-416-8407 about referral process. Stock/sizes/town network need confirmation.",
+      "specificType": "Agency-referred interview and employment clothing for women, including an interview outfit and accessories; eligible clients may return after employment for additional work attire.",
       "town": "Bridgeport",
-      "ages": "Women referred through participating employment/training agencies; confirm individual criteria.",
-      "availability": "Agency referral and appointment needed; no current stock/appointment date confirmed.",
-      "cost": "Cost not confirmed on reviewed referral page.",
+      "ages": "Women referred through participating agencies after scheduling an interview or when entering an internship or training program.",
+      "availability": "Agency referral and appointment required. Current stock, sizes and appointment availability are not published.",
+      "cost": "Provider does not state a client fee on the current suiting page.",
       "website": "https://midfairfieldcounty.dressforsuccess.org/programs/suiting/",
       "contact": "203-333-6505 Mon–Fri 9 AM–3 PM",
       "townsServed": [
@@ -10166,9 +10212,9 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-25",
-      "notes": "Official source checked November 25, 2026: https://midfairfieldcounty.dressforsuccess.org/get-involved/referral-agencies/. Agency referral and appointment needed; no current stock/appointment date confirmed. Language/accessibility, documents, denial alternatives, evening/weekend availability and coordination unknown unless explicitly stated. Which towns the partner referral network reaches is not confirmed. Contact them to check whether you can be referred.\n\n2026-11-26 deeper meal/mail/work-clothing review: Suiting source adds detail: women referred after an interview is scheduled or when entering internship/training receive interview outfit and accessories; once employed may return for an additional week's work attire. Agency referral and appointment, not open public walk-in. Contact203-416-8407 about referral process. Stock/sizes/town network need confirmation. Source: https://midfairfieldcounty.dressforsuccess.org/programs/suiting/. Current openings and holiday operation are not confirmed.",
-      "lastVerified": "2026-11-26",
-      "tags": "work clothing, interview clothes, business attire, women, employment support, agency referral"
+      "notes": "An agency referral and appointment are required. The provider lists American Job Centers in Ansonia and Derby as career-support locations for Dress for Success clients, but it does not confirm a clothing boutique, walk-in suiting or referral eligibility at those locations. Current stock, sizes, appointment availability, language access, disability accommodations, evening or weekend service and alternatives when no appointment is available are not published.",
+      "lastVerified": "2026-11-29",
+      "tags": "work clothing, interview clothes, business attire, women, employment support, agency referral, work attire, bridgeport boutique"
     },
     {
       "id": "recdzXV8I0R3NW3MF",
@@ -22589,6 +22635,7 @@
       "town": "Ansonia and the Greater Valley area; confirm current service boundaries",
       "address": "26 Lester Street, Ansonia, CT 06401",
       "ages": "Individuals and families seeking seasonal assistance; current eligibility is not published on the local page",
+      "hours": "General center hours: Monday 9:00 AM-1:00 PM; Tuesday closed; Wednesday-Friday 9:00 AM-1:00 PM. Sunday worship 11:00 AM. Confirm pantry, holiday-assistance and pickup hours separately.",
       "availability": "The local official page lists Holiday Giving and food assistance. Current application dates, available funds, basket or gift capacity and pickup schedule must be confirmed.",
       "cost": "No fee is stated for assistance; eligibility and available support must be confirmed",
       "website": "https://www.salvationarmyusa.org/ct/ansonia/lester-street-corps/",
@@ -22598,10 +22645,10 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-28",
-      "notes": "The local center lists Holiday Giving, food pantries and hunger relief, family services and utility assistance. The page does not establish that applications are currently open or guarantee food baskets, gifts, coats or utility funds. Confirm documents, residency, income rules, deadlines, pickup, language access, disability accommodations and an alternative if assistance is unavailable.",
+      "notes": "The local center lists Holiday Giving, food assistance, family services and utility assistance. General center hours do not establish pantry or holiday-distribution hours. Current application dates, eligibility, available funds, basket or gift capacity, documents, pickup details, language access and disability accommodations are not published. Call before visiting.",
       "registrationStatus": "Not Confirmed",
-      "lastVerified": "2026-11-28",
-      "tags": "seasonal assistance, holiday giving, food assistance, family services, utility assistance, application dates not confirmed, capacity not confirmed, ansonia"
+      "lastVerified": "2026-11-29",
+      "tags": "seasonal assistance, holiday giving, food assistance, food pantry, family services, utility assistance, ansonia, greater valley, application dates not confirmed, capacity not confirmed"
     },
     {
       "id": "rechgY8mPsku2gVX4",
