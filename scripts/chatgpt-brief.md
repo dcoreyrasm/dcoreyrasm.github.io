@@ -938,7 +938,6 @@ now.
   wolcott.cttech.org                 1  2026-08-31   Teens & High School
   platt.cttech.org                   1  2026-08-31   Teens & High School
   townofprospect.gov                 1  2026-08-31   Elder Care
-  seniorresourcesec.org              1  2026-08-31   Elder Care
   sharonhcc.com                      1  2026-08-31   Elder Care
   swcaa.org                          1  2026-08-31   Elder Care
   suffieldrhc.com                    1  2026-08-31   Elder Care
@@ -1100,7 +1099,6 @@ now.
   ucpect.org                         2  2026-11-25   Family & Childcare
   abilitybeyond.org                  1  2026-11-25   Food & Basic Needs
   accessaccounting.org               1  2026-11-25   Family & Childcare
-  alwayshome.org                     1  2026-11-25   Family & Childcare
   asdcommunityinterpreting.com       1  2026-11-25   Family & Childcare
   b1c.org                            1  2026-11-25   Family & Childcare
   burnhamlibrary.org                 1  2026-11-25   Family & Childcare
@@ -1287,7 +1285,6 @@ now.
   cil.org                            1  2026-11-28   Elder Care
   chrhealth.org                      1  2026-11-28   Health & Dental
   ctbar.org                          1  2026-11-28   Food & Basic Needs
-  birth23.org                        1  2026-11-28   Family & Childcare
   covenantsoupkitchen.org            1  2026-11-28   Food & Basic Needs
   coventrypublicschools.org          1  2026-11-28   Food & Basic Needs
   ehhd.org                           1  2026-11-28   Health & Dental
@@ -1320,7 +1317,9 @@ now.
   griffinhealth.org                  3  2026-11-29   Health & Dental
   bgc-lnv.org                        3  2026-11-29   Family & Childcare
   aarp.org                           2  2026-11-29   Elder Care
+  alwayshome.org                     2  2026-11-29   Family & Childcare
   ansonia.org                        2  2026-11-29   Family & Childcare
+  seniorresourcesec.org              2  2026-11-29   Elder Care
   petsafetyct.org                    2  2026-11-29   Pet Care & Resources
   cornellscott.org                   2  2026-11-29   Health & Dental
   irisct.org                         2  2026-11-29   Family & Childcare
@@ -1332,8 +1331,11 @@ now.
   ansoniahousing.com                 1  2026-11-29   Food & Basic Needs
   ansonialibrary.org                 1  2026-11-29   Family & Childcare
   resources.finalsite.net            1  2026-11-29   Family & Childcare
+  school.ashfordct.org               1  2026-11-29   Family & Childcare
+  ashfordtownhall.org                1  2026-11-29   Family & Childcare
   bhcare.org                         1  2026-11-29   Health & Dental
   cafafct.org                        1  2026-11-29   Family & Childcare
+  birth23.org                        1  2026-11-29   Family & Childcare
   cttechact.com                      1  2026-11-29   Family & Childcare
   midfairfieldcounty.dressforsuccess.org   1  2026-11-29   Family & Childcare
   evictionhelpct.org                 1  2026-11-29   Food & Basic Needs
@@ -1341,6 +1343,7 @@ now.
   irs.gov                            1  2026-11-29   Food & Basic Needs
   benefitscheckup.org                1  2026-11-29   Elder Care
   nhlegal.org                        1  2026-11-29   Food & Basic Needs
+  qmc.hs.eastconn.org                1  2026-11-29   Teens & High School
   salvationarmyusa.org               1  2026-11-29   Food & Basic Needs
   seniorplanet.org                   1  2026-11-29   Elder Care
   nhvnavigator.com                   1  2026-11-29   Food & Basic Needs
@@ -1371,9 +1374,9 @@ not have yet shows up. Most will not become a listing themselves.
 
 WHAT THIS LIST DOES NOT COVER
 
-Only 803 of 1209 listings (66%) carry a Website, so
+Only 808 of 1213 listings (67%) carry a Website, so
 everything above is built from that third of the directory. The other
-406 have no URL recorded at all, which means nobody -- not you,
+405 have no URL recorded at all, which means nobody -- not you,
 not Darice, not a parent -- can go back and check them. They are permanently
 unverifiable in their current state.
 
@@ -1381,7 +1384,7 @@ So when you deepen an existing listing, recording its Website is worth more
 than almost anything else you could add. It is what makes a listing checkable
 ever again, and it is what puts the site into this queue.
 
-32 of the 525 domains here have never had a Last Verified on
+32 of the 528 domains here have never had a Last Verified on
 any of their listings. Those sit at the top of the list for a reason: we do
 not know whether they were ever right, only that they were right once.
 
@@ -1399,17 +1402,17 @@ between sessions: read them fresh from this section each time this brief is
 given to you, and if you are working from a remembered figure you are working
 from a gap that has already moved.
 
-1209 listings across 313 Connecticut towns of 169.
+1213 listings across 316 Connecticut towns of 169.
 
 That breadth is real. The depth behind it is the problem:
 
-  a website              803 / 1209   66%   the single most valuable gap: without a URL nobody can ever re-check the listing
-  operating hours        266 / 1209   22%   the specific promise on the front of the page
-  a real cost note       494 / 1209   41%   excludes the state-fee boilerplate
-  a real waitlist note   344 / 1209   28%   excludes the "contact the program directly" boilerplate
-  a verified date        749 / 1209   62%   without one we cannot tell fresh from forgotten
-  a phone or email       987 / 1209   82%
-  services tagged        728 / 1209   60%   what makes a listing findable beyond its one category
+  a website              808 / 1213   67%   the single most valuable gap: without a URL nobody can ever re-check the listing
+  operating hours        269 / 1213   22%   the specific promise on the front of the page
+  a real cost note       500 / 1213   41%   excludes the state-fee boilerplate
+  a real waitlist note   349 / 1213   29%   excludes the "contact the program directly" boilerplate
+  a verified date        755 / 1213   62%   without one we cannot tell fresh from forgotten
+  a phone or email       992 / 1213   82%
+  services tagged        731 / 1213   60%   what makes a listing findable beyond its one category
 
 A listing can carry a value and still say nothing. Two boilerplate lines were
 written onto hundreds of records by the original state import -- "Contact the
@@ -1422,11 +1425,11 @@ that sounds more specific than what you actually know.
 
 WEBSITE COVERAGE BY TRACK
 
-  Family & Childcare      716 listings, 310 with a website (43%)
+  Family & Childcare      718 listings, 313 with a website (44%)
   Food & Basic Needs      164 listings, 164 with a website (100%)
-  Teens & High School     104 listings, 104 with a website (100%)
+  Teens & High School     105 listings, 105 with a website (100%)
+  Elder Care               84 listings,  84 with a website (100%)
   Pet Care & Resources     83 listings,  83 with a website (100%)
-  Elder Care               83 listings,  83 with a website (100%)
   Health & Dental          59 listings,  59 with a website (100%)
 
 WHY THE WEBSITE COLUMN COMES FIRST
@@ -1438,10 +1441,10 @@ Every other gap here can be filled later. That one compounds.
 
 AND THE GAP IS NOT WHERE IT LOOKS
 
-406 listings have no website. 406 of them -- every single one -- came from the
+405 listings have no website. 405 of them -- every single one -- came from the
 one bulk import of Connecticut Office of Early Childhood childcare providers,
-which arrived without URLs. Of the 681 records written by
-research, 681 carry a website: 100%.
+which arrived without URLs. Of the 685 records written by
+research, 685 carry a website: 100%.
 
 So this is not a habit to correct. It is a bounded backfill of a known set,
 and the set is licensed childcare providers whose details came from the state.
@@ -1450,5 +1453,5 @@ lookup has a record. Work through them by town, and record Last Verified as
 you go so the standing registry starts reaching them.
 
 That is worth more per hour than finding a new listing, because it converts
-406 permanently unverifiable rows into rows that can be maintained.
+405 permanently unverifiable rows into rows that can be maintained.
 ```

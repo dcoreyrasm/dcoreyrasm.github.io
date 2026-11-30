@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-30T00:14:44.370Z",
+  "generated": "2026-11-30T06:12:56.556Z",
   "source": {
     "base": "appxUByKs5ULrDZQp",
     "table": "tbltzLo6IdBIfjkL7",
     "filter": "OR({Moderation Status} = \"Published\",AND({Submitted By} = \"Village Notes Research\",{Source Type} != \"\",{Moderation Status} != \"Flagged\",{Moderation Status} != \"Removed\"))"
   },
-  "count": 1209,
+  "count": 1213,
   "tracks": [
     "Elder Care",
     "Family & Childcare",
@@ -22,6 +22,7 @@
     "Apprenticeship",
     "Arts Camp",
     "Assisted Living",
+    "Backup/Emergency Care",
     "Barter/Skill Exchange",
     "Before/After School Care",
     "Birth-to-Three / Early Intervention",
@@ -150,6 +151,7 @@
     "Ansonia; Housing Choice Vouchers also administered in Seymour and Shelton",
     "Ansonia; Valley service area includes Derby, Oxford, Seymour and Shelton",
     "Ashford",
+    "Ashford and Windham County",
     "Ashford; Northeast and Mid-Atlantic applicants including Connecticut",
     "Ashford;Canterbury;Chaplin;Eastford;Hampton;Killingly;Brooklyn;Plainfield;Pomfret;Putnam;Scotland;Thompson;Woodstock",
     "Avon",
@@ -203,6 +205,7 @@
     "CTtransit service areas; not every Connecticut transit operator",
     "Danbury",
     "Danbury, Fairfield County",
+    "Danielson; open to Connecticut students, including Ashford residents",
     "Darien",
     "Darien, New Canaan, Norwalk, Stamford, Weston, Westport and Wilton",
     "Deep River",
@@ -219,6 +222,7 @@
     "East Lyme",
     "East Windsor",
     "Eastern Connecticut",
+    "Eastern Connecticut; Senior Resources serves Ashford, but provider intake must confirm exact town coverage",
     "Eastford",
     "Easton",
     "Eligible Connecticut households; federal program",
@@ -1455,6 +1459,34 @@
       "tags": "center-based daycare, childcare, bridgeport"
     },
     {
+      "id": "recqvW6vED1zwe9s3",
+      "name": "Always Home Childcare Solutions",
+      "track": "Family & Childcare",
+      "category": "Backup/Emergency Care",
+      "specificType": "Short-term financial assistance for daycare, summer camp, and before- or after-school care while a family establishes a longer-term childcare plan.",
+      "town": "Ashford and Windham County",
+      "address": "119 High Street, Mystic, CT 06355",
+      "ages": "Families living in Windham or New London County who have custody of a minor child and face a childcare emergency that threatens employment or housing stability.",
+      "availability": "Contact the provider for an eligibility review and current funding. Assistance is short term and is not guaranteed. The program works with parents to identify available resources and develop a dependable childcare plan.",
+      "cost": "Short-term financial assistance may be available. Award amount, family contribution and current funds are not published.",
+      "website": "https://www.alwayshome.org/childcare-solutions",
+      "contact": "Marlynn Benker: mbenker@alwayshome.org; main office 860-245-0222",
+      "townsServed": [
+        "Ashford"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-29",
+      "notes": "Ashford is in Windham County and falls within the program's published geographic eligibility. The official page does not publish current funds, response time, required documents, childcare-provider restrictions, language services, disability accommodations, transportation, evening or weekend intake, or a denial or appeal route.",
+      "registrationStatus": "Not Confirmed",
+      "servicesOffered": [
+        "Child Care",
+        "Before- and After-School Care",
+        "School Vacation Care"
+      ],
+      "lastVerified": "2026-11-29",
+      "tags": "emergency childcare, backup childcare, childcare financial assistance, daycare help, summer camp assistance, before school care, after school care, employment stability, housing stability, windham county, ashford"
+    },
+    {
       "id": "recXXpaK2jZnNYC2g",
       "name": "Always Home Wheels to Work",
       "track": "Family & Childcare",
@@ -2291,23 +2323,51 @@
       "name": "Ashford Boe At Ashford Elementary",
       "track": "Family & Childcare",
       "category": "Preschool / Pre-K",
-      "specificType": "A public school program in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 18 preschool spots here. These are funded spots, not current openings.",
+      "specificType": "Ashford School's center-based public preschool program with morning and afternoon preschool classes.",
       "town": "Ashford",
       "address": "440 Westford Rd, Ashford, CT, 06278",
-      "ages": "Preschool",
-      "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
-      "cost": "Reduced state-set fee for eligible families in a funded space.",
+      "ages": "Ashford preschool-age children. Current age, residency, priority and income rules require confirmation with the school.",
+      "availability": "Contact Ashford School for current enrollment, funded-space availability, class placement and required documents. Earlier state funding information is not proof of a current opening.",
+      "cost": "Current family cost and funded-space availability are not published on the current school website.",
+      "website": "https://school.ashfordct.org/",
       "contact": "Polly Borysevicz | (860) 429-6419",
       "townsServed": [
         "Ashford"
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 18 preschool. An allocation, not current openings. Licence/registry: EXEMPT; Registry 1733. Local partner: Ashford LGP -- Irene Rowley | irowley@ashfordct.org | 860-487-4417. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "The current Ashford School website and staff directory confirm an active preschool program with two preschool teachers. The 2026-2027 school calendar refers separately to morning and afternoon preschool classes. The 2025-2026 Early Start CT funding information listed 18 funded preschool spaces, but that past allocation is not a current opening or a current funding guarantee. Current enrollment status, exact class hours, age and residency rules, family cost, Care 4 Kids acceptance, meals, transportation beyond school routes, language or interpreter access, disability accommodations, application help, evening or weekend care, denial alternatives and follow-up are not published.",
+      "registrationStatus": "Not Confirmed",
       "servicesOffered": [
+        "Child Care",
         "Preschool / Pre-K"
       ],
-      "tags": "preschool / pre-k, family resources, childcare, ashford"
+      "lastVerified": "2026-11-29",
+      "tags": "preschool, pre-k, center based daycare, public school preschool, early childhood education, am preschool, pm preschool, ashford"
+    },
+    {
+      "id": "recag9RMMqe2ZJaV7",
+      "name": "Ashford Transfer Station Swap Sheds and Swap Library",
+      "track": "Family & Childcare",
+      "category": "Barter/Skill Exchange",
+      "specificType": "Municipal swap shed and swap library where eligible Ashford residents can exchange reusable goods.",
+      "town": "Ashford",
+      "address": "232 Upton Road, Ashford, CT 06278",
+      "ages": "Ashford property owners with a Transfer Station sticker. Children under age 12 must remain in the vehicle.",
+      "hours": "Wednesday noon to 8:00 p.m.; Saturday and Sunday 8:00 a.m. to 4:00 p.m.",
+      "availability": "The swap library and goods-swapping shed are south of the Dog Pound, across from the recycling compactor. Access is during Transfer Station hours. Available items change and are not guaranteed.",
+      "cost": "The town does not publish a charge for swapped goods. A Transfer Station sticker is required, and any sticker cost was not verified.",
+      "website": "https://ashfordtownhall.org/479/Swap-Sheds",
+      "contact": "Town of Ashford: 860-487-4400",
+      "townsServed": [
+        "Ashford"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-29",
+      "notes": "Transfer Station staff may refuse unacceptable items. The town page does not publish the current inventory, a complete accepted-item list, accessibility details, language assistance, help loading items, delivery, holds, reservations or alternatives when no suitable item is available.",
+      "registrationStatus": "Rolling / Ongoing",
+      "lastVerified": "2026-11-29",
+      "tags": "swap shed, swap library, reusable goods, household reuse, goods exchange, transfer station, low cost household goods, ashford"
     },
     {
       "id": "recWZSHSRuln05rrm",
@@ -6635,6 +6695,33 @@
       "tags": "center-based daycare, childcare, mansfield"
     },
     {
+      "id": "recga1QRBvNJtx1I2",
+      "name": "Community Companion & Homemaking Services",
+      "track": "Elder Care",
+      "category": "Companion Services",
+      "specificType": "Nonmedical in-home support that may include light housekeeping, meal preparation, shopping, laundry, personal-care assistance and companionship.",
+      "town": "Eastern Connecticut; Senior Resources serves Ashford, but provider intake must confirm exact town coverage",
+      "ages": "Older adults and other individuals who need nonmedical in-home assistance. Current age, income, functional and referral requirements require confirmation.",
+      "hours": "The current Senior Resources grantee page states that services are available seven days per week. Office intake hours were not verified.",
+      "availability": "Contact Senior Resources or the provider to confirm Ashford coverage, current intake, assessment requirements and available service hours. A current grant award does not establish an available worker or immediate start date.",
+      "cost": "Current client fees and cost-share rules were not published on the current grantee page. Title III funding is not proof that services are free.",
+      "website": "https://seniorresourcesec.org/grantees/",
+      "contact": "Provider phone listed in official contractor materials: 860-456-3626; Senior Resources eligibility and referral: 860-887-3561 or 800-690-6998",
+      "townsServed": [
+        "Ashford"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-29",
+      "notes": "Senior Resources lists Community Companion & Homemaking Services as a fiscal year 2026 Title III contractor for homemaker services and lists Ashford within its Eastern Connecticut service region. This supports an Ashford referral route, but the current grantee page does not state town-by-town provider intake. The provider website linked by Senior Resources was not available during verification. Confirm exact Ashford coverage, current registration, assessment and referral rules, client cost, worker availability, background-check information, service plan, required documents, transportation, languages or interpreters, disability communication access, evening or weekend intake, denial alternatives and follow-up. Homemaker-companion services are nonmedical and should not be described as clinical home health care.",
+      "registrationStatus": "Not Confirmed",
+      "servicesOffered": [
+        "Companion Services",
+        "Elder Care"
+      ],
+      "lastVerified": "2026-11-29",
+      "tags": "companion services, homemaker services, nonmedical home care, light housekeeping, meal preparation, shopping help, laundry help, personal care assistance, caregiver respite, older adults, eastern connecticut, ashford"
+    },
+    {
       "id": "recM778HZK3NLhIsL",
       "name": "Community Health Center Inc. - Mobile Dental Program",
       "track": "Health & Dental",
@@ -6808,15 +6895,16 @@
       "availability": "Referral leads to evaluation, not automatic eligibility. Intake lists Thanksgiving and other holiday closures; not immediate childcare.",
       "cost": "Evaluation and eligible services have no out-of-pocket family cost. Insurance enrollment is not required; consent applies to commercial insurance billing.",
       "website": "https://www.birth23.org/make-a-referral/",
-      "contact": "211 Child Development:1-800-505-7000 or211; delayed-referral follow-up voicemail860-500-4431.",
+      "contact": "211 Child Development: 1-800-505-7000 or 211; EASTCONN Birth to Three for Ashford: Rebecca Breen, 860-455-1557",
       "townsServed": [
-        "Statewide (all of Connecticut)"
+        "Statewide (all of Connecticut)",
+        "Ashford"
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-08-25",
-      "notes": "Official Connecticut Birth to Three eligibility, referral and Ansonia program pages checked through November 28, 2026. Anyone, including a parent, may refer; family consent is required. Telephone referral help, online and fax routes, and free interpretation are confirmed. Evaluation and eligible services have no out-of-pocket family cost. The Ansonia town search lists Benchmark Infant and Toddler Services, Rehabilitation Associates of Connecticut and statewide specialized Deaf or Hard of Hearing programs; program choice is based on town residency. Referral leads to evaluation, not automatic eligibility or an immediate appointment. Children close to age three may be directed to school-district preschool special-education supports. Exact paperwork, current appointment capacity, language availability by assigned provider, ASL or tactile access, evening or weekend service, transport, denial appeal steps and child-care coverage are not fully confirmed.",
-      "lastVerified": "2026-11-28",
-      "tags": "birth to three, early intervention, developmental delays, infant support, toddler support, parent referral, statewide, ansonia, town-based provider choice, autism support, deaf and hard of hearing support"
+      "notes": "Anyone, including a parent, may refer a child for evaluation; family consent is required. Evaluation and eligible services have no out-of-pocket family cost. Program choice depends on town residency. For Ashford, the official program finder lists EASTCONN Birth to Three for comprehensive early-intervention support, along with statewide autism and Deaf or Hard of Hearing programs. EASTCONN lists Rebecca Breen at 860-455-1557 and an office at 376 Hartford Turnpike in Hampton. A referral leads to evaluation, not automatic eligibility or an immediate appointment. Children nearing age three may be directed to local preschool special-education services. Current appointment capacity, assigned-provider language availability, transportation, evening or weekend service and detailed appeal support were not published.",
+      "lastVerified": "2026-11-29",
+      "tags": "birth to three, early intervention, developmental delays, infant support, toddler support, parent referral, statewide connecticut, ansonia, ashford, town based provider choice, eastconn birth to three, autism support, deaf and hard of hearing support"
     },
     {
       "id": "recUdPyUoBIp0qteq",
@@ -7996,18 +8084,22 @@
       "hours": "Office hours: Monday–Friday, 8 a.m.–4:30 p.m. Apprenticeship schedules vary by sponsor.",
       "availability": "Listed sponsors may be hiring, waitlisting or not hiring. Contact each employer before applying.",
       "website": "https://portal.ct.gov/dol/knowledge-base/articles/employment-and-training/apprenticeship/how-do-i-become-a-registered-apprentice?language=en_US",
+      "contact": "CTDOL regional apprenticeship contact for Ashford: Isaiah Curtis, isaiah.curtis@ct.gov",
+      "townsServed": [
+        "Ashford"
+      ],
       "submittedBy": "Village Notes Research",
-      "notes": "Statewide guidance checked against official CTDOL page. Self-directed employer inquiry precedes hiring and employer registration. Individual age, trade, identification, cost, documentation, paperwork assistance, accompanying children, evening or weekend help, transit and no-opening alternatives depend on the employer and remain unknown. The current statewide program was confirmed. No current Ansonia sponsor or opening, and no specific Ansonia regional contact, was verified. No job or enrollment guarantee.",
+      "notes": "Registered apprentices earn while they learn through paid employment combined with classroom instruction. A person must first be hired by a participating employer, which then registers the apprentice. CTDOL lists Isaiah Curtis as the regional apprenticeship contact for Ashford. Sponsor listings may include employers that are hiring, maintaining a waitlist or not currently hiring, so applicants should contact an employer before applying. No current Ashford employer opening was confirmed. Age, trade, identification, documentation, costs, schedules, transportation and application help vary by employer. A listed sponsor or state contact does not guarantee a job or enrollment.",
       "registrationStatus": "Rolling / Ongoing",
       "servicesOffered": [
         "Youth Employment"
       ],
       "programYear": "Ongoing",
-      "lastVerified": "2026-11-28",
+      "lastVerified": "2026-11-29",
       "teenOpportunity": [
         "Apprenticeship"
       ],
-      "tags": "apprenticeship, teen resources, job training, paid on the job training, employer sponsor, statewide, ansonia"
+      "tags": "apprenticeship, teen resources, job training, paid on the job training, employer sponsor, statewide connecticut, ansonia, ashford, eastern connecticut"
     },
     {
       "id": "rec2SIrCb68ocymUa",
@@ -18971,20 +19063,24 @@
       "specificType": "Caregiver information, respite, training, support groups, and possible help paying for certain services",
       "town": "Statewide",
       "ages": "Adult caregivers of older adults or people with dementia; some grandparents and older relative caregivers",
-      "availability": "A local Area Agency on Aging reviews needs and eligibility. Some services depend on income, need, and available funding.",
+      "availability": "A local Area Agency on Aging completes an assessment and reviews eligibility. Senior Resources serves Ashford and provides an online application route. Services, funding and support-group availability are not guaranteed.",
+      "cost": "Information and referral are available through the Area Agency on Aging. Respite and supplemental services may require an income-based cost-share contribution and depend on eligibility and available funding.",
       "website": "https://portal.ct.gov/ads/knowledge-base/articles/independent-living-services/healthy-living-services/national-family-caregiver-support-program",
-      "contact": "1-800-994-9422",
+      "contact": "Statewide referral: 1-800-994-9422; Senior Resources Eastern Connecticut: 860-887-3561 or 800-690-6998",
       "townsServed": [
-        "Statewide (all of Connecticut)"
+        "Statewide (all of Connecticut)",
+        "Ashford"
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-08-25",
-      "notes": "Official Connecticut Aging and Disability Services source verified 2026-08-25. The program offers several forms of caregiver help, not only support groups.",
+      "notes": "Connecticut's National Family Caregiver Support Program may provide caregiver information, training, support groups, respite and limited supplemental help. For Ashford, Senior Resources is the Eastern Connecticut Area Agency on Aging contact. The current regional page states that caregivers age 18 or older who provide informal care to a person age 60 or older may be assessed for traditional or self-directed respite. Some older relative caregivers and caregivers of people with disabilities may qualify under separate program rules. Current support-group dates, application processing time, funded-service capacity, required documents, language or ASL access, transportation, evening or weekend contact, denial alternatives and follow-up length were not published.",
+      "registrationStatus": "Rolling / Ongoing",
       "servicesOffered": [
         "Caregiver Support",
         "Elder Care"
       ],
-      "tags": "caregiver support group, senior services, caregiver support"
+      "lastVerified": "2026-11-29",
+      "tags": "caregiver support group, family caregiver support, respite care, caregiver training, older adult care, dementia caregiver, grandparent caregiver, disability caregiver, eastern connecticut, ashford"
     },
     {
       "id": "recbjeZZyrmUE4jxG",
@@ -22133,6 +22229,47 @@
         "Preschool / Pre-K"
       ],
       "tags": "center-based daycare, family resources, childcare, putnam"
+    },
+    {
+      "id": "recOkYmBfUPbiUWqT",
+      "name": "Quinebaug Middle College Magnet High School",
+      "track": "Teens & High School",
+      "category": "College Access / Readiness",
+      "specificType": "A no-cost public magnet high school where students earn a high school diploma while taking college courses and earning transferable CT State Community College credits.",
+      "town": "Danielson; open to Connecticut students, including Ashford residents",
+      "address": "742 Upper Maple Street, Danielson, CT 06239",
+      "ages": "Connecticut students who have successfully completed eighth grade and are prepared for an independent middle-college setting. Admission may use a lottery and waitlist.",
+      "hours": "Monday-Thursday 8:00 a.m.-3:00 p.m.; Friday 8:00 a.m.-noon.",
+      "availability": "The current application is available in English and Spanish. The application PDF revised September 14, 2026 states a February 26, 2027 deadline. Admission is not guaranteed and may use a lottery and waitlist.",
+      "cost": "No cost. QMC states that high-school tuition, college-course tuition and books are covered.",
+      "website": "https://qmc.hs.eastconn.org/admissions",
+      "contact": "Melissa Jacobs, School Counselor: mjacobs@eastconn.org; 860-932-4100",
+      "townsServed": [
+        "Statewide (all of Connecticut)",
+        "Ashford"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-29",
+      "notes": "QMC is open to Connecticut high-school students and offers early-college coursework, transferable credits, six learning pathways and application assistance through the school counselor. The application requires signatures and supporting records, including academic, attendance, discipline, health and recommendation materials. The current homepage labels the application 2026-2027, while the application PDF states a February 26, 2027 deadline; families should confirm the intended entry year. Transportation is provided within EASTCONN's service area, but Ashford-specific routing, current seat capacity, lottery timing, disability-plan placement, language support beyond the Spanish application, application follow-up and alternatives if not selected were not fully published.",
+      "registrationStatus": "Open",
+      "servicesOffered": [
+        "College Access / Readiness"
+      ],
+      "programYear": "Current application deadline: February 26, 2027",
+      "lastVerified": "2026-11-29",
+      "gradeRange": "9-12",
+      "schoolDistrict": "EASTCONN",
+      "programSetting": [
+        "Public School",
+        "Magnet School"
+      ],
+      "teenOpportunity": [
+        "College Readiness"
+      ],
+      "tags": "college readiness, early college, free college credits, magnet high school, public high school, college courses, career pathways, application assistance, ashford, statewide connecticut",
+      "accessDetails": [
+        "Free"
+      ]
     },
     {
       "id": "rec0lOLn2SOE4GAS4",

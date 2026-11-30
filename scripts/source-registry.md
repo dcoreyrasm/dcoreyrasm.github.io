@@ -139,7 +139,6 @@ now.
   wolcott.cttech.org                 1  2026-08-31   Teens & High School
   platt.cttech.org                   1  2026-08-31   Teens & High School
   townofprospect.gov                 1  2026-08-31   Elder Care
-  seniorresourcesec.org              1  2026-08-31   Elder Care
   sharonhcc.com                      1  2026-08-31   Elder Care
   swcaa.org                          1  2026-08-31   Elder Care
   suffieldrhc.com                    1  2026-08-31   Elder Care
@@ -301,7 +300,6 @@ now.
   ucpect.org                         2  2026-11-25   Family & Childcare
   abilitybeyond.org                  1  2026-11-25   Food & Basic Needs
   accessaccounting.org               1  2026-11-25   Family & Childcare
-  alwayshome.org                     1  2026-11-25   Family & Childcare
   asdcommunityinterpreting.com       1  2026-11-25   Family & Childcare
   b1c.org                            1  2026-11-25   Family & Childcare
   burnhamlibrary.org                 1  2026-11-25   Family & Childcare
@@ -488,7 +486,6 @@ now.
   cil.org                            1  2026-11-28   Elder Care
   chrhealth.org                      1  2026-11-28   Health & Dental
   ctbar.org                          1  2026-11-28   Food & Basic Needs
-  birth23.org                        1  2026-11-28   Family & Childcare
   covenantsoupkitchen.org            1  2026-11-28   Food & Basic Needs
   coventrypublicschools.org          1  2026-11-28   Food & Basic Needs
   ehhd.org                           1  2026-11-28   Health & Dental
@@ -521,7 +518,9 @@ now.
   griffinhealth.org                  3  2026-11-29   Health & Dental
   bgc-lnv.org                        3  2026-11-29   Family & Childcare
   aarp.org                           2  2026-11-29   Elder Care
+  alwayshome.org                     2  2026-11-29   Family & Childcare
   ansonia.org                        2  2026-11-29   Family & Childcare
+  seniorresourcesec.org              2  2026-11-29   Elder Care
   petsafetyct.org                    2  2026-11-29   Pet Care & Resources
   cornellscott.org                   2  2026-11-29   Health & Dental
   irisct.org                         2  2026-11-29   Family & Childcare
@@ -533,8 +532,11 @@ now.
   ansoniahousing.com                 1  2026-11-29   Food & Basic Needs
   ansonialibrary.org                 1  2026-11-29   Family & Childcare
   resources.finalsite.net            1  2026-11-29   Family & Childcare
+  school.ashfordct.org               1  2026-11-29   Family & Childcare
+  ashfordtownhall.org                1  2026-11-29   Family & Childcare
   bhcare.org                         1  2026-11-29   Health & Dental
   cafafct.org                        1  2026-11-29   Family & Childcare
+  birth23.org                        1  2026-11-29   Family & Childcare
   cttechact.com                      1  2026-11-29   Family & Childcare
   midfairfieldcounty.dressforsuccess.org   1  2026-11-29   Family & Childcare
   evictionhelpct.org                 1  2026-11-29   Food & Basic Needs
@@ -542,6 +544,7 @@ now.
   irs.gov                            1  2026-11-29   Food & Basic Needs
   benefitscheckup.org                1  2026-11-29   Elder Care
   nhlegal.org                        1  2026-11-29   Food & Basic Needs
+  qmc.hs.eastconn.org                1  2026-11-29   Teens & High School
   salvationarmyusa.org               1  2026-11-29   Food & Basic Needs
   seniorplanet.org                   1  2026-11-29   Elder Care
   nhvnavigator.com                   1  2026-11-29   Food & Basic Needs
@@ -572,9 +575,9 @@ not have yet shows up. Most will not become a listing themselves.
 
 WHAT THIS LIST DOES NOT COVER
 
-Only 803 of 1209 listings (66%) carry a Website, so
+Only 808 of 1213 listings (67%) carry a Website, so
 everything above is built from that third of the directory. The other
-406 have no URL recorded at all, which means nobody -- not you,
+405 have no URL recorded at all, which means nobody -- not you,
 not Darice, not a parent -- can go back and check them. They are permanently
 unverifiable in their current state.
 
@@ -582,7 +585,7 @@ So when you deepen an existing listing, recording its Website is worth more
 than almost anything else you could add. It is what makes a listing checkable
 ever again, and it is what puts the site into this queue.
 
-32 of the 525 domains here have never had a Last Verified on
+32 of the 528 domains here have never had a Last Verified on
 any of their listings. Those sit at the top of the list for a reason: we do
 not know whether they were ever right, only that they were right once.
 ```
