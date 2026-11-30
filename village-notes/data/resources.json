@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-30T06:12:56.556Z",
+  "generated": "2026-11-30T12:07:52.371Z",
   "source": {
     "base": "appxUByKs5ULrDZQp",
     "table": "tbltzLo6IdBIfjkL7",
     "filter": "OR({Moderation Status} = \"Published\",AND({Submitted By} = \"Village Notes Research\",{Source Type} != \"\",{Moderation Status} != \"Flagged\",{Moderation Status} != \"Removed\"))"
   },
-  "count": 1213,
+  "count": 1217,
   "tracks": [
     "Elder Care",
     "Family & Childcare",
@@ -174,6 +174,7 @@
     "Bridgeport, Fairfield County",
     "Bridgeport, Fairfield, Stratford, Trumbull",
     "Bridgeport, Stamford, Norwalk and New Haven",
+    "Bridgeport; 23 participating school sites",
     "Bridgeport; Mozaic Hospice service listing includes Ansonia",
     "Bridgeport; regional clinical service with no residency limit published",
     "Bridgewater",
@@ -3234,6 +3235,36 @@
       "tags": "thanksgiving meal, free holiday food, community meal, bridgeport"
     },
     {
+      "id": "recvmGyeGP8WOkYh4",
+      "name": "Bridgeport Animal Control Adoption Program",
+      "track": "Pet Care & Resources",
+      "category": "Adoption & Rescue",
+      "specificType": "Municipal shelter adoption applications for dogs, cats, and exotic animals",
+      "town": "Bridgeport",
+      "address": "236 Evergreen Street, Bridgeport, CT",
+      "ages": "Prospective adopters; housing documentation and shelter approval are required",
+      "hours": "Current public adoption and shelter hours are not listed on the city page.",
+      "availability": "Adoptable animals are listed through the shelter's Petfinder and Facebook pages. Application approval and availability of a specific animal are not guaranteed.",
+      "cost": "Adoption fees are not listed on the current city page.",
+      "website": "https://www.bridgeportct.gov/government/departments/police-department/animal-control",
+      "contact": "203-576-7727; animal.shelter@bridgeportct.gov",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-30",
+      "notes": "Applicants may send a completed application by email or fax. The city requires proof of home ownership or a notarized landlord letter or lease. Staff review applications for preapproval before a meet-and-greet. Current fees, regular adoption hours, processing time, transportation, accessibility, language support, and same-day pickup are not stated.",
+      "registrationStatus": "Rolling / Ongoing",
+      "servicesOffered": [
+        "Adoption & Rescue"
+      ],
+      "programYear": "Current",
+      "lastVerified": "2026-11-30",
+      "animals": [
+        "Dogs",
+        "Cats",
+        "Exotic Pets"
+      ],
+      "tags": "pet adoption, animal shelter, dogs, cats, exotic pets, adoption application, bridgeport"
+    },
+    {
       "id": "recIGHFWye7kXSTb9",
       "name": "Bridgeport Boe At Barnum School",
       "track": "Family & Childcare",
@@ -3760,6 +3791,59 @@
       "event": "Comic & Manga Hour, December1,4–5PM Eastern; no registration; confirm age19 eligibility",
       "eventDate": "2026-12-01",
       "tags": "library events, teen activities, comics, manga, anime, bridgeport"
+    },
+    {
+      "id": "recapTNqWOvlBLzjj",
+      "name": "Bridgeport Lighthouse Afterschool Program",
+      "track": "Family & Childcare",
+      "category": "Afterschool Enrichment",
+      "specificType": "City-sponsored afterschool education, arts, recreation, homework support, and middle-school enrichment at participating school sites",
+      "town": "Bridgeport; 23 participating school sites",
+      "ages": "Bridgeport students at participating schools; Bridgeport Youth Club activities are offered for grades 6–8 at most sites",
+      "hours": "School dismissal–5:30 PM when school is in session; late pickup to 6:00 PM is available for an additional fee.",
+      "availability": "Rolling enrollment is accepted during the 2026–2027 school year based on availability at the selected site.",
+      "cost": "Sliding scale of $5–$15 per child per week based on household income, plus a $25 nonrefundable deposit. Late pickup costs extra. Sibling discount and scholarships are listed.",
+      "website": "https://www.bridgeportct.gov/government/departments/youth-services/lighthouse-program",
+      "contact": "203-576-7252; contact the coordinator at the selected school site",
+      "townsServed": [
+        "Bridgeport"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-30",
+      "notes": "Families download the registration form and bring the completed form to the coordinator at the selected school. Income documentation is requested for the subsidized fee; families without listed income documents pay the maximum weekly fee. The city states that no child is turned away based on ability to pay. Site activities vary. Transportation, Care 4 Kids acceptance, disability accommodations, language support, current site capacity, and a formal alternative when a site is full are not stated.",
+      "registrationStatus": "Rolling / Ongoing",
+      "financialAid": "Yes",
+      "transportation": "Not Confirmed",
+      "schoolDayCoverage": "Partial Day",
+      "servicesOffered": [
+        "After-School Care",
+        "Afterschool Enrichment",
+        "Arts Enrichment",
+        "Literacy / Tutoring",
+        "Sports Enrichment"
+      ],
+      "meals": "Meals Only",
+      "daysOffered": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "scheduleWindow": [
+        "After School"
+      ],
+      "programLength": "2–3 Hours",
+      "startTime": "School dismissal",
+      "endTime": "5:30 PM",
+      "residency": "Residents Only",
+      "siblingDiscount": "Yes",
+      "programYear": "2026-2027 School Year",
+      "lastVerified": "2026-11-30",
+      "programSetting": [
+        "Public School"
+      ],
+      "tags": "after school, homework help, arts, music, sports, science, reading, cooking, middle school, sliding scale, scholarships, bridgeport"
     },
     {
       "id": "recvcD90Uu6Z6spr2",
@@ -5105,6 +5189,60 @@
         "Toddler Care"
       ],
       "tags": "center-based daycare, childcare, hartford"
+    },
+    {
+      "id": "recLBVsjLazDO14l6",
+      "name": "Cardinal Shehan Center After School and Saturday Program",
+      "track": "Family & Childcare",
+      "category": "Afterschool Enrichment",
+      "specificType": "Homework help, arts, recreation, swimming, computers, cooking, photography, field trips, and Saturday activities",
+      "town": "Bridgeport",
+      "address": "1494 Main Street, Bridgeport, CT 06604",
+      "ages": "Kindergarten–grade 8; separate Saturday open recreation is listed for high school students",
+      "hours": "Weekday activities generally run between 2:00 and 5:30 PM; Saturday activities generally run 10:00 AM–2:00 PM. Individual activity schedules vary.",
+      "availability": "Registration forms for 2026–2027 are posted, but current capacity and placement timing are not stated.",
+      "cost": "The current program page does not list the K–8 membership cost. Separate high-school Saturday open recreation is listed at $5 per day.",
+      "website": "https://www.shehancenter.org/programs/after-school-saturday-program/",
+      "contact": "203-336-4468; frontdesk@shehancenter.org",
+      "townsServed": [
+        "Bridgeport"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-30",
+      "notes": "Families may register at the center or contact staff by phone or email. The provider states that this program is exempt from day-care-center licensure under Connecticut Public Act 11-193. Current K–8 membership cost, capacity, required documents, meals, transportation, financial assistance, language support, disability accommodations, and alternatives when full are not stated.",
+      "registrationStatus": "Not Confirmed",
+      "financialAid": "Not Confirmed",
+      "transportation": "Not Confirmed",
+      "schoolDayCoverage": "Partial Day",
+      "servicesOffered": [
+        "After-School Care",
+        "Afterschool Enrichment",
+        "Arts Enrichment",
+        "Literacy / Tutoring",
+        "Sports Enrichment"
+      ],
+      "meals": "Not Confirmed",
+      "daysOffered": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "scheduleWindow": [
+        "After School",
+        "Weekend"
+      ],
+      "programLength": "Varies",
+      "licensing": "Other Exempt",
+      "residency": "Not Confirmed",
+      "programYear": "2026-2027 School Year",
+      "lastVerified": "2026-11-30",
+      "programSetting": [
+        "Community Center"
+      ],
+      "tags": "after school, saturday program, homework help, arts and crafts, swimming, computers, cooking, photography, sports, bridgeport"
     },
     {
       "id": "recHtp9bvnFeAzcjp",
@@ -17626,6 +17764,59 @@
       "tags": "center-based daycare, childcare, norwich"
     },
     {
+      "id": "recDKla3iuPQXpNBr",
+      "name": "McGivney Community Center After School Program",
+      "track": "Family & Childcare",
+      "category": "Afterschool Enrichment",
+      "specificType": "Homework support, arts and crafts, cooking, computers, recreation, financial literacy, youth council, and school-vacation programming",
+      "town": "Bridgeport",
+      "address": "338 Stillman Street, Bridgeport, CT 06608",
+      "ages": "Grades K–8",
+      "hours": "Monday–Friday, 2:30–5:30 PM during the 2026–2027 school year",
+      "availability": "Registration continues throughout the school year as space allows. Current openings are not guaranteed.",
+      "cost": "$80 per month per person for the 2026–2027 school year. Other fees or financial assistance are not stated.",
+      "website": "https://mcgivney.org/programs/after-school-program/",
+      "contact": "203-333-2789",
+      "townsServed": [
+        "Bridgeport"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-30",
+      "notes": "The current provider page labels the program 2026–2027 and confirms registration continues as space allows. The same page lists an end date of June 4, 2026, which conflicts with the stated school year, so the exact ending date is not treated as verified. Meals, transportation, Care 4 Kids, scholarships, language support, disability accommodations, required documents, and alternatives when full are not stated.",
+      "registrationStatus": "Rolling / Ongoing",
+      "financialAid": "Not Confirmed",
+      "transportation": "Not Confirmed",
+      "schoolDayCoverage": "Partial Day",
+      "servicesOffered": [
+        "After-School Care",
+        "Afterschool Enrichment",
+        "Arts Enrichment",
+        "Literacy / Tutoring",
+        "School Vacation Care"
+      ],
+      "meals": "Not Confirmed",
+      "daysOffered": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "scheduleWindow": [
+        "After School"
+      ],
+      "programLength": "2–3 Hours",
+      "startTime": "2:30 PM",
+      "endTime": "5:30 PM",
+      "residency": "Not Confirmed",
+      "programYear": "2026-2027 School Year",
+      "lastVerified": "2026-11-30",
+      "programSetting": [
+        "Community Center"
+      ],
+      "tags": "after school, homework help, arts and crafts, cooking, computers, recreation, financial literacy, school vacation, bridgeport"
+    },
+    {
       "id": "recmJC1J2hc5utcQc",
       "name": "Meadow Gardens Affordable Apartments Waitlist",
       "track": "Food & Basic Needs",
@@ -18568,6 +18759,8 @@
       "address": "4200 Park Avenue, Bridgeport, CT 06604",
       "ages": "Older adults with physical challenges, chronic health conditions, memory changes, or daytime support needs",
       "hours": "Monday–Friday, 8:00 AM–4:30 PM",
+      "availability": "Current intake, capacity, waitlist, and admission decision timing are not published. Contact the Bridgeport program for an assessment and current availability.",
+      "cost": "Daily all-inclusive fee plus a small transportation fee; exact amounts are not published. Private pay and several funding routes may apply.",
       "website": "https://www.mozaicsl.org/services/day-services/adult-day-program",
       "contact": "203-365-6470; adultday@mozaicsl.org",
       "townsServed": [
@@ -18575,17 +18768,36 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-08-31",
-      "notes": "The program supports continued living at home and gives family caregivers reliable daytime respite.",
+      "notes": "The current provider page confirms a certified medical-model program with nursing, medication management, personal care, therapeutic activities, individualized care plans, light breakfast, hot lunch, snacks, and wheelchair-accessible transportation. Participants may attend up to five weekdays with flexible scheduling. Possible payment routes include private pay, Connecticut Home Care Program for Elders, caregiver or dementia respite programs, Veterans Affairs, long-term care insurance, and scholarships. Eligibility for each funding source and current scholarship funds must be confirmed. Required documents, language access, evening or weekend service, and alternatives when no place is available are not stated.",
+      "registrationStatus": "Not Confirmed",
+      "financialAid": "Not Confirmed",
       "transportation": "Yes",
+      "schoolDayCoverage": "Full Workday",
       "servicesOffered": [
+        "Adult Day Program",
         "Elder Care",
         "Caregiver Support",
-        "Transportation"
+        "Transportation",
+        "Medication Administration"
       ],
       "meals": "Breakfast, Lunch, and Snack",
+      "daysOffered": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "scheduleWindow": [
+        "Full Day"
+      ],
+      "programLength": "Full Day",
+      "startTime": "8:00 AM",
+      "endTime": "4:30 PM",
       "accessibility": "Wheelchair-accessible transportation is available.",
-      "lastVerified": "2026-08-31",
-      "tags": "adult day program, senior services, transportation, childcare, bridgeport"
+      "programYear": "Current",
+      "lastVerified": "2026-11-30",
+      "tags": "adult day program, medical adult day, older adults, nursing care, medication management, caregiver respite, meals, wheelchair accessible transportation, bridgeport"
     },
     {
       "id": "reccdmDKj0sFKBe3x",
@@ -23092,7 +23304,9 @@
       "category": "Municipal/Parks & Rec Camp",
       "specificType": "Seaside Park, ages 5–10",
       "town": "Bridgeport",
+      "address": "Seaside Park, Bridgeport, CT",
       "hours": "June 29–August 21, 2026; Monday–Friday, 8:30 a.m.–2:45 p.m.",
+      "availability": "The 2026 cycle ended August 21, 2026. A 2027 cycle or registration date has not been announced on the current city page.",
       "cost": "$300",
       "website": "https://www.bridgeportct.gov/government/departments/parks-recreation/summer-camp-information",
       "contact": "203-576-7233 or 203-576-8080",
@@ -23101,7 +23315,7 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-08-25",
-      "notes": "Official City of Bridgeport page verified August 25, 2026. Camp is closed July 3.",
+      "notes": "The city page still lists the completed 2026 eight-week camp. That cycle served Bridgeport residents ages 5–10 and required an up-to-date medical physical. The listed $300 fee included a camp shirt, breakfast, lunch, and snack. No 2027 dates, registration information, accessibility details, transportation, or financial assistance are currently published.",
       "registrationStatus": "Past Cycle",
       "schoolDayCoverage": "Partial Day",
       "servicesOffered": [
@@ -23121,10 +23335,18 @@
       "programLength": "Full Day",
       "startTime": "8:30 AM",
       "endTime": "2:45 PM",
+      "registrationOpens": "2026-04-13",
       "residency": "Residents Only",
       "programYear": "Summer 2026",
-      "lastVerified": "2026-08-25",
-      "tags": "municipal/parks rec camp, summer camp, bridgeport"
+      "lastVerified": "2026-11-30",
+      "programSetting": [
+        "Parks & Recreation"
+      ],
+      "programTopics": [
+        "Arts",
+        "Sports"
+      ],
+      "tags": "summer day camp, parks and recreation, arts and crafts, athletics, swimming, meals, bridgeport residents, bridgeport"
     },
     {
       "id": "recuqyV5BDTvd8fuq",
