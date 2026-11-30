@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-29T18:05:49.615Z",
+  "generated": "2026-11-30T00:14:44.370Z",
   "source": {
     "base": "appxUByKs5ULrDZQp",
     "table": "tbltzLo6IdBIfjkL7",
     "filter": "OR({Moderation Status} = \"Published\",AND({Submitted By} = \"Village Notes Research\",{Source Type} != \"\",{Moderation Status} != \"Flagged\",{Moderation Status} != \"Removed\"))"
   },
-  "count": 1198,
+  "count": 1209,
   "tracks": [
     "Elder Care",
     "Family & Childcare",
@@ -372,6 +372,7 @@
     "Statewide",
     "Statewide (all of Connecticut)",
     "Statewide (national program)",
+    "Statewide / Online",
     "Statewide advice and self-help; full representation is limited to currently listed towns and special eligibility groups. Ansonia is not in the current covered-town list.",
     "Statewide Connecticut",
     "Statewide Connecticut eligibility",
@@ -592,6 +593,50 @@
         "Paid Youth Employment"
       ],
       "tags": "magnet / specialty school, teen resources, high school, hartford"
+    },
+    {
+      "id": "reckhC20U9I9RSwbo",
+      "name": "AARP Family Caregiving Resources",
+      "track": "Elder Care",
+      "specificType": "Caregiver information, free care guides, legal checklists and one-on-one resource-line support for members and nonmembers. Helps families find information and care options; does not itself guarantee hands-on care, funding or placement.",
+      "town": "Statewide / Online",
+      "ages": "Family caregivers",
+      "cost": "Free guides and resource-line support; paid AARP membership not required.",
+      "website": "https://www.aarp.org/caregiving/",
+      "contact": "877-333-5885 (English); 888-971-2013 (Spanish)",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-29",
+      "lastVerified": "2026-11-29",
+      "tags": "aarp, caregiver support, family caregivers, care guides, nonmembers, elder care"
+    },
+    {
+      "id": "recbX6gzonCyG6Y4w",
+      "name": "AARP Foundation Connect2Affect",
+      "track": "Elder Care",
+      "specificType": "Public information, a social-isolation self-assessment and a ZIP-code directory of free or reduced-cost community services. The assessment requires first name, last name, email and ZIP code; requesting results includes agreement to receive AARP Foundation emails. Individual referred services have separate fees and eligibility rules. No paid membership prompt was shown on the public information pages.",
+      "town": "Statewide / Online",
+      "cost": "Public information and directory access; referred service costs vary. Assessment requires personal details and email consent.",
+      "website": "https://connect2affect.org/",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-29",
+      "lastVerified": "2026-11-29",
+      "tags": "connect2affect, aarp foundation, social isolation, loneliness, older adults, social connection, local assistance"
+    },
+    {
+      "id": "recEqxIn9YJpfoTJV",
+      "name": "AARP Fraud Watch Network Helpline",
+      "track": "Elder Care",
+      "specificType": "Free scam and fraud guidance for members and nonmembers. Specialists help identify scams and explain next steps. This service does not investigate cases or recover money.",
+      "town": "Statewide / Online",
+      "ages": "People affected by scams and their families",
+      "hours": "Monday-Friday, 8 a.m.-8 p.m. Eastern",
+      "cost": "Free; AARP membership not required.",
+      "website": "https://www.aarp.org/money/scams-fraud/helpline/",
+      "contact": "877-908-3360",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-29",
+      "lastVerified": "2026-11-29",
+      "tags": "aarp, fraud watch, scam help, fraud prevention, nonmembers, financial safety"
     },
     {
       "id": "recRsETDY0S2Pg6sk",
@@ -1040,7 +1085,7 @@
       "address": "117 Washington Avenue, Suite 17, North Haven, CT 06473",
       "ages": "Older adults, individuals with disabilities, and their caregivers",
       "hours": "Contact for current office hours",
-      "availability": "Call or use the online contact route for service coordination. Counselors offer benefit screening, application help and person-centered assessment at home or at the agency. Current caseload and appointment timing require confirmation.",
+      "availability": "Caregiver-support and respite services require an assessment before services begin. The current application asks for a completed form, proof of age when required, and proof of an Alzheimer’s or related-dementia diagnosis for the Statewide Respite Care Program. Application-completion help is available by phone. Services and funding are not guaranteed.",
       "cost": "Service coordination is free for all Connecticut residents; costs for other services vary.",
       "website": "https://www.aoascc.org/",
       "contact": "(203) 785-8533",
@@ -1068,18 +1113,43 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-08-08",
-      "notes": "The Agency on Aging of South Central Connecticut serves Ansonia and other Greater New Haven and lower Valley towns. Information counselors help older adults, people with disabilities and caregivers locate state, federal and community programs. The official caregiver page checked November 28, 2026 confirms a virtual caregiver support group on the second Tuesday monthly from 3:30-5 p.m., with phone or email registration. It also describes respite and caregiver-support programs. The public page does not confirm a support-group fee, capacity, documents, all caregiver eligibility rules, languages or interpreters, ASL, accessible meeting features, evening or weekend alternatives, denial alternatives or follow-up duration. Current official referral and support-at-home pages confirm benefits eligibility screening, help completing applications, person-centered planning and comprehensive assessments in the home or at the agency. Counselors help older adults, people with disabilities and caregivers plan community-based supports and connect with programs. Exact income or program eligibility depends on the service. Current caseload, appointment timing, home-visit availability, languages or interpreter request, ASL, physical access, evening or weekend options, alternate route if a program denies service and duration of follow-up remain unverified.",
+      "notes": "The Agency on Aging of South Central Connecticut serves Ansonia and other Greater New Haven and lower Valley towns. Information counselors help older adults, people with disabilities and caregivers locate state, federal and community programs. Current provider pages confirm benefits screening, application help, person-centered planning, home or agency assessments, caregiver counseling, a monthly virtual support group and respite planning. Respite may include adult day care, home health aides, homemakers, companions, skilled nursing, transportation, errands, or short-term residential care, depending on eligibility and available funding. The Connecticut Statewide Respite Care Program requires an Alzheimer’s or related-dementia diagnosis and financial eligibility. The National Family Caregiver Support Program has separate caregiver and care-recipient rules, including some older relative caregivers. Current service capacity, wait time, interpreter or ASL arrangements, evening or weekend help, denial alternatives and follow-up length are not published.",
       "registrationStatus": "Rolling / Ongoing",
       "servicesOffered": [
         "Caregiver Support",
         "Disability Support",
         "Elder Care"
       ],
-      "lastVerified": "2026-11-28",
-      "tags": "geriatric care manager, senior services, benefits screening, application help, person-centered planning, home assessment, caregiver support, caregiver respite, service coordination, older adults, disability support, ansonia, south central connecticut",
+      "lastVerified": "2026-11-29",
+      "tags": "geriatric care manager, senior services, benefits screening, application help, person-centered planning, home assessment, caregiver support, caregiver respite, dementia respite, caregiver support group, service coordination, older adults, disability support, ansonia, south central connecticut",
       "accessDetails": [
         "Free"
       ]
+    },
+    {
+      "id": "recK5v60F3pbHW1nm",
+      "name": "AgeWell at Ansonia Senior Center: December 3, 2026",
+      "track": "Health & Dental",
+      "category": "Health Screening Program",
+      "specificType": "Free blood-pressure screening, consultation and older-adult health education",
+      "town": "Ansonia",
+      "address": "Ansonia Senior Center, 65 Main Street, Ansonia, CT 06401",
+      "ages": "Older adults and other eligible Senior Center attendees; exact age and residency rules are not published on the event page.",
+      "hours": "Thursday, December 3, 2026, 1:30 PM-2:30 PM Eastern.",
+      "availability": "Registration is required by telephone. Current capacity and waitlist information are not published.",
+      "cost": "Free",
+      "website": "https://www.griffinhealth.org/events-calendar/agewell-at-ansonia-senior-center-12-3-26/?occurrence=2026-12-03",
+      "contact": "Register: 203-736-5933",
+      "townsServed": [
+        "Ansonia"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-29",
+      "notes": "Griffin Health and the Agency on Aging of South Central Connecticut list free blood-pressure screenings and consultation during this dated AgeWell session. The program description also includes a presentation about the positive effects of singing and humming. No other onsite tests are confirmed. The page does not publish identification requirements, transportation, childcare, language or ASL support, disability accommodations, walk-in access or an alternative if registration is full.",
+      "lastVerified": "2026-11-29",
+      "event": "Free AgeWell blood-pressure screening and consultation, 1:30 PM-2:30 PM",
+      "eventDate": "2026-12-03",
+      "tags": "free health screening, blood pressure screening, senior health, older adults, health education, agewell, ansonia senior center, dated event, december 2026, registration required"
     },
     {
       "id": "rec57qNoWryQN0HA5",
@@ -8207,6 +8277,7 @@
       "category": "Low-Cost Veterinary Clinic",
       "specificType": "Financial assistance voucher program, not a veterinary clinic. Approved applicants receive a voucher for care at a participating veterinary hospital.",
       "town": "Statewide",
+      "availability": "Applications are accepted for a limited pool of 10 vouchers per month. An eligible application that does not receive a voucher rolls into the following month. A voucher does not guarantee a veterinary appointment, and it is not for emergency or already completed care.",
       "cost": "Eligible Connecticut residents receiving public assistance may receive a $125 veterinary-care voucher. Limited to 10 vouchers per month, two pets per household, and one voucher per pet per year. Not for emergency care.",
       "website": "https://petsafetyct.org/cap/",
       "contact": "860-635-7770; president@petsafetyct.org",
@@ -8214,12 +8285,13 @@
         "Statewide (all of Connecticut)"
       ],
       "submittedBy": "Village Notes Research",
-      "notes": "Official FAQ verified 2026-11-26: https://petsafetyct.org/companion-assistance-program-faq/ . Connecticut residents with low income or public assistance may apply with income documentation. $125 voucher per pet every 12 months, maximum two pets per household. Participating practices only; use within 60 days. Not for emergency, urgent, next-day, or already completed care. Typical mailing time 5-10 business days. Paper applications: 860-635-7770.",
+      "notes": "Connecticut residents who receive public assistance may apply with proof of income or eligibility. The program provides a $125 voucher per pet, limited to two pets per household and one voucher per pet every 12 months. Vouchers are valid for 60 days and must be used at a participating veterinary hospital. The current provider list includes Ansonia Westfield Veterinary Hospital in Ansonia and Ansonia Seymour Veterinary Hospital in Seymour. Only 10 vouchers are distributed each month. Applications that do not receive a voucher roll into the following month. The voucher is not intended for emergency, urgent, next-day or already completed care. Applicants who cannot use the online form may request another submission method by phone or email.",
+      "registrationStatus": "Rolling / Ongoing",
       "servicesOffered": [
         "Low-Cost Veterinary Clinic"
       ],
-      "lastVerified": "2026-11-26",
-      "tags": "low-cost veterinary clinic, pet services"
+      "lastVerified": "2026-11-29",
+      "tags": "veterinary financial assistance, low-cost veterinary care, pet care voucher, pet medical costs, public assistance, income documentation, dogs, cats, companion animals, participating veterinarians, ansonia, seymour, statewide connecticut, limited monthly vouchers, not emergency care"
     },
     {
       "id": "recxdkohINh3atbLJ",
@@ -15027,15 +15099,15 @@
       "category": "Legal/HR Resource",
       "specificType": "Official free basic tax-preparation locator and document checklist. Site-specific income and return-complexity scope; TCE emphasizes older taxpayers/retirement. Seasonal AARP locator included. Does not guarantee current appointments or legal representation.",
       "town": "National locator including Connecticut",
-      "availability": "Use the official locator or telephone number to find a current participating site. Services and return types vary by site. The 2027 Connecticut site list and Andover-area appointments were not yet confirmed.",
+      "availability": "Use the official locator to find a participating site. AARP Foundation Tax-Aide does not require AARP membership. Its 2027 service page says service generally runs February 1-April 15; local Connecticut appointments, locations and opening dates must be confirmed individually.",
       "cost": "Free qualifying basic preparation; confirm exact tax year/site terms.",
       "website": "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers",
       "contact": "800-906-9887; official VITA/TCE locator",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
       "notes": "Official IRS and Connecticut DRS pages rechecked November 28, 2026. VITA generally serves people within the published income limit, people with disabilities and people with limited English; TCE focuses on people age 60 and older and pension or retirement issues. IRS announced 2027 grants, but a funded network is not proof that a specific Andover-area site is open. Documents, appointment dates, languages, ASL, virtual options, return-complexity limits, bank-account alternatives, transport, denial alternatives and follow-up vary by site.",
-      "lastVerified": "2026-11-28",
-      "tags": "vita, tce, aarp tax aide, free tax filing, senior tax help, disability tax help, limited english tax help, tax preparation, site locator, connecticut"
+      "lastVerified": "2026-11-29",
+      "tags": "vita, tce, aarp tax aide, free tax filing, senior tax help, disability tax help, limited english tax help, tax preparation, site locator, connecticut, no aarp membership required"
     },
     {
       "id": "reccYDV7o4uJlVguG",
@@ -18878,6 +18950,20 @@
       "tags": "home daycare licensed, childcare, new haven"
     },
     {
+      "id": "receDFOWZKb58xM34",
+      "name": "National Council on Aging (NCOA)",
+      "track": "Elder Care",
+      "specificType": "National online resource for older adults and caregivers: benefits assistance, Medicare information, falls prevention, healthy aging, financial wellness, and work and retirement resources.",
+      "town": "Statewide / Online",
+      "ages": "Older adults and caregivers",
+      "website": "https://www.ncoa.org/",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-29",
+      "notes": "National online resource available to Connecticut residents. Provides information and tools for older adults and caregivers, with links to BenefitsCheckUp. Eligibility for individual benefits and programs varies. Official website: https://www.ncoa.org/.",
+      "lastVerified": "2026-11-29",
+      "tags": "ncoa, national council on aging, older adults, seniors, caregivers, benefits, medicare, falls prevention, healthy aging, retirement, financial wellness"
+    },
+    {
       "id": "recfeqVRPt58qn6zX",
       "name": "National Family Caregiver Support Program in Connecticut",
       "track": "Elder Care",
@@ -19022,6 +19108,33 @@
         "Toddler Care"
       ],
       "tags": "center-based daycare, childcare, naugatuck"
+    },
+    {
+      "id": "recQE4uEs69lOhrcp",
+      "name": "NCOA BenefitsCheckUp",
+      "track": "Elder Care",
+      "specificType": "Free, confidential benefits screening for older adults and people with disabilities. Finds programs for food, prescriptions, health care, housing, utilities and transportation. No registration required; each benefit has its own eligibility and application rules.",
+      "town": "Statewide / Online",
+      "ages": "Older adults, people with disabilities, and caregivers",
+      "cost": "Free; no registration or paid membership required.",
+      "website": "https://benefitscheckup.org/",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-29",
+      "lastVerified": "2026-11-29",
+      "tags": "benefitscheckup, ncoa, benefits screening, food assistance, prescriptions, utilities, housing, disability, seniors"
+    },
+    {
+      "id": "recqRuVFML1FNC30c",
+      "name": "NCOA Falls Free CheckUp",
+      "track": "Elder Care",
+      "specificType": "Free online fall-risk questionnaire and prevention information for older adults and caregivers. Results can be printed without providing an email address; email is optional for emailed results or reminders. Available in English and Spanish. Discuss results with a health care provider; this is not a diagnosis or an in-person assessment.",
+      "town": "Statewide / Online",
+      "cost": "Free; no email required to complete and print results.",
+      "website": "https://www.ncoa.org/tools/falls-free-checkup/",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-29",
+      "lastVerified": "2026-11-29",
+      "tags": "falls free checkup, ncoa, fall prevention, balance, seniors, caregiver, home safety"
     },
     {
       "id": "recFW22E1O1PikySz",
@@ -20859,6 +20972,33 @@
       "lastVerified": "2026-10-13",
       "foodType": "Senior Food Assistance",
       "tags": "senior food assistance, senior center, orange"
+    },
+    {
+      "id": "rec2tPoLDMhMgTmH6",
+      "name": "Our Companions Animal Rescue Adoption Program",
+      "track": "Pet Care & Resources",
+      "category": "Adoption & Rescue",
+      "specificType": "Personalized dog, cat, rabbit and small-animal adoption with a caseworker, pre-adoption counseling and continued support.",
+      "town": "Ashford",
+      "address": "46 Floeting Road, Ashford, CT 06278",
+      "ages": "Prospective pet adopters. Each application is reviewed for an appropriate match.",
+      "hours": "Adoption meetings are scheduled after application review. Sanctuary tours are offered Saturdays from 1:00 p.m. to 3:00 p.m.",
+      "availability": "Applications are accepted through the official website. A caseworker is generally assigned within two business days. A submitted application does not guarantee adoption or an available match.",
+      "cost": "No adoption fee is charged. Suggested donations are $75 per cat or $125 per pair; $125 per kitten or $200 per pair; $150 per dog or puppy; and $60 per rabbit or $100 per pair.",
+      "website": "https://www.ourcompanions.org/general-adoption-information/",
+      "contact": "Adoption team: 860-242-9999 ext. 302",
+      "townsServed": [
+        "Ashford"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-29",
+      "notes": "Animals receive a veterinary wellness exam, age-appropriate vaccinations, spay or neuter care, parasite treatment and, for most pets, a microchip before adoption. Meetings may take place at the Ashford sanctuary or the Manchester program center, depending on where the animal is staying. The sanctuary does not accept walk-in surrenders. Contact the helpline for rehoming options. Current wait time, language services, transportation help and detailed physical accessibility information are not published.",
+      "registrationStatus": "Rolling / Ongoing",
+      "servicesOffered": [
+        "Adoption & Rescue"
+      ],
+      "lastVerified": "2026-11-29",
+      "tags": "pet adoption, animal rescue, dog adoption, cat adoption, rabbit adoption, small animal adoption, adoption caseworker, pet matching, ashford sanctuary, post adoption support"
     },
     {
       "id": "rec7L3nW3I8loTG5E",
@@ -22892,6 +23032,20 @@
       "tags": "meal delivery, senior services, new haven"
     },
     {
+      "id": "rec8JwLexoP5IkG8y",
+      "name": "Senior Planet from AARP",
+      "track": "Elder Care",
+      "specificType": "Free online technology classes and resources designed for adults age 50 and older, including digital skills, online safety, AI, health and social connection. No paid AARP membership required. Check each class for registration, free account and device or phone access requirements.",
+      "town": "Statewide / Online",
+      "ages": "Adults age 50 and older",
+      "cost": "Free programs; no paid AARP membership required. Registration or a free account may be needed.",
+      "website": "https://seniorplanet.org/",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-29",
+      "lastVerified": "2026-11-29",
+      "tags": "senior planet, aarp, free classes, computer skills, digital literacy, ai classes, online safety, seniors, online learning"
+    },
+    {
       "id": "rece2HuDpVtEJ9YGU",
       "name": "Senior Resources Agency on Aging",
       "track": "Elder Care",
@@ -24497,6 +24651,37 @@
         "Toddler Care"
       ],
       "tags": "center-based daycare, childcare, waterbury"
+    },
+    {
+      "id": "recl3m9FKcw5XzxcQ",
+      "name": "TEAM Community Support Services and Application Assistance",
+      "track": "Food & Basic Needs",
+      "category": "Household Help",
+      "specificType": "Comprehensive intake, benefits application assistance, case management, employment support and housing-stability guidance",
+      "town": "Ansonia, Beacon Falls, Bethany, Derby, Milford, Orange, Oxford, Seymour, Shelton and Woodbridge",
+      "address": "Administrative office: 30 Elizabeth Street, Derby, CT 06418",
+      "ages": "Individuals and families seeking basic-needs or economic-stability support. Eligibility varies by program.",
+      "availability": "Contact TEAM for information and an appointment. Current appointment availability, response time and required documents are not published for the general intake.",
+      "cost": "The official page does not state a fee for intake or application assistance. Program costs and financial eligibility vary.",
+      "website": "https://teaminc.org/basic-needs-other-help/",
+      "contact": "203-736-5420; supportservices@teaminc.org",
+      "townsServed": [
+        "Ansonia",
+        "Beacon Falls",
+        "Bethany",
+        "Derby",
+        "Milford",
+        "Orange",
+        "Oxford",
+        "Seymour",
+        "Shelton",
+        "Woodbridge"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-29",
+      "notes": "TEAM confirms comprehensive intake, application help and ongoing communication for basic needs. Staff can help with SNAP and Medicaid applications, employment and training support, housing mediation, landlord communication, budgeting and referrals. The provider states that rental-arrearage, security-deposit and mortgage-assistance funds are currently exhausted. It does not publish general intake hours, a document list, evening or weekend appointments, language or ASL arrangements, disability accommodations, transportation, childcare or a denial alternative.",
+      "lastVerified": "2026-11-29",
+      "tags": "application help, case management, basic needs, snap application, medicaid application, housing support, landlord mediation, employment support, training support, financial stability, community action agency, ansonia, lower naugatuck valley"
     },
     {
       "id": "recBJPIIRpJ2nVSW1",
@@ -26838,6 +27023,32 @@
       "tags": "adult education, literacy classes, english classes, esl, citizenship preparation, immigrant support, ged preparation, digital literacy, free classes, day classes, evening classes, ansonia, shelton, reasonable accommodations"
     },
     {
+      "id": "recGW7euxMTVM7KkM",
+      "name": "Valley Transit District Shared-Ride and ADA Transportation",
+      "track": "Food & Basic Needs",
+      "category": "Disability & Accessibility Services",
+      "specificType": "Reservation-based shared rides, evening microtransit and ADA complementary paratransit",
+      "town": "Ansonia, Derby, Seymour and Shelton",
+      "address": "41 Main Street, Derby, CT 06418",
+      "ages": "General public riders within the district. ADA complementary paratransit requires certification and applies within the published service boundary.",
+      "hours": "Dial-A-Ride and ADA service: Monday-Friday 6:00 AM-5:30 PM; Dial-A-Ride weekends 8:00 AM-6:00 PM. VTD2GO microtransit: Monday-Friday 5:30 PM-11:30 PM. Holiday closures apply.",
+      "availability": "Reserve by calling dispatch, normally by the previous business day. Shared rides use a 30-minute pickup window. Current trip availability is not guaranteed.",
+      "cost": "Published one-way fare: $4.50 general public; $3.50 for work or school trips, riders age 60 and older, and ADA-certified riders. A ten-ride ADA ticket book is listed at $28.",
+      "website": "https://www.valleytransit.org/",
+      "contact": "Dispatch: 203-735-6408; ADA and administrative office: 203-735-6824",
+      "townsServed": [
+        "Ansonia",
+        "Derby",
+        "Seymour",
+        "Shelton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-11-29",
+      "notes": "Vehicles can accommodate wheelchairs and other mobility devices. Service is usually curb-to-curb, and riders may request door-to-door service when needed. Personal care attendants or escorts should be identified during booking. ADA applicants need a completed application, medical verification and an interview. The provider says complete ADA applications are processed within 21 days and explains presumptive eligibility when a decision is delayed. Language assistance, trip-specific availability and help completing the application are not published.",
+      "lastVerified": "2026-11-29",
+      "tags": "public transportation, shared ride, dial a ride, microtransit, ada paratransit, wheelchair accessible, door to door request, medical rides, work transportation, school transportation, ansonia, derby, seymour, shelton"
+    },
+    {
       "id": "recJRXlti6eYNWbyr",
       "name": "Valley YMCA Child Care Center",
       "track": "Family & Childcare",
@@ -28972,7 +29183,7 @@
       "address": "University Theatre, 222 York Street, New Haven, CT 06511",
       "ages": "Students in grades 8–12.",
       "hours": "Tuesdays November 17, November 24 and December 1, 2026, 5:30 PM–7:00 PM.",
-      "availability": "The official Yale event page still provides a registration link for the three-session series. Attendance capacity and accessibility arrangements are not stated.",
+      "availability": "The official Yale page lists the final session for December 1 and retains the registration link. Current acceptance and capacity are not published.",
       "cost": "Cost is not stated on the official event page. Pizza dinner and a take-home miniature LED light board are included.",
       "website": "https://onha.yale.edu/events/2026-11-17-theatre-magic-technical-designrigging-lighting-and-automation-technology",
       "contact": "yalepathways@yale.edu",
@@ -28981,7 +29192,7 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-07",
-      "notes": "Official Yale Office of New Haven Affairs page provides registration. Accessibility arrangements and cost are not stated.",
+      "notes": "The final session is scheduled for December 1, 2026, in New Haven. It is open to students in grades 8-12 and includes pizza and a take-home miniature LED light board. The official page does not state a geographic restriction, price, available space, language support, disability accommodations or transportation.",
       "servicesOffered": [
         "Afterschool Enrichment",
         "Arts Enrichment",
@@ -28991,10 +29202,10 @@
       "scheduleWindow": [
         "Evening"
       ],
-      "lastVerified": "2026-11-14",
-      "event": "Theatre Magic series, November 17–December 1",
-      "eventDate": "2026-11-17",
-      "tags": "teen program, high school students, middle school students, technical theatre, stage lighting, rigging, props, automation technology, arts enrichment, stem enrichment, yale pathways, new haven, november 2026"
+      "lastVerified": "2026-11-29",
+      "event": "Final Theatre Magic session, December 1, 2026",
+      "eventDate": "2026-12-01",
+      "tags": "teen program, high school students, middle school students, technical theatre, stage lighting, rigging, props, automation technology, arts enrichment, stem enrichment, yale pathways, new haven, december 2026"
     },
     {
       "id": "recWpaVcVmuFQZWje",
@@ -29006,19 +29217,24 @@
       "address": "101 Ashmun Street, New Haven, CT 06511",
       "ages": "Caregivers, families, community members, and nonprofit partners",
       "hours": "Thursday, December 3, 2026, 8:00–9:00 a.m. In-person and virtual attendance options.",
-      "availability": "Registration link is posted on the official event page. Breakfast is provided for in-person attendees.",
+      "availability": "Registration is available through the official event page. In-person capacity and virtual attendance limits are not published.",
       "cost": "Free",
       "website": "https://onha.yale.edu/events/2026-12-03-yale-university-community-breakfast",
+      "townsServed": [
+        "New Haven",
+        "Statewide (all of Connecticut)",
+        "Ansonia"
+      ],
       "submittedBy": "Village Notes Research",
-      "notes": "Official Yale Office of New Haven Affairs event. This is a dated caregiver education event, not an ongoing support group.",
+      "notes": "This free community event is open to the general public and offers in-person and virtual attendance. Breakfast is provided only for in-person attendees. The page does not publish registration capacity, language or ASL support, disability accommodations beyond Yale's general accessibility link, transportation, childcare or a recording option.",
       "servicesOffered": [
         "Caregiver Support",
         "Elder Care"
       ],
-      "lastVerified": "2026-11-21",
+      "lastVerified": "2026-11-29",
       "event": "Free dementia caregiver community breakfast",
       "eventDate": "2026-12-03",
-      "tags": "dementia caregiver support, alzheimer's caregiving, free community breakfast, new haven, virtual caregiver education",
+      "tags": "dementia caregiver support, alzheimer's caregiving, free community breakfast, new haven, virtual caregiver education, hybrid event, statewide online access, general public",
       "accessDetails": [
         "Free"
       ]

@@ -6,24 +6,24 @@ Measured from the published listings, so it is never out of date.
 ```
 WHERE THE DIRECTORY IS THIN — measured, not remembered.
 
-Measured on 2026-11-29. THESE FIGURES EXPIRE. They are recounted from the
+Measured on 2026-11-30. THESE FIGURES EXPIRE. They are recounted from the
 published listings on every sync, which is several times a day, and your own
 work is what moves them. Do not save any number here as a baseline or carry it
 between sessions: read them fresh from this section each time this brief is
 given to you, and if you are working from a remembered figure you are working
 from a gap that has already moved.
 
-1198 listings across 313 Connecticut towns of 169.
+1209 listings across 313 Connecticut towns of 169.
 
 That breadth is real. The depth behind it is the problem:
 
-  a website              792 / 1198   66%   the single most valuable gap: without a URL nobody can ever re-check the listing
-  operating hours        262 / 1198   22%   the specific promise on the front of the page
-  a real cost note       484 / 1198   40%   excludes the state-fee boilerplate
-  a real waitlist note   339 / 1198   28%   excludes the "contact the program directly" boilerplate
-  a verified date        738 / 1198   62%   without one we cannot tell fresh from forgotten
-  a phone or email       981 / 1198   82%
-  services tagged        727 / 1198   61%   what makes a listing findable beyond its one category
+  a website              803 / 1209   66%   the single most valuable gap: without a URL nobody can ever re-check the listing
+  operating hours        266 / 1209   22%   the specific promise on the front of the page
+  a real cost note       494 / 1209   41%   excludes the state-fee boilerplate
+  a real waitlist note   344 / 1209   28%   excludes the "contact the program directly" boilerplate
+  a verified date        749 / 1209   62%   without one we cannot tell fresh from forgotten
+  a phone or email       987 / 1209   82%
+  services tagged        728 / 1209   60%   what makes a listing findable beyond its one category
 
 A listing can carry a value and still say nothing. Two boilerplate lines were
 written onto hundreds of records by the original state import -- "Contact the
@@ -37,11 +37,11 @@ that sounds more specific than what you actually know.
 WEBSITE COVERAGE BY TRACK
 
   Family & Childcare      716 listings, 310 with a website (43%)
-  Food & Basic Needs      162 listings, 162 with a website (100%)
+  Food & Basic Needs      164 listings, 164 with a website (100%)
   Teens & High School     104 listings, 104 with a website (100%)
-  Pet Care & Resources     82 listings,  82 with a website (100%)
-  Elder Care               76 listings,  76 with a website (100%)
-  Health & Dental          58 listings,  58 with a website (100%)
+  Pet Care & Resources     83 listings,  83 with a website (100%)
+  Elder Care               83 listings,  83 with a website (100%)
+  Health & Dental          59 listings,  59 with a website (100%)
 
 WHY THE WEBSITE COLUMN COMES FIRST
 
@@ -54,8 +54,8 @@ AND THE GAP IS NOT WHERE IT LOOKS
 
 406 listings have no website. 406 of them -- every single one -- came from the
 one bulk import of Connecticut Office of Early Childhood childcare providers,
-which arrived without URLs. Of the 670 records written by
-research, 670 carry a website: 100%.
+which arrived without URLs. Of the 681 records written by
+research, 681 carry a website: 100%.
 
 So this is not a habit to correct. It is a bounded backfill of a known set,
 and the set is licensed childcare providers whose details came from the state.

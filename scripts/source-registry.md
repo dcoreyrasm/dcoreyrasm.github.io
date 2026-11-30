@@ -294,7 +294,6 @@ now.
   monitormyhealth.org                1  2026-11-20   Health & Dental
   nhp.sites.yale.edu                 1  2026-11-20   Health & Dental
   pillarcdc.com                      1  2026-11-20   Health & Dental
-  onha.yale.edu                      4  2026-11-21   Elder Care, Family & Childcare, Teens & High School
   thevillage.org                     2  2026-11-21   Family & Childcare
   stthomasnorwalk.org                1  2026-11-21   Family & Childcare
   svdpmission.org                    1  2026-11-21   Family & Childcare
@@ -462,7 +461,6 @@ now.
   vergnano.institute.uconn.edu       3  2026-11-28   Family & Childcare
   andoverconnecticut.org             2  2026-11-28   Elder Care, Family & Childcare
   ctfoodshare.org                    2  2026-11-28   Food & Basic Needs
-  petsafetyct.org                    2  2026-11-28   Pet Care & Resources
   cuvs.org                           2  2026-11-28   Pet Care & Resources
   justlikehomellc.com                2  2026-11-28   Elder Care
   lifehw.org                         2  2026-11-28   Food & Basic Needs, Teens & High School
@@ -472,7 +470,6 @@ now.
   faq.usps.com                       2  2026-11-28   Food & Basic Needs
   vcahospitals.com                   2  2026-11-28   Pet Care & Resources
   abundanceofjoylearningcenter.com   1  2026-11-28   Family & Childcare
-  aoascc.org                         1  2026-11-28   Elder Care
   bridgeporthospital.org             1  2026-11-28   Health & Dental
   ajcswct.com                        1  2026-11-28   Teens & High School
   andoverctchurch.org                1  2026-11-28   Food & Basic Needs
@@ -499,13 +496,11 @@ now.
   goldcoastmobilevet.com             1  2026-11-28   Pet Care & Resources
   habitat.org                        1  2026-11-28   Food & Basic Needs
   holeinthewallgang.org              1  2026-11-28   Family & Childcare
-  irs.gov                            1  2026-11-28   Food & Basic Needs
   bluebrookproperties.com            1  2026-11-28   Pet Care & Resources
   lifelinesupport.org                1  2026-11-28   Food & Basic Needs
   supportumbrella.org                1  2026-11-28   Food & Basic Needs
   ncaaact.org                        1  2026-11-28   Elder Care
   notredamehs.com                    1  2026-11-28   Teens & High School
-  ourcompanions.org                  1  2026-11-28   Pet Care & Resources
   overandoverct.com                  1  2026-11-28   Family & Childcare
   familyct.org                       1  2026-11-28   Family & Childcare
   psichapters.com                    1  2026-11-28   Family & Childcare
@@ -519,14 +514,21 @@ now.
   camphirock.org                     1  2026-11-28   Family & Childcare
   portal.ct.gov                     59  2026-11-29   Elder Care, Family & Childcare, Food & Basic Needs, Health & Dental, Pet Care & Resources, Teens & High School
   onceuponachild.com                 8  2026-11-29   Family & Childcare
-  teaminc.org                        7  2026-11-29   Elder Care, Food & Basic Needs
+  teaminc.org                        8  2026-11-29   Elder Care, Food & Basic Needs
   hartfordhealthcare.org             5  2026-11-29   Elder Care, Health & Dental
   cityofansonia.com                  4  2026-11-29   Elder Care, Food & Basic Needs, Pet Care & Resources
+  onha.yale.edu                      4  2026-11-29   Elder Care, Family & Childcare, Teens & High School
+  griffinhealth.org                  3  2026-11-29   Health & Dental
   bgc-lnv.org                        3  2026-11-29   Family & Childcare
+  aarp.org                           2  2026-11-29   Elder Care
   ansonia.org                        2  2026-11-29   Family & Childcare
+  petsafetyct.org                    2  2026-11-29   Pet Care & Resources
   cornellscott.org                   2  2026-11-29   Health & Dental
-  griffinhealth.org                  2  2026-11-29   Health & Dental
   irisct.org                         2  2026-11-29   Family & Childcare
+  ncoa.org                           2  2026-11-29   Elder Care
+  ourcompanions.org                  2  2026-11-29   Pet Care & Resources
+  connect2affect.org                 1  2026-11-29   Elder Care
+  aoascc.org                         1  2026-11-29   Elder Care
   freecycle.org                      1  2026-11-29   Food & Basic Needs
   ansoniahousing.com                 1  2026-11-29   Food & Basic Needs
   ansonialibrary.org                 1  2026-11-29   Family & Childcare
@@ -537,10 +539,14 @@ now.
   midfairfieldcounty.dressforsuccess.org   1  2026-11-29   Family & Childcare
   evictionhelpct.org                 1  2026-11-29   Food & Basic Needs
   icanconnect.org                    1  2026-11-29   Family & Childcare
+  irs.gov                            1  2026-11-29   Food & Basic Needs
+  benefitscheckup.org                1  2026-11-29   Elder Care
   nhlegal.org                        1  2026-11-29   Food & Basic Needs
   salvationarmyusa.org               1  2026-11-29   Food & Basic Needs
+  seniorplanet.org                   1  2026-11-29   Elder Care
   nhvnavigator.com                   1  2026-11-29   Food & Basic Needs
   vrae.org                           1  2026-11-29   Family & Childcare
+  valleytransit.org                  1  2026-11-29   Food & Basic Needs
   xfinity.com                        1  2026-11-29   Food & Basic Needs
 
 HUBS AND DIRECTORIES — check these every run regardless of the dates above.
@@ -566,7 +572,7 @@ not have yet shows up. Most will not become a listing themselves.
 
 WHAT THIS LIST DOES NOT COVER
 
-Only 792 of 1198 listings (66%) carry a Website, so
+Only 803 of 1209 listings (66%) carry a Website, so
 everything above is built from that third of the directory. The other
 406 have no URL recorded at all, which means nobody -- not you,
 not Darice, not a parent -- can go back and check them. They are permanently
@@ -576,7 +582,7 @@ So when you deepen an existing listing, recording its Website is worth more
 than almost anything else you could add. It is what makes a listing checkable
 ever again, and it is what puts the site into this queue.
 
-32 of the 519 domains here have never had a Last Verified on
+32 of the 525 domains here have never had a Last Verified on
 any of their listings. Those sit at the top of the list for a reason: we do
 not know whether they were ever right, only that they were right once.
 ```
