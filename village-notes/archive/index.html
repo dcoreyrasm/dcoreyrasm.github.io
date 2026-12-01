@@ -1,0 +1,708 @@
+---
+# Archived copy of the Village Notes directory page as it was on daricecorey.com
+# before it moved to villagenotes.org (December 1, 2026). Kept for reference;
+# not indexed and left out of the sitemap.
+sitemap: false
+
+# This front matter exists for one reason: it makes Jekyll evaluate the {{ }}
+# stamps on the stylesheet and script URLs below. Without it the file is copied
+# through verbatim and the stamps would ship as literal text.
+#
+# No layout is applied and nothing else about the page changes -- the rest is
+# still written and served exactly as it reads here.
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Village Notes is a crowdsourced directory of childcare, camps, high schools and teen programs, elder care, pet care, food assistance, and health and dental care across Connecticut, with the real operating hours and honest waitlist timelines official directories don't publish." />
+  <title>Archived: Village Notes | Darice Corey</title>
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://villagenotes.org/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Village Notes | Darice Corey" />
+  <meta property="og:description" content="A crowdsourced directory of childcare, camps, high schools and teen programs, elder care, pet care, food assistance, and health and dental care across Connecticut, with the real operating hours and honest waitlist timelines official directories don't publish." />
+  <meta property="og:url" content="https://www.daricecorey.com/village-notes/" />
+  <!-- The rest of the site shares Darice's headshot. This page is about the
+       directory rather than its author, so it carries its own card: a picture
+       of the three tracks in one frame, which is the thing the page is for.
+       1200x628 is the 1.91:1 every platform crops to, so nothing is lost at
+       the edges. Absolute URLs are required -- scrapers do not resolve
+       relative paths. -->
+  <meta property="og:image" content="https://www.daricecorey.com/village-notes/village-notes-preview.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="628" />
+  <meta property="og:image:alt" content="Families on a Connecticut town green: a parent with a toddler, two school-age children, an older woman walking arm in arm with her son, and a dog on a lead." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Village Notes | Darice Corey" />
+  <meta name="twitter:description" content="A crowdsourced directory of childcare, camps, high schools and teen programs, elder care, pet care, food assistance, and health and dental care across Connecticut." />
+  <meta name="twitter:image" content="https://www.daricecorey.com/village-notes/village-notes-preview.jpg" />
+  <meta name="twitter:image:alt" content="Families on a Connecticut town green: a parent with a toddler, two school-age children, an older woman walking arm in arm with her son, and a dog on a lead." />
+  <script>window.__daOptOut=(function(){try{return localStorage.getItem('da-analytics-optout')==='1'}catch(e){return false}})();if(window.__daOptOut){window['ga-disable-G-725R412XD7']=true;}</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-725R412XD7"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-725R412XD7');</script>
+  <!-- The rest of the site uses /favicon.svg. Village Notes carries its own
+       mark from the brand kit, cropped out of the supplied social avatar --
+       in that file the badge sits in the middle of a mostly empty 1080-pixel
+       square, which at tab size would have come out around five pixels of
+       note. This link replaces the site icon rather than sitting beside it:
+       browsers that support SVG prefer it, so an added PNG would never win. -->
+  <link rel="icon" type="image/png" sizes="180x180" href="/village-notes/village-notes-icon.png" />
+  <link rel="apple-touch-icon" href="/village-notes/village-notes-icon.png" />
+  <link rel="stylesheet" href="/styles.css?v={{ site.time | date: '%Y%m%d%H%M' }}" />
+  <link rel="stylesheet" href="/village-notes/village-notes.css?v={{ site.time | date: '%Y%m%d%H%M' }}" />
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">if(!window.__daOptOut){(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","xdrtc0i2un");}</script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  {% include site-nav.html %}
+
+  <main id="main-content">
+    <div role="note" style="background:#2d1f4e;border-bottom:3px solid var(--pop-gold,#fbbf24);padding:1rem 0;">
+      <div class="container" style="color:#fff;font-size:.98rem;line-height:1.6;">
+        <strong>This is an archived copy.</strong> Village Notes now lives at <a href="https://villagenotes.org/" style="color:#fcd34d;">villagenotes.org</a>, where the listings, crisis numbers and updates are kept current.
+      </div>
+    </div>
+
+    <div class="vn-hero">
+      <div class="container">
+        <!-- Language / Idioma. The page loads nothing from Google until a
+             visitor picks a language here. The choice is kept in Google's
+             googtrans cookie, so the listings Airtable fills in after load
+             are translated too, and the page stays translated on return
+             until "English" is picked. translate="no" keeps the language
+             names in their own spelling. -->
+        <div class="vn-lang" translate="no">
+          <label for="vn-lang-select">Language / Idioma</label>
+          <select id="vn-lang-select">
+            <option value="es" lang="es">Español</option>
+            <option value="ht" lang="ht">Kreyòl ayisyen</option>
+            <option value="pt" lang="pt">Português</option>
+            <option value="ar" lang="ar" dir="rtl">العربية</option>
+            <option value="fr" lang="fr">Français</option>
+            <option value="zh-CN" lang="zh-CN">中文（简体）</option>
+            <option value="pl" lang="pl">Polski</option>
+            <option value="en" lang="en">English</option>
+          </select>
+          <p class="vn-lang-note" id="vn-lang-note" hidden>Translated automatically by Google. Some wording may not be exact.</p>
+          <div id="vn-gt" hidden></div>
+        </div>
+        <!-- The logo already sets the name, the descriptor and the tagline, so
+             the text label and heading that used to say two of those three
+             came out rather than be read twice. The h1 stays -- the page still
+             needs one heading at the top of its outline -- and the alt text
+             carries every word the artwork does. The band behind this is
+             #2d1f4e in both themes, which is why one dark logo is enough. -->
+        <h1 class="vn-hero-logo">
+          <img src="/village-notes/village-notes-logo.png" width="513" height="215"
+               alt="Village Notes: Connecticut Care Directory. People, resources, stronger communities." />
+        </h1>
+        <p class="vn-hero-lede">This is a searchable list of childcare, camps, high schools and teen programs, elder care, pet care, food assistance, and free and low-cost health and dental care across Connecticut, built from official state listings and public sources. Families and caregivers add what those records leave out: the hours a place is really open, how long the waitlist runs, and what it costs. Search it, filter it, and add what you know.</p>
+        <p class="vn-hero-signup">Want to hear when new resources and dates are added? <a href="#vn-updates">Get Village Notes updates</a>.</p>
+        <div class="vn-hero-signup">{% include upcoming-workshops.html style="line" key="vn" %}</div>
+        <div class="vn-hero-follow">
+          <p class="vn-hero-follow-label">Follow Village Notes</p>
+          {% include village-notes-social.html %}
+        </div>
+        <div class="vn-hero-meta">
+          <span id="vn-count-badge" class="vn-badge">Loading listings&hellip;</span>
+          <span id="vn-updated" class="vn-updated"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- About, moved to the top and kept small: who this is for and why it
+         exists, before the search. On a phone "Why this exists" is one line
+         that opens; on a wide screen it starts open. -->
+    <section class="vn-intro-section" aria-label="About Village Notes">
+      <div class="container">
+        <!-- One collapsible block for both parts. Open on a wide screen;
+             on a phone it starts closed so the search is close to the top. -->
+        <details class="vn-about" id="vn-about">
+          <summary><span class="vn-about-title">About Village Notes</span><span class="vn-about-hint">Support for your whole household, and why this exists</span></summary>
+          <div class="vn-intro">
+            <div class="vn-household">
+          <a class="vn-household-img" href="/village-notes/family-resource-guide.jpg" aria-label="Open the Village Notes family resource guide, full size">
+            <img src="/village-notes/family-resource-guide.jpg" width="1122" height="1402" alt="Village Notes, created by Darice Corey. Connecticut resources for families and caregivers: childcare and camps; high schools and teen programs; elder care; pet care; food assistance; disability and accessibility support; transportation and financial help; scholarships for Connecticut students. Free newsletter updates cover new resources, registration openings, open houses, and upcoming dates." />
+          </a>
+          <div class="vn-household-text">
+            <h2 class="vn-intro-heading" id="vn-resource-guide-heading">Support for your whole household</h2>
+            <p>I created Village Notes from a need in my own family, starting years ago when I was looking for childcare resources for my children. Over time, I have seen that it takes a village to care for our entire families and loved ones.</p>
+            <p><a href="#vn-updates">Sign up for free Village Notes updates</a></p>
+          </div>
+        </div>
+            <div class="vn-why">
+              <h2 class="vn-intro-heading" id="vn-about-heading">Why this exists: the gap official directories don&rsquo;t fill</h2>
+          <div class="vn-why-grid">
+                <div class="vn-why-item">
+                  <h3>Real hours, not listed hours</h3>
+                  <p>State and hospital directories publish a phone number and an address. They rarely say when a place is actually open, whether the office hours match the care hours, or who picks up after five.</p>
+                </div>
+                <div class="vn-why-item">
+                  <h3>Honest waitlist timelines</h3>
+                  <p>&ldquo;Contact us for availability&rdquo; tells a family nothing. What helps is someone saying they applied in March and got a spot in November. That is the kind of note this directory collects.</p>
+                </div>
+                <div class="vn-why-item">
+                  <h3>Everyone a household looks after</h3>
+                  <p>Families caring for young children and those caring for aging parents are often the same people, and plenty of them are looking after an animal too. Childcare, elder care and pet care sit in one place here instead of across three separate systems, because the week they all go wrong is the same week.</p>
+                </div>
+                <div class="vn-why-item">
+                  <h3>Two sources, clearly marked</h3>
+                  <p>The baseline comes from official state and public records, so the list covers towns nobody has written about yet. The detail comes from families and caregivers. Every card names where it came from, and several people can add a note to the same place.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </details>
+        <script>
+          try { if (window.matchMedia('(min-width: 900px)').matches) document.getElementById('vn-about').open = true; } catch (e) {}
+        </script>
+      </div>
+    </section>
+
+    <!-- Need help now: crisis numbers above the search. The three most-used
+         lines are always visible; the rest open with one tap. Numbers checked
+         against official CT sources 2026-11-28. -->
+    <section class="vn-crisis-section" aria-labelledby="vn-crisis-heading">
+      <style>
+        .vn-crisis { margin:0 0 .5rem; padding:.6rem .9rem; border:1px solid var(--line); border-left:4px solid var(--coral); border-radius:8px; background:var(--bg2); }
+        .vn-crisis-top { display:flex; flex-wrap:wrap; align-items:center; gap:.4rem .6rem; }
+        .vn-crisis h2 { font-family:var(--sans); font-size:1rem; font-weight:700; color:var(--cream); margin:0 .25rem 0 0; }
+        .vn-crisis-pill { display:inline-block; padding:.3rem .7rem; border:1px solid var(--coral); border-radius:999px; font-size:.88rem; font-weight:700; color:var(--coral); text-decoration:none; white-space:nowrap; }
+        .vn-crisis-pill span { font-weight:400; color:var(--muted); }
+        .vn-crisis-pill:hover, .vn-crisis-pill:focus-visible { background:var(--coral); color:var(--vn-oncoral, #241038); }
+        .vn-crisis-pill:hover span, .vn-crisis-pill:focus-visible span { color:inherit; }
+        .vn-crisis details { margin-top:.4rem; }
+        .vn-crisis summary { cursor:pointer; font-size:.88rem; color:var(--muted); text-decoration:underline; text-underline-offset:2px; }
+        .vn-crisis summary:focus-visible { outline:3px solid var(--coral); outline-offset:2px; }
+        .vn-crisis ul { list-style:none; margin:.5rem 0 0; padding:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:.3rem 1.25rem; }
+        .vn-crisis li { font-size:.86rem; line-height:1.4; color:var(--muted); }
+        .vn-crisis li a { font-weight:700; color:var(--coral); text-decoration:underline; text-underline-offset:2px; white-space:nowrap; }
+      </style>
+      <div class="container">
+        <div class="vn-crisis">
+          <div class="vn-crisis-top">
+            <h2 id="vn-crisis-heading">Need help now?</h2>
+            <a class="vn-crisis-pill" href="tel:911">911 <span>danger</span></a>
+            <a class="vn-crisis-pill" href="tel:988">988 <span>crisis, call or text</span></a>
+            <a class="vn-crisis-pill" href="tel:211">211 <span>press 1 for mobile crisis</span></a>
+          </div>
+          <details>
+            <summary>More free help lines</summary>
+            <ul>
+              <li><a href="tel:18004673135">1-800-467-3135</a> Action Line, adults in distress</li>
+              <li><a href="tel:18887742900">1-888-774-2900</a> CT Safe Connect, domestic violence (call or text)</li>
+              <li><a href="tel:18008422288">1-800-842-2288</a> DCF Careline, child abuse or neglect</li>
+              <li><a href="tel:18883854225">1-888-385-4225</a> Elder abuse or exploitation, age 60+</li>
+              <li><a href="tel:18663881888">1-866-388-1888</a> Long Term Care Ombudsman, nursing homes</li>
+              <li><a href="tel:211">211</a> Food, housing, utilities and basic needs (24/7)</li>
+            </ul>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Before the search: three one-line sections that open when tapped,
+         so the search sits close to the top. Holiday meals is fed by
+         data/holiday-meals.json and hides itself when nothing is left. Each
+         remembers being open or closed for this tab (see script.js). -->
+    <section class="vn-start-section" aria-label="Getting started">
+      <div class="container vn-start-stack">
+        <details class="vn-holiday" id="vn-holiday" hidden>
+          <summary><span class="vn-holiday-title" id="vn-holiday-title">Free holiday meals</span><span class="vn-holiday-hint">Tap to see where</span></summary>
+          <div class="vn-holiday-body">
+            <ul class="vn-holiday-list" id="vn-holiday-list"></ul>
+            <p class="vn-holiday-foot">Times can change, so call ahead if you can. For more meals near you, dial <a href="tel:211">2-1-1</a>.
+              <button type="button" class="vn-doorway-link" id="vn-holiday-food">See all food help in the directory</button></p>
+          </div>
+        </details>
+        <details class="vn-fold" id="vn-howto">
+          <summary><h2 class="vn-fold-title" id="vn-start-heading">How to find help</h2><span class="vn-fold-hint">3 quick steps</span></summary>
+          <div class="vn-fold-body">
+            <ol class="vn-steps">
+          <li><strong>Type what you need</strong> in the search box, like &ldquo;dentist,&rdquo; &ldquo;food pantry,&rdquo; or &ldquo;summer camp.&rdquo;</li>
+          <li><strong>Pick who it&rsquo;s for and your town</strong> to make the list shorter.</li>
+          <li><strong>Call or visit</strong> a place on the list. Tap a phone number to call it.</li>
+        </ol>
+        <p class="vn-start-more">Looking for something specific, like free, open evenings, or help in another language? Open <strong>More filters</strong>.</p>
+          </div>
+        </details>
+        <details class="vn-fold" id="vn-beforeyougo">
+          <summary><h2 class="vn-fold-title" id="vn-access-heading">Before you go: questions that matter</h2><span class="vn-fold-hint">What to ask a provider</span></summary>
+          <div class="vn-fold-body">
+        <p>I want this directory to help you find support you can actually use. A missing detail means it has not been confirmed. It does not mean you cannot get help. Ask the provider these questions, or ask a support worker to help you check.</p>
+        <ul class="vn-steps">
+          <li>Can someone use it without an address, ID, phone, internet or bank account?</li>
+          <li>Does it accept self-referrals, or must an agency refer them?</li>
+          <li>Can children come along?</li>
+          <li>Is help available tonight or this weekend?</li>
+          <li>Who helps complete the paperwork?</li>
+          <li>What happens if there are no beds, appointments or funds?</li>
+        </ul>
+        <p><strong>Getting there by public transportation:</strong> Ask which bus or train route and stop serves the location, how far the entrance is from the stop, whether the path and vehicle meet your access needs, and whether there is a return trip after your appointment. Being in a town with buses does not confirm that a service is reachable by transit.</p>
+        <p><strong>Community nonprofit agencies:</strong> Ask whether staff provide the service directly, help with applications and follow-up, or refer you elsewhere. Check who qualifies, any fees, and whether you can get help without an appointment.</p>
+        <p class="vn-start-more">I am prioritizing safe daytime places, family shelter eligibility, childcare outside standard hours, school stability and food that does not require a kitchen. Openings and hours can change. Confirm the details for the day you need help.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Search and sort are pinned: they are the two controls you reach for
+         while reading results. The filters below stay put, so the pinned strip
+         costs one row of screen instead of the whole control block. -->
+    <section class="vn-searchbar-section" aria-labelledby="vn-search-heading">
+      <div class="container">
+        <h2 id="vn-search-heading" class="vn-visually-hidden">Search the directory</h2>
+        <form class="vn-searchbar" role="search" onsubmit="return false;">
+          <div class="vn-field vn-field-search">
+            <label for="vn-search">Search</label>
+            <input type="search" id="vn-search" placeholder="Try: dentist, food pantry, summer camp" autocomplete="off" />
+          </div>
+
+          <div class="vn-field">
+            <label for="vn-sort">Sort by</label>
+            <select id="vn-sort">
+              <option value="name">Name A&ndash;Z</option>
+              <option value="town">Town A&ndash;Z</option>
+              <option value="detail">Most complete listings</option>
+              <option value="needs">Listings that need info</option>
+              <option value="verified">Recently checked</option>
+            </select>
+          </div>
+
+          <!-- In the pinned strip, so it is at hand while reading results. -->
+          <div class="vn-field vn-field-print">
+            <button type="button" id="vn-print" class="btn-ghost vn-print-btn">Print / save list</button>
+          </div>
+        </form>
+
+        <!-- The filters ride in the pinned strip too, so the list can be
+             narrowed again from anywhere on the page. -->
+        <h2 id="vn-filters-heading" class="vn-visually-hidden">Narrow the results</h2>
+
+        <form class="vn-controls" onsubmit="return false;">
+          <div class="vn-field">
+            <label for="vn-track">Who you’re caring for</label>
+            <select id="vn-track">
+              <option value="">Anyone</option>
+            </select>
+          </div>
+
+          <div class="vn-field">
+            <span class="vn-field-label">What you need</span>
+            <div class="vn-multi" id="vn-cat-multi">
+              <button type="button" class="vn-multi-toggle" id="vn-cat-toggle"
+                      aria-expanded="false" aria-haspopup="true" aria-controls="vn-cat-panel">
+                <span id="vn-cat-label">Anything</span>
+              </button>
+              <div class="vn-multi-panel vn-multi-panel-wide" id="vn-cat-panel" role="group" aria-label="Filter by what you need" hidden>
+                <div class="vn-multi-head">
+                  <input type="search" id="vn-cat-find" placeholder="Find a type&hellip;" aria-label="Find a type" autocomplete="off" />
+                  <button type="button" class="vn-multi-clear" id="vn-cat-clear">Clear</button>
+                </div>
+                <div class="vn-multi-list" id="vn-cat-list"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="vn-field">
+            <span class="vn-field-label" id="vn-town-lbl">Town / Area</span>
+            <div class="vn-multi" id="vn-town-multi">
+              <button type="button" class="vn-multi-toggle" id="vn-town-toggle"
+                      aria-expanded="false" aria-haspopup="true" aria-controls="vn-town-panel">
+                <span id="vn-town-label">All towns</span>
+              </button>
+              <div class="vn-multi-panel" id="vn-town-panel" role="group" aria-label="Filter by town" hidden>
+                <div class="vn-multi-head">
+                  <input type="search" id="vn-town-find" placeholder="Find a town&hellip;"
+                         aria-label="Find a town" autocomplete="off" />
+                  <button type="button" class="vn-multi-clear" id="vn-town-clear">Clear</button>
+                </div>
+                <div class="vn-multi-list" id="vn-town-list"></div>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" id="vn-reset" class="btn-ghost vn-reset">Reset</button>
+        </form>
+
+        <!-- More filters. Everything beyond the three main choices sits behind
+             one button, as plain checkbox lists, so the page opens on three
+             choices instead of twenty-two pills. The button says how many are
+             switched on while it is closed. County is derived from the town a
+             listing sits in or says it serves, never from the county line. -->
+        <details class="vn-morefilters" id="vn-more">
+          <summary><span class="vn-mf-title">More filters</span><span class="vn-mf-hint">Free, walk-ins, evenings, county and more</span><span class="vn-group-on" id="vn-more-on" aria-live="polite"></span></summary>
+          <div class="vn-mf-body">
+          <p class="vn-filter-note">Most listings don&rsquo;t say yet whether they&rsquo;re free, take walk-ins, or help in other languages. These filters only find the ones that say so. If a listing doesn&rsquo;t say, call and ask.</p>
+            <fieldset class="vn-check-group" id="vn-group-help" data-toggle-group>
+              <legend>Help offered</legend>
+              <div class="vn-check-list">
+            <label class="vn-toggle"><input type="checkbox" id="vn-flag-disability" data-flag="disability" /><span>Disability &amp; accessibility support</span></label>
+            <label class="vn-toggle"><input type="checkbox" data-flag="free" /><span>Free</span></label>
+            <label class="vn-toggle"><input type="checkbox" data-flag="noInsurance" /><span>No insurance needed</span></label>
+            <label class="vn-toggle"><input type="checkbox" data-flag="financialAid" /><span>Financial help</span></label>
+            <label class="vn-toggle"><input type="checkbox" data-flag="care4Kids" /><span>Accepts Care 4 Kids</span></label>
+            <label class="vn-toggle"><input type="checkbox" data-flag="transport" /><span>Transportation</span></label>
+            <label class="vn-toggle"><input type="checkbox" data-flag="languageHelp" /><span>Help in other languages or ASL</span></label>
+            <label class="vn-toggle"><input type="checkbox" data-flag="extended" /><span>Before/after care</span></label>
+            <label class="vn-toggle"><input type="checkbox" data-flag="fullDay" /><span>Covers a workday</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="vn-check-group" id="vn-group-when" data-toggle-group>
+              <legend>When and how</legend>
+              <div class="vn-check-list">
+            <label class="vn-toggle"><input type="checkbox" data-flag="walkIn" /><span>Walk-ins welcome</span></label>
+            <label class="vn-toggle"><input type="checkbox" data-flag="evenings" /><span>Open evenings</span></label>
+            <label class="vn-toggle"><input type="checkbox" data-flag="weekends" /><span>Open weekends</span></label>
+            <label class="vn-toggle"><input type="checkbox" data-flag="openNow" /><span>Registration open</span></label>
+            <label class="vn-toggle"><input type="checkbox" data-flag="upcomingEvent" /><span>Has an upcoming date</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="vn-check-group" id="vn-group-county">
+              <legend id="vn-county-label">County</legend>
+              <div class="vn-check-list vn-county-list" id="vn-county-list"></div>
+            </fieldset>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="vn-controls-section" aria-label="Results">
+      <div class="container">
+
+        <!-- One line: the accessibility filter also lives in More filters,
+             so this is a shortcut to it, not a second explanation. -->
+        <div class="vn-doorway" id="vn-doorway" hidden>
+          <p class="vn-doorway-text">Need disability or accessibility support?
+            <button type="button" class="vn-doorway-link" id="vn-doorway-btn">Show the <span id="vn-doorway-detail"></span> that offer it</button></p>
+        </div>
+
+        <!-- "Find food assistance" scrolls here: the result count rather than
+             the grid, so a visitor who arrives by that button can still see
+             what was filtered and how to widen it. Landing on bare cards hides
+             the controls that produced them. -->
+        <p class="vn-resultline" id="vn-resultline" role="status" aria-live="polite"></p>
+        <div class="vn-print-row">
+          <p class="vn-talk">Prefer to talk to someone? Dial <a href="tel:211">2-1-1</a> to reach Connecticut 211.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Phones do not pin the strip, so once it scrolls away this button
+         brings the filters back. It says how many are switched on. -->
+    <button type="button" class="vn-jump" id="vn-jump" hidden>Filters<span class="vn-jump-on" id="vn-jump-on"></span></button>
+
+    <section class="vn-results-section">
+      <div class="container">
+
+        <!-- Featured resource. Hand-written rather than a listing, because the
+             answer to "how do I afford to stop working while I care for
+             someone" is not a place you can visit and does not fit a card.
+             Every figure below is the programme's own published wording; the
+             date in data-verified is when it was last checked against the
+             source, and check-vocabulary.js warns on the sync once it ages. -->
+        <aside class="vn-featured" id="vn-featured" data-verified="2026-09-16"
+               aria-labelledby="vn-featured-name">
+          <p class="vn-featured-eyebrow">Paying for the time off &middot; statewide</p>
+
+          <div class="vn-featured-head">
+            <img class="vn-featured-mark" src="ct-paid-leave-logo.png" width="176" height="161"
+                 alt="Connecticut Paid Leave" loading="lazy" />
+            <div>
+              <h2 class="vn-featured-name" id="vn-featured-name">Connecticut Paid Leave</h2>
+              <p class="vn-featured-lede">This is a state-run program that provides income replacement to
+                covered workers when they take time away from their job for a qualifying reason.</p>
+            </div>
+          </div>
+
+          <div class="vn-featured-cols">
+            <div>
+              <h3>Qualifying reasons</h3>
+              <ul class="vn-featured-list">
+                <li>Medical leave: your own serious health condition</li>
+                <li>Caregiver leave: for a family member</li>
+                <li>Bonding leave: biological, adoptive, or foster child</li>
+                <li>Safe leave: family violence or sexual assault</li>
+                <li>Military caregiver leave</li>
+                <li>Qualifying exigency leave</li>
+              </ul>
+            </div>
+            <div>
+              <h3>How much, how long</h3>
+              <p class="vn-featured-fact"><b>Up to 12 weeks</b> of paid leave benefits are available in a
+                12-month period for most reasons.</p>
+              <p class="vn-featured-fact"><b>2 extra weeks</b> may be available during pregnancy.</p>
+              <p class="vn-featured-fact"><b>Up to 12 days</b> of the 12 weeks may be used for
+                safe leave.</p>
+              <h3 class="vn-featured-h3-gap">Who is covered</h3>
+              <p class="vn-featured-fact">It covers most private employers with 1 or more people working in
+                Connecticut. You must have earned at least $2,325 in your highest-earning quarter
+                of the past four of the five most recently completed quarters.</p>
+            </div>
+          </div>
+
+          <p class="vn-featured-caveat"><b>It replaces income. It does not protect your job.</b>
+            For job-protected leave under FMLA or other laws, speak to your employer. You
+            can apply for both.</p>
+
+          <div class="vn-featured-actions">
+            <a class="vn-featured-btn" href="https://www.ctpaidleave.org/"
+               target="_blank" rel="noopener noreferrer">CTpaidleave.org &#8599;</a>
+            <a class="vn-featured-btn vn-featured-btn-ghost" href="tel:8774998606">Call (877)&nbsp;499-8606</a>
+            <span class="vn-featured-meta">Connecticut Paid Leave Authority &middot; checked 16 September 2026</span>
+          </div>
+        </aside>
+
+        <p class="vn-source-note">Entries drawn from public records carry the official details: address, phone, license, and funded places. The hours, waitlist and cost notes come from people who have actually called. A sparse listing is a starting point, not a dead end: if you know more, add it.</p>
+
+        <p class="vn-print-title">Village Notes: Connecticut Care Directory &middot; daricecorey.com/village-notes &middot; Call each place to confirm details before you go.</p>
+        <div id="vn-results" class="vn-grid"></div>
+
+        <!-- Ten at a time, so the bottom of the page is never far away. -->
+        <div class="vn-more-wrap">
+          <nav class="vn-pager" id="vn-pager" aria-label="More results" hidden>
+            <button type="button" class="btn-ghost" id="vn-prev">&larr; Previous 10</button>
+            <span class="vn-pager-pos" id="vn-pager-pos"></span>
+            <button type="button" class="btn-ghost" id="vn-next">Next 10 &rarr;</button>
+          </nav>
+        </div>
+
+        <div id="vn-empty" class="vn-empty" hidden>
+          <p class="vn-empty-icon" aria-hidden="true">&#9671;</p>
+          <h2 class="vn-empty-heading">Nothing here yet.</h2>
+          <p class="vn-empty-body" id="vn-empty-body">The directory is still being filled in. Published listings appear here automatically once they clear review.</p>
+
+          <!-- Food searches get somewhere to go. Every other empty result can
+               honestly end at "would you add it" -- that is a gap in a
+               directory. This one may be somebody who needs to eat today, and
+               the right answer is the two statewide services that already know
+               every pantry in Connecticut. Shown alongside the contribution
+               prompt, not instead of it. Clean URLs, no tracking parameters. -->
+          <div class="vn-food-fallback" id="vn-food-fallback" hidden>
+            <p class="vn-food-fallback-body">No food assistance resources are currently listed for this search. You can also check Connecticut 211 or Connecticut Foodshare for additional options.</p>
+            <div class="vn-food-fallback-links">
+              <a class="btn-primary" href="https://www.211ct.org/" target="_blank" rel="noopener noreferrer">Connecticut 211 &#8599;</a>
+              <a class="btn-ghost" href="https://www.ctfoodshare.org/find-food" target="_blank" rel="noopener noreferrer">Connecticut Foodshare &#8599;</a>
+            </div>
+          </div>
+
+          <!-- Shopping searches get a way back rather than a dead end. Unlike
+               food there is no statewide service to hand somebody off to, so
+               this offers the two things that actually help: widen the search,
+               or add the shop you know about. -->
+          <div class="vn-food-fallback" id="vn-shop-fallback" hidden>
+            <p class="vn-food-fallback-body">No thrift, consignment or affordable shopping is listed for this search yet. Seasonal consignment sales are only listed once a date has been announced, so there may be nothing between seasons.</p>
+            <div class="vn-food-fallback-links">
+              <button type="button" class="btn-primary" id="vn-shop-reset">Clear these filters</button>
+            </div>
+          </div>
+
+          <div class="vn-empty-cta" id="vn-empty-cta" hidden>
+            <p class="vn-empty-ask" id="vn-empty-ask"></p>
+            <a href="/contact.html" class="btn-primary" id="vn-empty-add">Add what you found</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="vn-submit-section" aria-labelledby="vn-submit-heading">
+      <div class="container">
+        <p class="section-label" style="color:var(--coral);">Add to the Directory</p>
+        <h2 class="section-heading" id="vn-submit-heading" style="color:#fff;">Know a place that belongs here?</h2>
+        <p class="vn-submit-lede">This directory is only as good as what people are willing to write down. What you learned firsthand is the detail no official listing carries, so add it for the next family.</p>
+
+        <div class="vn-submit-grid">
+          <div class="vn-submit-block">
+            <h3>What helps most</h3>
+            <p>The most useful notes cover the hours a place is actually open (not the ones on the website), how long you waited, what you paid, and whether anyone picked up the phone.</p>
+          </div>
+          <div class="vn-submit-block">
+            <h3>You do not need the whole picture</h3>
+            <p>A name, a town, and one honest note is a useful entry. Leave anything you are unsure about blank rather than guessing.</p>
+          </div>
+          <div class="vn-submit-block">
+            <h3>Everything is reviewed first</h3>
+            <p>Submissions are held until a person reads them. Nothing appears on this page automatically, and you can submit anonymously.</p>
+          </div>
+          <div class="vn-submit-block">
+            <h3>Duplicates are welcome</h3>
+            <p>If a place is already listed, add yours anyway. Two families describing the same waitlist differently is more useful than one, not a mistake to clean up.</p>
+          </div>
+        </div>
+
+        <!-- The form URL is written here rather than left to script.js to set,
+             so the button is correct in the markup itself: it works before the
+             script runs, if the script fails, and for anyone holding a cached
+             copy of it. script.js keeps FORM_URL for the empty-state link,
+             which has to build a prefill at runtime. Change both together. -->
+        <div class="vn-submit-cta">
+          <a href="https://airtable.com/appxUByKs5ULrDZQp/pagofYquo4QHUjcQG/form"
+             class="btn-primary" target="_blank" rel="noopener noreferrer">Submit a Resource</a>
+          <a href="/contact.html" class="btn-ghost vn-btn-on-dark">Suggest a Correction</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Village Notes updates signup. Posts to the MailerLite form
+         "Village Notes Updates Signup" (group: Village Notes Updates) using
+         the same no-reload pattern as the Workshop Updates form on
+         ai-for-beginners.html. MailerLite sends a confirmation email first
+         (double opt-in), so nobody is added without confirming. -->
+    <section class="vn-updates-section" id="vn-updates" aria-labelledby="vn-updates-heading">
+      <div class="container">
+        <p class="section-label">Stay in the Loop</p>
+        <h2 class="section-heading" id="vn-updates-heading">Get <span class="pop-mark">Village Notes updates</span>.</h2>
+        <p class="section-sub">I'll email you when new resources are added and when important dates, like registration openings and open houses, are coming up.</p>
+        <ul class="pop-pills" aria-label="What the updates cover">
+          <li class="pop-pill teal">New resources</li>
+          <li class="pop-pill gold">Registration openings</li>
+          <li class="pop-pill rose">Open houses and dates</li>
+        </ul>
+        {% include list-signup.html key="vnu" primary="village-notes" button="Send Me Updates" %}
+        <div class="vn-updates-follow">
+          <p class="vn-updates-follow-label">You can also follow Village Notes for new resources and dates as they come up.</p>
+          {% include village-notes-social.html %}
+        </div>
+      </div>
+    </section>
+
+    <!-- After the updates signup: scholarships, then the coloring book. -->
+    <section class="vn-scholarships-section" aria-labelledby="vn-scholarships-heading">
+      <div class="container">
+        <!-- Scholarships for Connecticut students. Hidden until
+             scholarships-feature.js finds published records; the data is the
+             Scholarships & Fellowships snapshot, so nothing is duplicated in
+             the Village Notes base. -->
+        <aside class="vn-scholarships" id="vn-scholarships" aria-labelledby="vn-scholarships-heading" hidden>
+          <p class="vn-featured-eyebrow">Student funding</p>
+          <h2 class="vn-scholarships-heading" id="vn-scholarships-heading">Scholarships for Connecticut students</h2>
+          <p class="vn-scholarships-intro">Scholarships Connecticut students can apply for, checked against each official source. Confirm the details on the official page before applying.</p>
+          <ul class="vn-scholarships-list" id="vn-scholarships-list"></ul>
+          <a class="btn-ghost" href="/scholarships-fellowships/?state=Connecticut">See every scholarship open to Connecticut</a>
+        </aside>
+      </div>
+    </section>
+
+    <section aria-label="Coloring book">
+      <div class="container">
+        {% include book-promo.html location="village-notes" %}
+      </div>
+    </section>
+
+
+
+
+  </main>
+
+  <footer role="contentinfo">
+    <div class="footer-cols">
+      <nav class="footer-col" aria-labelledby="foot-explore">
+        <h2 id="foot-explore">Explore</h2>
+        <ul>
+          <li><a href="/work.html">Work</a></li>
+          <li><a href="/ai.html">AI Leadership</a></li>
+          <li><a href="/research.html">Research</a></li>
+          <li><a href="/speaking.html">Speaking</a></li>
+          <li><a href="/mentorship.html">Mentorship</a></li>
+          <li><a href="/blog.html">Blog</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-labelledby="foot-projects">
+        <h2 id="foot-projects">Projects</h2>
+        <ul>
+          <li><a href="/community-ai/">Community AI</a></li>
+          <li><a href="/prompts/">Prompt Library</a></li>
+          <li><a href="/village-notes/">Village Notes</a></li>
+          <li><a href="/year-end-report/">Year-End Report</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-labelledby="foot-llc">
+        <h2 id="foot-llc">Darice Corey, LLC</h2>
+        <ul>
+          <li><a href="/speaking.html">Speaking</a></li>
+          <li><a href="/services.html">Services</a></li>
+          <li><a href="/portfolio.html">Portfolio</a></li>
+          <li><a href="/contact.html?reason=speaking#contact-form">Book Darice to Speak</a></li>
+          <li><a href="/ai-consulting-training/">AI Consulting &amp; Training</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-labelledby="foot-elsewhere">
+        <h2 id="foot-elsewhere">Elsewhere</h2>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/daricecorey" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in new tab)">LinkedIn</a></li>
+          <li><a href="/newsletter.html">Newsletter</a></li>
+          <li><a href="https://dariceonai.substack.com" target="_blank" rel="noopener noreferrer" aria-label="Darice on AI on Substack (opens in new tab)">Substack</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+          <li><a href="/privacy.html">Privacy</a></li>
+          <li><a href="/business-independence-disclaimer/">Business Independence Statement</a></li>
+        </ul>
+      </nav>
+    </div>
+    {% include social-links.html %}
+    <p class="footer-base">&copy; 2026 Darice Corey. All rights reserved. Speaking, consulting, and workshops outside my Yale role are offered through Darice Corey, LLC.</p>
+  </footer>
+
+  <script src="/village-notes/script.js?v={{ site.time | date: '%Y%m%d%H%M' }}" defer></script>
+  <script>
+    // Sends the Village Notes updates signup to MailerLite without leaving the page.
+    (function () {
+      var form = document.getElementById('vn-updates-form');
+      var status = document.getElementById('vnu-status');
+      if (!form || !window.fetch) return;
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var btn = form.querySelector('button[type="submit"]');
+        btn.disabled = true;
+        fetch(form.action, { method: 'POST', body: new FormData(form), mode: 'no-cors' })
+          .then(function () {
+            form.reset();
+            status.textContent = "Thank you! Please check your email and confirm your signup.";
+          })
+          .catch(function () {
+            status.textContent = "Something went wrong. Please try again, or email info@daricecorey.com.";
+          })
+          .then(function () { btn.disabled = false; });
+      });
+    })();
+  </script>
+  <script>
+    (function () {
+      var sel = document.getElementById('vn-lang-select');
+      var note = document.getElementById('vn-lang-note');
+      if (!sel) return;
+      var m = document.cookie.match(/(?:^|; )googtrans=\/en\/([a-z-]+)/i);
+      var current = m ? m[1] : 'en';
+      sel.value = current;
+      function setCookie(v) {
+        var host = location.hostname, exp = v ? '' : '; expires=Thu, 01 Jan 1970 00:00:00 GMT';
+        var val = v ? '/en/' + v : '';
+        ['', '; domain=' + host, '; domain=.' + host.replace(/^www\./, '')].forEach(function (d) {
+          ['/', '/village-notes/'].forEach(function (path) {
+            document.cookie = 'googtrans=' + val + '; path=' + path + d + exp;
+          });
+        });
+      }
+      sel.addEventListener('change', function () {
+        setCookie(null);
+        if (sel.value !== 'en') setCookie(sel.value);
+        location.reload();
+      });
+      if (current !== 'en') {
+        note.hidden = false;
+        window.vnGoogleTranslateInit = function () {
+          new google.translate.TranslateElement({ pageLanguage: 'en', includedLanguages: 'es,ht,pt,ar,fr,zh-CN,pl', autoDisplay: false }, 'vn-gt');
+        };
+        var s = document.createElement('script');
+        s.src = 'https://translate.google.com/translate_a/element.js?cb=vnGoogleTranslateInit';
+        s.async = true;
+        document.body.appendChild(s);
+      }
+    })();
+  </script>
+  <script src="/village-notes/scholarships-feature.js?v={{ site.time | date: '%Y%m%d%H%M' }}" defer></script>
+</body>
+</html>
