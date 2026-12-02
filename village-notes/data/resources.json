@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T02:04:45.497Z",
+  "generated": "2026-12-02T03:01:07.847Z",
   "source": {
     "base": "appxUByKs5ULrDZQp",
     "table": "tbltzLo6IdBIfjkL7",
@@ -507,6 +507,7 @@
       "servicesOffered": [
         "Parent / Family Support"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "parenting support/classes"
     },
     {
@@ -527,6 +528,7 @@
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-08-25",
       "notes": "Official State of Connecticut resource page verified 2026-08-25.",
+      "lastVerified": "2026-12-01",
       "tags": "birth-to-three / early intervention",
       "accessDetails": [
         "Free"

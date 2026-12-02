@@ -823,7 +823,6 @@ now.
 
   DOMAIN                             N  VERIFIED     TRACKS
   ctoec.org                          3  never        Family & Childcare
-  search.211childcare.org            1  never        Family & Childcare
   bgcg.org                           1  never        Family & Childcare
   boysandgirlsclubofmilford.com      1  never        Family & Childcare
   bgcridgefield.org                  1  never        Family & Childcare
@@ -1352,6 +1351,7 @@ now.
   shehancenter.org                   1  2026-11-30   Family & Childcare
   mcgivney.org                       1  2026-11-30   Family & Childcare
   portal.ct.gov                     60  2026-12-01   Elder Care, Family & Childcare, Food & Basic Needs, Health & Dental, Pet Care & Resources, Teens & High School
+  search.211childcare.org            1  2026-12-01   Family & Childcare
   gogbt.com                          1  2026-12-01   Teens & High School
   conncorp.org                       1  2026-12-01   Food & Basic Needs
   ctrides.zendesk.com                1  2026-12-01   Teens & High School
@@ -1389,7 +1389,7 @@ So when you deepen an existing listing, recording its Website is worth more
 than almost anything else you could add. It is what makes a listing checkable
 ever again, and it is what puts the site into this queue.
 
-32 of the 533 domains here have never had a Last Verified on
+31 of the 533 domains here have never had a Last Verified on
 any of their listings. Those sit at the top of the list for a reason: we do
 not know whether they were ever right, only that they were right once.
 
@@ -1415,7 +1415,7 @@ That breadth is real. The depth behind it is the problem:
   operating hours        275 / 1221   23%   the specific promise on the front of the page
   a real cost note       509 / 1221   42%   excludes the state-fee boilerplate
   a real waitlist note   357 / 1221   29%   excludes the "contact the program directly" boilerplate
-  a verified date        763 / 1221   62%   without one we cannot tell fresh from forgotten
+  a verified date        765 / 1221   63%   without one we cannot tell fresh from forgotten
   a phone or email       997 / 1221   82%
   services tagged        735 / 1221   60%   what makes a listing findable beyond its one category
 

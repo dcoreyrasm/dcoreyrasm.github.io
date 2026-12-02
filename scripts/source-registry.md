@@ -24,7 +24,6 @@ now.
 
   DOMAIN                             N  VERIFIED     TRACKS
   ctoec.org                          3  never        Family & Childcare
-  search.211childcare.org            1  never        Family & Childcare
   bgcg.org                           1  never        Family & Childcare
   boysandgirlsclubofmilford.com      1  never        Family & Childcare
   bgcridgefield.org                  1  never        Family & Childcare
@@ -553,6 +552,7 @@ now.
   shehancenter.org                   1  2026-11-30   Family & Childcare
   mcgivney.org                       1  2026-11-30   Family & Childcare
   portal.ct.gov                     60  2026-12-01   Elder Care, Family & Childcare, Food & Basic Needs, Health & Dental, Pet Care & Resources, Teens & High School
+  search.211childcare.org            1  2026-12-01   Family & Childcare
   gogbt.com                          1  2026-12-01   Teens & High School
   conncorp.org                       1  2026-12-01   Food & Basic Needs
   ctrides.zendesk.com                1  2026-12-01   Teens & High School
@@ -590,7 +590,7 @@ So when you deepen an existing listing, recording its Website is worth more
 than almost anything else you could add. It is what makes a listing checkable
 ever again, and it is what puts the site into this queue.
 
-32 of the 533 domains here have never had a Last Verified on
+31 of the 533 domains here have never had a Last Verified on
 any of their listings. Those sit at the top of the list for a reason: we do
 not know whether they were ever right, only that they were right once.
 ```
