@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-02T06:11:14.459Z",
+  "generated": "2026-12-02T18:07:41.666Z",
   "source": {
     "base": "appxUByKs5ULrDZQp",
     "table": "tbltzLo6IdBIfjkL7",
     "filter": "OR({Moderation Status} = \"Published\",AND({Submitted By} = \"Village Notes Research\",{Source Type} != \"\",{Moderation Status} != \"Flagged\",{Moderation Status} != \"Removed\"))"
   },
-  "count": 1218,
+  "count": 1221,
   "tracks": [
     "Elder Care",
     "Family & Childcare",
@@ -260,6 +260,7 @@
     "Hartford County and immediate surrounding areas",
     "Hartford, Hartford County",
     "Hartford, New Haven, Middlesex and New London counties",
+    "Hartford; Connecticut family support, confirm program service area",
     "Hartford; referral network eligibility confirm",
     "Hartland",
     "Harwinton",
@@ -384,7 +385,9 @@
     "Statewide Connecticut information and application routes",
     "Statewide Connecticut school districts",
     "Statewide Connecticut; available to eligible Ansonia residents through DMV service locations",
+    "Statewide Connecticut; office in Wethersfield",
     "Statewide Connecticut; online and selected library or virtual clinics",
+    "Statewide Connecticut; online resources",
     "Statewide Connecticut; use the locator to confirm a current stop near Ansonia",
     "Statewide for Connecticut DSS clients, including Ansonia",
     "Statewide groups; local/online schedules vary",
@@ -1059,6 +1062,24 @@
         "Career Exploration"
       ],
       "tags": "magnet / specialty school, teen resources, high school, bridgeport"
+    },
+    {
+      "id": "recwuNGHtegYa9e4C",
+      "name": "AFCAMP Family Empowerment Center",
+      "track": "Family & Childcare",
+      "category": "Disability & Accessibility Services",
+      "specificType": "Parent and youth education, training and advocacy related to special education, disability, children's behavioral health, juvenile justice and child welfare. Supports diverse families seeking a voice in education and care.",
+      "town": "Hartford; Connecticut family support, confirm program service area",
+      "ages": "Parents, youth and families with special education needs, disabilities or involvement in child-serving systems; confirm individual program eligibility",
+      "availability": "Current intake, appointment availability and wait times unconfirmed. Contact the organization; online information is not a confirmed service opening.",
+      "cost": "Costs not stated on reviewed pages; confirm by program.",
+      "website": "https://www.afcamp.org/",
+      "contact": "860-548-9959; info@afcamp.org",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-02",
+      "notes": "Official sources verified 2026-12-02: https://www.afcamp.org/ ; https://www.afcamp.org/about-3 ; https://www.afcamp.org/contact-us . Current contact page lists 49 Woodland St, Hartford CT 06105. Do not use outdated third-party contact details. Program geography, fees, intake, referral rules, languages and accommodations require confirmation. Darice authorized adding CHDI and verified similar organizations on 2026-12-02.",
+      "lastVerified": "2026-12-02",
+      "tags": "afcamp, parent advocacy, special education, disability support, child mental health, behavioral health, youth advocacy, family empowerment, hartford"
     },
     {
       "id": "recFUfmhzT6xcNDPc",
@@ -6197,6 +6218,24 @@
         "Parent / Family Support"
       ],
       "tags": "parenting support/classes"
+    },
+    {
+      "id": "recZwje61RRDRqGS6",
+      "name": "Child Health and Development Institute (CHDI)",
+      "track": "Family & Childcare",
+      "category": "Disability & Accessibility Services",
+      "specificType": "Children's behavioral health information, school mental health resources, trauma-focused provider directory and Connect4Families toolkit. CHDI supports care systems and professionals; this listing is an information and directory resource.",
+      "town": "Statewide Connecticut; online resources",
+      "ages": "Children, youth, families, caregivers, schools and child-serving professionals",
+      "availability": "Current intake, appointment availability and wait times unconfirmed. Contact the organization; online information is not a confirmed service opening.",
+      "cost": "Online resources publicly accessible; treatment fees, insurance and eligibility depend on the listed provider.",
+      "website": "https://www.chdi.org/",
+      "contact": "Use the official website contact page.",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-02",
+      "notes": "Official sources verified 2026-12-02: https://www.chdi.org/ ; https://www.chdi.org/resource-library/other-resources/ebp-provider-directory ; https://www.chdi.org/resource-library/tools-and-guides/connect4families-online-toolkit . Directory covers selected practices, is not exhaustive and does not endorse individual clinicians. Do not treat this listing as direct therapy or confirmed appointment access. Darice authorized adding CHDI and verified similar organizations on 2026-12-02.",
+      "lastVerified": "2026-12-02",
+      "tags": "chdi, child mental health, youth mental health, behavioral health, trauma, school mental health, provider directory, connect4families, family resources"
     },
     {
       "id": "recGYLLYr040gs3oo",
@@ -12000,6 +12039,24 @@
       "lastVerified": "2026-11-07",
       "shoppingType": "Family Thrift Store",
       "tags": "family thrift store, nonprofit resale, volunteer thrift, clothing, children's clothing, shoes, books, games, housewares, small furniture, small appliances, donation shop, canton"
+    },
+    {
+      "id": "recueNuu2V0FzmmSV",
+      "name": "FAVOR: Family Peer Support and Advocacy",
+      "track": "Family & Childcare",
+      "category": "Caregiver Support Group",
+      "specificType": "Family peer specialists help parents understand child and caregiver rights, find services, work with schools and mental health providers, and participate in PPT meetings. Also offers family leadership training and support resources.",
+      "town": "Statewide Connecticut; office in Wethersfield",
+      "ages": "Families and caregivers of children with medical, mental or behavioral health challenges",
+      "availability": "Current intake, appointment availability and wait times unconfirmed. Contact the organization; online information is not a confirmed service opening.",
+      "cost": "Fees not stated on reviewed program page; confirm directly.",
+      "website": "https://www.favor-ct.org/programs-services/family-peer-support-program/",
+      "contact": "860-563-3232; official online contact form",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-02",
+      "notes": "Official sources verified 2026-12-02: https://www.favor-ct.org/ ; https://www.favor-ct.org/programs-services/family-peer-support-program/ . Peer support and advocacy, not a clinical treatment listing. Ask about current intake, referral rules, eligibility, language access, accommodations and cost. Darice authorized adding CHDI and verified similar organizations on 2026-12-02.",
+      "lastVerified": "2026-12-02",
+      "tags": "favor, family peer support, parent advocacy, child mental health, behavioral health, special education, ppt meetings, caregiver support, family leadership"
     },
     {
       "id": "reczr6EITrfnJWR6r",
