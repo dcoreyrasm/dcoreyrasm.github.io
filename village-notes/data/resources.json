@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-02T00:15:27.793Z",
+  "generated": "2026-12-02T02:04:45.497Z",
   "source": {
     "base": "appxUByKs5ULrDZQp",
     "table": "tbltzLo6IdBIfjkL7",
     "filter": "OR({Moderation Status} = \"Published\",AND({Submitted By} = \"Village Notes Research\",{Source Type} != \"\",{Moderation Status} != \"Flagged\",{Moderation Status} != \"Removed\"))"
   },
-  "count": 1218,
+  "count": 1221,
   "tracks": [
     "Elder Care",
     "Family & Childcare",
@@ -393,6 +393,7 @@
     "Statewide remote written translation, including Ansonia; provider based in New Haven",
     "Statewide, including Ansonia",
     "Statewide, including Ansonia through the regional Coordinated Access Network",
+    "Statewide, participating school districts",
     "Statewide; Andover applications are handled through ACCESS Community Action",
     "Statewide; Ansonia is assigned to CT DVA District 3 in Milford",
     "Statewide; eight-county site links",
@@ -3725,6 +3726,21 @@
         "Preschool / Pre-K"
       ],
       "tags": "preschool / pre-k, childcare, bridgeport"
+    },
+    {
+      "id": "recRASb7e8X3V1tRR",
+      "name": "Bridgeport Connected: youth free bus claim, confirmation needed",
+      "track": "Teens & High School",
+      "specificType": "Research lead from City of Bridgeport social post. Do not rely on universal free-fare claim until confirmed.",
+      "town": "Bridgeport",
+      "ages": "City social post says anyone 17 or younger; eligibility not reconciled with transit operator fares.",
+      "cost": "Unresolved: city screenshot says free; GBT website lists $45 weekday 31-day Youth Pass.",
+      "website": "https://gogbt.com/how-to-ride/fares-passes/",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-01",
+      "notes": "User-supplied cityofbridgeportct screenshots. City directs to https://engage.bridgeportct.gov/ (opened, no readable content). GBT fares and student pages conflict with universal free youth claim. Verify whether city means school-distributed CTDOT passes or newer local program. Source images 1796176844181.jpeg and 1796176839975.jpeg. Keep Pending Review; no universal-free claim for public site.",
+      "lastVerified": "2026-12-01",
+      "tags": "transportation, bridgeport, youth transit, bus pass, eligibility verification"
     },
     {
       "id": "recJbcGtyFJQNoCew",
@@ -9590,6 +9606,23 @@
         "College Readiness"
       ],
       "tags": "college access / readiness, teen resources, high school, hartford"
+    },
+    {
+      "id": "recd2zx6Nzf0WKyP4",
+      "name": "CTDOT High School Student Bus Pass Program",
+      "track": "Teens & High School",
+      "specificType": "Ask school/student services about a free monthly public bus pass. School ID required.",
+      "town": "Statewide, participating school districts",
+      "ages": "High school students selected by participating districts. Distribution at district discretion; ask school about availability.",
+      "availability": "Limited allocation; no guaranteed pass for every student. District may reserve passes for summer.",
+      "cost": "No cost to district or student.",
+      "website": "https://portal.ct.gov/dot/programs/high-school-student-bus-pass",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-01",
+      "notes": "Official CTDOT source verified: about 28,000 monthly passes allocated statewide. Pass based on school attended, not home address. Only issuing provider's fixed-route service; excludes microtransit, ADA paratransit and CTtransit express. Students should show school ID. Contact DOT.TransitCX@ct.gov.",
+      "programYear": "2026–2027 school year",
+      "lastVerified": "2026-12-01",
+      "tags": "transportation, high school students, free bus pass, school bus pass, public transit, student id"
     },
     {
       "id": "recFujfxPotSO8R0X",
@@ -26687,6 +26720,22 @@
         "Toddler Care"
       ],
       "tags": "center-based daycare, childcare, new london"
+    },
+    {
+      "id": "recOYh38kBa2pp4kl",
+      "name": "U-Pass CT: college student bus and rail pass",
+      "track": "Teens & High School",
+      "specificType": "Get a pass through your college student services or bursar office. Carry valid U-Pass and college student ID.",
+      "town": "Statewide",
+      "ages": "Eligible students at participating CT colleges/universities. Each school determines enrollment eligibility; not every public college campus automatically qualifies.",
+      "hours": "Valid during period printed on pass; check transit operator timetables.",
+      "cost": "No extra fare on participating services; program cost included in student fees.",
+      "website": "https://ctrides.zendesk.com/hc/en-us/articles/56586518020635-U-Pass-CT-for-Students",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-01",
+      "notes": "Official CTrides program page and https://ctrides.com/u-passct-terms/ verified. Covers participating CT bus/rail services, including GBT. Metro-North only within CT; no I-Bus Express Stamford-White Plains. Hartford Line coverage follows published schedule restrictions. Eligibility/enrollment confirmed by school.",
+      "lastVerified": "2026-12-01",
+      "tags": "transportation, u-pass, college students, student transit, bus pass, train pass, student fees"
     },
     {
       "id": "recewCuFgmUXrd7LK",
