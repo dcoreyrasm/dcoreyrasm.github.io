@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-30T12:07:52.371Z",
+  "generated": "2026-12-02T00:15:27.793Z",
   "source": {
     "base": "appxUByKs5ULrDZQp",
     "table": "tbltzLo6IdBIfjkL7",
     "filter": "OR({Moderation Status} = \"Published\",AND({Submitted By} = \"Village Notes Research\",{Source Type} != \"\",{Moderation Status} != \"Flagged\",{Moderation Status} != \"Removed\"))"
   },
-  "count": 1217,
+  "count": 1218,
   "tracks": [
     "Elder Care",
     "Family & Childcare",
@@ -6926,6 +6926,28 @@
       "lastVerified": "2026-11-26",
       "foodType": "Community Meals / Soup Kitchen",
       "tags": "community meals, prepared meals, saturday breakfast, no kitchen needed, new haven"
+    },
+    {
+      "id": "recbiUFCLHPefF6h7",
+      "name": "ConnCORP 3rd Annual Christmas Toy Giveaway (2026)",
+      "track": "Food & Basic Needs",
+      "specificType": "Christmas toy giveaway in partnership with Pebbles Toys & Gifts and New Haven Police.",
+      "town": "New Haven",
+      "address": "Wexler Grant School, 55 Foote St, New Haven, CT 06511. Back parking lot, behind the school.",
+      "ages": "New Haven residents only. Child must be present. Age limits not stated.",
+      "hours": "Wednesday, December 16, 2026, 6:00–8:00 PM Eastern.",
+      "availability": "Registration, ID or residency documentation requirements, age limits, and supply limits are not stated on the flyer. Contact organizers for details.",
+      "cost": "Toy giveaway.",
+      "website": "https://conncorp.org/",
+      "contact": "Daniel Hunt: 203-777-6014 ext. 114; Sgt. Lowery: 203-584-3012.",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-01",
+      "notes": "Source: ConnCORP flyer supplied by Darice on December 1, 2026, shown in a ConnCORP social media post. Event details transcribed directly from flyer. Organizer website validated, but current 2026 event details were not independently located online. Website links to organizer homepage, not an event registration page. Source image: 31228.jpg. Partners: Pebbles Toys & Gifts; New Haven Police. Do not use the 2025 event location.",
+      "programYear": "2026 Christmas",
+      "lastVerified": "2026-12-01",
+      "event": "Christmas toy giveaway, 6–8 PM; New Haven residents only; child must be present.",
+      "eventDate": "2026-12-16",
+      "tags": "christmas, holiday assistance, toys, toy giveaway, children, new haven, conncorp"
     },
     {
       "id": "recsr4DDDgmrni5DN",
