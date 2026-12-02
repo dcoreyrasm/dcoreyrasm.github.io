@@ -580,9 +580,9 @@ not have yet shows up. Most will not become a listing themselves.
 
 WHAT THIS LIST DOES NOT COVER
 
-Only 816 of 1221 listings (67%) carry a Website, so
+Only 816 of 1218 listings (67%) carry a Website, so
 everything above is built from that third of the directory. The other
-405 have no URL recorded at all, which means nobody -- not you,
+402 have no URL recorded at all, which means nobody -- not you,
 not Darice, not a parent -- can go back and check them. They are permanently
 unverifiable in their current state.
 

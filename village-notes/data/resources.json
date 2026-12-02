@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-02T03:12:23.814Z",
+  "generated": "2026-12-02T03:20:37.558Z",
   "source": {
     "base": "appxUByKs5ULrDZQp",
     "table": "tbltzLo6IdBIfjkL7",
     "filter": "OR({Moderation Status} = \"Published\",AND({Submitted By} = \"Village Notes Research\",{Source Type} != \"\",{Moderation Status} != \"Flagged\",{Moderation Status} != \"Removed\"))"
   },
-  "count": 1221,
+  "count": 1218,
   "tracks": [
     "Elder Care",
     "Family & Childcare",
@@ -9061,28 +9061,6 @@
       "tags": "center-based daycare, childcare, new haven"
     },
     {
-      "id": "recNm7Ad787j0Srx5",
-      "name": "CREC South",
-      "track": "Family & Childcare",
-      "category": "Center-Based Daycare",
-      "specificType": "A child care center in Early Start CT, Connecticut's state-funded child care program.",
-      "town": "Hartford",
-      "address": "261 Locust St, Hartford, CT, 06114",
-      "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
-      "cost": "Reduced state-set fee for eligible families in a funded space.",
-      "contact": "Jennie Shea | (860) 293-6735",
-      "townsServed": [
-        "Hartford"
-      ],
-      "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
-      "dateSubmitted": "2026-08-25",
-      "notes": "Licence/registry: DCCC.70735; Registry 9371. Local partner: Hartford LGP -- Tamika Thurston | tamika.thurston@hartford.gov | 860-757-9898. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
-      "servicesOffered": [
-        "Child Care"
-      ],
-      "tags": "center-based daycare, childcare, hartford"
-    },
-    {
       "id": "recQMW412nPuY1CsP",
       "name": "Crescent Point at Niantic",
       "track": "Elder Care",
@@ -16654,31 +16632,6 @@
       "tags": "center-based daycare, childcare, norwalk"
     },
     {
-      "id": "rec0khEoSQnETzrNd",
-      "name": "Lilliam Echevarria Family Child Care Home (Guardian Angel’s Day Care LLC )",
-      "track": "Family & Childcare",
-      "category": "Home Daycare (Licensed)",
-      "specificType": "A family child care home in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 5 infant and toddler spots here. These are funded spots, not current openings.",
-      "town": "East Hartford",
-      "address": "1437 Silver Lane, East Hartford, CT, 06118",
-      "ages": "Infant/Toddler",
-      "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
-      "cost": "Reduced state-set fee for eligible families in a funded space.",
-      "contact": "Arunan Arulampalam | (860) 757-9595",
-      "townsServed": [
-        "East Hartford"
-      ],
-      "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
-      "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 5 infant/toddler. An allocation, not current openings. Licence/registry: DCFH.56789; Registry 7860. Local partner: East Hartford LGP -- Thomas Anderson | anderson.t@easthartford.org | 860-622-5107. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
-      "servicesOffered": [
-        "Child Care",
-        "Infant Care",
-        "Toddler Care"
-      ],
-      "tags": "home daycare licensed, childcare, east hartford"
-    },
-    {
       "id": "recG4ZT0VsKOnRvv0",
       "name": "Lincoln Bassett School – Head Start",
       "track": "Family & Childcare",
@@ -22561,32 +22514,6 @@
         "Preschool / Pre-K"
       ],
       "lastVerified": "2026-12-01",
-      "tags": "center-based daycare, childcare, bridgeport"
-    },
-    {
-      "id": "recSYmb9rbQOuoryF",
-      "name": "Precious Memories Early Childhood Lrng Ctr Ii",
-      "track": "Family & Childcare",
-      "category": "Center-Based Daycare",
-      "specificType": "A child care center in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 18 infant and toddler spots and 32 preschool spots here. These are funded spots, not current openings.",
-      "town": "Bridgeport",
-      "address": "753 Fairfield Ave, Bridgeport, CT, 06604",
-      "ages": "Infant/Toddler; Preschool",
-      "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
-      "cost": "Reduced state-set fee for eligible families in a funded space.",
-      "contact": "Sheree Higgins | (203) 650-8008",
-      "townsServed": [
-        "Bridgeport"
-      ],
-      "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
-      "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 18 infant/toddler and 32 preschool. An allocation, not current openings. Licence/registry: DCCC.16577; Registry 1926. Local partner: Bridgeport LGP -- Camille Harris | charris@bridgeportedu.net | 203-275-1082. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
-      "servicesOffered": [
-        "Child Care",
-        "Infant Care",
-        "Preschool / Pre-K",
-        "Toddler Care"
-      ],
       "tags": "center-based daycare, childcare, bridgeport"
     },
     {

@@ -1379,9 +1379,9 @@ not have yet shows up. Most will not become a listing themselves.
 
 WHAT THIS LIST DOES NOT COVER
 
-Only 816 of 1221 listings (67%) carry a Website, so
+Only 816 of 1218 listings (67%) carry a Website, so
 everything above is built from that third of the directory. The other
-405 have no URL recorded at all, which means nobody -- not you,
+402 have no URL recorded at all, which means nobody -- not you,
 not Darice, not a parent -- can go back and check them. They are permanently
 unverifiable in their current state.
 
@@ -1407,17 +1407,17 @@ between sessions: read them fresh from this section each time this brief is
 given to you, and if you are working from a remembered figure you are working
 from a gap that has already moved.
 
-1221 listings across 317 Connecticut towns of 169.
+1218 listings across 317 Connecticut towns of 169.
 
 That breadth is real. The depth behind it is the problem:
 
-  a website              816 / 1221   67%   the single most valuable gap: without a URL nobody can ever re-check the listing
-  operating hours        275 / 1221   23%   the specific promise on the front of the page
-  a real cost note       509 / 1221   42%   excludes the state-fee boilerplate
-  a real waitlist note   357 / 1221   29%   excludes the "contact the program directly" boilerplate
-  a verified date       1063 / 1221   87%   without one we cannot tell fresh from forgotten
-  a phone or email       997 / 1221   82%
-  services tagged        735 / 1221   60%   what makes a listing findable beyond its one category
+  a website              816 / 1218   67%   the single most valuable gap: without a URL nobody can ever re-check the listing
+  operating hours        275 / 1218   23%   the specific promise on the front of the page
+  a real cost note       509 / 1218   42%   excludes the state-fee boilerplate
+  a real waitlist note   357 / 1218   29%   excludes the "contact the program directly" boilerplate
+  a verified date       1063 / 1218   87%   without one we cannot tell fresh from forgotten
+  a phone or email       994 / 1218   82%
+  services tagged        732 / 1218   60%   what makes a listing findable beyond its one category
 
 A listing can carry a value and still say nothing. Two boilerplate lines were
 written onto hundreds of records by the original state import -- "Contact the
@@ -1430,7 +1430,7 @@ that sounds more specific than what you actually know.
 
 WEBSITE COVERAGE BY TRACK
 
-  Family & Childcare      721 listings, 316 with a website (44%)
+  Family & Childcare      718 listings, 316 with a website (44%)
   Food & Basic Needs      165 listings, 165 with a website (100%)
   Teens & High School     108 listings, 108 with a website (100%)
   Pet Care & Resources     84 listings,  84 with a website (100%)
@@ -1446,7 +1446,7 @@ Every other gap here can be filled later. That one compounds.
 
 AND THE GAP IS NOT WHERE IT LOOKS
 
-405 listings have no website. 405 of them -- every single one -- came from the
+402 listings have no website. 402 of them -- every single one -- came from the
 one bulk import of Connecticut Office of Early Childhood childcare providers,
 which arrived without URLs. Of the 693 records written by
 research, 693 carry a website: 100%.
@@ -1458,5 +1458,5 @@ lookup has a record. Work through them by town, and record Last Verified as
 you go so the standing registry starts reaching them.
 
 That is worth more per hour than finding a new listing, because it converts
-405 permanently unverifiable rows into rows that can be maintained.
+402 permanently unverifiable rows into rows that can be maintained.
 ```
