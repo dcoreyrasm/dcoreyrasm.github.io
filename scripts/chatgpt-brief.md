@@ -1415,7 +1415,7 @@ That breadth is real. The depth behind it is the problem:
   operating hours        275 / 1221   23%   the specific promise on the front of the page
   a real cost note       509 / 1221   42%   excludes the state-fee boilerplate
   a real waitlist note   357 / 1221   29%   excludes the "contact the program directly" boilerplate
-  a verified date        765 / 1221   63%   without one we cannot tell fresh from forgotten
+  a verified date       1063 / 1221   87%   without one we cannot tell fresh from forgotten
   a phone or email       997 / 1221   82%
   services tagged        735 / 1221   60%   what makes a listing findable beyond its one category
 

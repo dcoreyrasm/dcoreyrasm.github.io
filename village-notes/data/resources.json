@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T03:01:07.847Z",
+  "generated": "2026-12-02T03:12:23.814Z",
   "source": {
     "base": "appxUByKs5ULrDZQp",
     "table": "tbltzLo6IdBIfjkL7",
@@ -976,6 +976,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, danbury"
     },
     {
@@ -1002,6 +1003,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, danbury"
     },
     {
@@ -1028,6 +1030,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, new haven"
     },
     {
@@ -1064,7 +1067,7 @@
       "category": "Center-Based Daycare",
       "specificType": "A child care center in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 37 infant and toddler spots and 22 preschool spots here. These are funded spots, not current openings.",
       "town": "Hartford",
-      "address": "255 Arbour St, Hartford, CT, 06120",
+      "address": "255 Barbour St, Hartford, CT",
       "ages": "Infant/Toddler; Preschool",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
       "cost": "Reduced state-set fee for eligible families in a funded space.",
@@ -1074,13 +1077,14 @@
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 37 infant/toddler and 22 preschool. An allocation, not current openings. Licence/registry: DCCC.70419; Registry 8330. Local partner: Hartford LGP -- Tamika Thurston | tamika.thurston@hartford.gov | 860-757-9898. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "FY26 state-funded spaces: 37 infant/toddler and 22 preschool. An allocation, not current openings. Licence/registry: DCCC.70419; Registry 8330. Local partner: Hartford LGP -- Tamika Thurston | tamika.thurston@hartford.gov | 860-757-9898. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank. Address updated to match the OEC licensing record for DCCC.70419, checked 2026-12-01.",
       "servicesOffered": [
         "Child Care",
         "Infant Care",
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hartford"
     },
     {
@@ -1307,6 +1311,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, family resources, childcare, new haven"
     },
     {
@@ -1333,6 +1338,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bridgeport"
     },
     {
@@ -1358,6 +1364,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, high school, bridgeport"
     },
     {
@@ -1384,6 +1391,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, stratford"
     },
     {
@@ -1408,6 +1416,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, trumbull"
     },
     {
@@ -1434,6 +1443,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bridgeport"
     },
     {
@@ -1460,6 +1470,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bridgeport"
     },
     {
@@ -1813,6 +1824,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, waterbury"
     },
     {
@@ -2219,6 +2231,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, waterbury"
     },
     {
@@ -2412,6 +2425,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new haven"
     },
     {
@@ -2436,6 +2450,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new haven"
     },
     {
@@ -2799,6 +2814,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bloomfield"
     },
     {
@@ -3153,6 +3169,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, family resources, childcare, branford"
     },
     {
@@ -3994,6 +4011,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bridgeport"
     },
     {
@@ -4048,6 +4066,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, middletown"
     },
     {
@@ -4291,6 +4310,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bristol"
     },
     {
@@ -4317,6 +4337,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bristol"
     },
     {
@@ -4492,7 +4513,7 @@
       "category": "Home Daycare (Licensed)",
       "specificType": "A family child care home in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 4 infant and toddler spots here. These are funded spots, not current openings.",
       "town": "Hartford",
-      "address": "140 Cheshire Street, Hartford, CT, 06114",
+      "address": "72 Otis St Fl 2, Hartford, CT",
       "ages": "Infant/Toddler",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
       "cost": "Reduced state-set fee for eligible families in a funded space.",
@@ -4502,12 +4523,13 @@
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 4 infant/toddler. An allocation, not current openings. Licence/registry: DCFH.57709; Registry 9869. Local partner: Hartford LGP -- Tamika Thurston | tamika.thurston@hartford.gov | 860-757-9898. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "FY26 state-funded spaces: 4 infant/toddler. An allocation, not current openings. Licence/registry: DCFH.57709; Registry 9869. Local partner: Hartford LGP -- Tamika Thurston | tamika.thurston@hartford.gov | 860-757-9898. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank. Address updated to match the OEC licensing record for DCFH.57709, checked 2026-12-01.",
       "servicesOffered": [
         "Child Care",
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, hartford"
     },
     {
@@ -4532,6 +4554,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hamden"
     },
     {
@@ -4713,6 +4736,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new haven"
     },
     {
@@ -5105,6 +5129,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, family resources, childcare, canaan"
     },
     {
@@ -5206,6 +5231,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hartford"
     },
     {
@@ -5349,6 +5375,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, brooklyn"
     },
     {
@@ -5375,6 +5402,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, east lyme"
     },
     {
@@ -5401,6 +5429,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, killingly"
     },
     {
@@ -5427,6 +5456,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, waterford"
     },
     {
@@ -5453,6 +5483,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, hartford"
     },
     {
@@ -5481,7 +5512,7 @@
       "category": "Center-Based Daycare",
       "specificType": "A child care center in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 40 preschool spots here. These are funded spots, not current openings.",
       "town": "Norwalk",
-      "address": "23 France St, Norwalk, CT, 06851",
+      "address": "25 North Ave, Norwalk, CT",
       "ages": "Preschool",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
       "cost": "Reduced state-set fee for eligible families in a funded space.",
@@ -5491,11 +5522,12 @@
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 40 preschool. An allocation, not current openings. Licence/registry: DCCC.13947; Registry 65. Local partner: Norwalk LGP -- Carol Carrozelli | carrozellic@norwalkps.org | 203-854-4114. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "FY26 state-funded spaces: 40 preschool. An allocation, not current openings. Licence/registry: DCCC.13947; Registry 65. Local partner: Norwalk LGP -- Carol Carrozelli | carrozellic@norwalkps.org | 203-854-4114. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank. Address updated to match the OEC licensing record for DCCC.13947, checked 2026-12-01.",
       "servicesOffered": [
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, norwalk"
     },
     {
@@ -5520,6 +5552,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, colchester"
     },
     {
@@ -5606,6 +5639,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hartford"
     },
     {
@@ -5632,6 +5666,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, waterbury"
     },
     {
@@ -5658,6 +5693,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new haven"
     },
     {
@@ -5907,6 +5943,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new haven"
     },
     {
@@ -6077,6 +6114,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bridgeport"
     },
     {
@@ -6103,6 +6141,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bridgeport"
     },
     {
@@ -6129,6 +6168,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, windham"
     },
     {
@@ -6175,6 +6215,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new london"
     },
     {
@@ -6199,6 +6240,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bridgeport"
     },
     {
@@ -6223,6 +6265,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, newtown"
     },
     {
@@ -6268,6 +6311,7 @@
       "servicesOffered": [
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "preschool / pre-k, childcare, waterbury"
     },
     {
@@ -6292,6 +6336,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, waterbury"
     },
     {
@@ -6316,6 +6361,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, family resources, childcare, new london"
     },
     {
@@ -6342,6 +6388,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, family resources, childcare, wolcott"
     },
     {
@@ -6409,6 +6456,7 @@
       "servicesOffered": [
         "Child Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, norwalk"
     },
     {
@@ -6433,6 +6481,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, norwalk"
     },
     {
@@ -6455,6 +6504,7 @@
       "servicesOffered": [
         "Child Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, danbury"
     },
     {
@@ -6515,6 +6565,7 @@
       "servicesOffered": [
         "Child Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, family resources, childcare, stamford"
     },
     {
@@ -6539,6 +6590,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, stamford"
     },
     {
@@ -6589,6 +6641,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, stamford"
     },
     {
@@ -6613,6 +6666,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, family resources, childcare, stamford"
     },
     {
@@ -6848,6 +6902,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, mansfield"
     },
     {
@@ -7153,6 +7208,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new london"
     },
     {
@@ -8714,6 +8770,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bridgeport"
     },
     {
@@ -8921,6 +8978,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, waterford"
     },
     {
@@ -8945,6 +9003,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new haven"
     },
     {
@@ -8954,7 +9013,7 @@
       "category": "Center-Based Daycare",
       "specificType": "A child care center in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 30 infant and toddler spots and 9 preschool spots here. These are funded spots, not current openings.",
       "town": "Bloomfield",
-      "address": "1154 Blue Hills Ave, Bloomfield, CT, 06002",
+      "address": "30 Tobey Rd, Bloomfield, CT",
       "ages": "Infant/Toddler; Preschool",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
       "cost": "Reduced state-set fee for eligible families in a funded space.",
@@ -8964,13 +9023,14 @@
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 30 infant/toddler and 9 preschool. An allocation, not current openings. Licence/registry: DCCC.70433; Registry 8527. Local partner: Alliance for Bloomfield's Children -- Gail Nolan | gnolan@blmfld.org | 860-769-5518. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "FY26 state-funded spaces: 30 infant/toddler and 9 preschool. An allocation, not current openings. Licence/registry: DCCC.70433; Registry 8527. Local partner: Alliance for Bloomfield's Children -- Gail Nolan | gnolan@blmfld.org | 860-769-5518. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank. Address updated to match the OEC licensing record for DCCC.70433, checked 2026-12-01.",
       "servicesOffered": [
         "Child Care",
         "Infant Care",
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bloomfield"
     },
     {
@@ -8997,6 +9057,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new haven"
     },
     {
@@ -9047,8 +9108,8 @@
       "track": "Family & Childcare",
       "category": "Home Daycare (Licensed)",
       "specificType": "A family child care home in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 2 infant and toddler spots, 4 preschool spots and 3 school-age spots here. These are funded spots, not current openings.",
-      "town": "Waterbury",
-      "address": "22 Sumac Street, Waterbury, CT, 06704",
+      "town": "Naugatuck",
+      "address": "92 Curtiss St, Naugatuck, CT",
       "ages": "Infant/Toddler; Preschool; School age",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
       "cost": "Reduced state-set fee for eligible families in a funded space.",
@@ -9058,13 +9119,14 @@
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 2 infant/toddler and 4 preschool and 3 school-age. An allocation, not current openings. Licence/registry: DCFH.57339; Registry 8963. Local partner: Waterbury Bridge to Success Partnership -- Krista Pisano | krista.pisano@waterbury.k12.ct.us | 203-573-6684. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "FY26 state-funded spaces: 2 infant/toddler and 4 preschool and 3 school-age. An allocation, not current openings. Licence/registry: DCFH.57339; Registry 8963. Local partner: Waterbury Bridge to Success Partnership -- Krista Pisano | krista.pisano@waterbury.k12.ct.us | 203-573-6684. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank. Address updated to match the OEC licensing record for DCFH.57339, checked 2026-12-01.",
       "servicesOffered": [
         "Child Care",
         "Infant Care",
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, waterbury"
     },
     {
@@ -9160,6 +9222,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hartford"
     },
     {
@@ -9335,6 +9398,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, new britain"
     },
     {
@@ -9850,6 +9914,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, family resources, childcare, danbury"
     },
     {
@@ -10059,6 +10124,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new canaan"
     },
     {
@@ -10102,6 +10168,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, east windsor"
     },
     {
@@ -10127,6 +10194,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, wethersfield"
     },
     {
@@ -10479,6 +10547,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hartford"
     },
     {
@@ -10627,6 +10696,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, groton"
     },
     {
@@ -10653,6 +10723,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new london"
     },
     {
@@ -10679,6 +10750,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bridgeport"
     },
     {
@@ -10705,6 +10777,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new britain"
     },
     {
@@ -10836,6 +10909,7 @@
       "servicesOffered": [
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "preschool / pre-k, childcare, east haven"
     },
     {
@@ -10877,6 +10951,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, killingly"
     },
     {
@@ -10969,6 +11044,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, waterbury"
     },
     {
@@ -10993,6 +11069,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, meriden"
     },
     {
@@ -11017,6 +11094,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, waterbury"
     },
     {
@@ -11187,6 +11265,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new haven"
     },
     {
@@ -11212,6 +11291,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, waterbury"
     },
     {
@@ -11312,6 +11392,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, wethersfield"
     },
     {
@@ -11428,6 +11509,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, hartford"
     },
     {
@@ -11454,6 +11536,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, bridgeport"
     },
     {
@@ -11875,6 +11958,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, greenwich"
     },
     {
@@ -11899,6 +11983,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new haven"
     },
     {
@@ -11957,7 +12042,7 @@
       "category": "Home Daycare (Licensed)",
       "specificType": "A family child care home in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 3 infant and toddler spots, 2 preschool spots and 1 school-age spot here. These are funded spots, not current openings.",
       "town": "Waterbury",
-      "address": "647 E main St., Waterbury, CT, 06702",
+      "address": "9 Barnes St Apt 1, Waterbury, CT",
       "ages": "Infant/Toddler; Preschool; School age",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
       "cost": "Reduced state-set fee for eligible families in a funded space.",
@@ -11967,13 +12052,14 @@
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 3 infant/toddler and 2 preschool and 1 school-age. An allocation, not current openings. Licence/registry: DCFH.57039; Registry 8387. Local partner: Waterbury Bridge to Success Partnership -- Krista Pisano | krista.pisano@waterbury.k12.ct.us | 203-573-6684. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "FY26 state-funded spaces: 3 infant/toddler and 2 preschool and 1 school-age. An allocation, not current openings. Licence/registry: DCFH.57039; Registry 8387. Local partner: Waterbury Bridge to Success Partnership -- Krista Pisano | krista.pisano@waterbury.k12.ct.us | 203-573-6684. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank. Address updated to match the OEC licensing record for DCFH.57039, checked 2026-12-01.",
       "servicesOffered": [
         "Child Care",
         "Infant Care",
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, waterbury"
     },
     {
@@ -12030,6 +12116,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, windsor"
     },
     {
@@ -12054,6 +12141,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, meriden"
     },
     {
@@ -12080,6 +12168,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new haven"
     },
     {
@@ -12106,6 +12195,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new fairfield"
     },
     {
@@ -12251,6 +12341,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, waterbury"
     },
     {
@@ -12293,6 +12384,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new haven"
     },
     {
@@ -12319,6 +12411,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new haven"
     },
     {
@@ -12344,6 +12437,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new haven"
     },
     {
@@ -12407,6 +12501,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, hartford"
     },
     {
@@ -12449,6 +12544,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, naugatuck"
     },
     {
@@ -12473,6 +12569,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, naugatuck"
     },
     {
@@ -12482,7 +12579,7 @@
       "category": "Home Daycare (Licensed)",
       "specificType": "A family child care home in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 6 infant and toddler spots and 3 school-age spots here. These are funded spots, not current openings.",
       "town": "West Haven",
-      "address": "560 1st St, West Haven, CT, 06516",
+      "address": "560 1st Ave, West Haven, CT",
       "ages": "Infant/Toddler; School age",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
       "cost": "Reduced state-set fee for eligible families in a funded space.",
@@ -12492,12 +12589,13 @@
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 6 infant/toddler and 3 school-age. An allocation, not current openings. Licence/registry: DCFH.56065; Registry 6270. Local partner: West Haven Early Childhood Council -- Kathi Malone | whcdcmalone@yahoo.com | 203-931-9991. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "FY26 state-funded spaces: 6 infant/toddler and 3 school-age. An allocation, not current openings. Licence/registry: DCFH.56065; Registry 6270. Local partner: West Haven Early Childhood Council -- Kathi Malone | whcdcmalone@yahoo.com | 203-931-9991. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank. Address updated to match the OEC licensing record for DCFH.56065, checked 2026-12-01.",
       "servicesOffered": [
         "Child Care",
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, west haven"
     },
     {
@@ -12524,6 +12622,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new haven"
     },
     {
@@ -12550,6 +12649,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, greenwich"
     },
     {
@@ -12703,6 +12803,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, sterling"
     },
     {
@@ -12745,6 +12846,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, bloomfield"
     },
     {
@@ -12873,6 +12975,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, milford"
     },
     {
@@ -13124,6 +13227,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, waterbury"
     },
     {
@@ -13150,6 +13254,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, waterbury"
     },
     {
@@ -13228,6 +13333,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, new britain"
     },
     {
@@ -13337,6 +13443,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, norwalk"
     },
     {
@@ -13363,6 +13470,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, norwalk"
     },
     {
@@ -13387,6 +13495,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, guilford"
     },
     {
@@ -13514,6 +13623,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bridgeport"
     },
     {
@@ -13591,6 +13701,7 @@
       "servicesOffered": [
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "preschool / pre-k, childcare, hamden"
     },
     {
@@ -13614,6 +13725,7 @@
       "servicesOffered": [
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "preschool / pre-k, childcare, hamden"
     },
     {
@@ -13637,6 +13749,7 @@
       "servicesOffered": [
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "preschool / pre-k, childcare, hamden"
     },
     {
@@ -13781,6 +13894,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hartford"
     },
     {
@@ -13807,6 +13921,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hamden"
     },
     {
@@ -14204,6 +14319,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hartford"
     },
     {
@@ -14439,6 +14555,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, torrington"
     },
     {
@@ -14587,6 +14704,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, family resources, childcare, stratford"
     },
     {
@@ -14613,6 +14731,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new haven"
     },
     {
@@ -14728,6 +14847,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new britain"
     },
     {
@@ -14769,6 +14889,7 @@
       "servicesOffered": [
         "Child Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, family resources, childcare, bristol"
     },
     {
@@ -14793,6 +14914,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, danbury"
     },
     {
@@ -14867,6 +14989,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hartford"
     },
     {
@@ -15042,6 +15165,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bristol"
     },
     {
@@ -15265,7 +15389,7 @@
       "category": "Home Daycare (Licensed)",
       "specificType": "A family child care home in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 5 infant and toddler spots here. These are funded spots, not current openings.",
       "town": "Hartford",
-      "address": "114 Babcock Street, Floor 2, Hartford, CT, 06114",
+      "address": "48 Henry St, Hartford, CT",
       "ages": "Infant/Toddler",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
       "cost": "Reduced state-set fee for eligible families in a funded space.",
@@ -15275,12 +15399,13 @@
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 5 infant/toddler. An allocation, not current openings. Licence/registry: DCFH.57715; Registry 9860. Local partner: Hartford LGP -- Tamika Thurston | tamika.thurston@hartford.gov | 860-757-9898. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "FY26 state-funded spaces: 5 infant/toddler. An allocation, not current openings. Licence/registry: DCFH.57715; Registry 9860. Local partner: Hartford LGP -- Tamika Thurston | tamika.thurston@hartford.gov | 860-757-9898. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank. Address updated to match the OEC licensing record for DCFH.57715, checked 2026-12-01.",
       "servicesOffered": [
         "Child Care",
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, hartford"
     },
     {
@@ -15305,6 +15430,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, danbury"
     },
     {
@@ -15377,6 +15503,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, hartford"
     },
     {
@@ -15475,6 +15602,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, danbury"
     },
     {
@@ -15529,6 +15657,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, hartford"
     },
     {
@@ -15555,6 +15684,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bridgeport"
     },
     {
@@ -15598,6 +15728,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, east hartford"
     },
     {
@@ -15674,6 +15805,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, hartford"
     },
     {
@@ -15700,6 +15832,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, waterbury"
     },
     {
@@ -15745,6 +15878,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, ansonia"
     },
     {
@@ -15815,6 +15949,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, bridgeport"
     },
     {
@@ -15841,6 +15976,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, watertown"
     },
     {
@@ -15899,6 +16035,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, west haven"
     },
     {
@@ -15908,7 +16045,7 @@
       "category": "Center-Based Daycare",
       "specificType": "A child care center in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 18 preschool spots here. These are funded spots, not current openings.",
       "town": "Seymour",
-      "address": "91 Church St, Seymour, CT, 06483",
+      "address": "225 Great Hill Rd, Seymour, CT",
       "ages": "Preschool",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
       "cost": "Reduced state-set fee for eligible families in a funded space.",
@@ -15918,11 +16055,12 @@
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 18 preschool. An allocation, not current openings. Licence/registry: DCCC.70326; Registry 7777. Local partner: Valley Early Childhood Regional Council -- Alyson Stanici | astanisci@ansonia.org | 203-736-5080 ext. 5143. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "FY26 state-funded spaces: 18 preschool. An allocation, not current openings. Licence/registry: DCCC.70326; Registry 7777. Local partner: Valley Early Childhood Regional Council -- Alyson Stanici | astanisci@ansonia.org | 203-736-5080 ext. 5143. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank. Address updated to match the OEC licensing record for DCCC.70326, checked 2026-12-01.",
       "servicesOffered": [
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, seymour"
     },
     {
@@ -15947,6 +16085,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, west haven"
     },
     {
@@ -15986,7 +16125,7 @@
       "category": "Center-Based Daycare",
       "specificType": "A child care center in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 80 infant and toddler spots and 20 preschool spots here. These are funded spots, not current openings.",
       "town": "New Haven",
-      "address": "17 Norton Street, New Haven, CT, 06511",
+      "address": "560 Ella T Grasso Blvd, New Haven, CT",
       "ages": "Infant/Toddler; Preschool",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
       "cost": "Reduced state-set fee for eligible families in a funded space.",
@@ -15996,13 +16135,14 @@
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 80 infant/toddler and 20 preschool. An allocation, not current openings. Licence/registry: DCCC.70570; Registry 9024. Local partner: New Haven LGP -- Kerry Oberg | koberg@uwgnh.org | 203-691-4208. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "FY26 state-funded spaces: 80 infant/toddler and 20 preschool. An allocation, not current openings. Licence/registry: DCCC.70570; Registry 9024. Local partner: New Haven LGP -- Kerry Oberg | koberg@uwgnh.org | 203-691-4208. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank. Address updated to match the OEC licensing record for DCCC.70570, checked 2026-12-01.",
       "servicesOffered": [
         "Child Care",
         "Infant Care",
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new haven"
     },
     {
@@ -16048,6 +16188,7 @@
       "servicesOffered": [
         "Child Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, killingly"
     },
     {
@@ -16074,6 +16215,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, west haven"
     },
     {
@@ -16113,6 +16255,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hartford"
     },
     {
@@ -16150,6 +16293,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, west hartford"
     },
     {
@@ -16191,6 +16335,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, family resources, childcare, new haven"
     },
     {
@@ -16216,6 +16361,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, manchester"
     },
     {
@@ -16395,6 +16541,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new haven"
     },
     {
@@ -16503,6 +16650,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, norwalk"
     },
     {
@@ -16576,6 +16724,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, stratford"
     },
     {
@@ -16688,6 +16837,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hartford"
     },
     {
@@ -16712,6 +16862,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, meriden"
     },
     {
@@ -16738,6 +16889,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, danbury"
     },
     {
@@ -16762,6 +16914,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, family resources, childcare, meriden"
     },
     {
@@ -16890,6 +17043,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bridgeport"
     },
     {
@@ -16899,7 +17053,7 @@
       "category": "Home Daycare (Licensed)",
       "specificType": "A family child care home in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 5 infant and toddler spots here. These are funded spots, not current openings.",
       "town": "Hartford",
-      "address": "50 Kenneth Street, Floor 2, Hartford, CT, 06114",
+      "address": "117 Ansonia St, Hartford, CT",
       "ages": "Infant/Toddler",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
       "cost": "Reduced state-set fee for eligible families in a funded space.",
@@ -16909,12 +17063,13 @@
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 5 infant/toddler. An allocation, not current openings. Licence/registry: DCFH.56164; Registry 6625. Local partner: Hartford LGP -- Tamika Thurston | tamika.thurston@hartford.gov | 860-757-9898. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "FY26 state-funded spaces: 5 infant/toddler. An allocation, not current openings. Licence/registry: DCFH.56164; Registry 6625. Local partner: Hartford LGP -- Tamika Thurston | tamika.thurston@hartford.gov | 860-757-9898. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank. Address updated to match the OEC licensing record for DCFH.56164, checked 2026-12-01.",
       "servicesOffered": [
         "Child Care",
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, hartford"
     },
     {
@@ -16940,6 +17095,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bridgeport"
     },
     {
@@ -16966,6 +17122,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, new haven"
     },
     {
@@ -16992,6 +17149,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new haven"
     },
     {
@@ -17018,6 +17176,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new haven"
     },
     {
@@ -17043,6 +17202,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, hamden"
     },
     {
@@ -17068,6 +17228,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, hartford"
     },
     {
@@ -17195,6 +17356,7 @@
       "servicesOffered": [
         "Child Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, manchester"
     },
     {
@@ -17204,7 +17366,7 @@
       "category": "Center-Based Daycare",
       "specificType": "A child care center in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 16 school-age spots here. These are funded spots, not current openings.",
       "town": "Manchester",
-      "address": "579 Middle Tpke, Manchester, CT, 06040",
+      "address": "397 Porter St, Manchester, CT",
       "ages": "School age",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
       "cost": "Reduced state-set fee for eligible families in a funded space.",
@@ -17214,10 +17376,11 @@
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 16 school-age. An allocation, not current openings. Licence/registry: DCCC.15977; Registry 6439. Local partner: Manchester LGP -- Donna Farr | dfarr@manchesterct.gov | 860-965-0445. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "FY26 state-funded spaces: 16 school-age. An allocation, not current openings. Licence/registry: DCCC.15977; Registry 6439. Local partner: Manchester LGP -- Donna Farr | dfarr@manchesterct.gov | 860-965-0445. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank. Address updated to match the OEC licensing record for DCCC.15977, checked 2026-12-01.",
       "servicesOffered": [
         "Child Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, manchester"
     },
     {
@@ -17227,7 +17390,7 @@
       "category": "Center-Based Daycare",
       "specificType": "A child care center in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 16 school-age spots here. These are funded spots, not current openings.",
       "town": "Manchester",
-      "address": "397 Porter St, Manchester, CT, 06040",
+      "address": "579 Middle Tpke W, Manchester, CT",
       "ages": "School age",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
       "cost": "Reduced state-set fee for eligible families in a funded space.",
@@ -17237,10 +17400,11 @@
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 16 school-age. An allocation, not current openings. Licence/registry: DCCC.70004; Registry 6436. Local partner: Manchester LGP -- Donna Farr | dfarr@manchesterct.gov | 860-965-0445. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "FY26 state-funded spaces: 16 school-age. An allocation, not current openings. Licence/registry: DCCC.70004; Registry 6436. Local partner: Manchester LGP -- Donna Farr | dfarr@manchesterct.gov | 860-965-0445. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank. Address updated to match the OEC licensing record for DCCC.70004, checked 2026-12-01.",
       "servicesOffered": [
         "Child Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, manchester"
     },
     {
@@ -17265,6 +17429,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, manchester"
     },
     {
@@ -17303,10 +17468,11 @@
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "Licence/registry: DCEX.80543; Registry 6291. Local partner: Manchester LGP -- Donna Farr | dfarr@manchesterct.gov | 860-965-0445. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "Licence/registry: DCEX.80808; Registry 6291. Local partner: Manchester LGP -- Donna Farr | dfarr@manchesterct.gov | 860-965-0445. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank. License number corrected to DCEX.80808 from the OEC licensing record, checked 2026-12-01.",
       "servicesOffered": [
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "preschool / pre-k, childcare, manchester"
     },
     {
@@ -17378,6 +17544,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, mansfield"
     },
     {
@@ -17402,6 +17569,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, southington"
     },
     {
@@ -17427,6 +17595,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, hartford"
     },
     {
@@ -17436,7 +17605,7 @@
       "category": "Home Daycare (Licensed)",
       "specificType": "A family child care home in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 6 infant and toddler spots, 2 preschool spots and 1 school-age spot here. These are funded spots, not current openings.",
       "town": "New Haven",
-      "address": "39 ROCK HILL RD, New Haven, CT, 06513",
+      "address": "22 Mountain Top Ln, New Haven, CT",
       "ages": "Infant/Toddler; Preschool; School age",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
       "cost": "Reduced state-set fee for eligible families in a funded space.",
@@ -17446,13 +17615,14 @@
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 6 infant/toddler and 2 preschool and 1 school-age. An allocation, not current openings. Licence/registry: DCFH.57930; Registry 12032. Local partner: New Haven LGP -- Kerry Oberg | koberg@uwgnh.org | 203-691-4208. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "FY26 state-funded spaces: 6 infant/toddler and 2 preschool and 1 school-age. An allocation, not current openings. Licence/registry: DCFH.57930; Registry 12032. Local partner: New Haven LGP -- Kerry Oberg | koberg@uwgnh.org | 203-691-4208. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank. Address updated to match the OEC licensing record for DCFH.57930, checked 2026-12-01.",
       "servicesOffered": [
         "Child Care",
         "Infant Care",
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, new haven"
     },
     {
@@ -17478,6 +17648,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, east hartford"
     },
     {
@@ -17503,6 +17674,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, east hartford"
     },
     {
@@ -17551,6 +17723,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, norwalk"
     },
     {
@@ -17577,6 +17750,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, west haven"
     },
     {
@@ -17818,6 +17992,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, norwich"
     },
     {
@@ -17977,6 +18152,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, meriden"
     },
     {
@@ -18002,6 +18178,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, meriden"
     },
     {
@@ -18026,6 +18203,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, meriden"
     },
     {
@@ -18170,6 +18348,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new britain"
     },
     {
@@ -18249,6 +18428,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hartford"
     },
     {
@@ -18603,6 +18783,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, west hartford"
     },
     {
@@ -18725,6 +18906,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new haven"
     },
     {
@@ -18778,6 +18960,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new haven"
     },
     {
@@ -18804,6 +18987,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, mansfield"
     },
     {
@@ -19043,6 +19227,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, new haven"
     },
     {
@@ -19123,6 +19308,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, waterbury"
     },
     {
@@ -19203,6 +19389,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, hartford"
     },
     {
@@ -19308,6 +19495,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, new haven"
     },
     {
@@ -19422,6 +19610,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, naugatuck"
     },
     {
@@ -19472,6 +19661,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, naugatuck"
     },
     {
@@ -19605,7 +19795,7 @@
       "category": "Center-Based Daycare",
       "specificType": "A child care center in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 32 infant and toddler spots and 27 preschool spots here. These are funded spots, not current openings.",
       "town": "Hartford",
-      "address": "70 Forest St, Hartford, CT, 06105",
+      "address": "211 Laurel St, Hartford, CT",
       "ages": "Infant/Toddler; Preschool",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
       "cost": "Reduced state-set fee for eligible families in a funded space.",
@@ -19615,13 +19805,14 @@
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 32 infant/toddler and 27 preschool. An allocation, not current openings. Licence/registry: DCCC.70220; Registry 7440. Local partner: Hartford LGP -- Tamika Thurston | tamika.thurston@hartford.gov | 860-757-9898. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "FY26 state-funded spaces: 32 infant/toddler and 27 preschool. An allocation, not current openings. Licence/registry: DCCC.70220; Registry 7440. Local partner: Hartford LGP -- Tamika Thurston | tamika.thurston@hartford.gov | 860-757-9898. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank. Address updated to match the OEC licensing record for DCCC.70220, checked 2026-12-01.",
       "servicesOffered": [
         "Child Care",
         "Infant Care",
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hartford"
     },
     {
@@ -19737,6 +19928,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new britain"
     },
     {
@@ -20205,6 +20397,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, family resources, childcare, windham"
     },
     {
@@ -20394,6 +20587,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, plainville"
     },
     {
@@ -20492,6 +20686,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, bridgeport"
     },
     {
@@ -20651,6 +20846,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, norwalk"
     },
     {
@@ -20983,6 +21179,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, hamden"
     },
     {
@@ -21009,6 +21206,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, norwalk"
     },
     {
@@ -21089,6 +21287,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, bristol"
     },
     {
@@ -21415,6 +21614,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hartford"
     },
     {
@@ -21532,6 +21732,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hartford"
     },
     {
@@ -21593,6 +21794,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, danbury"
     },
     {
@@ -21666,6 +21868,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, west hartford"
     },
     {
@@ -21815,6 +22018,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hartford"
     },
     {
@@ -21886,7 +22090,7 @@
       "category": "Center-Based Daycare",
       "specificType": "A child care center in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 50 preschool spots here. These are funded spots, not current openings.",
       "town": "Middletown",
-      "address": "99 Union St, Middletown, CT, 06457",
+      "address": "44 Hamlin St, Middletown, CT",
       "ages": "Preschool",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
       "cost": "Reduced state-set fee for eligible families in a funded space.",
@@ -21896,11 +22100,12 @@
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 50 preschool. An allocation, not current openings. Licence/registry: DCCC.15442; Registry 1644. Local partner: Middletown LGP -- Dawn Dubay | dubayd@mpsct.org | 860-346-7354. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "FY26 state-funded spaces: 50 preschool. An allocation, not current openings. Licence/registry: DCCC.15442; Registry 1644. Local partner: Middletown LGP -- Dawn Dubay | dubayd@mpsct.org | 860-346-7354. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank. Address updated to match the OEC licensing record for DCCC.15442, checked 2026-12-01.",
       "servicesOffered": [
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, middletown"
     },
     {
@@ -21910,7 +22115,7 @@
       "category": "Center-Based Daycare",
       "specificType": "A child care center in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 16 preschool spots here. These are funded spots, not current openings.",
       "town": "Middletown",
-      "address": "66 Spring St, Middletown, CT, 06457",
+      "address": "44 Hamlin St, Middletown, CT",
       "ages": "Preschool",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
       "cost": "Reduced state-set fee for eligible families in a funded space.",
@@ -21920,11 +22125,12 @@
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 16 preschool. An allocation, not current openings. Licence/registry: DCCC.70119; Registry 7058. Local partner: Middletown LGP -- Dawn Dubay | dubayd@mpsct.org | 860-346-7354. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "FY26 state-funded spaces: 16 preschool. An allocation, not current openings. Licence/registry: DCCC.70119; Registry 7058. Local partner: Middletown LGP -- Dawn Dubay | dubayd@mpsct.org | 860-346-7354. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank. Address updated to match the OEC licensing record for DCCC.70119, checked 2026-12-01.",
       "servicesOffered": [
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, middletown"
     },
     {
@@ -22131,6 +22337,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, plainville"
     },
     {
@@ -22224,6 +22431,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, family resources, childcare, thomaston"
     },
     {
@@ -22300,6 +22508,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bridgeport"
     },
     {
@@ -22326,6 +22535,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bridgeport"
     },
     {
@@ -22350,6 +22560,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bridgeport"
     },
     {
@@ -22497,6 +22708,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, family resources, childcare, putnam"
     },
     {
@@ -22578,6 +22790,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, hartford"
     },
     {
@@ -22674,6 +22887,7 @@
       "servicesOffered": [
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "preschool / pre-k, childcare, trumbull"
     },
     {
@@ -22754,6 +22968,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hartford"
     },
     {
@@ -22836,6 +23051,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, danbury"
     },
     {
@@ -22890,6 +23106,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hartford"
     },
     {
@@ -22971,6 +23188,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, norwalk"
     },
     {
@@ -22997,6 +23215,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, hartford"
     },
     {
@@ -23006,7 +23225,7 @@
       "category": "Home Daycare (Licensed)",
       "specificType": "A family child care home in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 6 infant and toddler spots and 3 preschool spots here. These are funded spots, not current openings.",
       "town": "New Britain",
-      "address": "370 WASHINGTON ST #2, New Britain, CT, 06051",
+      "address": "121 Lurton St, New Britain, CT",
       "ages": "Infant/Toddler; Preschool",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
       "cost": "Reduced state-set fee for eligible families in a funded space.",
@@ -23016,13 +23235,14 @@
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 6 infant/toddler and 3 preschool. An allocation, not current openings. Licence/registry: DCFH.57726; Registry 9893. Local partner: New Britain LGP -- Christopher Badenhop | badenhop@csdnb.org | 860-827-2240. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "FY26 state-funded spaces: 6 infant/toddler and 3 preschool. An allocation, not current openings. Licence/registry: DCFH.57726; Registry 9893. Local partner: New Britain LGP -- Christopher Badenhop | badenhop@csdnb.org | 860-827-2240. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank. Address updated to match the OEC licensing record for DCFH.57726, checked 2026-12-01.",
       "servicesOffered": [
         "Child Care",
         "Infant Care",
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, new britain"
     },
     {
@@ -23048,6 +23268,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, new britain"
     },
     {
@@ -23270,6 +23491,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, waterbury"
     },
     {
@@ -23582,6 +23804,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, new haven"
     },
     {
@@ -23771,6 +23994,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, east hartford"
     },
     {
@@ -23811,6 +24035,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hamden"
     },
     {
@@ -23871,6 +24096,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, east hartford"
     },
     {
@@ -23950,6 +24176,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, middletown"
     },
     {
@@ -23976,6 +24203,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, newington"
     },
     {
@@ -24176,6 +24404,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hartford"
     },
     {
@@ -24202,6 +24431,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new haven"
     },
     {
@@ -24228,6 +24458,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new haven"
     },
     {
@@ -24283,6 +24514,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bridgeport"
     },
     {
@@ -24307,6 +24539,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bridgeport"
     },
     {
@@ -24331,6 +24564,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, meriden"
     },
     {
@@ -24713,6 +24947,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, norwalk"
     },
     {
@@ -24833,7 +25068,7 @@
       "category": "Preschool / Pre-K",
       "specificType": "A public school program in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 124 preschool spots here. These are funded spots, not current openings.",
       "town": "Stratford",
-      "address": "719 Birdseye St, Stratford, CT, 06615",
+      "address": "699 Birdseye St, Stratford, CT",
       "ages": "Preschool",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
       "cost": "Reduced state-set fee for eligible families in a funded space.",
@@ -24843,10 +25078,11 @@
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 124 preschool. An allocation, not current openings. Licence/registry: DCEX.80616; Registry 2031. Local partner: Stratford LGP -- Suzanne Porco Clements | clements@cestrumbull.org | 203-365-8213. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "FY26 state-funded spaces: 124 preschool. An allocation, not current openings. Licence/registry: DCEX.80616; Registry 2031. Local partner: Stratford LGP -- Suzanne Porco Clements | clements@cestrumbull.org | 203-365-8213. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank. Address updated to match the OEC licensing record for DCEX.80616, checked 2026-12-01.",
       "servicesOffered": [
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "preschool / pre-k, childcare, stratford"
     },
     {
@@ -25016,6 +25252,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, hartford"
     },
     {
@@ -25040,6 +25277,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, milford"
     },
     {
@@ -25066,6 +25304,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, waterbury"
     },
     {
@@ -25295,11 +25534,12 @@
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 15 preschool. An allocation, not current openings. Licence/registry: DCCC.16503; Registry 7495. Local partner: Valley Early Childhood Regional Council -- Alyson Stanici | astanisci@ansonia.org | 203-736-5080 ext. 5143. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "FY26 state-funded spaces: 15 preschool. An allocation, not current openings. Licence/registry: DCCC.70247; Registry 7495. Local partner: Valley Early Childhood Regional Council -- Alyson Stanici | astanisci@ansonia.org | 203-736-5080 ext. 5143. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank. License number corrected to DCCC.70247 from the OEC licensing record, checked 2026-12-01.",
       "servicesOffered": [
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, shelton"
     },
     {
@@ -25377,6 +25617,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, ansonia"
     },
     {
@@ -25418,6 +25659,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, new britain"
     },
     {
@@ -25444,6 +25686,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, plymouth"
     },
     {
@@ -25490,6 +25733,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, waterbury"
     },
     {
@@ -25514,6 +25758,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, waterbury"
     },
     {
@@ -25553,6 +25798,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, norwalk"
     },
     {
@@ -25577,6 +25823,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, norwalk"
     },
     {
@@ -25603,6 +25850,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new milford"
     },
     {
@@ -25699,6 +25947,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bloomfield"
     },
     {
@@ -25758,6 +26007,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, norwich"
     },
     {
@@ -25782,6 +26032,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, greenwich"
     },
     {
@@ -25854,6 +26105,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hamden"
     },
     {
@@ -25880,6 +26132,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, derby"
     },
     {
@@ -25943,6 +26196,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, griswold"
     },
     {
@@ -25969,6 +26223,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new haven"
     },
     {
@@ -26056,6 +26311,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, groton"
     },
     {
@@ -26119,6 +26375,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, west hartford"
     },
     {
@@ -26245,6 +26502,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hartford"
     },
     {
@@ -26300,7 +26558,7 @@
       "category": "Center-Based Daycare",
       "specificType": "A child care center in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 21 infant and toddler spots and 17 preschool spots here. These are funded spots, not current openings.",
       "town": "Bridgeport",
-      "address": "2010 E. Main Street, Bridgeport, CT, 06610",
+      "address": "2004 E Main St, Bridgeport, CT",
       "ages": "Infant/Toddler; Preschool",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
       "cost": "Reduced state-set fee for eligible families in a funded space.",
@@ -26310,13 +26568,14 @@
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 21 infant/toddler and 17 preschool. An allocation, not current openings. Licence/registry: DCCC.70655; Registry 9788. Local partner: Bridgeport LGP -- Camille Harris | charris@bridgeportedu.net | 203-275-1082. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "FY26 state-funded spaces: 21 infant/toddler and 17 preschool. An allocation, not current openings. Licence/registry: DCCC.70655; Registry 9788. Local partner: Bridgeport LGP -- Camille Harris | charris@bridgeportedu.net | 203-275-1082. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank. Address updated to match the OEC licensing record for DCCC.70655, checked 2026-12-01.",
       "servicesOffered": [
         "Child Care",
         "Infant Care",
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bridgeport"
     },
     {
@@ -26366,6 +26625,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, hartford"
     },
     {
@@ -26390,6 +26650,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, family resources, childcare, torrington"
     },
     {
@@ -26399,7 +26660,7 @@
       "category": "Preschool / Pre-K",
       "specificType": "A public school program in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 31 preschool spots here. These are funded spots, not current openings.",
       "town": "Torrington",
-      "address": "28 Saint John Place, Torrington, CT, 06790",
+      "address": "119 Grove St, Torrington, CT",
       "ages": "Preschool",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
       "cost": "Reduced state-set fee for eligible families in a funded space.",
@@ -26409,10 +26670,11 @@
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 31 preschool. An allocation, not current openings. Licence/registry: DCEX.80738; Registry 1822. Local partner: Northwest CT LGP -- Michelle Anderson | andersonm@edadvance.org | 860-567-0863 ext 1177. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "FY26 state-funded spaces: 31 preschool. An allocation, not current openings. Licence/registry: DCEX.80738; Registry 1822. Local partner: Northwest CT LGP -- Michelle Anderson | andersonm@edadvance.org | 860-567-0863 ext 1177. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank. Address updated to match the OEC licensing record for DCEX.80738, checked 2026-12-01.",
       "servicesOffered": [
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "preschool / pre-k, childcare, torrington"
     },
     {
@@ -26486,6 +26748,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, enfield"
     },
     {
@@ -26510,6 +26773,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hartford"
     },
     {
@@ -26535,6 +26799,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hartford"
     },
     {
@@ -26617,6 +26882,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, tutoring, childcare, west haven"
     },
     {
@@ -26643,6 +26909,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, griswold"
     },
     {
@@ -26669,6 +26936,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, groton"
     },
     {
@@ -26695,6 +26963,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, family resources, childcare, norwich"
     },
     {
@@ -26721,6 +26990,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new london"
     },
     {
@@ -26788,7 +27058,7 @@
       "category": "Center-Based Daycare",
       "specificType": "A child care center in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 5 preschool spots here. These are funded spots, not current openings.",
       "town": "Mansfield",
-      "address": "843 Bolton Rd, Mansfield, CT, 06269",
+      "address": "6 Alethia Dr #U-1117, Mansfield, CT",
       "ages": "Preschool",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
       "cost": "Reduced state-set fee for eligible families in a funded space.",
@@ -26798,11 +27068,12 @@
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 5 preschool. An allocation, not current openings. Licence/registry: DCCC.13495; Registry 1639. Local partner: Mansfield LGP -- Jocelyn Santiago | SantiagoJ@mansfieldct.org | 860-429-3338. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "FY26 state-funded spaces: 5 preschool. An allocation, not current openings. Licence/registry: DCCC.13495; Registry 1639. Local partner: Mansfield LGP -- Jocelyn Santiago | SantiagoJ@mansfieldct.org | 860-429-3338. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank. Address updated to match the OEC licensing record for DCCC.13495, checked 2026-12-01.",
       "servicesOffered": [
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, mansfield"
     },
     {
@@ -27886,6 +28157,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hartford"
     },
     {
@@ -27940,6 +28212,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, hartford"
     },
     {
@@ -27966,6 +28239,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, meriden"
     },
     {
@@ -28204,6 +28478,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, wallingford"
     },
     {
@@ -28229,6 +28504,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hartford"
     },
     {
@@ -28860,6 +29136,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, west haven"
     },
     {
@@ -28884,6 +29161,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, west haven"
     },
     {
@@ -29004,6 +29282,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new haven"
     },
     {
@@ -29234,6 +29513,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, family resources, childcare, windham"
     },
     {
@@ -29324,6 +29604,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, winchester"
     },
     {
@@ -29365,6 +29646,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hartford"
     },
     {
@@ -29719,6 +30001,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, west hartford"
     },
     {
@@ -29728,7 +30011,7 @@
       "category": "Home Daycare (Licensed)",
       "specificType": "A family child care home in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 4 infant and toddler spots here. These are funded spots, not current openings.",
       "town": "West Hartford",
-      "address": "189 S. Highland Street, West Hartford, CT, 06119",
+      "address": "29 Englewood Ave, West Hartford, CT",
       "ages": "Infant/Toddler",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
       "cost": "Reduced state-set fee for eligible families in a funded space.",
@@ -29738,12 +30021,13 @@
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 4 infant/toddler. An allocation, not current openings. Licence/registry: DCFH.57004; Registry 8265. Local partner: West Hartford LGP -- Amy Yarbrough | earlystartwh@gmail.com | TBD. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "FY26 state-funded spaces: 4 infant/toddler. An allocation, not current openings. Licence/registry: DCFH.57004; Registry 8265. Local partner: West Hartford LGP -- Amy Yarbrough | earlystartwh@gmail.com | TBD. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank. Address updated to match the OEC licensing record for DCFH.57004, checked 2026-12-01.",
       "servicesOffered": [
         "Child Care",
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, west hartford"
     },
     {
@@ -29833,6 +30117,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, east hartford"
     },
     {
@@ -29857,6 +30142,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bethel"
     },
     {
@@ -29883,6 +30169,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, east hartford"
     },
     {
@@ -29909,6 +30196,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, meriden"
     },
     {
@@ -29983,6 +30271,7 @@
         "Child Care",
         "Preschool / Pre-K"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bridgeport"
     },
     {
@@ -30009,6 +30298,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, waterbury"
     },
     {
@@ -30051,6 +30341,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, east hartford"
     },
     {
@@ -30077,6 +30368,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, west hartford"
     },
     {
@@ -30103,6 +30395,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hartford"
     },
     {
@@ -30128,6 +30421,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, new britain"
     },
     {
@@ -30153,6 +30447,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, new britain"
     },
     {
@@ -30178,6 +30473,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, new britain"
     },
     {
@@ -30203,6 +30499,7 @@
         "Infant Care",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, new britain"
     },
     {
@@ -30251,6 +30548,7 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
+      "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new britain"
     }
   ]
