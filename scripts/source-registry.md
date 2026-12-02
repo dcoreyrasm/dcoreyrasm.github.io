@@ -25,18 +25,13 @@ now.
   DOMAIN                             N  VERIFIED     TRACKS
   ctoec.org                          3  never        Family & Childcare
   bgcg.org                           1  never        Family & Childcare
-  boysandgirlsclubofmilford.com      1  never        Family & Childcare
   bgcridgefield.org                  1  never        Family & Childcare
-  bgcgnh.org                         1  never        Family & Childcare
   bgcmeriden.org                     1  never        Family & Childcare
   camphazenymca.org                  1  never        Family & Childcare
-  campjewell.org                     1  never        Family & Childcare
   newingtonct.gov                    1  never        Family & Childcare
-  campsloane.org                     1  never        Family & Childcare
   campwoodstock.org                  1  never        Family & Childcare
   careclinic.io                      1  never        Elder Care
   childcareaware.org                 1  never        Family & Childcare
-  commongroundct.org                 1  never        Family & Childcare
   elicense.ct.gov                    1  never        Family & Childcare
   ctheadstart.org                    1  never        Family & Childcare
   groton-ct.gov                      1  never        Family & Childcare
@@ -44,11 +39,8 @@ now.
   headstart.gov                      1  never        Family & Childcare
   waterburyymca.org                  1  never        Family & Childcare
   huskyhealthct.org                  1  never        Family & Childcare
-  jccnh.org                          1  never        Family & Childcare
   mandelljcc.org                     1  never        Family & Childcare
-  nmsnewhaven.org                    1  never        Family & Childcare
   newtowncommunitycenter.org         1  never        Family & Childcare
-  medicine.yale.edu                  1  never        Family & Childcare
   reddingct.gov                      1  never        Family & Childcare
   stamfordjcc.org                    1  never        Family & Childcare
   stamfordrecreation.com             1  never        Family & Childcare
@@ -217,7 +209,6 @@ now.
   swaddlejoy.com                     1  2026-09-09   Family & Childcare
   brooklynrobotfoundry.com           1  2026-09-10   Family & Childcare
   ctpaidleave.org                    1  2026-09-16   Family & Childcare
-  bgchartford.org                    5  2026-09-19   Family & Childcare
   flhs.fairfieldschools.org          1  2026-09-19   Teens & High School
   fwhs.fairfieldschools.org          1  2026-09-19   Teens & High School
   ghs.greenwichschools.org           1  2026-09-19   Teens & High School
@@ -344,7 +335,6 @@ now.
   bportlibrary.org                   3  2026-11-26   Family & Childcare
   ccfairfield.org                    3  2026-11-26   Family & Childcare, Food & Basic Needs
   crtct.org                          3  2026-11-26   Elder Care, Family & Childcare
-  sterlingcommunitycenter.org        3  2026-11-26   Family & Childcare, Food & Basic Needs
   career.uconn.edu                   3  2026-11-26   Food & Basic Needs
   wesleyan.edu                       3  2026-11-26   Family & Childcare, Teens & High School
   researchitct.org                   2  2026-11-26   Family & Childcare
@@ -445,7 +435,6 @@ now.
   westsidecarectr.com                1  2026-11-27   Elder Care
   cccymca.org                        9  2026-11-28   Family & Childcare, Teens & High School
   cthumane.org                       8  2026-11-28   Pet Care & Resources
-  ghymca.org                         6  2026-11-28   Family & Childcare
   accessagency.org                   5  2026-11-28   Family & Childcare, Food & Basic Needs
   masonicare.org                     5  2026-11-28   Elder Care
   benchmarkseniorliving.com          4  2026-11-28   Elder Care
@@ -552,9 +541,20 @@ now.
   shehancenter.org                   1  2026-11-30   Family & Childcare
   mcgivney.org                       1  2026-11-30   Family & Childcare
   portal.ct.gov                     60  2026-12-01   Elder Care, Family & Childcare, Food & Basic Needs, Health & Dental, Pet Care & Resources, Teens & High School
+  ghymca.org                         6  2026-12-01   Family & Childcare
+  bgchartford.org                    5  2026-12-01   Family & Childcare
+  sterlingcommunitycenter.org        3  2026-12-01   Family & Childcare, Food & Basic Needs
   search.211childcare.org            1  2026-12-01   Family & Childcare
+  boysandgirlsclubofmilford.com      1  2026-12-01   Family & Childcare
+  bgcgnh.org                         1  2026-12-01   Family & Childcare
   gogbt.com                          1  2026-12-01   Teens & High School
+  campjewell.org                     1  2026-12-01   Family & Childcare
+  campsloane.org                     1  2026-12-01   Family & Childcare
+  commongroundct.org                 1  2026-12-01   Family & Childcare
   conncorp.org                       1  2026-12-01   Food & Basic Needs
+  jccnh.org                          1  2026-12-01   Family & Childcare
+  nmsnewhaven.org                    1  2026-12-01   Family & Childcare
+  medicine.yale.edu                  1  2026-12-01   Family & Childcare
   ctrides.zendesk.com                1  2026-12-01   Teens & High School
 
 HUBS AND DIRECTORIES — check these every run regardless of the dates above.
@@ -590,7 +590,7 @@ So when you deepen an existing listing, recording its Website is worth more
 than almost anything else you could add. It is what makes a listing checkable
 ever again, and it is what puts the site into this queue.
 
-31 of the 533 domains here have never had a Last Verified on
+23 of the 533 domains here have never had a Last Verified on
 any of their listings. Those sit at the top of the list for a reason: we do
 not know whether they were ever right, only that they were right once.
 ```
