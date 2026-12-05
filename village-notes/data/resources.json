@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-02T18:07:41.666Z",
+  "generated": "2026-12-05T18:05:28.235Z",
   "source": {
     "base": "appxUByKs5ULrDZQp",
     "table": "tbltzLo6IdBIfjkL7",
     "filter": "OR({Moderation Status} = \"Published\",AND({Submitted By} = \"Village Notes Research\",{Source Type} != \"\",{Moderation Status} != \"Flagged\",{Moderation Status} != \"Removed\"))"
   },
-  "count": 1221,
+  "count": 1222,
   "tracks": [
     "Elder Care",
     "Family & Childcare",
@@ -388,7 +388,8 @@
     "Statewide Connecticut; office in Wethersfield",
     "Statewide Connecticut; online and selected library or virtual clinics",
     "Statewide Connecticut; online resources",
-    "Statewide Connecticut; use the locator to confirm a current stop near Ansonia",
+    "Statewide Connecticut. Use the DSS local Community Action Agency finder to identify the correct local application office.",
+    "Statewide Connecticut. Use the live mobile pantry calendar or texting tool to find a current nearby stop.",
     "Statewide for Connecticut DSS clients, including Ansonia",
     "Statewide groups; local/online schedules vary",
     "Statewide online information",
@@ -397,7 +398,6 @@
     "Statewide, including Ansonia",
     "Statewide, including Ansonia through the regional Coordinated Access Network",
     "Statewide, participating school districts",
-    "Statewide; Andover applications are handled through ACCESS Community Action",
     "Statewide; Ansonia is assigned to CT DVA District 3 in Milford",
     "Statewide; eight-county site links",
     "Statewide; local post office authorization required",
@@ -5349,17 +5349,23 @@
       "specificType": "Connecticut child-care financial assistance and eligibility screening",
       "town": "Statewide",
       "ages": "Low- to moderate-income Connecticut families needing help with child-care costs",
-      "availability": "Online prescreening, application, redetermination, and change-reporting services are available. Eligibility depends on household, income, and work, training, or education circumstances.",
+      "availability": "Care 4 Kids accepts applications, redeterminations and change reports through the Parent Portal. Effective January 1, 2027, these parent submissions must be electronic and paper applications and redeterminations will not be accepted.",
       "cost": "Financial assistance program; family contribution depends on eligibility and household circumstances.",
       "website": "https://portal.ct.gov/oec/care4kids",
+      "contact": "Care 4 Kids support: 1-888-214-5437; Parent Portal and help guides are available from the official website",
       "townsServed": [
         "Statewide (all of Connecticut)"
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-08-25",
-      "notes": "Official Connecticut Office of Early Childhood source verified 2026-08-25. Category is the closest available tracker choice; this is a child-care subsidy and application resource.",
-      "lastVerified": "2026-09-19",
-      "tags": "legal/hr resource, legal help"
+      "notes": "Parents should create a Parent Portal account before January 1, 2027. The official forms page provides English and Spanish portal guides plus computer and mobile instructions. Phone help is available at 1-888-214-5437. The parent requirement is separate from provider invoicing through the provider portal. Eligibility depends on household income and qualifying work, training or education circumstances.",
+      "registrationStatus": "Rolling / Ongoing",
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "lastVerified": "2026-12-05",
+      "tags": "care 4 kids, child care assistance, childcare subsidy, child care costs, parent portal, online application, redetermination, report changes, mobile instructions, spanish instructions, low income families, statewide"
     },
     {
       "id": "recDbFqIFUrfrf6Xk",
@@ -7606,24 +7612,24 @@
       "track": "Food & Basic Needs",
       "category": "Utility & Heating Assistance",
       "specificType": "Home heating and utility assistance, 2026–2027",
-      "town": "Statewide; Andover applications are handled through ACCESS Community Action",
+      "town": "Statewide Connecticut. Use the DSS local Community Action Agency finder to identify the correct local application office.",
       "ages": "Income-eligible Connecticut households; priority for older adults, families with young children, and people with disabilities",
       "hours": "2026–2027 heating season. Apply by May 31, 2027. First program-paid fuel deliveries November 2, 2026.",
       "availability": "Applications are open for the 2026–2027 season through May 31, 2027.",
       "cost": "Income-qualified heating assistance. Official benefit amounts are $355–$705 for 2026–2027, based on household size, income and heating source. Benefits are usually paid to the utility or fuel vendor.",
       "website": "https://portal.ct.gov/heatinghelp/connecticut-energy-assistance-program-ceap",
-      "contact": "Andover CAA: ACCESS Greater Willimantic, 860-450-7400; cathy.whitehead@accessagency.org",
+      "contact": "Statewide energy assistance information: 1-800-842-1132; call 2-1-1 for a local-agency referral; Greater Bridgeport: 203-366-8241; Greater New Haven: 203-387-7700",
       "townsServed": [
         "Statewide (all of Connecticut)"
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-10-28",
-      "notes": "Official Connecticut CEAP page checked November 28, 2026. Applications opened September 1, 2026 and close May 31, 2027. Andover's listed community action agency is ACCESS Greater Willimantic. Applications can be submitted online, and ACCESS can help by phone or appointment. Signed applications and supporting documents are required for mailed, emailed or in-person routes. Benefit eligibility and amount are not guaranteed. Spanish forms are available. ASL access, transport, childcare, evening/weekend appointment access, denial alternatives and exact follow-up are not fully stated.",
+      "notes": "CEAP is administered through local Community Action Agencies. Applications may be submitted online, by phone, email, mail or in person. Signed applications and supporting documents are required for emailed, mailed and in-person submissions. The statewide DSS number provides energy-assistance information, while 2-1-1 helps identify a local agency. Benefit eligibility and amount are not guaranteed. English and Spanish applications are available. ASL access, transportation, childcare, evening or weekend appointments, denial alternatives and exact follow-up are not fully stated.",
       "registrationStatus": "Open",
       "financialAid": "Yes",
       "programYear": "2026–2027 heating season",
-      "lastVerified": "2026-11-28",
-      "tags": "ceap, heating assistance, energy assistance, utility bills, oil, fuel, winter heating, low income, older adults, disability, connecticut, 2026-2027, application help, access community action, andover"
+      "lastVerified": "2026-12-05",
+      "tags": "ceap, heating assistance, energy assistance, utility bills, oil, fuel, winter heating, low income, older adults, disability, connecticut, statewide, application help, community action agency, bridgeport, new haven"
     },
     {
       "id": "recOiWpeyvcpJllMZ",
@@ -7644,21 +7650,21 @@
       "track": "Food & Basic Needs",
       "category": "Mobile Food Distribution",
       "specificType": "Statewide locator for current mobile food pantry stops",
-      "town": "Statewide Connecticut; use the locator to confirm a current stop near Ansonia",
+      "town": "Statewide Connecticut. Use the live mobile pantry calendar or texting tool to find a current nearby stop.",
       "ages": "Connecticut residents seeking nearby mobile food distribution information",
-      "availability": "The official texting tool returns nearby location, date, time and frequency information. A specific Ansonia stop and current capacity must be confirmed through the locator.",
+      "availability": "The live calendar and texting tool provide nearby location, date, time and frequency information. Schedules can change, and a stop labeled CANCELLED is not active.",
       "cost": "Cost not stated on the reviewed locator page",
-      "website": "https://www.ctfoodshare.org/community-resources",
+      "website": "https://mobilefoodpantry.ctfoodshare.org/",
       "contact": "Text FOODSHARE for English or COMIDA for Spanish to 85511",
       "townsServed": [
         "Statewide (all of Connecticut)"
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-28",
-      "notes": "This is a current statewide locator, not a guarantee that a mobile distribution is operating in every town on a given date. Confirm the exact stop, schedule, eligibility, registration, documents, quantity limits, accessibility, transportation and language support before traveling.",
+      "notes": "This is a statewide mobile pantry locator, not a guarantee that a distribution operates in every town on a given date. Confirm the exact stop title, date, time, eligibility, registration, documents, quantity limits, accessibility, transportation and language support before traveling.",
       "registrationStatus": "Registration Varies",
-      "lastVerified": "2026-11-28",
-      "tags": "mobile food pantry, mobile food distribution, foodshare locator, text message locator, english, spanish, current schedule required, statewide, ansonia"
+      "lastVerified": "2026-12-05",
+      "tags": "mobile food pantry, mobile food distribution, foodshare calendar, foodshare locator, text message locator, english, spanish, current schedule required, canceled stops, statewide"
     },
     {
       "id": "recqfvecUuOttjXeL",
@@ -8673,20 +8679,20 @@
       "specificType": "Nutrition and family support",
       "town": "Statewide",
       "ages": "Pregnant and postpartum people, infants, and children under age 5",
-      "availability": "Statewide WIC directory for nutrition education, breastfeeding support, food benefits, and referrals. Confirm the current Valley clinic location before traveling.",
+      "availability": "Use the Connecticut Department of Public Health local-agency finder to identify the correct WIC office. Appointment options may include in-person, phone, video or online nutrition education, depending on the local agency.",
       "website": "https://portal.ct.gov/DPH/WIC/Find-a-Local-Agency",
-      "contact": "Use the state directory or contact Optimus WIC at 203-574-6785; wicwaterbury@opthc.org",
+      "contact": "Use the DPH local-agency finder. If a local agency cannot be reached, call the State WIC Office at 1-800-741-2142 for help reaching a local office; the state office does not provide direct WIC services.",
       "townsServed": [
         "Statewide (all of Connecticut)"
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "The Connecticut WIC directory connects eligible pregnant and postpartum people, infants, and children under age 5 with food benefits, nutrition education, breastfeeding promotion and support, and referrals. Clinical lactation needs may require a separate referral.\n\nUpdate, November 28, 2026. Naugatuck Valley Health District confirms that its service area includes Ansonia and publishes a Wednesday pop-up WIC clinic in Seymour. The current Optimus WIC page instead says the pop-up moved to 30 Elizabeth Street in Derby starting June 4, with Wednesday hours. Because the two official provider pages conflict, the record does not present either address as confirmed. Families should confirm the current location before traveling. Peer-counselor availability, intake timing, documents, language and disability arrangements, and current appointment capacity remain unverified.",
+      "notes": "The state directory connects families to local WIC agencies that provide food benefits, nutrition education, breastfeeding support and referrals. The State WIC Office can help people reach a local agency but does not provide direct WIC services. Current appointment availability, required documents, language arrangements and disability access should be confirmed with the selected local office.",
       "servicesOffered": [
         "Parent / Family Support"
       ],
-      "lastVerified": "2026-11-28",
-      "tags": "wic, nutrition support, breastfeeding support, lactation support, infant feeding, pregnant people, postpartum families, children under five, ansonia, derby, seymour, statewide"
+      "lastVerified": "2026-12-05",
+      "tags": "wic, food benefits, nutrition education, breastfeeding support, lactation support, infant feeding, pregnant people, postpartum families, children under five, local agency finder, phone appointments, video appointments, statewide"
     },
     {
       "id": "recvJrtCPYiHDKAUi",
@@ -12714,6 +12720,32 @@
       ],
       "lastVerified": "2026-08-31",
       "tags": "skilled nursing / rehab, senior services, north canaan"
+    },
+    {
+      "id": "rec1WFYtyZXUFdB3R",
+      "name": "Generation Power CT Emergency Energy Assistance",
+      "track": "Food & Basic Needs",
+      "category": "Utility & Heating Assistance",
+      "specificType": "Emergency utility, deliverable fuel and qualifying water-bill assistance",
+      "town": "Statewide Connecticut",
+      "ages": "Income-eligible Connecticut households. Energy applicants must meet program-specific income and account requirements.",
+      "hours": "Emergency energy application cycle: December 1–15, 2026. Phone hours: Monday–Friday, 9:00 a.m.–12:00 p.m. Water assistance may be available year-round until funds are exhausted for customers of participating water companies.",
+      "availability": "The December 1–15, 2026 emergency energy application cycle is open. Decision letters for this cycle are expected by February 12, 2027. Applications are online only; in-person help is available through listed Application Support Centers. Submitting an application does not guarantee an award.",
+      "cost": "Eligible Cycle 2 utility and fuel grants are up to $750 per household. Awards are not guaranteed. Water-assistance amounts vary by participating water company.",
+      "website": "https://gpct.org/gethelp/",
+      "contact": "860-243-2345, Monday–Friday 9:00 a.m.–12:00 p.m.; applications@gpct.org; in-person application help is available through listed support centers",
+      "townsServed": [
+        "Statewide (all of Connecticut)"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-05",
+      "notes": "Generation Power CT, formerly Operation Fuel, is separate from CEAP. Energy assistance applications are online. Applicants need proof of gross income for household members age 21 and older. Utility applicants also need a past-due bill and four separate monthly payments in the prior 12 months. Assistance is limited to one energy award, fuel or utility, per 12 months. Email and phone contacts are published, and support centers offer in-person application help. Language access, disability accommodations, transportation, childcare and evening or weekend help are not confirmed.",
+      "registrationStatus": "Open",
+      "financialAid": "Yes",
+      "registrationCloses": "2026-12-15",
+      "programYear": "2026–2027",
+      "lastVerified": "2026-12-05",
+      "tags": "generation power ct, operation fuel, energy assistance, utility assistance, fuel assistance, water assistance, heating help, emergency grant, application help, income eligible, statewide, connecticut"
     },
     {
       "id": "recgTgOXD5uiRuZiQ",
@@ -17940,11 +17972,12 @@
       "name": "Master's Table Community Meals",
       "track": "Food & Basic Needs",
       "category": "Community Meals / Soup Kitchen",
-      "specificType": "Free prepared community meals with indoor and drive-up service",
+      "specificType": "Free prepared community meals. The December 13, 2026 holiday meal is drive-up only.",
       "town": "Meal site in Shelton; commonly serves Ansonia, Derby, Shelton, Seymour, Oxford and Beacon Falls",
       "address": "Huntington Congregational Church, 19 Church Street, Shelton, CT 06484",
       "ages": "Community members seeking a meal; the provider says it does not ask qualifying questions",
-      "availability": "The provider states that it generally serves two meals per month, subject to the host church schedule. The next posted meal is December 13, 2026; food is available while supplies last.",
+      "hours": "December 13, 2026 Christmas and holiday meal: 2:00–3:00 p.m. Eastern, or until food runs out. This special meal is drive-up only. The provider also posts regular meal dates that may offer indoor and drive-up service.",
+      "availability": "The December 13, 2026 meal is drive-up only and food is available while supplies last. Contact the program in advance when requesting more than two meals. The provider has also posted 2027 meal dates.",
       "cost": "Free community meal",
       "website": "https://masterstablemeals.org/meals/",
       "contact": "203-732-7792; Jim 203-685-4428; masterstablect@gmail.com",
@@ -17958,10 +17991,12 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-28",
-      "notes": "Meals may be eaten inside or received through the drive-up process described by the provider. Contact the program in advance when requesting more than two meals. The source does not confirm public transportation, delivery, dietary accommodations, language access, disability accommodations, or an alternative after food runs out.",
+      "notes": "The December 13, 2026 special meal does not include indoor dining. The regular program description includes both indoor and drive-up service, so families should check the posted date before traveling. The source does not confirm a no-car pickup option, public transportation, delivery, dietary accommodations, language access, disability accommodations or an alternative after food runs out.",
       "registrationStatus": "Open",
-      "lastVerified": "2026-11-28",
-      "tags": "free community meals, prepared meals, indoor dining, drive up meals, no eligibility questions, food while supplies last, ansonia, derby, shelton, seymour, oxford, beacon falls"
+      "lastVerified": "2026-12-05",
+      "event": "Christmas and holiday meal, drive-up only, 2:00–3:00 p.m. Eastern or until food runs out",
+      "eventDate": "2026-12-13",
+      "tags": "free community meals, prepared meals, holiday meal, christmas meal, drive up meals, drive up only, no eligibility questions, food while supplies last, ansonia, derby, shelton, seymour, oxford, beacon falls"
     },
     {
       "id": "recGUvZXKB78HHnKa",
