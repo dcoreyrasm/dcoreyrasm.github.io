@@ -1,0 +1,29 @@
+{
+  "outdir": "assets/blog/2026-12-06",
+  "sections": [
+    {
+      "platform": "Claude",
+      "accent": "#d97757",
+      "icon": "doc_stack",
+      "label": "Highlight Part of a Draft and Fix Just That Spot"
+    },
+    {
+      "platform": "ChatGPT",
+      "accent": "#10a37f",
+      "icon": "doc_stack",
+      "label": "Branch a Chat to Try Another Direction"
+    },
+    {
+      "platform": "Copilot",
+      "accent": "#2e7df6",
+      "icon": "doc_stack",
+      "label": "Try Again or Switch Model for a Fresh Answer"
+    },
+    {
+      "platform": "Gemini",
+      "accent": "#9168e8",
+      "icon": "doc_stack",
+      "label": "Branch a Chat Into a New One"
+    }
+  ]
+}
