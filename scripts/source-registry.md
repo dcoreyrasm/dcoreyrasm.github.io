@@ -551,6 +551,7 @@ now.
   bridgewater-ct.gov                 3  2026-12-05   Elder Care, Family & Childcare, Teens & High School
   campbowwow.com                     3  2026-12-05   Pet Care & Resources
   freecycle.org                      2  2026-12-05   Food & Basic Needs
+  chaplinchurch.com                  2  2026-12-05   Food & Basic Needs
   swcaa.org                          2  2026-12-05   Elder Care
   hranbct.org                        2  2026-12-05   Elder Care, Family & Childcare
   masterstablemeals.org              2  2026-12-05   Food & Basic Needs
@@ -565,6 +566,9 @@ now.
   bristolct.myrec.com                1  2026-12-05   Food & Basic Needs
   brookfieldct.gov                   1  2026-12-05   Food & Basic Needs
   burlingtonct.gov                   1  2026-12-05   Food & Basic Needs
+  townofcantonct.gov                 1  2026-12-05   Food & Basic Needs
+  colchesterct.gov                   1  2026-12-05   Food & Basic Needs
+  columbiact.gov                     1  2026-12-05   Food & Basic Needs
   birth23.org                        1  2026-12-05   Family & Childcare
   mobilefoodpantry.ctfoodshare.org   1  2026-12-05   Food & Basic Needs
   cirict.org                         1  2026-12-05   Family & Childcare
@@ -609,7 +613,7 @@ not have yet shows up. Most will not become a listing themselves.
 
 WHAT THIS LIST DOES NOT COVER
 
-Only 854 of 1255 listings (68%) carry a Website, so
+Only 859 of 1260 listings (68%) carry a Website, so
 everything above is built from that third of the directory. The other
 401 have no URL recorded at all, which means nobody -- not you,
 not Darice, not a parent -- can go back and check them. They are permanently
@@ -619,7 +623,7 @@ So when you deepen an existing listing, recording its Website is worth more
 than almost anything else you could add. It is what makes a listing checkable
 ever again, and it is what puts the site into this queue.
 
-23 of the 562 domains here have never had a Last Verified on
+23 of the 566 domains here have never had a Last Verified on
 any of their listings. Those sit at the top of the list for a reason: we do
 not know whether they were ever right, only that they were right once.
 ```

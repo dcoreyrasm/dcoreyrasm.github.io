@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-06T01:02:49.393Z",
+  "generated": "2026-12-06T06:07:56.853Z",
   "source": {
     "base": "appxUByKs5ULrDZQp",
     "table": "tbltzLo6IdBIfjkL7",
     "filter": "OR({Moderation Status} = \"Published\",AND({Submitted By} = \"Village Notes Research\",{Source Type} != \"\",{Moderation Status} != \"Flagged\",{Moderation Status} != \"Removed\"))"
   },
-  "count": 1255,
+  "count": 1260,
   "tracks": [
     "Elder Care",
     "Family & Childcare",
@@ -5450,6 +5450,23 @@
       "tags": "preschool / pre-k, childcare, canterbury"
     },
     {
+      "id": "recbmgnVOudXDG22E",
+      "name": "Canton Food Bank",
+      "track": "Food & Basic Needs",
+      "category": "Food Bank / Food Pantry",
+      "specificType": "Pantry groceries for Canton residents regardless of income. Complete an intake application through Canton Senior and Social Services.",
+      "town": "Canton",
+      "address": "55 River Road, Collinsville, CT 06019",
+      "hours": "Mondays 6–7 p.m. and Tuesdays 8–11 a.m.",
+      "availability": "Ask Social Services about documents, application help, children coming along and alternatives if food is unavailable.",
+      "website": "https://www.townofcantonct.gov/798/Nutrition",
+      "contact": "cantonfoodbank@gmail.com; Trinity Church office 860-693-8172",
+      "submittedBy": "Village Notes Research",
+      "accessibility": "Transit, language assistance and accessibility details not confirmed.",
+      "lastVerified": "2026-12-05",
+      "tags": "food pantry, groceries, food assistance, evening pantry"
+    },
+    {
       "id": "recGPWFRoLikD0kXV",
       "name": "Capital Workforce Partners Summer Youth Employment & Learning Program",
       "track": "Teens & High School",
@@ -6253,6 +6270,23 @@
         "Preschool / Pre-K"
       ],
       "tags": "preschool / pre-k, childcare, chaplin"
+    },
+    {
+      "id": "recEwU2FREZDPdtl5",
+      "name": "Chaplin Church Thrifty Shoppe",
+      "track": "Food & Basic Needs",
+      "category": "Family Thrift Store",
+      "specificType": "Volunteer-run shop selling donated items such as work clothes, children’s clothing, toys and household goods. Proceeds support church and local needs. Not a consignment shop.",
+      "town": "Chaplin",
+      "address": "43 Chaplin Street, Chaplin, CT 06235",
+      "hours": "Fridays and Saturdays 10 a.m.–2 p.m.",
+      "availability": "Call to arrange donations. Prices, current stock, any donation exclusions and children’s access are not listed.",
+      "website": "https://www.chaplinchurch.com/activities",
+      "contact": "860-455-9708",
+      "submittedBy": "Village Notes Research",
+      "accessibility": "Transit, language assistance and accessibility details not confirmed.",
+      "lastVerified": "2026-12-05",
+      "tags": "thrift store, secondhand clothing, work clothes, children’s clothing, household goods, donations"
     },
     {
       "id": "recMGWmcWsjDAMhPt",
@@ -7105,6 +7139,22 @@
       "tags": "preschool / pre-k, childcare, colchester"
     },
     {
+      "id": "recvZ6F3NfbiULl0B",
+      "name": "Colchester Food Bank",
+      "track": "Food & Basic Needs",
+      "category": "Food Bank / Food Pantry",
+      "specificType": "Groceries, hygiene items and household supplies for Colchester residents in financial need, regardless of age, employment status or family size.",
+      "town": "Colchester",
+      "hours": "Thursday appointments, 9–11:30 a.m. Bring bags; confirm pickup location when booking.",
+      "availability": "Complete the town's client intake form at registration and annually, then call Social Services for an appointment. Call for help if you cannot complete the form yourself.",
+      "website": "https://www.colchesterct.gov/colchester-youth-social-services/social-services/pages/food-bank",
+      "contact": "Colchester Social Services: 860-537-7255",
+      "submittedBy": "Village Notes Research",
+      "accessibility": "Ask about documents, language access, transportation, bringing children and options if an appointment is unavailable.",
+      "lastVerified": "2026-12-05",
+      "tags": "food bank, groceries, hygiene items, household supplies, application help"
+    },
+    {
       "id": "recMEI19qHD0jeU6B",
       "name": "Collective for Refugee and Immigrant Women’s Wellbeing (CRIW)",
       "track": "Family & Childcare",
@@ -7120,6 +7170,22 @@
       "notes": "Official source checked November 25, 2026: https://criwct.org/. Costs, current openings, detailed eligibility, transportation and accessibility require provider confirmation unless specified.",
       "lastVerified": "2026-11-25",
       "tags": "refugee support, immigrant support, women, english classes, esol, family literacy, childcare, wellbeing"
+    },
+    {
+      "id": "recehYXymO8GNcytr",
+      "name": "Columbia Food Pantry",
+      "track": "Food & Basic Needs",
+      "category": "Food Bank / Food Pantry",
+      "specificType": "An appointment-based food pantry for Connecticut residents who meet income guidelines. Separate from the mobile Foodshare distribution.",
+      "town": "Columbia",
+      "address": "Beckish Senior Center, 188 Route 66, Columbia, CT 06237",
+      "availability": "Call directly to make an appointment. After-hours appointments are available if needed. Ask about income limits, documents, help with forms, bringing children and alternatives if no appointment is available.",
+      "website": "https://www.columbiact.gov/community-social-services/page/columbia-food-pantry-mobile-foodshare",
+      "contact": "860-228-0759 ext. 3",
+      "submittedBy": "Village Notes Research",
+      "accessibility": "Transit, language assistance and disability accommodations are not confirmed.",
+      "lastVerified": "2026-12-05",
+      "tags": "food pantry, groceries, food assistance, after-hours appointments"
     },
     {
       "id": "recWYluHeg2kW3YFQ",
@@ -13931,6 +13997,23 @@
         "Paid Youth Employment"
       ],
       "tags": "magnet / specialty school, teen resources, high school, meriden"
+    },
+    {
+      "id": "recdrtZW2ct179HnX",
+      "name": "H.O.P.E. Food Pantry at Chaplin Church",
+      "track": "Food & Basic Needs",
+      "category": "Food Bank / Food Pantry",
+      "specificType": "Pantry groceries for Chaplin and surrounding areas. Donated foods are open to everyone; federal TEFAP foods have separate income limits.",
+      "town": "Chaplin",
+      "address": "43 Chaplin Street, Chaplin, CT 06235",
+      "hours": "Fridays 10 a.m.–noon. Call the church for emergency off-hours pickup arrangements.",
+      "availability": "Bring bags if possible; the pantry can provide them. Ask about exact service boundaries, documents, children coming along and availability.",
+      "website": "https://www.chaplinchurch.com/get-involved",
+      "contact": "860-455-9708",
+      "submittedBy": "Village Notes Research",
+      "accessibility": "Transit, language assistance and accessibility details not confirmed.",
+      "lastVerified": "2026-12-05",
+      "tags": "food pantry, groceries, emergency food, food assistance"
     },
     {
       "id": "rec2K73oqJhyliVDb",
