@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T18:25:00.864Z",
-  "count": 484,
+  "generated": "2026-12-06T18:24:12.846Z",
+  "count": 482,
   "regions": [
     "Central CT",
     "Connecticut Shoreline",
@@ -489,18 +489,6 @@
       "slug": "angevine-farm-harvest-season-pumpkin-picking"
     },
     {
-      "name": "Annual Tree Lighting 2026",
-      "town": "Woodbury",
-      "categories": [
-        "Festivals & Events"
-      ],
-      "officialWebsite": "https://woodburyct.org/index.asp?DE=B49B07EB-6A0E-4DC0-AD14-419497024C06&SEC=EF1C97A6-95D0-4C1A-A200-79743CB769D9",
-      "notes": "Source: user-provided @grub.couple December events screenshot.",
-      "dateAdded": "2026-11-28",
-      "eventStart": "2026-12-05",
-      "slug": "annual-tree-lighting-2026"
-    },
-    {
       "name": "Ansonia Nature Center Free Creature Feature & Guided Hike",
       "town": "Ansonia",
       "audiences": [
@@ -608,33 +596,6 @@
       "notes": "Early morning is also noted as good for birdwatching. Dogs are permitted on leash.",
       "dateAdded": "2026-08-24",
       "slug": "auerfarm-state-park-scenic-reserve-overlook-walk"
-    },
-    {
-      "name": "Autism-Friendly Santa Express 2026, Sun Moon & Stars",
-      "town": "Thomaston",
-      "region": "Litchfield Hills",
-      "experienceTypes": [
-        "Trains & Scenic Rides",
-        "Fall & Seasonal"
-      ],
-      "categories": [
-        "Trains & Scenic Rides",
-        "Festivals & Events",
-        "Something Different"
-      ],
-      "audiences": [
-        "Family",
-        "Group Activities"
-      ],
-      "bestTime": "Specific event/date",
-      "whyGo": "A specifically planned sensory-considerate holiday train ride with lower-volume music and bells given out at the end.",
-      "officialWebsite": "https://www.rmne.org/excursions/autism-friendly-santa-express",
-      "address": "242 East Main Street, Thomaston, CT 06787",
-      "tryThis": "Plan a sensory-considerate holiday outing, reviewing the boarding requirements with the organizer first.",
-      "notes": "2026 official provider search view confirms 12:00 p.m. event. Music volume is lowered and bells provided at end. This is sensory-friendly, NOT wheelchair accessible; RMNE has no platform ramp or lift and requires passengers to use stairs. The exact Accessibility Experience Type is missing in Airtable, so details are saved here.",
-      "dateAdded": "2026-11-01",
-      "eventStart": "2026-11-29",
-      "slug": "autism-friendly-santa-express-2026-sun-moon-and-stars"
     },
     {
       "name": "Averill Farm Hilltop Apples + Cider Donuts + Corn Maze",
@@ -1221,6 +1182,35 @@
       "slug": "branford-river-spa-couples-massage-experience"
     },
     {
+      "name": "Branford Shop, Sip & Stroll 2026",
+      "town": "Branford",
+      "categories": [
+        "Festivals & Events"
+      ],
+      "officialWebsite": "https://branfordarts.org/event/shop-sip-stroll-at-the-baca-gallery-thursday-12-10/",
+      "address": "1004 Main Street, Branford, CT 06405",
+      "notes": "Source: user-provided @grub.couple December events screenshot.",
+      "dateAdded": "2026-11-28",
+      "eventStart": "2026-12-10",
+      "slug": "branford-shop-sip-and-stroll-2026"
+    },
+    {
+      "name": "Breakfast with Santa at the Marriott Hartford 2026",
+      "town": "Hartford",
+      "categories": [
+        "Festivals & Events"
+      ],
+      "officialWebsite": "https://www.eventbrite.com/e/breakfast-with-santa-at-the-marriott-hartford-downtown-tickets-2003428928857",
+      "address": "200 Columbus Boulevard, Hartford, CT 06103",
+      "notes": "Source: user-provided @grub.couple December events screenshot.",
+      "dateAdded": "2026-11-28",
+      "eventStart": "2026-12-13",
+      "ages": [
+        "All ages"
+      ],
+      "slug": "breakfast-with-santa-at-the-marriott-hartford-2026"
+    },
+    {
       "name": "Bridgeport Treetop Ropes & Zipline",
       "town": "Bridgeport",
       "audiences": [
@@ -1496,6 +1486,20 @@
       "tryThis": "Walk the shoreline and pier, then pick one activity beyond swimming to try before leaving.",
       "dateAdded": "2026-09-17",
       "slug": "calf-pasture-and-shady-beach"
+    },
+    {
+      "name": "Case Mountain Trail System",
+      "town": "Manchester",
+      "region": "Hartford Area",
+      "categories": [
+        "Longer Hikes",
+        "Scenic Views"
+      ],
+      "bestTime": "Anytime",
+      "whyGo": "Ten miles of connecting wooded trails, with views of Hartford from Lookout Mountain.",
+      "officialWebsite": "https://ctwoodlands.org/trails/case-mountain-trails/",
+      "dateAdded": "2026-12-06",
+      "slug": "case-mountain-trail-system"
     },
     {
       "name": "Cedar Hill Cemetery Fall Foliage & Hallowed History Tours",
@@ -1782,18 +1786,6 @@
       "slug": "community-african-drum-and-dance-class"
     },
     {
-      "name": "Community Tree Lighting & Holiday Market 2026",
-      "town": "Shelton",
-      "categories": [
-        "Festivals & Events"
-      ],
-      "officialWebsite": "https://www.celebrateshelton.com/christmas-tree-lighting",
-      "notes": "Source: user-provided @grub.couple December events screenshot.",
-      "dateAdded": "2026-11-28",
-      "eventStart": "2026-12-04",
-      "slug": "community-tree-lighting-and-holiday-market-2026"
-    },
-    {
       "name": "Compo Beach",
       "town": "Westport",
       "region": "Fairfield County",
@@ -1839,6 +1831,22 @@
       "officialWebsite": "https://ctaudubon.org/ecotravel/ecotravel-day-trips/",
       "dateAdded": "2026-08-21",
       "slug": "connecticut-audubon-annual-lighthouse-cruise"
+    },
+    {
+      "name": "Connecticut Ballet: The Nutcracker at The Bushnell 2026",
+      "town": "Hartford",
+      "region": "Hartford Area",
+      "categories": [
+        "Theater & Movies",
+        "Festivals & Events"
+      ],
+      "bestTime": "Specific event/date",
+      "whyGo": "Holiday ballet with four public performances December 19–20.",
+      "officialWebsite": "https://www.connecticutballet.org/season/the-nutcracker-hartford",
+      "dateAdded": "2026-12-06",
+      "eventStart": "2026-12-19",
+      "eventEnd": "2026-12-20",
+      "slug": "connecticut-ballet-the-nutcracker-at-the-bushnell-2026"
     },
     {
       "name": "Connecticut Beekeepers Bee Yard Workshop",
@@ -3437,30 +3445,6 @@
       "slug": "goodspeed-musicals-annie-2026"
     },
     {
-      "name": "Goodwin State Forest Winter Birding Walk & Bird Feeder Craft 2026",
-      "town": "Hampton",
-      "region": "Quiet Corner & Northeastern CT",
-      "categories": [
-        "Parks & Preserves",
-        "Festivals & Events",
-        "Something Different"
-      ],
-      "audiences": [
-        "Family",
-        "Group Activities",
-        "Individual Exploration"
-      ],
-      "bestTime": "Specific event/date",
-      "whyGo": "A guided winter birdwatching walk with a nature-based bird feeder craft at Goodwin Conservation Center in Hampton.",
-      "officialWebsite": "https://ctparks.com/events/winter-birding",
-      "address": "23 Potter Road, Hampton, CT 06247",
-      "tryThis": "Spot two resident birds and learn which foods help them in winter.",
-      "notes": "Saturday December 5, 2026, 10–11:30 AM. Meet at the conservation center. Binoculars encouraged. Register through the official event page; admission cost and trail accessibility not stated.",
-      "dateAdded": "2026-11-22",
-      "eventStart": "2026-12-05",
-      "slug": "goodwin-state-forest-winter-birding-walk-and-bird-feeder-craft-2026"
-    },
-    {
       "name": "Gouveia Vineyards",
       "town": "Wallingford",
       "audiences": [
@@ -3859,30 +3843,6 @@
       "slug": "hogans-cider-mill-mini-golf-cider-donut"
     },
     {
-      "name": "Holiday Carnival at Olde Mistick Village 2026",
-      "town": "Mystic",
-      "categories": [
-        "Festivals & Events"
-      ],
-      "officialWebsite": "https://oldemistickvillage.com/new-england-christmas-villages-markets/",
-      "notes": "Source: user-provided @grub.couple December events screenshot.",
-      "dateAdded": "2026-11-28",
-      "eventStart": "2026-12-05",
-      "slug": "holiday-carnival-at-olde-mistick-village-2026"
-    },
-    {
-      "name": "Holiday Stroll 2026",
-      "town": "Wallingford",
-      "categories": [
-        "Festivals & Events"
-      ],
-      "officialWebsite": "https://www.wallingfordcenterinc.com/holiday-stroll",
-      "notes": "Source: user-provided @grub.couple December events screenshot.",
-      "dateAdded": "2026-11-28",
-      "eventStart": "2026-12-04",
-      "slug": "holiday-stroll-2026"
-    },
-    {
       "name": "Holiday Wish Express 2026",
       "town": "Stamford",
       "categories": [
@@ -4164,6 +4124,12 @@
     {
       "name": "James L. Goodwin Forest Trails, Ponds & Gardens",
       "town": "Hampton",
+      "region": "Quiet Corner & Northeastern CT",
+      "categories": [
+        "Gardens & Arboretums",
+        "Longer Hikes",
+        "Parks & Preserves"
+      ],
       "audiences": [
         "Date Night"
       ],
@@ -4348,19 +4314,6 @@
         "New Preston"
       ],
       "slug": "lake-waramaug-state-park"
-    },
-    {
-      "name": "Lamplight Stroll 2026",
-      "town": "Milford",
-      "categories": [
-        "Festivals & Events"
-      ],
-      "officialWebsite": "https://www.downtownmilfordct.com/events/lamplight-stroll-26",
-      "address": "84 S Broad St, Milford, CT",
-      "notes": "Source: user-provided @grub.couple December events screenshot.",
-      "dateAdded": "2026-11-28",
-      "eventStart": "2026-12-04",
-      "slug": "lamplight-stroll-2026"
     },
     {
       "name": "Lapsley Orchard Fall Pick-Your-Own",
@@ -5667,6 +5620,23 @@
       "slug": "new-milford-historical-society-and-museum"
     },
     {
+      "name": "Next Stop, Santa! at Shore Line Trolley Museum 2026",
+      "town": "East Haven",
+      "region": "New Haven Area",
+      "categories": [
+        "Trains & Scenic Rides",
+        "Festivals & Events"
+      ],
+      "bestTime": "Specific event/date",
+      "whyGo": "Heated decorated trolley, Santa visit and hot chocolate.",
+      "officialWebsite": "https://events.humanitix.com/next-stop-santa-saturday-december-12-2026",
+      "address": "17 River Street, East Haven, CT 06512",
+      "dateAdded": "2026-12-06",
+      "eventStart": "2026-12-12",
+      "eventEnd": "2026-12-20",
+      "slug": "next-stop-santa-at-shore-line-trolley-museum-2026"
+    },
+    {
       "name": "Niantic Bay Boardwalk Sunset + Main Street",
       "town": "Niantic / East Lyme",
       "region": "Mystic & Southeastern CT",
@@ -6664,20 +6634,6 @@
       "slug": "saybrook-point-mini-golf"
     },
     {
-      "name": "Saybrook Starlight Festival 2026",
-      "town": "Old Saybrook",
-      "region": "Connecticut Shoreline",
-      "categories": [
-        "Festivals & Events",
-        "Free / Low-Cost"
-      ],
-      "whyGo": "Dec 5: Town Green activities 1–4 PM, shopping stroll 4–7 PM, Heroes Tree Lighting 5:30–6 PM; free admission per CTvisit, food and purchases may cost extra.",
-      "officialWebsite": "https://www.oldsaybrookct.gov/m/NewsFlash/Home/Detail/237",
-      "dateAdded": "2026-11-29",
-      "eventStart": "2026-12-05",
-      "slug": "saybrook-starlight-festival-2026"
-    },
-    {
       "name": "SCAN Painting Workshop & Plein Air Experience",
       "town": "Newtown",
       "region": "Fairfield County",
@@ -7322,6 +7278,23 @@
       "slug": "stony-creek-museum-village-history-stop"
     },
     {
+      "name": "Storytime Trolley with Santa 2026",
+      "town": "East Windsor",
+      "region": "Hartford Area",
+      "categories": [
+        "Trains & Scenic Rides",
+        "Festivals & Events"
+      ],
+      "bestTime": "Specific event/date",
+      "whyGo": "Decorated vintage trolley and Santa storytime on December 12 and 19.",
+      "officialWebsite": "https://www.ct-trolley.org/",
+      "address": "58 North Road, East Windsor, CT 06088",
+      "dateAdded": "2026-12-06",
+      "eventStart": "2026-12-12",
+      "eventEnd": "2026-12-19",
+      "slug": "storytime-trolley-with-santa-2026"
+    },
+    {
       "name": "Stowe Center for Literary Activism",
       "town": "Hartford",
       "audiences": [
@@ -7703,6 +7676,22 @@
       "slug": "the-glebe-house-museum-and-gertrude-jekyll-garden"
     },
     {
+      "name": "The Golden Owl",
+      "town": "New London",
+      "region": "Mystic & Southeastern CT",
+      "categories": [
+        "Bookstores",
+        "Coffee & Hot Chocolate",
+        "Something Different"
+      ],
+      "bestTime": "Anytime",
+      "whyGo": "Browse books, plants, art, teas and coffee in downtown New London.",
+      "officialWebsite": "https://goldenowl.shop/",
+      "address": "19 Golden Street, New London, CT 06320",
+      "dateAdded": "2026-12-06",
+      "slug": "the-golden-owl"
+    },
+    {
       "name": "The Goodspeed",
       "town": "East Haddam",
       "categories": [
@@ -7947,18 +7936,6 @@
       "officialWebsite": "https://ctrivermuseum.org/events/tree-swallow-sunset-trips-on-onrust-riverquest-2/",
       "dateAdded": "2026-08-21",
       "slug": "tree-swallow-sunset-trips-on-the-connecticut-river"
-    },
-    {
-      "name": "Trees in the Rigging 2026",
-      "town": "Essex",
-      "categories": [
-        "Festivals & Events"
-      ],
-      "officialWebsite": "https://ctrivermuseum.org/events/trees-in-the-rigging-2026/",
-      "notes": "Lead: @mommypoppinsct screenshot.",
-      "dateAdded": "2026-11-28",
-      "eventStart": "2026-11-29",
-      "slug": "trees-in-the-rigging-2026"
     },
     {
       "name": "Trout Brook Valley Preserve Sunset & Orchard Hike",
@@ -8530,6 +8507,20 @@
       "slug": "wickham-park-gardens"
     },
     {
+      "name": "Willimantic Book Joint",
+      "town": "Willimantic",
+      "region": "Quiet Corner & Northeastern CT",
+      "categories": [
+        "Bookstores"
+      ],
+      "bestTime": "Anytime",
+      "whyGo": "Community bookstore opened summer 2026; public shopping and cooperative programming.",
+      "officialWebsite": "https://www.willimanticbookjoint.com/",
+      "address": "786 Main Street, Willimantic, CT 06226",
+      "dateAdded": "2026-12-06",
+      "slug": "willimantic-book-joint"
+    },
+    {
       "name": "Wilton Historical Society America 250 + Wilton 300",
       "town": "Wilton",
       "region": "Fairfield County",
@@ -8591,20 +8582,6 @@
       "slug": "windsor-meadows-bissell-bridge-river-walk"
     },
     {
-      "name": "Winter Market & Tree Lighting at Two Roads 2026",
-      "town": "Stratford",
-      "categories": [
-        "Festivals & Events",
-        "Free / Low-Cost"
-      ],
-      "officialWebsite": "https://tworoadsbrewing.com/event/winter-market-tree-lighting/",
-      "address": "1700 Stratford Ave, Stratford, CT",
-      "notes": "Source: user-provided @grub.couple December events screenshot.",
-      "dateAdded": "2026-11-28",
-      "eventStart": "2026-12-05",
-      "slug": "winter-market-and-tree-lighting-at-two-roads-2026"
-    },
-    {
       "name": "Winterfest Hartford 2026",
       "town": "Hartford",
       "categories": [
@@ -8614,19 +8591,8 @@
       "notes": "Lead: @mommypoppinsct screenshot.",
       "dateAdded": "2026-11-28",
       "eventStart": "2026-12-01",
+      "eventEnd": "2027-01-03",
       "slug": "winterfest-hartford-2026"
-    },
-    {
-      "name": "Winterfest Light Parade 2026",
-      "town": "Norwich",
-      "categories": [
-        "Festivals & Events"
-      ],
-      "officialWebsite": "https://www.gonorwichct.com/winterfest-parade",
-      "notes": "Source: user-provided @grub.couple December events screenshot.",
-      "dateAdded": "2026-11-28",
-      "eventStart": "2026-12-05",
-      "slug": "winterfest-light-parade-2026"
     },
     {
       "name": "Wolf Den at Mohegan Sun",
@@ -8808,6 +8774,20 @@
         "Waterbury"
       ],
       "slug": "yoga-in-our-city-free-outdoor-yoga"
+    },
+    {
+      "name": "Zoar Trail",
+      "town": "Newtown",
+      "region": "Fairfield County",
+      "categories": [
+        "Longer Hikes",
+        "Scenic Views"
+      ],
+      "bestTime": "Anytime",
+      "whyGo": "A 6.5-mile loop along Lake Zoar and through Paugussett State Forest.",
+      "officialWebsite": "https://ctwoodlands.org/trails/zoar-trail/",
+      "dateAdded": "2026-12-06",
+      "slug": "zoar-trail"
     }
   ]
 }
