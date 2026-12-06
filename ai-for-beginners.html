@@ -143,29 +143,9 @@
         <p class="section-label">Recordings</p>
         <h2 class="section-heading" id="recordings-heading">Watch the series.</h2>
         <p class="section-sub">All four recordings are in Darice's Classroom on Substack. Each one opens with a free preview, and a paid subscription unlocks the full class.</p>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;">
-          <div class="substack-post-embed"><p lang="en">AI for Beginners, Part 1: Getting Started with ChatGPT by DariceonAI</p><p>A 42-minute class recording for people who are new to ChatGPT.</p><a data-post-link href="https://dariceonai.substack.com/p/ai-for-beginners-part-1-getting-started">Read on Substack</a></div>
-          <div class="substack-post-embed"><p lang="en">AI for Beginners, Part 2: Having a Real Conversation with ChatGPT by DariceonAI</p><p>A 54-minute class recording on getting better answers from ChatGPT.</p><a data-post-link href="https://dariceonai.substack.com/p/ai-for-beginners-part-2-having-a">Read on Substack</a></div>
-          <div class="substack-post-embed"><p lang="en">AI for Beginners, Part 3: Putting ChatGPT to Work in Everyday Life by DariceonAI</p><p>A 56-minute class recording on using ChatGPT for real tasks at home.</p><a data-post-link href="https://dariceonai.substack.com/p/ai-for-beginners-part-3-putting-chatgpt">Read on Substack</a></div>
-          <div class="substack-post-embed"><p lang="en">AI for Beginners, Part 4: Making ChatGPT Work for You, Safely by DariceonAI</p><p>A 48-minute class recording on personalizing ChatGPT and staying safe with AI.</p><a data-post-link href="https://dariceonai.substack.com/p/ai-for-beginners-part-4-making-chatgpt">Read on Substack</a></div>
+        <div class="hero-ctas">
+          <a href="https://dariceonai.substack.com/s/darices-classroom" class="btn-primary" target="_blank" rel="noopener">Watch on Substack</a>
         </div>
-        <script>
-          /* Substack's embed.js converts every other embed per run, so load it until all four are converted. */
-          (function () {
-            function pending() {
-              return [].some.call(document.querySelectorAll('#recordings .substack-post-embed'), function (e) { return !e.querySelector('iframe'); });
-            }
-            function run(n) {
-              if (n > 6 || (n > 0 && !pending())) return;
-              var s = document.createElement('script');
-              s.src = 'https://substack.com/embedjs/embed.js';
-              s.charset = 'utf-8';
-              s.onload = function () { setTimeout(function () { run(n + 1); }, 400); };
-              document.body.appendChild(s);
-            }
-            run(0);
-          })();
-        </script>
       </div>
     </section>
 
