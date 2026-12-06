@@ -6,24 +6,24 @@ Measured from the published listings, so it is never out of date.
 ```
 WHERE THE DIRECTORY IS THIN — measured, not remembered.
 
-Measured on 2026-12-05. THESE FIGURES EXPIRE. They are recounted from the
+Measured on 2026-12-06. THESE FIGURES EXPIRE. They are recounted from the
 published listings on every sync, which is several times a day, and your own
 work is what moves them. Do not save any number here as a baseline or carry it
 between sessions: read them fresh from this section each time this brief is
 given to you, and if you are working from a remembered figure you are working
 from a gap that has already moved.
 
-1222 listings across 318 Connecticut towns of 169.
+1233 listings across 323 Connecticut towns of 169.
 
 That breadth is real. The depth behind it is the problem:
 
-  a website              820 / 1222   67%   the single most valuable gap: without a URL nobody can ever re-check the listing
-  operating hours        277 / 1222   23%   the specific promise on the front of the page
-  a real cost note       513 / 1222   42%   excludes the state-fee boilerplate
-  a real waitlist note   361 / 1222   30%   excludes the "contact the program directly" boilerplate
-  a verified date       1113 / 1222   91%   without one we cannot tell fresh from forgotten
-  a phone or email       999 / 1222   82%
-  services tagged        732 / 1222   60%   what makes a listing findable beyond its one category
+  a website              832 / 1233   67%   the single most valuable gap: without a URL nobody can ever re-check the listing
+  operating hours        278 / 1233   23%   the specific promise on the front of the page
+  a real cost note       525 / 1233   43%   excludes the state-fee boilerplate
+  a real waitlist note   369 / 1233   30%   excludes the "contact the program directly" boilerplate
+  a verified date       1124 / 1233   91%   without one we cannot tell fresh from forgotten
+  a phone or email      1010 / 1233   82%
+  services tagged        732 / 1233   59%   what makes a listing findable beyond its one category
 
 A listing can carry a value and still say nothing. Two boilerplate lines were
 written onto hundreds of records by the original state import -- "Contact the
@@ -36,11 +36,11 @@ that sounds more specific than what you actually know.
 
 WEBSITE COVERAGE BY TRACK
 
-  Family & Childcare      721 listings, 319 with a website (44%)
-  Food & Basic Needs      166 listings, 166 with a website (100%)
-  Teens & High School     108 listings, 108 with a website (100%)
-  Pet Care & Resources     84 listings,  84 with a website (100%)
-  Elder Care               84 listings,  84 with a website (100%)
+  Family & Childcare      724 listings, 323 with a website (45%)
+  Food & Basic Needs      167 listings, 167 with a website (100%)
+  Teens & High School     111 listings, 111 with a website (100%)
+  Elder Care               87 listings,  87 with a website (100%)
+  Pet Care & Resources     85 listings,  85 with a website (100%)
   Health & Dental          59 listings,  59 with a website (100%)
 
 WHY THE WEBSITE COLUMN COMES FIRST
@@ -52,10 +52,10 @@ Every other gap here can be filled later. That one compounds.
 
 AND THE GAP IS NOT WHERE IT LOOKS
 
-402 listings have no website. 402 of them -- every single one -- came from the
+401 listings have no website. 401 of them -- every single one -- came from the
 one bulk import of Connecticut Office of Early Childhood childcare providers,
-which arrived without URLs. Of the 697 records written by
-research, 697 carry a website: 100%.
+which arrived without URLs. Of the 708 records written by
+research, 708 carry a website: 100%.
 
 So this is not a habit to correct. It is a bounded backfill of a known set,
 and the set is licensed childcare providers whose details came from the state.
@@ -64,5 +64,5 @@ lookup has a record. Work through them by town, and record Last Verified as
 you go so the standing registry starts reaching them.
 
 That is worth more per hour than finding a new listing, because it converts
-402 permanently unverifiable rows into rows that can be maintained.
+401 permanently unverifiable rows into rows that can be maintained.
 ```

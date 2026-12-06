@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-05T18:05:28.235Z",
+  "generated": "2026-12-06T00:13:46.552Z",
   "source": {
     "base": "appxUByKs5ULrDZQp",
     "table": "tbltzLo6IdBIfjkL7",
     "filter": "OR({Moderation Status} = \"Published\",AND({Submitted By} = \"Village Notes Research\",{Source Type} != \"\",{Moderation Status} != \"Flagged\",{Moderation Status} != \"Removed\"))"
   },
-  "count": 1222,
+  "count": 1233,
   "tracks": [
     "Elder Care",
     "Family & Childcare",
@@ -168,7 +168,9 @@
     "Branford; home hospice service area includes Ansonia",
     "Bridgeport",
     "Bridgeport and listed surrounding catchment towns",
+    "Bridgeport and surrounding communities",
     "Bridgeport library locations; confirm session branch",
+    "Bridgeport online town group",
     "Bridgeport, Danbury, Norwalk and Stamford",
     "Bridgeport, Danbury, Stamford, Torrington and Waterbury",
     "Bridgeport, Fairfield County",
@@ -323,6 +325,7 @@
     "Newtown",
     "Norfolk",
     "North Branford",
+    "North Bridgeport and listed nearby towns",
     "North Canaan",
     "North Haven",
     "North Haven office; serves Ansonia and South Central Connecticut",
@@ -340,6 +343,7 @@
     "Orange",
     "Oxford",
     "Pawcatuck",
+    "Pickup in Stratford; Bridgeport and Stratford are in the published service area",
     "Plainfield",
     "Plainville",
     "Plymouth",
@@ -414,6 +418,7 @@
     "Thompson; Pomfret; Woodstock",
     "Tolland",
     "Torrington",
+    "Training and applications in Monroe; employer work within Local 488 territory, including the Bridgeport area",
     "Trips originating in or destined for Connecticut",
     "Trumbull",
     "Union",
@@ -2549,12 +2554,12 @@
       "town": "Bridgeport",
       "address": "205 Broad Street, Bridgeport, CT 06604",
       "ages": "Grades 9-12",
-      "website": "https://bassick.bridgeportedu.net/",
+      "website": "https://bassick.bridgeportedu.net/our-school/contact-information",
       "submittedBy": "Village Notes Research",
       "servicesOffered": [
         "College Access / Readiness"
       ],
-      "lastVerified": "2026-09-01",
+      "lastVerified": "2026-12-05",
       "gradeRange": "9-12",
       "schoolDistrict": "Bridgeport Public Schools",
       "programSetting": [
@@ -2570,7 +2575,7 @@
         "Certification Program",
         "College Readiness"
       ],
-      "tags": "high school public, teen resources, high school, bridgeport"
+      "tags": "public high school, secondary school, teen education, bassick, bridgeport"
     },
     {
       "id": "recq09nLjxnBydE4c",
@@ -2587,6 +2592,30 @@
       "notes": "Direct grooming/contact pages inspected November 27,2026. No verified pickup/transport from Andover. Commercial service, no quality/clinical endorsement. Unless stated, address/ID/phone/internet/bank requirements, accompanying children, tonight/weekend access, paperwork help, languages/ASL/disability accommodations, transit and no-capacity alternatives remain unverified.",
       "lastVerified": "2026-11-27",
       "tags": "dog grooming, pet grooming, paid service, willington, regional"
+    },
+    {
+      "id": "recGHBWvyl4P6w5TN",
+      "name": "Bed and Biscuits: Dog Walking",
+      "track": "Pet Care & Resources",
+      "category": "Dog Walking",
+      "town": "North Bridgeport and listed nearby towns",
+      "ages": "Dog owners in North Bridgeport and the listed service area",
+      "availability": "Contact the provider to arrange a meet-and-greet and ask about scheduling. Same-day availability is not stated.",
+      "cost": "Initial meet-and-greet is free. Visits are paid and prepaid; confirm your rate.",
+      "website": "https://bedandbiscuitspetsittingservices.com/services/",
+      "contact": "203-543-9092; bark@bedandbiscuitspetsittingservices.com",
+      "townsServed": [
+        "Bridgeport",
+        "Trumbull",
+        "Stratford",
+        "Shelton",
+        "Milford",
+        "Fairfield"
+      ],
+      "submittedBy": "Village Notes Research",
+      "notes": "The provider visits clients' homes and describes leashed walks and text or email updates. It lists North Bridgeport, Trumbull, Stratford, Shelton, Milford and Fairfield. Confirm coverage at your address, pet requirements and cancellation terms.",
+      "lastVerified": "2026-12-05",
+      "tags": "dog walking, pet care, in home pet visits, north bridgeport, bridgeport"
     },
     {
       "id": "recd0A2i4YRawURsw",
@@ -3786,6 +3815,25 @@
       "tags": "transportation, bridgeport, youth transit, bus pass, eligibility verification"
     },
     {
+      "id": "rec2ARpiTsc96vfM5",
+      "name": "Bridgeport Freecycle Town Group",
+      "track": "Food & Basic Needs",
+      "category": "Clothing Swaps & Exchanges",
+      "specificType": "Local online group for giving and receiving free items, not barter or a skill exchange",
+      "town": "Bridgeport online town group",
+      "availability": "Free online membership is required to participate. Availability varies by posting; pickup is arranged between members.",
+      "cost": "Membership is free. Posted items must be free.",
+      "website": "https://freecycle.org/town/BridgeportCT/info",
+      "contact": "Sign up or sign in through the Freecycle group page.",
+      "townsServed": [
+        "Bridgeport"
+      ],
+      "submittedBy": "Village Notes Research",
+      "notes": "This is not a staffed donation center. No offline joining route, delivery, transit support, age or ID requirements, language help, or disability accommodations are stated on the local group page.",
+      "lastVerified": "2026-12-05",
+      "tags": "freecycle, free items, local gifting, give away items, free household goods, online group, bridgeport"
+    },
+    {
       "id": "recJbcGtyFJQNoCew",
       "name": "Bridgeport Health Department - Seasonal Flu Vaccination and Homebound Service",
       "track": "Health & Dental",
@@ -3816,9 +3864,9 @@
       "contact": "City Housing and Community Development; official application/contact links",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official sources checked2026-11-26. Six access questions: owner/residency/income documents required per provider, alternative if no ID/phone/internet/bank unknown; self-application route available, referral support confirm; children irrelevant to at-home repair but visit rules confirm; immediate/weekend repair not established; paperwork completion and no-funds alternative ask provider. Home service area verified, office transit unknown. Independently found lead Pending Review.",
-      "lastVerified": "2026-11-26",
-      "tags": "home repair assistance, repair loans, roof repairs, furnace repairs, accessibility, bridgeport"
+      "notes": "Bridgeport offers no-interest forgivable loans for eligible homeowners for safety, code-related and other qualifying repairs, including accessibility work. Confirm eligibility, required documents, repayment conditions, funding and application assistance with the city. This is not immediate repair service; wait time and alternatives when funds are unavailable are not stated.",
+      "lastVerified": "2026-12-05",
+      "tags": "home repair assistance, forgivable repair loan, homeowner rehabilitation, accessibility modifications, bridgeport"
     },
     {
       "id": "reco5JmJlEADKvnS7",
@@ -3860,7 +3908,7 @@
       "town": "Bridgeport; 23 participating school sites",
       "ages": "Bridgeport students at participating schools; Bridgeport Youth Club activities are offered for grades 6–8 at most sites",
       "hours": "School dismissal–5:30 PM when school is in session; late pickup to 6:00 PM is available for an additional fee.",
-      "availability": "Rolling enrollment is accepted during the 2026–2027 school year based on availability at the selected site.",
+      "availability": "The city accepts applications throughout the 2026–2027 school year as space permits. Only some school sites offer before-school care. Ask your school's site coordinator whether it offers morning care and confirm hours, fees and current space.",
       "cost": "Sliding scale of $5–$15 per child per week based on household income, plus a $25 nonrefundable deposit. Late pickup costs extra. Sibling discount and scholarships are listed.",
       "website": "https://www.bridgeportct.gov/government/departments/youth-services/lighthouse-program",
       "contact": "203-576-7252; contact the coordinator at the selected school site",
@@ -3898,11 +3946,30 @@
       "residency": "Residents Only",
       "siblingDiscount": "Yes",
       "programYear": "2026-2027 School Year",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-05",
       "programSetting": [
         "Public School"
       ],
-      "tags": "after school, homework help, arts, music, sports, science, reading, cooking, middle school, sliding scale, scholarships, bridgeport"
+      "tags": "after school, homework help, arts, music, sports, science, reading, cooking, middle school, sliding scale, scholarships, bridgeport, before school care"
+    },
+    {
+      "id": "recXIgqlPkCrMYRAn",
+      "name": "Bridgeport Promise",
+      "track": "Teens & High School",
+      "category": "College Access / Readiness",
+      "town": "Bridgeport",
+      "ages": "Bridgeport residents who attended Bridgeport Public Schools continuously in grades 9–12",
+      "availability": "The program publishes enrollment information. Current deadline, awards and available places are not established on the criteria page.",
+      "cost": "Award amount and application fees not confirmed.",
+      "website": "https://bridgeportpromisect.org/apply-now/",
+      "contact": "203-331-0551; see the program's contact and enrollment links",
+      "townsServed": [
+        "Bridgeport"
+      ],
+      "submittedBy": "Village Notes Research",
+      "notes": "Published criteria include at least 90% attendance, a weighted GPA of 3.0 or higher, a positive disciplinary record and full-time acceptance to a qualifying Connecticut college by high school graduation. Scholarship renewal has separate requirements. Contact the program about documents, application help and accommodations.",
+      "lastVerified": "2026-12-05",
+      "tags": "college access, college readiness, scholarship, bridgeport public schools, bridgeport"
     },
     {
       "id": "recvcD90Uu6Z6spr2",
@@ -4022,21 +4089,22 @@
       "ages": "Infant/Toddler; Preschool",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
       "cost": "Reduced state-set fee for eligible families in a funded space.",
+      "website": "https://cccymca.org/locations/bridgeport/child-care/",
       "contact": "Maria Valentin | (203) 334-5551",
       "townsServed": [
         "Bridgeport"
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 33 infant/toddler and 150 preschool. An allocation, not current openings. Licence/registry: DCCC.16131; Registry 1376. Local partner: Bridgeport LGP -- Camille Harris | charris@bridgeportedu.net | 203-275-1082. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "The YMCA lists care at Kolbe for ages 8 weeks to 5 years, weekdays 7:30 a.m. to 5:30 p.m., and provides a 2026–27 early learning registration packet. Contact Kolbe at 203-332-6447 about availability, documents and accommodations. FY26 state funding covered 33 infant/toddler and 150 preschool spaces; those figures are not current openings.",
       "servicesOffered": [
         "Child Care",
         "Infant Care",
         "Preschool / Pre-K",
         "Toddler Care"
       ],
-      "lastVerified": "2026-12-01",
-      "tags": "center-based daycare, childcare, bridgeport"
+      "lastVerified": "2026-12-05",
+      "tags": "center-based daycare, child care, infant care, toddler care, preschool, sliding scale, bridgeport"
     },
     {
       "id": "recO1OW4lrbnKBuMD",
@@ -4837,7 +4905,7 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-08-27",
-      "notes": "Official page confirms dog daycare, boarding, grooming, training, enrichment, live cameras, an interview process and medication administration during boarding. It names Fairfield, Easton, Weston, Westport, Milford, Stratford, Shelton and Trumbull as convenient service areas. Easton, Weston and Westport are not current Towns Served choices.",
+      "notes": "The Bridgeport site offers supervised dog daycare with live webcams and an interview before participation. The facility also advertises boarding, grooming, training and enrichment. Ask the location to confirm rates, vaccination requirements and available days before booking.",
       "servicesOffered": [
         "Dog Daycare",
         "Pet Boarding",
@@ -4848,11 +4916,11 @@
         "Evening",
         "Weekend"
       ],
-      "lastVerified": "2026-08-27",
+      "lastVerified": "2026-12-05",
       "animals": [
         "Dogs"
       ],
-      "tags": "dog daycare, pet services, childcare, bridgeport"
+      "tags": "dog daycare, supervised dog play, dog boarding, pet services, bridgeport"
     },
     {
       "id": "rechs6QLU0Nkfw9A3",
@@ -7187,9 +7255,9 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-08-25",
-      "notes": "Anyone, including a parent, may refer a child for evaluation; family consent is required. Evaluation and eligible services have no out-of-pocket family cost. Program choice depends on town residency. For Ashford, the official program finder lists EASTCONN Birth to Three for comprehensive early-intervention support, along with statewide autism and Deaf or Hard of Hearing programs. EASTCONN lists Rebecca Breen at 860-455-1557 and an office at 376 Hartford Turnpike in Hampton. A referral leads to evaluation, not automatic eligibility or an immediate appointment. Children nearing age three may be directed to local preschool special-education services. Current appointment capacity, assigned-provider language availability, transportation, evening or weekend service and detailed appeal support were not published.",
-      "lastVerified": "2026-11-29",
-      "tags": "birth to three, early intervention, developmental delays, infant support, toddler support, parent referral, statewide connecticut, ansonia, ashford, town based provider choice, eastconn birth to three, autism support, deaf and hard of hearing support"
+      "notes": "Anyone, including a parent, may refer a child for evaluation; family consent is required. Evaluation and eligible services have no out-of-pocket family cost. Program choice depends on town residency. For Ashford, the official program finder lists EASTCONN Birth to Three for comprehensive early-intervention support, along with statewide autism and Deaf or Hard of Hearing programs. EASTCONN lists Rebecca Breen at 860-455-1557 and an office at 376 Hartford Turnpike in Hampton. A referral leads to evaluation, not automatic eligibility or an immediate appointment. Children nearing age three may be directed to local preschool special-education services. Current appointment capacity, assigned-provider language availability, transportation, evening or weekend service and detailed appeal support were not published.\n\nBridgeport families can use the town-filtered program finder at https://www.birth23.org/programs/?town=bridgeport. It lists comprehensive early intervention programs as well as autism and Deaf or Hard of Hearing specialists. Start with the statewide referral process; the list does not establish openings or wait times.",
+      "lastVerified": "2026-12-05",
+      "tags": "birth to three, early intervention, developmental delays, infant support, toddler support, parent referral, statewide connecticut, ansonia, ashford, town based provider choice, eastconn birth to three, autism support, deaf and hard of hearing support, bridgeport"
     },
     {
       "id": "recUdPyUoBIp0qteq",
@@ -11428,6 +11496,25 @@
       "tags": "home daycare licensed, childcare, wethersfield"
     },
     {
+      "id": "reciYBM8nAIsCEdee",
+      "name": "emme coalition: Doula Support",
+      "track": "Family & Childcare",
+      "category": "Doula Services",
+      "town": "Bridgeport and surrounding communities",
+      "ages": "Pregnant and postpartum participants in Bridgeport and surrounding communities",
+      "availability": "Ask emme about current intake, referral, insurance and exact town eligibility. Capacity not confirmed.",
+      "cost": "Provider describes services as free to participants and says it bills HUSKY for doula care. Confirm eligibility before relying on no-cost care.",
+      "website": "https://emmec.org/our-services",
+      "contact": "See the provider's services page for contact and next steps.",
+      "townsServed": [
+        "Bridgeport"
+      ],
+      "submittedBy": "Village Notes Research",
+      "notes": "Support includes pregnancy, birth and postpartum services. Ask the provider about enrollment documents, timing, interpretation and accommodations. This is not a substitute for medical care.",
+      "lastVerified": "2026-12-05",
+      "tags": "doula support, birth doula, postpartum support, pregnancy support, husky, bridgeport"
+    },
+    {
       "id": "recEcQO9XCtk5dcHL",
       "name": "Emmett O'Brien Technical High School",
       "track": "Teens & High School",
@@ -13256,6 +13343,24 @@
       "tags": "mental health, psychiatry, co occurring conditions, assessment, bridgeport, sliding scale"
     },
     {
+      "id": "recQdX731vN1w1mMK",
+      "name": "Greater Bridgeport Transit Access Paratransit",
+      "track": "Elder Care",
+      "category": "Elder Transportation",
+      "town": "Bridgeport",
+      "ages": "ADA paratransit for people whose disability prevents use of fixed-route buses for some or all trips. Age alone does not qualify.",
+      "cost": "The February 2026 rider guide lists $3.50 one way; confirm current fare with GBT.",
+      "website": "https://gogbt.com/how-to-ride/for-riders-with-a-disability/",
+      "contact": "203-366-7070 ext. 131, weekdays 9 a.m.–4 p.m. for eligibility and application assistance",
+      "townsServed": [
+        "Bridgeport"
+      ],
+      "submittedBy": "Village Notes Research",
+      "notes": "Apply and complete an assessment before booking. Have pickup and drop-off addresses and the Access ID ready when reserving. Service generally follows fixed-route hours and extends three-quarters of a mile from routes; confirm both trip ends and your return ride. Denial notices include appeal instructions.",
+      "lastVerified": "2026-12-05",
+      "tags": "ada paratransit, accessible transportation, disability rides, elder transportation, bridgeport"
+    },
+    {
       "id": "recchEeCzlB07Cnp1",
       "name": "Greater New Haven Transit District — Hamden Elderly Services",
       "track": "Elder Care",
@@ -15073,6 +15178,29 @@
       "tags": "center-based daycare, childcare, hartford"
     },
     {
+      "id": "recCCkI8xRUUnte2b",
+      "name": "IBEW-NECA Local 488 Electrical Apprenticeship",
+      "track": "Teens & High School",
+      "category": "Apprenticeship",
+      "specificType": "Five-year electrical apprenticeship combining paid full-time work and evening classes",
+      "town": "Training and applications in Monroe; employer work within Local 488 territory, including the Bridgeport area",
+      "address": "721 Main Street, Monroe, CT 06468",
+      "ages": "Apply at 17 or older; must be at least 18 at selection. High school diploma or GED and a full algebra credit required.",
+      "hours": "Apply in person weekdays, 8–11 a.m., except holidays. Classes meet Tuesday and Thursday evenings, September through May.",
+      "availability": "Applications are being accepted for consideration for September 2027. The number of openings and application deadline are not stated.",
+      "cost": "No tuition; apprentices pay for books. Provider lists starting pay at $20 per hour.",
+      "website": "https://ibewlocal488.org/content/apprenticeship-opportunities",
+      "contact": "203-459-0836; jatc488@yahoo.com",
+      "townsServed": [
+        "Bridgeport",
+        "Monroe"
+      ],
+      "submittedBy": "Village Notes Research",
+      "notes": "Apply directly in person; bring photo ID and high school or GED transcripts showing a full algebra credit. Selection requires an aptitude test and interview. Email is available for questions, not as a substitute for applying in person. The provider does not state whether children may accompany applicants, whether staff help with paperwork, or what to do if no slots remain. Off-hours application help, transit, language services and disability accommodations are not confirmed.",
+      "lastVerified": "2026-12-05",
+      "tags": "electrical apprenticeship, paid apprenticeship, electrician training, skilled trades, evening classes, bridgeport, monroe"
+    },
+    {
       "id": "recDcp1REeGmzViqb",
       "name": "iCanConnect Connecticut – Access Through Technology",
       "track": "Family & Childcare",
@@ -16381,6 +16509,24 @@
       "tags": "center-based daycare, childcare, west hartford"
     },
     {
+      "id": "recc7ZCrmqioh8Jon",
+      "name": "Kolbe Cathedral Preparatory School",
+      "track": "Teens & High School",
+      "category": "High School (Private)",
+      "town": "Bridgeport",
+      "ages": "Private Catholic coeducational high school; first-year and transfer admissions.",
+      "cost": "The admissions page lists a $50 application fee and a $1,000 nonrefundable registration deposit after acceptance. Need-based aid is available by application; verify tuition and total cost.",
+      "website": "https://www.kolbecaths.org/admissions",
+      "contact": "Use the admissions contact on the school website.",
+      "townsServed": [
+        "Bridgeport"
+      ],
+      "submittedBy": "Village Notes Research",
+      "notes": "Apply online or by paper. First-year applicants take a placement test; contact Admissions in advance for test accommodations. Confirm current dates, openings and requirements before applying.",
+      "lastVerified": "2026-12-05",
+      "tags": "private high school, catholic school, college preparatory, financial aid, bridgeport"
+    },
+    {
       "id": "rec9C55m3obBdAMDG",
       "name": "La Leche League of Connecticut: Free Feeding Support",
       "track": "Family & Childcare",
@@ -16846,6 +16992,24 @@
       "notes": "Official sources checked November 25, 2026: https://literacycentral.org/programs/ . Transportation, disability accommodations, full eligibility and openings unknown unless stated.",
       "lastVerified": "2026-11-25",
       "tags": "english classes, esol, adult literacy, digital literacy, math tutoring, family literacy, mothers"
+    },
+    {
+      "id": "rec8rt5OJOmpMd9Cv",
+      "name": "Literacy Volunteers of Greater Bridgeport",
+      "track": "Family & Childcare",
+      "category": "Literacy / Reading Program",
+      "town": "Bridgeport",
+      "ages": "Adults age 18 and older in Greater Bridgeport.",
+      "cost": "Cost not stated on the checked organizer homepage.",
+      "website": "https://lvgbpt.org/",
+      "contact": "203-576-7012; based at Bridgeport Public Library",
+      "townsServed": [
+        "Bridgeport"
+      ],
+      "submittedBy": "Village Notes Research",
+      "notes": "Volunteer-led individual or small-group tutoring in reading, writing and spoken English. The organizer describes a minimum of two hours a week. Call to ask about registration, openings, placement, language support and accommodations.",
+      "lastVerified": "2026-12-05",
+      "tags": "adult literacy, english tutoring, reading help, writing help, one to one tutoring, bridgeport"
     },
     {
       "id": "recu3SoDkGmZPEe1b",
@@ -19150,6 +19314,8 @@
       "address": "4200 Park Avenue, Bridgeport, CT 06604",
       "ages": "Individuals and couples who need assistance with daily living",
       "hours": "24-hour on-site nursing staff and emergency call system",
+      "availability": "Call or email the resident services coordinator to ask about admission. Current openings, waitlist, referral rules and required documents are not stated.",
+      "cost": "Rates, care charges and payment options are not stated on the provider's assisted living page.",
       "website": "https://www.mozaicsl.org/services/assisted-living",
       "contact": "203-659-3357; assistedliving@mozaicsl.org",
       "townsServed": [
@@ -19157,15 +19323,16 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-08-31",
-      "notes": "Includes all meals, weekly housekeeping and laundry, recreation, and scheduled medical transportation within 10 miles up to twice per month.",
+      "notes": "Private one-bedroom residences for individuals or couples. All meals, weekly housekeeping and laundry, and scheduled resident medical rides within 10 miles up to twice monthly are listed. Phone and email are available for inquiries. Application help, after-hours admission, visitor rules for children, public transit and alternatives if no units are available are not stated.",
       "transportation": "Yes",
       "servicesOffered": [
         "Elder Care",
         "Transportation"
       ],
       "meals": "Meals Only",
-      "lastVerified": "2026-08-31",
-      "tags": "assisted living, senior services, transportation, bridgeport"
+      "accessibility": "Private first-floor residences and walk-in showers are listed. Ask about specific mobility accommodations, wheelchair-accessible rides and language support.",
+      "lastVerified": "2026-12-05",
+      "tags": "assisted living, senior housing, senior couples, daily living support, on-site nursing, medical rides for residents, bridgeport"
     },
     {
       "id": "recK51t5Xo7WHTixY",
@@ -19226,7 +19393,7 @@
       "address": "B'nai Israel, 2710 Park Avenue, Bridgeport, CT",
       "ages": "Adults experiencing grief; exact age and relationship-to-loss requirements not published",
       "hours": "Confirmed sessions: December 3, 2026; January 7, February 4 and March 4, 2027, 10–11 a.m.",
-      "availability": "Email registration is requested. Current space, remote option and eligibility for people outside Mozaic services require confirmation.",
+      "availability": "The organizer lists January 7, February 4 and March 4, 2027, from 10 to 11 a.m., at B'nai Israel, 2710 Park Avenue, Bridgeport. Email sng@mozaicsl.org to register. Space and fees are not stated.",
       "cost": "Cost not stated on the official program page.",
       "website": "https://www.mozaicsl.org/community-programs",
       "contact": "sng@mozaicsl.org; hospice information 203-396-1136 or hospice@mozaicsl.org",
@@ -19236,16 +19403,16 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-28",
-      "notes": "Official Mozaic community-program and grief-support pages checked November 28, 2026. The organizer lists four future in-person grief-support sessions at B'nai Israel in Bridgeport: December 3, 2026; January 7, February 4 and March 4, 2027, from 10 to 11 a.m. Email registration is requested. A current Connecticut Association for Healthcare at Home profile lists Mozaic Hospice as serving Ansonia and providing grief and bereavement services. The group page does not publish cost, age, diagnosis or hospice-enrollment requirement, capacity, documents, languages or interpreter access, ASL, physical accessibility, remote participation, child accompaniment, denial alternative or follow-up.",
+      "notes": "In-person bereavement group. Ask the organizer about age, hospice enrollment, accessibility, interpretation, whether children may attend and alternatives if full.",
       "servicesOffered": [
         "Elder Care"
       ],
       "residency": "Not Confirmed",
       "programYear": "2026–2027",
-      "lastVerified": "2026-11-28",
-      "event": "Grief Support Group, 10–11 a.m. at B'nai Israel; registration requested",
-      "eventDate": "2026-12-03",
-      "tags": "grief support, bereavement support, support group, hospice support, older adults, caregivers, ansonia, bridgeport, new haven county"
+      "lastVerified": "2026-12-05",
+      "event": "In-person grief support group, 10–11 a.m.; email to register",
+      "eventDate": "2027-01-07",
+      "tags": "grief support, bereavement support, in person support group, bridgeport"
     },
     {
       "id": "recNFjkrwx5T0gyd2",
@@ -19263,14 +19430,34 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-08-31",
-      "notes": "Official materials also describe companion and homemaker services, in-home therapy, adult family living support, and help navigating care options.",
+      "notes": "Mozaic describes nonmedical home care, including companion and homemaker support. Ask about the home visit service area, hours, staffing, rates, eligibility, accommodations and help after hospital discharge. Do not assume this program provides skilled nursing or that a home visit is available immediately.",
       "servicesOffered": [
         "Elder Care",
         "Caregiver Support",
         "Companion Services"
       ],
-      "lastVerified": "2026-08-31",
-      "tags": "in-home caregiver / home health aide, senior services, home health, caregiver support, bridgeport"
+      "lastVerified": "2026-12-05",
+      "tags": "nonmedical home care, companion care, homemaker services, household help, senior support, bridgeport"
+    },
+    {
+      "id": "rec1O8aj2HKWE65OI",
+      "name": "Mozaic Senior Life: Dementia Care Partner Support Group",
+      "track": "Elder Care",
+      "category": "Caregiver Support Group",
+      "town": "Bridgeport",
+      "address": "4200 Park Avenue, Bridgeport, CT 06604",
+      "ages": "Dementia and related-disorder caregivers",
+      "availability": "Third Wednesday, 3–4 p.m., in the lower-level Adult Day Program space. Email to register. Ask about holiday changes and space.",
+      "cost": "Fee not stated.",
+      "website": "https://www.mozaicsl.org/community-programs",
+      "contact": "navigation@mozaicsl.org; 203-396-1240 for support-group questions",
+      "townsServed": [
+        "Bridgeport"
+      ],
+      "submittedBy": "Village Notes Research",
+      "notes": "This is the in-person caregiver group, separate from bereavement support. Mozaic also advertises a separate virtual care partner group by RSVP. Ask about language support, accessible entry, bringing children and alternatives if full.",
+      "lastVerified": "2026-12-05",
+      "tags": "dementia caregiver support, caregiver support group, alzheimer's support, in person support, bridgeport"
     },
     {
       "id": "recGjOCk6fspdaBPa",
@@ -21504,6 +21691,24 @@
       "lastVerified": "2026-10-13",
       "foodType": "Food Bank / Food Pantry",
       "tags": "food bank / food pantry, food pantry, norwalk"
+    },
+    {
+      "id": "recBikMX9h3wH6PGw",
+      "name": "Optimus Health Care WIC Breastfeeding Support",
+      "track": "Family & Childcare",
+      "category": "Lactation Support",
+      "town": "Bridgeport",
+      "ages": "Pregnant and postpartum families seeking breastfeeding support through WIC.",
+      "cost": "No separate lactation fee stated on the provider page; ask WIC about eligibility and costs.",
+      "website": "https://optimushealthcare.org/services/programs/breastfeeding-support/",
+      "contact": "Bridgeport Optimus WIC: 203-333-9200; WICBRIDGEPORT@OPTHC.ORG",
+      "townsServed": [
+        "Bridgeport"
+      ],
+      "submittedBy": "Village Notes Research",
+      "notes": "Optimus WIC describes lactation consultants, certified counselors and peer counselors. Contact the Bridgeport office for eligibility, appointment options and availability of a specific counselor. Language support and accessibility arrangements should be confirmed locally.",
+      "lastVerified": "2026-12-05",
+      "tags": "wic, breastfeeding support, lactation support, peer counseling, bridgeport"
     },
     {
       "id": "recVGeTasABIcWUGM",
@@ -24331,14 +24536,14 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-08-30",
-      "notes": "Regional Area Agency on Aging serving older adults, caregivers, and individuals with disabilities in southwestern Connecticut.",
+      "notes": "Regional Area Agency on Aging serving older adults, caregivers and people with disabilities in southwestern Connecticut. Its legal resource page, https://swcaa.org/legal/, lists partner organizations for matters such as benefits denials, consumer fraud, eviction and probate. Call 800-994-9422 weekdays 8:30 a.m. to 4:30 p.m. for information. The agency's directory is not legal representation; eligibility, cost and availability depend on the partner.",
       "servicesOffered": [
         "Elder Care",
         "Caregiver Support",
         "Disability Support"
       ],
-      "lastVerified": "2026-08-31",
-      "tags": "geriatric care manager, senior services, caregiver support, bridgeport"
+      "lastVerified": "2026-12-05",
+      "tags": "area agency on aging, senior services, caregiver support, elder legal referrals, benefits assistance, bridgeport"
     },
     {
       "id": "recwUwxZ4cl4nIiRH",
@@ -29346,6 +29551,27 @@
       ],
       "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new haven"
+    },
+    {
+      "id": "rec1JL8QwxjeJZjlg",
+      "name": "Wheel It Forward: Bridgeport–Stratford Equipment Loan",
+      "track": "Elder Care",
+      "category": "Durable Medical Equipment Loan",
+      "town": "Pickup in Stratford; Bridgeport and Stratford are in the published service area",
+      "address": "55 Lupes Drive, Stratford, CT 06615",
+      "ages": "People seeking equipment in the provider's published service area",
+      "availability": "Published branch hours are weekdays 10 a.m.–3 p.m. Confirm inventory and arrange pickup before traveling.",
+      "cost": "Suggested donation for borrowing. Confirm any delivery cost.",
+      "website": "https://www.wheelitforwardusa.org/our-service-area",
+      "contact": "203-652-8600; use the provider's borrowing or equipment donation form",
+      "townsServed": [
+        "Bridgeport",
+        "Stratford"
+      ],
+      "submittedBy": "Village Notes Research",
+      "notes": "Get equipment: join the library, choose equipment, sign the waiver and arrange pickup. Delivery is considered case by case, not guaranteed. Donate equipment: check the provider's accepted-items list and use its equipment donation form before arranging drop-off or pickup. Confirm item condition requirements and branch arrangements; no stock or pickup guarantee.",
+      "lastVerified": "2026-12-05",
+      "tags": "medical equipment loan, equipment lending library, donate medical equipment, mobility aids, bridgeport, stratford"
     },
     {
       "id": "recbw0lezgS4S4bDY",

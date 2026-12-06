@@ -72,7 +72,6 @@ now.
   elcct.org                          1  2026-08-26   Family & Childcare
   hfsc.org                           1  2026-08-26   Family & Childcare
   dogtopia.com                       5  2026-08-27   Pet Care & Resources
-  campbowwow.com                     3  2026-08-27   Pet Care & Resources
   codeninjas.com                     2  2026-08-27   Family & Childcare
   centralbarkusa.com                 1  2026-08-27   Pet Care & Resources
   houndstownusa.com                  1  2026-08-27   Pet Care & Resources
@@ -131,7 +130,6 @@ now.
   platt.cttech.org                   1  2026-08-31   Teens & High School
   townofprospect.gov                 1  2026-08-31   Elder Care
   sharonhcc.com                      1  2026-08-31   Elder Care
-  swcaa.org                          1  2026-08-31   Elder Care
   suffieldrhc.com                    1  2026-08-31   Elder Care
   veg.com                            1  2026-08-31   Pet Care & Resources
   vecofcanton.com                    1  2026-08-31   Pet Care & Resources
@@ -143,7 +141,6 @@ now.
   meridenymca.org                    5  2026-09-01   Family & Childcare
   capitalworkforce.org               2  2026-09-01   Teens & High School
   hartfordschools.org                2  2026-09-01   Teens & High School
-  bassick.bridgeportedu.net          1  2026-09-01   Teens & High School
   les.bloomfieldschools.org          1  2026-09-01   Family & Childcare
   bmhs.norwalkps.org                 1  2026-09-01   Teens & High School
   bulkeley.hartfordschools.org       1  2026-09-01   Teens & High School
@@ -434,7 +431,6 @@ now.
   smalltalkct.com                    1  2026-11-27   Family & Childcare
   everyanimalmatters.org             1  2026-11-27   Pet Care & Resources
   westsidecarectr.com                1  2026-11-27   Elder Care
-  cccymca.org                        9  2026-11-28   Family & Childcare, Teens & High School
   cthumane.org                       8  2026-11-28   Pet Care & Resources
   accessagency.org                   5  2026-11-28   Family & Childcare, Food & Basic Needs
   masonicare.org                     5  2026-11-28   Elder Care
@@ -512,7 +508,6 @@ now.
   ourcompanions.org                  2  2026-11-29   Pet Care & Resources
   connect2affect.org                 1  2026-11-29   Elder Care
   aoascc.org                         1  2026-11-29   Elder Care
-  freecycle.org                      1  2026-11-29   Food & Basic Needs
   ansoniahousing.com                 1  2026-11-29   Food & Basic Needs
   ansonialibrary.org                 1  2026-11-29   Family & Childcare
   resources.finalsite.net            1  2026-11-29   Family & Childcare
@@ -520,7 +515,6 @@ now.
   ashfordtownhall.org                1  2026-11-29   Family & Childcare
   bhcare.org                         1  2026-11-29   Health & Dental
   cafafct.org                        1  2026-11-29   Family & Childcare
-  birth23.org                        1  2026-11-29   Family & Childcare
   cttechact.com                      1  2026-11-29   Family & Childcare
   midfairfieldcounty.dressforsuccess.org   1  2026-11-29   Family & Childcare
   evictionhelpct.org                 1  2026-11-29   Food & Basic Needs
@@ -535,8 +529,6 @@ now.
   vrae.org                           1  2026-11-29   Family & Childcare
   valleytransit.org                  1  2026-11-29   Food & Basic Needs
   xfinity.com                        1  2026-11-29   Food & Basic Needs
-  bridgeportct.gov                  13  2026-11-30   Family & Childcare, Food & Basic Needs, Health & Dental, Pet Care & Resources
-  mozaicsl.org                       7  2026-11-30   Elder Care
   shehancenter.org                   1  2026-11-30   Family & Childcare
   mcgivney.org                       1  2026-11-30   Family & Childcare
   ghymca.org                         6  2026-12-01   Family & Childcare
@@ -545,7 +537,6 @@ now.
   search.211childcare.org            1  2026-12-01   Family & Childcare
   boysandgirlsclubofmilford.com      1  2026-12-01   Family & Childcare
   bgcgnh.org                         1  2026-12-01   Family & Childcare
-  gogbt.com                          1  2026-12-01   Teens & High School
   campjewell.org                     1  2026-12-01   Family & Childcare
   campsloane.org                     1  2026-12-01   Family & Childcare
   commongroundct.org                 1  2026-12-01   Family & Childcare
@@ -558,9 +549,26 @@ now.
   chdi.org                           1  2026-12-02   Family & Childcare
   favor-ct.org                       1  2026-12-02   Family & Childcare
   portal.ct.gov                     60  2026-12-05   Elder Care, Family & Childcare, Food & Basic Needs, Health & Dental, Pet Care & Resources, Teens & High School
+  bridgeportct.gov                  13  2026-12-05   Family & Childcare, Food & Basic Needs, Health & Dental, Pet Care & Resources
+  cccymca.org                       10  2026-12-05   Family & Childcare, Teens & High School
+  mozaicsl.org                       8  2026-12-05   Elder Care
+  campbowwow.com                     3  2026-12-05   Pet Care & Resources
+  freecycle.org                      2  2026-12-05   Food & Basic Needs
+  gogbt.com                          2  2026-12-05   Elder Care, Teens & High School
   masterstablemeals.org              2  2026-12-05   Food & Basic Needs
+  bassick.bridgeportedu.net          1  2026-12-05   Teens & High School
+  bedandbiscuitspetsittingservices.com   1  2026-12-05   Pet Care & Resources
+  bridgeportpromisect.org            1  2026-12-05   Teens & High School
+  birth23.org                        1  2026-12-05   Family & Childcare
   mobilefoodpantry.ctfoodshare.org   1  2026-12-05   Food & Basic Needs
+  emmec.org                          1  2026-12-05   Family & Childcare
   gpct.org                           1  2026-12-05   Food & Basic Needs
+  ibewlocal488.org                   1  2026-12-05   Teens & High School
+  kolbecaths.org                     1  2026-12-05   Teens & High School
+  lvgbpt.org                         1  2026-12-05   Family & Childcare
+  optimushealthcare.org              1  2026-12-05   Family & Childcare
+  swcaa.org                          1  2026-12-05   Elder Care
+  wheelitforwardusa.org              1  2026-12-05   Elder Care
 
 HUBS AND DIRECTORIES — check these every run regardless of the dates above.
 
@@ -585,9 +593,9 @@ not have yet shows up. Most will not become a listing themselves.
 
 WHAT THIS LIST DOES NOT COVER
 
-Only 820 of 1222 listings (67%) carry a Website, so
+Only 832 of 1233 listings (67%) carry a Website, so
 everything above is built from that third of the directory. The other
-402 have no URL recorded at all, which means nobody -- not you,
+401 have no URL recorded at all, which means nobody -- not you,
 not Darice, not a parent -- can go back and check them. They are permanently
 unverifiable in their current state.
 
@@ -595,7 +603,7 @@ So when you deepen an existing listing, recording its Website is worth more
 than almost anything else you could add. It is what makes a listing checkable
 ever again, and it is what puts the site into this queue.
 
-23 of the 538 domains here have never had a Last Verified on
+23 of the 546 domains here have never had a Last Verified on
 any of their listings. Those sit at the top of the list for a reason: we do
 not know whether they were ever right, only that they were right once.
 ```
