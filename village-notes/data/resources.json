@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-06T00:13:46.552Z",
+  "generated": "2026-12-06T01:02:49.393Z",
   "source": {
     "base": "appxUByKs5ULrDZQp",
     "table": "tbltzLo6IdBIfjkL7",
     "filter": "OR({Moderation Status} = \"Published\",AND({Submitted By} = \"Village Notes Research\",{Source Type} != \"\",{Moderation Status} != \"Flagged\",{Moderation Status} != \"Removed\"))"
   },
-  "count": 1233,
+  "count": 1255,
   "tracks": [
     "Elder Care",
     "Family & Childcare",
@@ -110,6 +110,7 @@
     "Training & Behavior Support",
     "Tutoring / Academic Support",
     "Utility & Heating Assistance",
+    "Vaccination & Microchip Clinic",
     "Veterans Benefits Counseling",
     "Veterinary Care",
     "Youth Development Program",
@@ -180,11 +181,13 @@
     "Bridgeport; Mozaic Hospice service listing includes Ansonia",
     "Bridgeport; regional clinical service with no residency limit published",
     "Bridgewater",
+    "Bridgewater and the provider's Greater New Milford service area",
     "Bristol",
     "Brookfield",
     "Brooklyn",
     "Burlington",
     "Canaan",
+    "Canaan (Falls Village)",
     "Canterbury",
     "Canton",
     "Central Connecticut",
@@ -283,6 +286,7 @@
     "Listed Connecticut service towns; Ansonia is not currently named",
     "Litchfield",
     "Litchfield, Litchfield County",
+    "Located in Washington; serves Bridgewater through Regional School District 12",
     "Lower Naugatuck Valley; community events and participating congregations",
     "Lyme",
     "Madison",
@@ -431,6 +435,7 @@
     "Wallingford",
     "Warren",
     "Washington",
+    "Washington site serving Bridgewater, Roxbury and Washington",
     "Waterbury",
     "Waterbury and Naugatuck",
     "Waterbury; New Haven County and statewide service stated by official sources",
@@ -2424,9 +2429,9 @@
       "website": "https://asiricare.com/nanny-share",
       "contact": "203-435-3209; hello@asiricare.com",
       "submittedBy": "Village Notes Research",
-      "notes": "The provider offers nanny-share matching, in which two nearby families hire one nanny and split the cost. Its current Connecticut list includes Shelton and many other towns but does not name Ansonia. The provider does not employ caregivers and states that families and caregivers must complete their own review and comply with employment laws. Fees, background-check responsibility, current matches, language access, disability accommodations and alternatives when no match is available require confirmation.",
-      "lastVerified": "2026-11-28",
-      "tags": "nanny share, shared childcare, paid childcare, family matching, minimum 25 hours weekly, connecticut, shelton, ansonia coverage not verified"
+      "notes": "Asiri describes a paid nanny-share matching option and lists Bridgeport among its service towns. A listing does not guarantee another family or nanny is available. The platform also lists individual nannies; that is separate from a shared placement. Ask about fees, screening, employment responsibilities, accommodations and current matches.",
+      "lastVerified": "2026-12-05",
+      "tags": "nanny share, paid childcare, nanny matching, shared childcare, bridgeport"
     },
     {
       "id": "rec5SkFc4rbQLYVBd",
@@ -2613,9 +2618,9 @@
         "Fairfield"
       ],
       "submittedBy": "Village Notes Research",
-      "notes": "The provider visits clients' homes and describes leashed walks and text or email updates. It lists North Bridgeport, Trumbull, Stratford, Shelton, Milford and Fairfield. Confirm coverage at your address, pet requirements and cancellation terms.",
+      "notes": "The provider offers dog walking and paid in-home pet sitting, including overnight visits, in North Bridgeport and listed nearby towns. The initial meet-and-greet is free; ongoing visits are not. Confirm coverage at your address, exact rates, pet requirements and cancellation terms.",
       "lastVerified": "2026-12-05",
-      "tags": "dog walking, pet care, in home pet visits, north bridgeport, bridgeport"
+      "tags": "dog walking, in home pet sitting, overnight pet sitting, paid pet care, north bridgeport, bridgeport"
     },
     {
       "id": "recd0A2i4YRawURsw",
@@ -2866,6 +2871,24 @@
       ],
       "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bloomfield"
+    },
+    {
+      "id": "recWszu3R0kcmuZgx",
+      "name": "Blue Velvet Exchange",
+      "track": "Food & Basic Needs",
+      "category": "Clothing & Household Resale",
+      "town": "Bridgeport",
+      "address": "605 Brewster Street, Bridgeport, CT 06605",
+      "cost": "Items are for sale. The shop states that selected trades earn store credit equal to 30% of the item's selling price.",
+      "website": "https://www.bluevelvetexchange.com/",
+      "contact": "475-239-4702",
+      "townsServed": [
+        "Bridgeport"
+      ],
+      "submittedBy": "Village Notes Research",
+      "notes": "Independent Black Rock secondhand clothing shop. Visit the shop site for current hours. The clothes trade program accepts up to 30 clean items at a time during business hours without an appointment. Only items the shop selects earn store credit, not cash. Ask about accessibility and merchandise availability.",
+      "lastVerified": "2026-12-05",
+      "tags": "thrift store, secondhand clothing, clothing resale, clothing trade, store credit, black rock, bridgeport"
     },
     {
       "id": "recdfC2YqGxzpfW8S",
@@ -3800,21 +3823,6 @@
       "tags": "preschool / pre-k, childcare, bridgeport"
     },
     {
-      "id": "recRASb7e8X3V1tRR",
-      "name": "Bridgeport Connected: youth free bus claim, confirmation needed",
-      "track": "Teens & High School",
-      "specificType": "Research lead from City of Bridgeport social post. Do not rely on universal free-fare claim until confirmed.",
-      "town": "Bridgeport",
-      "ages": "City social post says anyone 17 or younger; eligibility not reconciled with transit operator fares.",
-      "cost": "Unresolved: city screenshot says free; GBT website lists $45 weekday 31-day Youth Pass.",
-      "website": "https://gogbt.com/how-to-ride/fares-passes/",
-      "submittedBy": "Village Notes Research",
-      "dateSubmitted": "2026-12-01",
-      "notes": "User-supplied cityofbridgeportct screenshots. City directs to https://engage.bridgeportct.gov/ (opened, no readable content). GBT fares and student pages conflict with universal free youth claim. Verify whether city means school-distributed CTDOT passes or newer local program. Source images 1796176844181.jpeg and 1796176839975.jpeg. Keep Pending Review; no universal-free claim for public site.",
-      "lastVerified": "2026-12-01",
-      "tags": "transportation, bridgeport, youth transit, bus pass, eligibility verification"
-    },
-    {
       "id": "rec2ARpiTsc96vfM5",
       "name": "Bridgeport Freecycle Town Group",
       "track": "Food & Basic Needs",
@@ -4024,6 +4032,24 @@
       "tags": "technology help, computer basics, internet signup help, job applications, telehealth help, bridgeport"
     },
     {
+      "id": "recAJ6bzkUX9hGSKy",
+      "name": "Bridgeport Public Schools: Magnet Lottery",
+      "track": "Teens & High School",
+      "category": "Magnet / Specialty School",
+      "town": "Bridgeport",
+      "ages": "Applicants to participating Bridgeport magnet schools. Grade and residency rules vary by school.",
+      "cost": "Fees not stated on the checked lottery page.",
+      "website": "https://www.bridgeportedu.net/parents/school-choice/lotteryenrollment",
+      "contact": "203-275-1000; school-specific contacts on the lottery page",
+      "townsServed": [
+        "Bridgeport"
+      ],
+      "submittedBy": "Village Notes Research",
+      "notes": "For 2027–28, the district lists January 15, 2027 as the high school lottery deadline and January 4–March 5, 2027 for the elementary and middle school lottery. Check the school-specific requirements and submit the required enrollment documents after accepting any offer. Lottery entry does not guarantee admission. Ask the district about help applying and accessible or non-online options.",
+      "lastVerified": "2026-12-05",
+      "tags": "magnet school, school lottery, public schools, school choice, bridgeport"
+    },
+    {
       "id": "recokakJq7XyeH5YT",
       "name": "Bridgeport Regional Aquaculture Science and Technology Education Center",
       "track": "Teens & High School",
@@ -4079,6 +4105,59 @@
       "tags": "prepared meals, no kitchen needed, bridgeport"
     },
     {
+      "id": "recTUE5gfUC9igRLz",
+      "name": "Bridgeport Vetco Vaccination Clinic",
+      "track": "Pet Care & Resources",
+      "category": "Vaccination & Microchip Clinic",
+      "town": "Bridgeport",
+      "address": "4559 Main Street, Bridgeport, CT",
+      "cost": "Provider lists rabies vaccination at $43 and microchipping at $40. Confirm prices and other charges when booking.",
+      "website": "https://stores.petco.com/ct/bridgeport/vaccinations-bridgeport-ct-3778.html",
+      "contact": "203-690-3774",
+      "townsServed": [
+        "Bridgeport"
+      ],
+      "submittedBy": "Village Notes Research",
+      "notes": "Appointment-only preventive pet vaccines and microchips. Book through the local page and confirm clinic hours, pet eligibility, requirements and availability before visiting. Store hours are not clinic hours. This is not emergency care.",
+      "lastVerified": "2026-12-05",
+      "tags": "pet vaccinations, rabies vaccination, microchip, preventive vet care, bridgeport"
+    },
+    {
+      "id": "recETkUBz2YsDhW0Q",
+      "name": "Bridgeport Veterans Affairs: Benefits Help and VA Hospital Rides",
+      "track": "Elder Care",
+      "category": "Veterans Benefits Counseling",
+      "town": "Bridgeport",
+      "address": "20 Thorme Street, Bridgeport, CT",
+      "cost": "The city lists the VA hospital ride as free. Ask about any other service costs.",
+      "website": "https://www.bridgeportct.gov/government/departments/health-social-services/veterans-affairs",
+      "contact": "203-576-8348",
+      "townsServed": [
+        "Bridgeport"
+      ],
+      "submittedBy": "Village Notes Research",
+      "notes": "Municipal office helps veterans and their families with benefits and entitlements. The city also lists VA hospital transportation for Bridgeport veterans and their spouses, with wheelchair spaces. Call to confirm destination, reservations, eligibility, documents, accessible seating and return schedule. Accredited representation and ride availability are not confirmed.",
+      "lastVerified": "2026-12-05",
+      "tags": "veterans benefits, veterans transportation, va hospital rides, military families, wheelchair transportation, bridgeport"
+    },
+    {
+      "id": "recaz2d5RNPrvWgQ6",
+      "name": "Bridgeport YMCA: 2027 Summer Day Camp",
+      "track": "Family & Childcare",
+      "category": "Summer Day Camp",
+      "town": "Bridgeport",
+      "cost": "Financial assistance application is available. Confirm current rates; do not use the 2026 information sheet for 2027 prices.",
+      "website": "https://cccymca.org/locations/bridgeport/child-care/",
+      "contact": "203-334-5551",
+      "townsServed": [
+        "Bridgeport"
+      ],
+      "submittedBy": "Village Notes Research",
+      "notes": "The YMCA posts a 2027 day camp brochure and a January 4 registration opening at 10 a.m. Check the current brochure and upcoming packet for age, session dates, camp site and registration details. Ask about spaces and individual accommodations; the early-learning addresses are not necessarily the camp site.",
+      "lastVerified": "2026-12-05",
+      "tags": "summer day camp, ymca camp, youth recreation, camp financial assistance, bridgeport"
+    },
+    {
       "id": "recOaka93AssLHrQn",
       "name": "Bridgeport YMCA/Kolbe Educational Center",
       "track": "Family & Childcare",
@@ -4105,6 +4184,62 @@
       ],
       "lastVerified": "2026-12-05",
       "tags": "center-based daycare, child care, infant care, toddler care, preschool, sliding scale, bridgeport"
+    },
+    {
+      "id": "recFhNhOm9BAINCCz",
+      "name": "Bridgewater After-Care Enrichment Program (ACE)",
+      "track": "Family & Childcare",
+      "category": "Before/After School Care",
+      "town": "Bridgewater",
+      "ages": "Grades K–5; confirm school eligibility with the program.",
+      "cost": "Current fees not confirmed.",
+      "website": "https://www.bridgewater-ct.gov/1259/ACE---After-Care-Enrichment-Program",
+      "contact": "ACEBridgewater@gmail.com",
+      "townsServed": [
+        "Bridgewater"
+      ],
+      "submittedBy": "Village Notes Research",
+      "notes": "The town describes an enrichment and childcare program at Burnham School with outdoor play, a snack and homework help. The district parent page links a packet marked 2025–26; confirm current morning and afternoon hours, rates, registration, availability and accommodations before relying on that packet.",
+      "lastVerified": "2026-12-05",
+      "tags": "school age child care, after school care, after school enrichment, homework help, bridgewater"
+    },
+    {
+      "id": "recjrPrRYSmVDGXKA",
+      "name": "Bridgewater Hilltop Senior Center",
+      "track": "Elder Care",
+      "category": "Senior Center / Congregate Meals & Social Programs",
+      "town": "Bridgewater",
+      "address": "132 Hut Hill Road, Bridgewater, CT 06752",
+      "ages": "Older adults and caregivers seeking aging information.",
+      "cost": "Fees vary or are not stated on the town page.",
+      "website": "https://www.bridgewater-ct.gov/1211/Senior-Center",
+      "contact": "860-355-3090",
+      "townsServed": [
+        "Bridgewater"
+      ],
+      "submittedBy": "Village Notes Research",
+      "notes": "Town lists weekday hours 9 a.m.–4 p.m., with changes for programs and school weather closures. The municipal agent offers information about benefits, including Medicare and Social Security. Call about activities, eligibility, fees, accessibility and any meal schedule before traveling.",
+      "lastVerified": "2026-12-05",
+      "tags": "senior center, senior activities, caregiver information, municipal agent, benefits information, bridgewater"
+    },
+    {
+      "id": "recX8AIKGmeFpWZEp",
+      "name": "Bridgewater Town Food Pantry",
+      "track": "Food & Basic Needs",
+      "category": "Food Bank / Food Pantry",
+      "town": "Bridgewater",
+      "address": "10 Clapboard Road, Bridgewater, CT 06752",
+      "ages": "Bridgewater residents.",
+      "cost": "No price stated for pantry groceries.",
+      "website": "https://www.bwucc.org/foodpantry",
+      "contact": "860-354-8283",
+      "townsServed": [
+        "Bridgewater"
+      ],
+      "submittedBy": "Village Notes Research",
+      "notes": "The pantry is at Friendship Hall. Hours posted: Tuesday–Thursday 10 a.m.–2 p.m., or by appointment with a volunteer. The pantry asks for proof of Bridgewater residence but not proof of financial need. Call about alternate proof, access accommodations or holiday hours. Supply and delivery are not confirmed.",
+      "lastVerified": "2026-12-05",
+      "tags": "food pantry, groceries, resident food assistance, bridgewater"
     },
     {
       "id": "recO1OW4lrbnKBuMD",
@@ -4359,6 +4494,23 @@
       "tags": "preschool / pre-k, childcare, bristol"
     },
     {
+      "id": "receEFA6yTWsIPpeU",
+      "name": "Bristol Caring Closet: Diapers and Baby Supplies",
+      "track": "Food & Basic Needs",
+      "category": "School / Family Food Support",
+      "specificType": "Free donated diapers, wipes, body wash, baby food and formula when in stock.",
+      "town": "Bristol",
+      "ages": "Income-eligible families. Ask about income limits, residency rules and required documents.",
+      "availability": "Call or email the coordinator to request an appointment or ask about donating. First come, first served; stock is not guaranteed. Confirm pickup location and time with the coordinator.",
+      "cost": "Free for eligible families.",
+      "website": "https://bristolct.myrec.com/info/activities/program_details.aspx?ProgramID=29485",
+      "contact": "860-314-4690 or aubreyminkler@bristolct.gov",
+      "submittedBy": "Village Notes Research",
+      "accessibility": "Ask about disability and language access, bringing children, help with paperwork, weekend appointments and alternatives if supplies are out.",
+      "lastVerified": "2026-12-05",
+      "tags": "diapers, baby wipes, infant formula, baby food, toiletries, baby supplies"
+    },
+    {
       "id": "recGqly00Cy7u29DK",
       "name": "Bristol Central High School",
       "track": "Teens & High School",
@@ -4525,6 +4677,23 @@
       "notes": "Direct provider page inspected November26,2026. Paid option clearly separated from free assistance; no clinical quality endorsement. No proof of Andover-specific transport or public funding. Access without address/ID/phone/internet/bank account, language/ASL/disability accommodations, transit, paperwork help and alternatives when full remain unknown unless stated. No current opening guaranteed.",
       "lastVerified": "2026-11-26",
       "tags": "memory care, dementia, residential care, private pay, south windsor, paid service"
+    },
+    {
+      "id": "rec6IWbqoJ72H6SRC",
+      "name": "Brookfield Food Pantry",
+      "track": "Food & Basic Needs",
+      "category": "Food Bank / Food Pantry",
+      "specificType": "Drive-through pantry groceries for people who qualify after a Social Services intake review. Receiving SNAP does not rule out contacting the pantry.",
+      "town": "Brookfield",
+      "address": "100 Pocono Road, Brookfield, CT 06804",
+      "hours": "Regular pickup: Tuesdays 9:30–11 a.m.; first and third Thursdays 4:30–6 p.m. Closed on holidays and during applicable Town Hall or school weather closures.",
+      "availability": "Call Social Services directly to arrange intake. Pickup-line rules require remaining in a vehicle. Ask about no-car pickup, eligibility, documents and alternatives if food is unavailable.",
+      "website": "https://www.brookfieldct.gov/359/Brookfield-Food-Pantry",
+      "contact": "Brookfield Social Services: 203-775-7312",
+      "submittedBy": "Village Notes Research",
+      "accessibility": "Non-car access, language assistance, bringing children and help with forms are not confirmed.",
+      "lastVerified": "2026-12-05",
+      "tags": "food pantry, groceries, drive-through pickup, food assistance"
     },
     {
       "id": "reczTaDIhufoi4tbI",
@@ -4729,6 +4898,22 @@
         "Paid Youth Employment"
       ],
       "tags": "magnet / specialty school, teen resources, high school, bridgeport"
+    },
+    {
+      "id": "recMahya28clLhtzu",
+      "name": "Burlington Food Pantry",
+      "track": "Food & Basic Needs",
+      "category": "Food Bank / Food Pantry",
+      "specificType": "Pantry groceries for Burlington residents in need. Social Services may arrange delivery case by case.",
+      "town": "Burlington",
+      "hours": "Alternating Tuesdays, 9:30–11 a.m. Confirm the next date and pickup location with Social Services.",
+      "availability": "Contact Social Services directly for emergency appointments, applications or delivery requests. The town asks for a valid driver's license or state-issued ID to verify residency; ask about alternatives if you do not have one.",
+      "website": "https://www.burlingtonct.gov/472/Burlington-Food-Pantry",
+      "contact": "860-550-5415 or socialservices@burlingtonct.gov",
+      "submittedBy": "Village Notes Research",
+      "accessibility": "Language access, transit, bringing children, help with paperwork and alternatives if food runs out are not confirmed.",
+      "lastVerified": "2026-12-05",
+      "tags": "food pantry, groceries, food assistance, emergency food, pantry delivery"
     },
     {
       "id": "recrinwI3jB9wL9k6",
@@ -7255,9 +7440,9 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-08-25",
-      "notes": "Anyone, including a parent, may refer a child for evaluation; family consent is required. Evaluation and eligible services have no out-of-pocket family cost. Program choice depends on town residency. For Ashford, the official program finder lists EASTCONN Birth to Three for comprehensive early-intervention support, along with statewide autism and Deaf or Hard of Hearing programs. EASTCONN lists Rebecca Breen at 860-455-1557 and an office at 376 Hartford Turnpike in Hampton. A referral leads to evaluation, not automatic eligibility or an immediate appointment. Children nearing age three may be directed to local preschool special-education services. Current appointment capacity, assigned-provider language availability, transportation, evening or weekend service and detailed appeal support were not published.\n\nBridgeport families can use the town-filtered program finder at https://www.birth23.org/programs/?town=bridgeport. It lists comprehensive early intervention programs as well as autism and Deaf or Hard of Hearing specialists. Start with the statewide referral process; the list does not establish openings or wait times.",
+      "notes": "Anyone, including a parent, may refer a child for evaluation; family consent is required. Evaluation and eligible services have no out-of-pocket family cost. Program choice depends on town residency. For Ashford, the official program finder lists EASTCONN Birth to Three for comprehensive early-intervention support, along with statewide autism and Deaf or Hard of Hearing programs. EASTCONN lists Rebecca Breen at 860-455-1557 and an office at 376 Hartford Turnpike in Hampton. A referral leads to evaluation, not automatic eligibility or an immediate appointment. Children nearing age three may be directed to local preschool special-education services. Current appointment capacity, assigned-provider language availability, transportation, evening or weekend service and detailed appeal support were not published.\n\nBridgeport families can use the town-filtered program finder at https://www.birth23.org/programs/?town=bridgeport. It lists comprehensive early intervention programs as well as autism and Deaf or Hard of Hearing specialists. Start with the statewide referral process; the list does not establish openings or wait times.\n\nFor Bridgewater residents, the state program finder lists EdAdvance for comprehensive early intervention, with autism and Deaf or Hard of Hearing specialty options also listed. See https://www.birth23.org/programs/?town=bridgewater. Use the statewide referral route; current provider capacity is not stated.",
       "lastVerified": "2026-12-05",
-      "tags": "birth to three, early intervention, developmental delays, infant support, toddler support, parent referral, statewide connecticut, ansonia, ashford, town based provider choice, eastconn birth to three, autism support, deaf and hard of hearing support, bridgeport"
+      "tags": "birth to three, early intervention, developmental delays, infant support, toddler support, parent referral, statewide connecticut, ansonia, ashford, town based provider choice, eastconn birth to three, autism support, deaf and hard of hearing support, bridgeport, bridgewater, edadvance"
     },
     {
       "id": "recUdPyUoBIp0qteq",
@@ -8084,9 +8269,9 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-25",
-      "notes": "Official FAQ rechecked2026-11-26. Call selected office and leave name/number for appointment; bring immigration applications/notices, travel/identity/immigration records, income information and relevant case evidence. Program eligibility varies; current costs, openings, interpreter/disability access and transport not established. Published preserved. Source https://cirict.org/faq/.",
-      "lastVerified": "2026-11-26",
-      "tags": "refugee support, immigrant support, immigration legal help, family support, community resources, legal consultation documents"
+      "notes": "Official FAQ rechecked2026-11-26. Call selected office and leave name/number for appointment; bring immigration applications/notices, travel/identity/immigration records, income information and relevant case evidence. Program eligibility varies; current costs, openings, interpreter/disability access and transport not established. Published preserved. Source https://cirict.org/faq/.\n\nCIRI directs new callers to 203-336-0141 for help identifying a program, including immigration legal services. Eligibility varies by program. This call does not guarantee representation, an appointment or a particular language service.",
+      "lastVerified": "2026-12-05",
+      "tags": "refugee support, immigrant support, immigration legal help, family support, community resources, legal consultation documents, bridgeport, immigration legal intake"
     },
     {
       "id": "recV4hWQ0gAGxvBGV",
@@ -9869,6 +10054,24 @@
       "notes": "Official program page inspected. No confidential animal-shelter locations recorded. Different from existing CVMF veterinary voucher program. Address/ID/phone/internet/bank requirements, children at intake, night/weekend process, paperwork help and no-placement alternatives unknown. Agency initiates referral and receives animal updates. Duration, species eligibility, transport and accommodations require confirmation. The current official CVMF page confirms statewide participating veterinary hospitals and temporary confidential sheltering for animals when an owner enters an emergency shelter, residential treatment program or other medical facility. A participating agency or caseworker must initiate placement; direct requests from individuals are not accepted. Acceptance is case by case. The source does not publish current capacity, response time, species limits, duration, transport, owner cost, language or disability access, night or weekend procedure, denial alternative or longer-term follow-up. no confidential shelter location recorded.",
       "lastVerified": "2026-11-28",
       "tags": "emergency pet foster care, temporary pet shelter, domestic violence, hospitalization, residential treatment, agency referral, statewide, ansonia"
+    },
+    {
+      "id": "recGc0G8UeTEj9qI3",
+      "name": "CW Resources: Greater Bridgeport Home-Delivered Meals",
+      "track": "Elder Care",
+      "category": "Meal Delivery",
+      "town": "Bridgeport",
+      "ages": "Homebound older adults in Greater Bridgeport, subject to provider eligibility verification.",
+      "cost": "Voluntary donations, not required, according to the regional agency.",
+      "website": "https://swcaa.org/food/",
+      "contact": "203-332-3264",
+      "townsServed": [
+        "Bridgeport"
+      ],
+      "submittedBy": "Village Notes Research",
+      "notes": "Call the regional meal provider to ask about eligibility, intake and delivery. The agency describes home-delivered meals and wellness checks. Delivery start, visit frequency for a particular household, diet accommodations and current availability should be confirmed; the office is not a public meal pickup location.",
+      "lastVerified": "2026-12-05",
+      "tags": "meals on wheels, home delivered meals, homebound seniors, older adults, bridgeport"
     },
     {
       "id": "recdk5Vxl39vY1LTF",
@@ -12035,6 +12238,24 @@
       "tags": "summer day camp, summer camp, fairfield"
     },
     {
+      "id": "rec1UtsBNX7C4HZi1",
+      "name": "Falls Village Social Services and Senior Center",
+      "track": "Elder Care",
+      "category": "Senior Center / Congregate Meals & Social Programs",
+      "specificType": "Municipal staff assess needs and make referrals for Town of Canaan residents of all ages. Home visits can be arranged. The center offers Thursday senior activities and a hot lunch by reservation.",
+      "town": "Canaan (Falls Village)",
+      "address": "107 Main Street, Falls Village, CT 06031",
+      "hours": "Office: Tuesdays and Thursdays 8:30 a.m.–3 p.m.; Wednesdays noon–3 p.m. To reserve Thursday lunch, call 860-824-9855 or 860-824-4863 before 2 p.m. Tuesday.",
+      "availability": "Contact the office directly. Ask about meal eligibility, documents, help completing applications, bringing children and alternatives when an appointment or lunch spot is unavailable.",
+      "cost": "Thursday lunch: $4 per person. Other fees are not listed.",
+      "website": "https://www.canaanfallsvillage.org/entities/social-services",
+      "contact": "860-824-9855 or socialservices@canaanfallsvillage.org",
+      "submittedBy": "Village Notes Research",
+      "accessibility": "Accessible parking and entrance at rear of building; elevator available. Transit, language assistance and weekend availability are not confirmed.",
+      "lastVerified": "2026-12-05",
+      "tags": "senior center, senior meals, municipal social services, benefits referrals, home visits, accessible entrance"
+    },
+    {
       "id": "recVBXdrRjntm7zdn",
       "name": "Family & Children's Agency Victims of Crime Assistance",
       "track": "Family & Childcare",
@@ -13997,6 +14218,24 @@
       "tags": "preschool / pre-k, childcare, hampton"
     },
     {
+      "id": "rec8dPYwCssx0h7bm",
+      "name": "Hand to Hand Direct Care Ministry: Clothing and Household Help",
+      "track": "Food & Basic Needs",
+      "category": "Free Clothing Closets",
+      "specificType": "Apply for donated clothing, furniture or household items. The thrift store raises money for the ministry; shopping at the store is separate from receiving free items.",
+      "town": "Bristol",
+      "address": "465 North Main Street, Bristol, CT 06010",
+      "ages": "Individuals and families in need in the Bristol area. Exact residence and income rules are not listed.",
+      "availability": "Contact the ministry directly about applying or donating. Stock, current hours, paperwork requirements, pickup or delivery, and staff help with applications are not confirmed.",
+      "cost": "Items provided through the assistance program are free. Store prices are not listed.",
+      "website": "https://www.handtohanddcm.org/hand-to-hand-dcm",
+      "contact": "860-973-3676 or handtohanddcm@gmail.com",
+      "submittedBy": "Village Notes Research",
+      "accessibility": "Ask about step-free access, language assistance, children coming along, and alternatives if items are unavailable.",
+      "lastVerified": "2026-12-05",
+      "tags": "free clothing, furniture assistance, household goods, clothing donations, thrift store"
+    },
+    {
       "id": "recD93xhpc24rzuaw",
       "name": "Hands On Hartford Backpack Nutrition Program",
       "track": "Food & Basic Needs",
@@ -15007,6 +15246,25 @@
         "Paid Youth Employment"
       ],
       "tags": "magnet / specialty school, teen resources, high school, manchester"
+    },
+    {
+      "id": "recpFpe4ENBwANwvX",
+      "name": "HRA Bristol Dial-A-Ride",
+      "track": "Elder Care",
+      "category": "Elder Transportation",
+      "specificType": "Weekday rides to medical appointments, grocery stores, senior centers and social activities. Medical appointments receive scheduling priority.",
+      "town": "Bristol",
+      "address": "55 South Street, Bristol, CT",
+      "ages": "Bristol residents age 55 or older or with a disability.",
+      "hours": "Weekdays: first pickup 8:45 a.m., last pickup 1 p.m., returns until 3 p.m. No van service on holidays or when Bristol schools are closed.",
+      "availability": "Call directly 24–48 hours ahead and reserve by 11 a.m. the day before. Have the rider’s name, phone number, appointment time and destination address ready. HRA lists office walk-ins, but does not promise a ride without a booking. Seat availability, ID rules and alternatives if full are not stated.",
+      "cost": "Fare not stated on the provider page; ask when booking.",
+      "website": "https://www.hranbct.org/programs/elderly-services/senior-transportation/",
+      "contact": "860-589-6968",
+      "submittedBy": "Village Notes Research",
+      "accessibility": "Wheelchair-accessible vehicle, companion and child rider rules, interpreter access, and help with forms are not stated; ask when booking.",
+      "lastVerified": "2026-12-05",
+      "tags": "dial-a-ride, senior transportation, disability transportation, medical rides, grocery rides"
     },
     {
       "id": "recs5ByM5c3AJ6cHJ",
@@ -16469,6 +16727,25 @@
       ],
       "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hartford"
+    },
+    {
+      "id": "recghHta4GHn34WOi",
+      "name": "Klein Theatre Arts: Spring 2027",
+      "track": "Teens & High School",
+      "category": "Afterschool Enrichment",
+      "town": "Bridgeport",
+      "address": "910 Fairfield Avenue, Bridgeport, CT",
+      "ages": "Bridgeport students entering grades 6–12.",
+      "cost": "No tuition according to the organizer.",
+      "website": "https://www.theklein.org/klein-theatre-arts/kta-registration-forms/",
+      "contact": "800-424-0160 ext. 3; kta@theklein.org",
+      "townsServed": [
+        "Bridgeport"
+      ],
+      "submittedBy": "Village Notes Research",
+      "notes": "The organizer lists spring semester registration and dates of January 19–March 25, 2027. Acting and singing auditions are January 12 and 13, 3:30–5:30 p.m. Check the official form and ask about space, accommodation requests and transportation. This is an after-school semester, not a camp.",
+      "lastVerified": "2026-12-05",
+      "tags": "free arts classes, theatre education, acting, singing, after school, bridgeport"
     },
     {
       "id": "rec3ZwxbrV7weBpEW",
@@ -19440,6 +19717,25 @@
       "tags": "nonmedical home care, companion care, homemaker services, household help, senior support, bridgeport"
     },
     {
+      "id": "recZtJpnrwgeXAEqi",
+      "name": "Mozaic Senior Life: Boas Family Residence Memory Care",
+      "track": "Elder Care",
+      "category": "Memory Care",
+      "town": "Bridgeport",
+      "address": "4200 Park Avenue, Bridgeport, CT 06604",
+      "ages": "People with progressive memory loss who need residential memory care.",
+      "cost": "Rates, deposits and coverage not confirmed.",
+      "website": "https://www.mozaicsl.org/senior-living-residences/long-term-care/memory-care",
+      "contact": "203-659-3357",
+      "townsServed": [
+        "Bridgeport"
+      ],
+      "submittedBy": "Village Notes Research",
+      "notes": "Provider describes private studios, secured exits, shared household areas, individualized care plans and staff available 24 hours a day. Call about a consultation, admission steps, waitlist, accommodations and visiting rules. The number of studios is not a vacancy count.",
+      "lastVerified": "2026-12-05",
+      "tags": "memory care, dementia care, residential care, private studios, bridgeport"
+    },
+    {
       "id": "rec1O8aj2HKWE65OI",
       "name": "Mozaic Senior Life: Dementia Care Partner Support Group",
       "track": "Elder Care",
@@ -21390,17 +21686,17 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-08-27",
-      "notes": "Official provider page confirms reduced-cost spay/neuter and wellness care for cats and dogs throughout Connecticut and beyond. Clinic appointment link is available on the official site.",
+      "notes": "The Stratford clinic offers reduced-cost spay/neuter and wellness care for cats and dogs, including clients from Bridgeport. Use the clinic's appointment link and check current prices. Eligible state vouchers may be accepted; the clinic does not issue them. Confirm appointment availability and scope before traveling; this is not emergency care.",
       "servicesOffered": [
         "Spay/Neuter Assistance",
         "Veterinary Care"
       ],
-      "lastVerified": "2026-08-31",
+      "lastVerified": "2026-12-05",
       "animals": [
         "Dogs",
         "Cats"
       ],
-      "tags": "spay/neuter assistance, pet services, stratford"
+      "tags": "low cost veterinary care, spay neuter, cat care, dog care, vet wellness, stratford, bridgeport"
     },
     {
       "id": "rec1zR3PxuARfO38J",
@@ -23014,6 +23310,24 @@
       ]
     },
     {
+      "id": "recXNSB6MADsSCpDE",
+      "name": "Quinebaug Valley Senior Center",
+      "track": "Elder Care",
+      "category": "Senior Center / Congregate Meals & Social Programs",
+      "specificType": "Senior center with fitness, clubs, workshops and social activities. Program schedules and requirements vary.",
+      "town": "Brooklyn",
+      "address": "69 South Main Street, Brooklyn, CT 06234",
+      "ages": "Adults 50 and older. Confirm town and program-specific eligibility with the center.",
+      "hours": "Center hours: Monday–Friday, 9 a.m.–2 p.m.; check individual activity schedules.",
+      "availability": "Contact the center directly for activity registration, fees and current capacity. Ask about paperwork, guest and child policies, and alternatives if a program is full.",
+      "website": "https://qvscc.org/",
+      "contact": "860-774-1243",
+      "submittedBy": "Village Notes Research",
+      "accessibility": "Transportation, accommodation and language arrangements are not confirmed for individual activities.",
+      "lastVerified": "2026-12-05",
+      "tags": "senior center, older adults, senior activities, fitness, social connection"
+    },
+    {
       "id": "rec0lOLn2SOE4GAS4",
       "name": "Rachel's Quality Consignment",
       "track": "Family & Childcare",
@@ -23126,6 +23440,25 @@
       "notes": "Official grant page checked 2026-11-26. U.S. applicants and animals eligible, including Connecticut. Requires current veterinary diagnosis, treatment plan, estimate, and favorable prognosis. Excludes exams/testing, routine care, ongoing conditions, and most/already completed treatment. One grant per household. Cannot assist when $500 or more is still needed for treatment to begin or continue. Responses may take 1-2 business days; seek immediate veterinary care when needed.",
       "lastVerified": "2026-11-26",
       "tags": "veterinary bills, emergency vet, pet financial assistance, urgent care grants"
+    },
+    {
+      "id": "recZ2xTknQLsyvopz",
+      "name": "Region 12 REACH Preschool",
+      "track": "Family & Childcare",
+      "category": "Preschool / Pre-K",
+      "town": "Washington site serving Bridgewater, Roxbury and Washington",
+      "address": "Washington Primary School, Washington, CT",
+      "ages": "Preschool children in Bridgewater, Roxbury and Washington.",
+      "cost": "Bridgewater's municipal school page describes REACH as tuition-free. Confirm program-specific arrangements with the district.",
+      "website": "https://www.region-12.org/our-schools/reach-preschool",
+      "contact": "860-868-6100; oharaa@region-12.org",
+      "townsServed": [
+        "Bridgewater"
+      ],
+      "submittedBy": "Village Notes Research",
+      "notes": "Regional developmental preschool with half-day or extended-day options. Use the district enrollment portal and ask about eligibility, evaluation, peer enrollment, transportation and current space. Location is in Washington, not Bridgewater.",
+      "lastVerified": "2026-12-05",
+      "tags": "preschool, pre-k, developmental preschool, early childhood special education, bridgewater, roxbury, washington"
     },
     {
       "id": "recXkcKl6RfDxLL8f",
@@ -23642,6 +23975,43 @@
       ]
     },
     {
+      "id": "recvgnotbOutzUZK3",
+      "name": "Sage Healthcare: Free Medical Care",
+      "track": "Health & Dental",
+      "category": "Free / Low-Cost Medical Clinic",
+      "town": "Bridgeport",
+      "address": "725 Park Avenue, Bridgeport, CT",
+      "ages": "Adults and adolescents in the Bridgeport community, including people experiencing homelessness or limited access to care.",
+      "cost": "The provider says its services are free regardless of insurance status.",
+      "website": "https://www.shcare.com/services",
+      "contact": "203-916-0862",
+      "townsServed": [
+        "Bridgeport"
+      ],
+      "submittedBy": "Village Notes Research",
+      "notes": "The clinic provides preventive care, help with acute concerns and support stabilizing chronic conditions. Call to schedule a visit. Same-day care depends on capacity. Ask about documents, language and disability access, and whether a particular service is offered onsite. Not an emergency department.",
+      "lastVerified": "2026-12-05",
+      "tags": "free medical clinic, preventive care, uninsured care, appointments, homeless health care, bridgeport"
+    },
+    {
+      "id": "rec28pP0Pw9xAIJzL",
+      "name": "Saint Joseph Parenting Center: Bridgeport Parenting Classes",
+      "track": "Family & Childcare",
+      "category": "Parenting Support/Classes",
+      "town": "Bridgeport",
+      "ages": "Parents seeking parenting education and support.",
+      "cost": "Fees not confirmed on the checked homepage.",
+      "website": "https://sjpcenter.org/",
+      "contact": "bridgeport@sjpcenter.org",
+      "townsServed": [
+        "Bridgeport"
+      ],
+      "submittedBy": "Village Notes Research",
+      "notes": "The provider lists group parenting education in English and Spanish and a Bridgeport center. Email the center for its next class, eligibility, registration, childcare, accommodation and referral requirements. A class listing is not confirmation of a seat.",
+      "lastVerified": "2026-12-05",
+      "tags": "parenting classes, parent education, spanish parenting classes, family support, bridgeport"
+    },
+    {
       "id": "recZGkr5LaQCe4PuT",
       "name": "Saint Vincent DePaul Mission Soup Kitchen",
       "track": "Food & Basic Needs",
@@ -24155,6 +24525,24 @@
       "licensing": "Licensed",
       "lastVerified": "2026-08-26",
       "tags": "center-based daycare, childcare, shelton"
+    },
+    {
+      "id": "recxhIVuus7jBK2kS",
+      "name": "Shepaug Valley School",
+      "track": "Teens & High School",
+      "category": "High School (Public)",
+      "town": "Located in Washington; serves Bridgewater through Regional School District 12",
+      "ages": "Middle and high school students in Regional School District 12; call about individual enrollment.",
+      "cost": "Call the school about costs for any optional or nonresident programs.",
+      "website": "https://www.bridgewater-ct.gov/1322/Schools",
+      "contact": "High school office: 860-868-7326",
+      "townsServed": [
+        "Bridgewater"
+      ],
+      "submittedBy": "Village Notes Research",
+      "notes": "Bridgewater's municipal school directory identifies Shepaug as its regional middle and high school. Contact the school about registration, documentation, transportation, language help and accommodations. Do not assume eligibility for separate tuition-in or specialty programs.",
+      "lastVerified": "2026-12-05",
+      "tags": "public high school, public middle school, regional school district 12, school registration, bridgewater"
     },
     {
       "id": "recJEAl6Fj8VLlFEq",
@@ -29597,6 +29985,24 @@
         "Toddler Care"
       ],
       "tags": "center-based daycare, childcare, plainville"
+    },
+    {
+      "id": "recV48ozIjlzm2Xis",
+      "name": "Wheels of New Milford: Medical Rides for Bridgewater Residents",
+      "track": "Elder Care",
+      "category": "Elder Transportation",
+      "town": "Bridgewater and the provider's Greater New Milford service area",
+      "ages": "Older adults and people with disabilities in the listed service area, including Bridgewater.",
+      "cost": "Provider describes the rides as free and donation-supported.",
+      "website": "https://www.wheelsofnewmilford.org/",
+      "contact": "860-354-6012",
+      "townsServed": [
+        "Bridgewater"
+      ],
+      "submittedBy": "Village Notes Research",
+      "notes": "Volunteer transportation to medical appointments. Provider says its bus can accommodate standard-size wheelchairs. Call to confirm pickup and destination, mobility equipment fit, advance booking, return travel, companion policy and available drivers. No emergency or immediate ride guarantee.",
+      "lastVerified": "2026-12-05",
+      "tags": "medical rides, senior transportation, disability transportation, wheelchair accessible rides, bridgewater"
     },
     {
       "id": "recCdYozIAQpSpSnk",
