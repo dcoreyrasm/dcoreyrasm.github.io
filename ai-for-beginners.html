@@ -6,16 +6,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="AI for Beginners with Darice Corey, a friendly four-part ChatGPT series on Zoom. The live session for Part 4 took place December 3, 2026." />
-  <title>AI for Beginners, Part 4 | Darice Corey, LLC</title>
+  <title>AI for Beginners | Darice Corey, LLC</title>
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://www.daricecorey.com/ai-for-beginners.html" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="AI for Beginners, Part 4 | Darice Corey, LLC" />
+  <meta property="og:title" content="AI for Beginners | Darice Corey, LLC" />
   <meta property="og:description" content="AI for Beginners with Darice Corey, a friendly four-part ChatGPT series on Zoom. The live session for Part 4 took place December 3, 2026." />
   <meta property="og:url" content="https://www.daricecorey.com/ai-for-beginners.html" />
   <meta property="og:image" content="https://www.daricecorey.com/images/events/ai-for-beginners-part-4.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="AI for Beginners, Part 4 | Darice Corey, LLC" />
+  <meta name="twitter:title" content="AI for Beginners | Darice Corey, LLC" />
   <meta name="twitter:description" content="AI for Beginners with Darice Corey, a friendly four-part ChatGPT series on Zoom. The live session for Part 4 took place December 3, 2026." />
   <meta name="twitter:image" content="https://www.daricecorey.com/images/events/ai-for-beginners-part-4.jpg" />
   <script>window.__daOptOut=(function(){try{return localStorage.getItem('da-analytics-optout')==='1'}catch(e){return false}})();if(window.__daOptOut){window['ga-disable-G-725R412XD7']=true;}</script>
@@ -149,7 +149,23 @@
           <div class="substack-post-embed"><p lang="en">AI for Beginners, Part 3: Putting ChatGPT to Work in Everyday Life by DariceonAI</p><p>A 56-minute class recording on using ChatGPT for real tasks at home.</p><a data-post-link href="https://dariceonai.substack.com/p/ai-for-beginners-part-3-putting-chatgpt">Read on Substack</a></div>
           <div class="substack-post-embed"><p lang="en">AI for Beginners, Part 4: Making ChatGPT Work for You, Safely by DariceonAI</p><p>A 48-minute class recording on personalizing ChatGPT and staying safe with AI.</p><a data-post-link href="https://dariceonai.substack.com/p/ai-for-beginners-part-4-making-chatgpt">Read on Substack</a></div>
         </div>
-        <script async src="https://substack.com/embedjs/embed.js" charset="utf-8"></script>
+        <script>
+          /* Substack's embed.js converts every other embed per run, so load it until all four are converted. */
+          (function () {
+            function pending() {
+              return [].some.call(document.querySelectorAll('#recordings .substack-post-embed'), function (e) { return !e.querySelector('iframe'); });
+            }
+            function run(n) {
+              if (n > 6 || (n > 0 && !pending())) return;
+              var s = document.createElement('script');
+              s.src = 'https://substack.com/embedjs/embed.js';
+              s.charset = 'utf-8';
+              s.onload = function () { setTimeout(function () { run(n + 1); }, 400); };
+              document.body.appendChild(s);
+            }
+            run(0);
+          })();
+        </script>
       </div>
     </section>
 
