@@ -5,18 +5,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Get in touch with Darice Corey about speaking invitations, research collaborations, and leadership conversations." />
+  <meta name="description" content="Get in touch with Darice Corey about consulting, training, speaking, research collaborations, and leadership conversations." />
   <title>Contact | Darice Corey</title>
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://www.daricecorey.com/contact.html" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Contact | Darice Corey" />
-  <meta property="og:description" content="Get in touch with Darice Corey about speaking invitations, research collaborations, and leadership conversations." />
+  <meta property="og:description" content="Get in touch with Darice Corey about consulting, training, speaking, research collaborations, and leadership conversations." />
   <meta property="og:url" content="https://www.daricecorey.com/contact.html" />
   <meta property="og:image" content="https://www.daricecorey.com/darice.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Contact | Darice Corey" />
-  <meta name="twitter:description" content="Get in touch with Darice Corey about speaking invitations, research collaborations, and leadership conversations." />
+  <meta name="twitter:description" content="Get in touch with Darice Corey about consulting, training, speaking, research collaborations, and leadership conversations." />
   <meta name="twitter:image" content="https://www.daricecorey.com/darice.jpg" />
   <script>window.__daOptOut=(function(){try{return localStorage.getItem('da-analytics-optout')==='1'}catch(e){return false}})();if(window.__daOptOut){window['ga-disable-G-725R412XD7']=true;}</script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-725R412XD7"></script>
@@ -41,7 +41,7 @@
       <div class="container">
         <p class="section-label">Get In Touch</p>
         <h1 class="section-heading" id="contact-heading">Let's talk about what's next.</h1>
-        <p class="section-sub">I'm always open to a good conversation. Here are a few reasons people usually reach out.</p>
+        <p class="section-sub">I'm always open to a good conversation. Use the form below for consulting, training, speaking, or anything else. I read every message and reply by email, usually within three business days.</p>
         <img src="/images/site/networking-reception.jpg" alt="Illustration of Darice Corey talking with two colleagues at a networking reception" width="1600" height="900" loading="lazy" style="display:block;width:100%;max-width:900px;height:auto;border-radius:4px;margin:1.5rem 0 2rem;" />
         <div class="contact-reasons">
           <div class="contact-reason"><div class="icon">🎤</div><h3>Invite Me to Speak</h3><p>I speak at conferences, panels, workshops, and institutional events on AI governance, digital strategy, and higher ed IT leadership.</p></div>
@@ -54,27 +54,74 @@
           <a href="https://scheduler.zoom.us/darice-corey-llc/consultation" class="btn-primary" target="_blank" rel="noopener">Book a Consultation ($350)</a>
           <p style="font-size:.85rem;margin-top:.75rem;">Cancel or reschedule at least 48 hours ahead for a full refund. <a href="/services.html#consultation-policy" style="color:var(--coral);">Read the full cancellation and refund policy</a>.</p>
         </div>
-        <form id="contact-form" action="https://formspree.io/f/xbdpglok" method="POST" class="contact-form" aria-label="Contact form">
+        <form id="contact-form" action="https://formspree.io/f/xbdpglok" method="POST" class="contact-form wwm-form" aria-label="Contact form">
+          <input type="hidden" name="_subject" id="contact-subject" value="New message from daricecorey.com" />
+          <input type="hidden" name="topic" id="contact-topic" value="" />
+          <div class="hp" aria-hidden="true"><label for="contact-gotcha">Leave this field empty</label><input type="text" id="contact-gotcha" name="_gotcha" tabindex="-1" autocomplete="off" /></div>
+          <p class="hint" style="margin-bottom:1.25rem;">Fields marked <span class="req" aria-hidden="true">*</span> are required. Please don't include sensitive personal, financial, or health information.</p>
           <div class="form-row">
-            <div class="form-group"><label for="contact-name">Your Name</label><input type="text" id="contact-name" name="name" placeholder="Jane Smith" required aria-required="true" /></div>
-            <div class="form-group"><label for="contact-email">Your Email</label><input type="email" id="contact-email" name="email" placeholder="jane@institution.edu" required aria-required="true" /></div>
+            <div class="form-group"><label for="contact-name">Your Name <span class="req" aria-hidden="true">*</span></label><input type="text" id="contact-name" name="name" autocomplete="name" required maxlength="120" /></div>
+            <div class="form-group"><label for="contact-email">Your Email <span class="req" aria-hidden="true">*</span></label><input type="email" id="contact-email" name="email" autocomplete="email" required maxlength="160" /></div>
           </div>
           <div class="form-group">
-            <label for="contact-reason">Reason for Reaching Out</label>
-            <select id="contact-reason" name="reason">
+            <label for="contact-reason">Reason for Reaching Out <span class="req" aria-hidden="true">*</span></label>
+            <select id="contact-reason" name="reason" required>
               <option value="">Select one...</option>
-              <option value="speaking">Speaking or workshop booking (Darice Corey, LLC)</option>
-              <option value="governance">AI governance for higher education (Darice Corey, LLC)</option>
-              <option value="consulting">Consulting, workshop, or coaching inquiry (Darice Corey, LLC)</option>
-              <option value="office-hours">Course office hours (Start Your Business students)</option>
-              <option value="collaboration">Collaboration or research partnership</option>
-              <option value="leadership">Leadership or AI conversation</option>
-              <option value="other">Something else</option>
+              <optgroup label="Work with Darice Corey, LLC">
+                <option value="consulting">Consulting or advising</option>
+                <option value="governance">AI governance for higher education</option>
+                <option value="training">Employee training or a workshop</option>
+                <option value="speaking">Speaking engagement</option>
+                <option value="partnership">Training partnership or subcontracting</option>
+                <option value="coaching">One-on-one coaching</option>
+              </optgroup>
+              <optgroup label="Everything else">
+                <option value="office-hours">Course office hours (Start Your Business students)</option>
+                <option value="collaboration">Collaboration or research partnership</option>
+                <option value="leadership">Leadership or AI conversation</option>
+                <option value="other">Something else</option>
+              </optgroup>
             </select>
           </div>
-          <div class="form-group"><label for="contact-message">Message</label><textarea id="contact-message" name="message" rows="5" placeholder="Tell me what's on your mind..." required aria-required="true"></textarea></div>
+          <!-- Shown for Darice Corey, LLC reasons only. The Yale question is the conflict-of-interest screen: keep it required. -->
+          <fieldset data-llc>
+            <legend>About your request</legend>
+            <div class="form-group"><label for="contact-org">Organization <span class="req" aria-hidden="true">*</span></label><input type="text" id="contact-org" name="organization" autocomplete="organization" data-llc-required maxlength="160" /></div>
+            <div class="form-group">
+              <label for="contact-yale">Does your organization have a current relationship with Yale University? <span class="req" aria-hidden="true">*</span></label>
+              <select id="contact-yale" name="yale_relationship" data-llc-required aria-describedby="contact-yale-hint">
+                <option value="">Select one</option>
+                <option value="no">No</option>
+                <option value="yes">Yes</option>
+                <option value="not-sure">Not sure</option>
+              </select>
+              <p class="hint" id="contact-yale-hint">For example, as a partner, vendor, contractor, or Yale department. I ask so I can avoid any conflict of interest with my employment at Yale.</p>
+            </div>
+            <div class="form-group"><label for="contact-audience">Intended audience</label><input type="text" id="contact-audience" name="audience" maxlength="200" aria-describedby="contact-audience-hint" /><p class="hint" id="contact-audience-hint">For example: small business owners, nonprofit staff, or senior leaders.</p></div>
+            <div class="form-row">
+              <div class="form-group"><label for="contact-count">Number of participants</label><input type="number" id="contact-count" name="participants" min="1" max="10000" inputmode="numeric" /></div>
+              <div class="form-group">
+                <label for="contact-format">Virtual or in person</label>
+                <select id="contact-format" name="format">
+                  <option value="">Select one</option>
+                  <option value="virtual">Virtual</option>
+                  <option value="in-person">In person</option>
+                  <option value="either">Either</option>
+                  <option value="not-sure">Not sure yet</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group"><label for="contact-date">Preferred date or timeframe</label><input type="text" id="contact-date" name="timeframe" maxlength="120" aria-describedby="contact-date-hint" /><p class="hint" id="contact-date-hint">For example: March 2027, or the week of April 12.</p></div>
+          </fieldset>
+          <div class="form-group"><label for="contact-message">Message <span class="req" aria-hidden="true">*</span></label><textarea id="contact-message" name="message" rows="6" placeholder="Tell me what's on your mind..." required maxlength="4000"></textarea></div>
+          <div class="check" data-llc>
+            <input type="checkbox" id="contact-consent" name="consent" value="yes" data-llc-required />
+            <label for="contact-consent">I understand my information is sent to Darice Corey, LLC through the Formspree form service so Darice can reply. It is not published or shared. <span class="req" aria-hidden="true">*</span></label>
+          </div>
+          <p class="hint" style="margin-bottom:1rem;">See the <a href="/privacy.html" style="color:var(--coral);">privacy page</a> for details.</p>
           <button type="submit" class="btn-primary">Send Message</button>
         </form>
+        <p style="max-width:680px;margin:1.5rem auto 0;color:var(--muted);">Prefer email? Write to <a href="mailto:info@daricecorey.com?subject=Darice%20Corey%2C%20LLC%20inquiry" style="color:var(--coral);">info@daricecorey.com</a>.</p>
       </div>
     </section>
 
@@ -130,22 +177,51 @@
     <p class="footer-base">&copy; 2026 Darice Corey. All rights reserved. Speaking, consulting, and workshops outside my Yale role are offered through Darice Corey, LLC.</p>
   </footer>
   <script>
-    // Booking links use /contact.html?reason=speaking so the form opens ready for a speaking request.
+    // Links such as /contact.html?reason=speaking open the form ready for that request.
+    // Older ?service= links from the former Work With Me page are still understood.
     (function () {
-      var reason = new URLSearchParams(window.location.search).get('reason');
+      var LLC = ['consulting', 'governance', 'training', 'speaking', 'partnership', 'coaching'];
+      var HINTS = {
+        'office-hours': 'Tell me what you would like help with and a few days and times that work for you.',
+        speaking: 'Tell me about your event: the audience, the date, the format (keynote, panel, workshop, or fireside chat), and the topic you have in mind.'
+      };
+      var form = document.getElementById('contact-form');
       var select = document.getElementById('contact-reason');
-      if (!reason || !select) return;
+      var org = document.getElementById('contact-org');
+      var orgMark = document.querySelector('label[for="contact-org"] .req');
+      var message = document.getElementById('contact-message');
+      var subject = document.getElementById('contact-subject');
+      var defaultHint = message.placeholder;
+
+      function update() {
+        var llc = LLC.indexOf(select.value) !== -1;
+        Array.prototype.forEach.call(form.querySelectorAll('[data-llc]'), function (block) {
+          block.hidden = !llc;
+          block.style.display = llc ? '' : 'none';
+          Array.prototype.forEach.call(block.querySelectorAll('input, select'), function (el) {
+            el.disabled = !llc;
+            el.required = llc && el.hasAttribute('data-llc-required');
+          });
+        });
+        // Coaching clients may be individuals, so an organization is optional for them.
+        var orgNeeded = llc && select.value !== 'coaching';
+        org.required = orgNeeded;
+        orgMark.hidden = !orgNeeded;
+        message.placeholder = HINTS[select.value] || (llc ? 'Tell me about your organization and what you need.' : defaultHint);
+        subject.value = llc ? 'New LLC inquiry from daricecorey.com/contact' : 'New message from daricecorey.com';
+      }
+
+      var params = new URLSearchParams(window.location.search);
+      var reason = params.get('reason') || params.get('service');
+      if (reason === 'workshop') reason = 'training';
       for (var i = 0; i < select.options.length; i++) {
-        if (select.options[i].value === reason) { select.selectedIndex = i; break; }
+        if (reason && select.options[i].value === reason) { select.selectedIndex = i; break; }
       }
-      if (reason === 'office-hours') {
-        var oh = document.getElementById('contact-message');
-        if (oh) oh.placeholder = 'Tell me what you would like help with and a few days and times that work for you.';
-      }
-      if (reason === 'speaking') {
-        var msg = document.getElementById('contact-message');
-        if (msg) msg.placeholder = 'Tell me about your event: the audience, the date, the format (keynote, panel, workshop, or fireside chat), and the topic you have in mind.';
-      }
+      var topic = params.get('topic');
+      if (topic && /^[a-z0-9-]{1,60}$/.test(topic)) document.getElementById('contact-topic').value = topic;
+      select.addEventListener('change', update);
+      window.addEventListener('pageshow', update);
+      update();
     })();
   </script>
 </body>
