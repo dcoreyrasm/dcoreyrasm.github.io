@@ -5,7 +5,7 @@
   their visible label. When you add a link, put it in its alphabetical spot.
 {%- endcomment -%}
 {%- assign u = page.url -%}
-{%- assign in_about = false -%}{%- if u == '/work.html' or u == '/ai.html' or u == '/research.html' or u == '/mentorship.html' -%}{%- assign in_about = true -%}{%- endif -%}
+{%- assign in_about = false -%}{%- if u == '/work.html' or u == '/ai.html' or u == '/research.html' or u == '/mentorship.html' or u contains '/past-engagements/' -%}{%- assign in_about = true -%}{%- endif -%}
 {%- assign in_speak = false -%}{%- if u == '/speaking.html' or u == '/services.html' or u contains '/ai-readiness-assessment/' or u contains '/small-business-ai-starter/' or u contains '/ai-adoption-governance/' or u contains '/organizational-ai-training/' or u contains '/ai-training-academy/' or u contains '/work-with-me/' or u contains '/business-independence-disclaimer/' -%}{%- assign in_speak = true -%}{%- endif -%}
 {%- assign in_class = false -%}{%- if u == '/ai-for-beginners.html' or u == '/claude-for-beginners.html' or u == '/gemini-for-beginners.html' or u == '/copilot-for-beginners.html' or u == '/put-claude-to-work.html' or u == '/start-your-business.html' or u == '/classes.html' -%}{%- assign in_class = true -%}{%- endif -%}
 {%- assign in_proj = false -%}{%- if u == '/portfolio.html' or u contains '/community-ai/' or u contains '/village-notes/' or u contains '/connecticut-list/' or u contains '/year-end-report/' or u contains '/prompts/' or u contains '/books/' or u contains '/scholarships-fellowships/' -%}{%- assign in_proj = true -%}{%- endif -%}
@@ -27,6 +27,7 @@
           <ul class="nav-sub" id="nav-sub-about" hidden>
             <li><a href="/ai.html"{% if u == '/ai.html' %} aria-current="page"{% endif %}>AI Leadership</a></li>
             <li><a href="/mentorship.html"{% if u == '/mentorship.html' %} aria-current="page"{% endif %}>Mentorship</a></li>
+            <li><a href="/past-engagements/"{% if u contains '/past-engagements/' %} aria-current="page"{% endif %}>Past Engagements</a></li>
             <li><a href="/research.html"{% if u == '/research.html' %} aria-current="page"{% endif %}>Research</a></li>
             <li><a href="/work.html"{% if u == '/work.html' %} aria-current="page"{% endif %}>Work</a></li>
           </ul>
