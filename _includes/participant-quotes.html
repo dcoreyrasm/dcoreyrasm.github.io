@@ -1,7 +1,10 @@
 {% comment %}
   Anonymous participant quotes. Data: _data/participant_quotes.yml
+  The section is hidden when there are no non-Yale quotes to show.
   Usage: {% include participant-quotes.html bg="var(--bg2)" %}
 {% endcomment %}
+{% assign public_quotes = 0 %}{% for q in site.data.participant_quotes %}{% unless q.context == "yale" %}{% assign public_quotes = public_quotes | plus: 1 %}{% endunless %}{% endfor %}
+{% if public_quotes > 0 %}
 <section class="quotes-section" aria-labelledby="quotes-heading"{% if include.bg %} style="background:{{ include.bg }};"{% endif %}>
   <div class="container">
     <p class="section-label">In Their Words</p>
@@ -16,3 +19,4 @@
     </div>
   </div>
 </section>
+{% endif %}
