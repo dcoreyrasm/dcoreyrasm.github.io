@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-06T06:07:56.853Z",
+  "generated": "2026-12-09T18:06:41.890Z",
   "source": {
     "base": "appxUByKs5ULrDZQp",
     "table": "tbltzLo6IdBIfjkL7",
     "filter": "OR({Moderation Status} = \"Published\",AND({Submitted By} = \"Village Notes Research\",{Source Type} != \"\",{Moderation Status} != \"Flagged\",{Moderation Status} != \"Removed\"))"
   },
-  "count": 1260,
+  "count": 1259,
   "tracks": [
     "Elder Care",
     "Family & Childcare",
@@ -238,7 +238,6 @@
     "Essex",
     "Fairfield",
     "Fairfield and Bridgeport",
-    "Fairfield County",
     "Fairfield, Fairfield County",
     "Fairfield, Hartford and New Haven counties",
     "Farmington",
@@ -546,46 +545,6 @@
       "accessDetails": [
         "Free"
       ]
-    },
-    {
-      "id": "recNKQbNM7calwvWF",
-      "name": "A Helping Paw: Fairfield County Pet Assistance",
-      "track": "Pet Care & Resources",
-      "category": "Pet Food Assistance",
-      "specificType": "Provider describes pet food and veterinary support for seniors, homebound people and others facing hardship in Fairfield County. Contact provider for current intake, qualifying conditions, funding and veterinary arrangements.",
-      "town": "Fairfield County",
-      "cost": "Financial help subject to program review; no universal free veterinary care claim.",
-      "website": "https://ahelpingpawff.org/",
-      "townsServed": [
-        "Bethel",
-        "Bridgeport",
-        "Brookfield",
-        "Danbury",
-        "Darien",
-        "Easton",
-        "Fairfield",
-        "Greenwich",
-        "Monroe",
-        "New Canaan",
-        "New Fairfield",
-        "Newtown",
-        "Norwalk",
-        "Redding",
-        "Ridgefield",
-        "Shelton",
-        "Sherman",
-        "Stamford",
-        "Stratford",
-        "Trumbull",
-        "Weston",
-        "Westport",
-        "Wilton"
-      ],
-      "submittedBy": "Village Notes Research",
-      "dateSubmitted": "2026-11-26",
-      "notes": "Official provider page reviewed November 26, 2026; duplicate check by provider URL. Access details not published or independently confirmed: languages/interpreters, physical access, off-hours/remote service, denied-applicant alternatives and coordinated follow-up. Contact provider before relying on availability. Existing category used for best available fit; specific description/tags control scope.",
-      "lastVerified": "2026-11-26",
-      "tags": "pet food, veterinary financial help, seniors with pets, homebound pet owners, fairfield county"
     },
     {
       "id": "recwnBGQj3NfGCPsr",
@@ -23515,7 +23474,7 @@
       "specificType": "Small grants toward urgent treatment for a pet with a life-threatening illness or injury",
       "town": "Statewide (national program)",
       "ages": "U.S. pet owners with household income up to $60,000 annually",
-      "availability": "As of 2026-11-26, applications temporarily closed; official page says reopening Monday November 30. Recheck provider page before applying.",
+      "availability": "RedRover says new Urgent Care Grant applications pause December 12, 2026, and are scheduled to reopen February 1, 2027. During the pause, see RedRover’s other veterinary financial resources: https://redrover.org/additional-resources/. Check the provider’s grant page before applying.",
       "cost": "Average grant around $250; assistance not guaranteed",
       "website": "https://redrover.org/relief/urgent-care-grants/",
       "submittedBy": "Village Notes Research",

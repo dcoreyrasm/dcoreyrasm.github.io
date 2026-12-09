@@ -1136,7 +1136,6 @@ now.
   uconnhealth.org                    2  2026-11-26   Health & Dental
   law.uconn.edu                      2  2026-11-26   Family & Childcare, Food & Basic Needs
   va.gov                             2  2026-11-26   Family & Childcare, Health & Dental
-  ahelpingpawff.org                  1  2026-11-26   Pet Care & Resources
   cancer.org                         1  2026-11-26   Health & Dental
   act.hs.eastconn.org                1  2026-11-26   Teens & High School
   bethelcenterconnecticut.org        1  2026-11-26   Food & Basic Needs
@@ -1412,7 +1411,7 @@ not have yet shows up. Most will not become a listing themselves.
 
 WHAT THIS LIST DOES NOT COVER
 
-Only 859 of 1260 listings (68%) carry a Website, so
+Only 858 of 1259 listings (68%) carry a Website, so
 everything above is built from that third of the directory. The other
 401 have no URL recorded at all, which means nobody -- not you,
 not Darice, not a parent -- can go back and check them. They are permanently
@@ -1422,7 +1421,7 @@ So when you deepen an existing listing, recording its Website is worth more
 than almost anything else you could add. It is what makes a listing checkable
 ever again, and it is what puts the site into this queue.
 
-23 of the 566 domains here have never had a Last Verified on
+23 of the 565 domains here have never had a Last Verified on
 any of their listings. Those sit at the top of the list for a reason: we do
 not know whether they were ever right, only that they were right once.
 
@@ -1440,17 +1439,17 @@ between sessions: read them fresh from this section each time this brief is
 given to you, and if you are working from a remembered figure you are working
 from a gap that has already moved.
 
-1260 listings across 327 Connecticut towns of 169.
+1259 listings across 326 Connecticut towns of 169.
 
 That breadth is real. The depth behind it is the problem:
 
-  a website              859 / 1260   68%   the single most valuable gap: without a URL nobody can ever re-check the listing
-  operating hours        287 / 1260   23%   the specific promise on the front of the page
-  a real cost note       544 / 1260   43%   excludes the state-fee boilerplate
-  a real waitlist note   381 / 1260   30%   excludes the "contact the program directly" boilerplate
-  a verified date       1151 / 1260   91%   without one we cannot tell fresh from forgotten
-  a phone or email      1038 / 1260   82%
-  services tagged        732 / 1260   58%   what makes a listing findable beyond its one category
+  a website              858 / 1259   68%   the single most valuable gap: without a URL nobody can ever re-check the listing
+  operating hours        287 / 1259   23%   the specific promise on the front of the page
+  a real cost note       543 / 1259   43%   excludes the state-fee boilerplate
+  a real waitlist note   381 / 1259   30%   excludes the "contact the program directly" boilerplate
+  a verified date       1150 / 1259   91%   without one we cannot tell fresh from forgotten
+  a phone or email      1038 / 1259   82%
+  services tagged        732 / 1259   58%   what makes a listing findable beyond its one category
 
 A listing can carry a value and still say nothing. Two boilerplate lines were
 written onto hundreds of records by the original state import -- "Contact the
@@ -1467,7 +1466,7 @@ WEBSITE COVERAGE BY TRACK
   Food & Basic Needs      178 listings, 178 with a website (100%)
   Teens & High School     113 listings, 113 with a website (100%)
   Elder Care               95 listings,  95 with a website (100%)
-  Pet Care & Resources     86 listings,  86 with a website (100%)
+  Pet Care & Resources     85 listings,  85 with a website (100%)
   Health & Dental          60 listings,  60 with a website (100%)
 
 WHY THE WEBSITE COLUMN COMES FIRST
@@ -1481,8 +1480,8 @@ AND THE GAP IS NOT WHERE IT LOOKS
 
 401 listings have no website. 401 of them -- every single one -- came from the
 one bulk import of Connecticut Office of Early Childhood childcare providers,
-which arrived without URLs. Of the 735 records written by
-research, 735 carry a website: 100%.
+which arrived without URLs. Of the 734 records written by
+research, 734 carry a website: 100%.
 
 So this is not a habit to correct. It is a bounded backfill of a known set,
 and the set is licensed childcare providers whose details came from the state.
