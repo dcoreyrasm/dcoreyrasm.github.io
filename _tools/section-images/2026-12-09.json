@@ -1,0 +1,29 @@
+{
+  "outdir": "assets/blog/2026-12-09",
+  "sections": [
+    {
+      "platform": "Claude",
+      "accent": "#d97757",
+      "icon": "doc_stack",
+      "label": "Know That Claude Is 18 and Up"
+    },
+    {
+      "platform": "ChatGPT",
+      "accent": "#10a37f",
+      "icon": "doc_stack",
+      "label": "Link Your Account to Your Teen's"
+    },
+    {
+      "platform": "Copilot",
+      "accent": "#2e7df6",
+      "icon": "doc_stack",
+      "label": "Block or Allow Copilot With Family Safety"
+    },
+    {
+      "platform": "Gemini",
+      "accent": "#9168e8",
+      "icon": "doc_stack",
+      "label": "Turn Gemini On or Off in Family Link"
+    }
+  ]
+}
