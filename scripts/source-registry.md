@@ -349,7 +349,6 @@ now.
   brookdale.com                      1  2026-11-26   Elder Care
   cancercare.org                     1  2026-11-26   Health & Dental
   charteroakcenter.org               1  2026-11-26   Family & Childcare
-  chesterct.gov                      1  2026-11-26   Food & Basic Needs
   choreservice.org                   1  2026-11-26   Elder Care
   communitykitchensnect.org          1  2026-11-26   Food & Basic Needs
   uwc.211ct.org                      1  2026-11-26   Food & Basic Needs
@@ -363,7 +362,6 @@ now.
   thediaperbank.org                  1  2026-11-26   Family & Childcare
   hartford.dressforsuccess.org       1  2026-11-26   Food & Basic Needs
   eastgranbyct.org                   1  2026-11-26   Food & Basic Needs
-  eastwindsor-ct.gov                 1  2026-11-26   Food & Basic Needs
   acp.eastconn.org                   1  2026-11-26   Family & Childcare
   eastonlibrary.org                  1  2026-11-26   Family & Childcare
   enfieldloavesandfishes.org         1  2026-11-26   Food & Basic Needs
@@ -554,7 +552,6 @@ now.
   swcaa.org                          2  2026-12-05   Elder Care
   hranbct.org                        2  2026-12-05   Elder Care, Family & Childcare
   masterstablemeals.org              2  2026-12-05   Food & Basic Needs
-  asiricare.com                      1  2026-12-05   Family & Childcare
   bassick.bridgeportedu.net          1  2026-12-05   Teens & High School
   bedandbiscuitspetsittingservices.com   1  2026-12-05   Pet Care & Resources
   bluevelvetexchange.com             1  2026-12-05   Food & Basic Needs
@@ -588,6 +585,15 @@ now.
   sjpcenter.org                      1  2026-12-05   Family & Childcare
   wheelitforwardusa.org              1  2026-12-05   Elder Care
   wheelsofnewmilford.org             1  2026-12-05   Elder Care
+  chesterct.gov                      2  2026-12-12   Food & Basic Needs, Pet Care & Resources
+  aaron-manor.net                    1  2026-12-12   Elder Care
+  asiricare.com                      1  2026-12-12   Family & Childcare
+  chesterctlibrary.com               1  2026-12-12   Family & Childcare
+  eastwindsor-ct.gov                 1  2026-12-12   Food & Basic Needs
+  newtownfoodpantry.org              1  2026-12-12   Food & Basic Needs
+  choose-kindness.org                1  2026-12-12   Family & Childcare
+  middlesexhealth.org                1  2026-12-12   Elder Care
+  yourestuary.org                    1  2026-12-12   Elder Care
 
 HUBS AND DIRECTORIES — check these every run regardless of the dates above.
 
@@ -612,7 +618,7 @@ not have yet shows up. Most will not become a listing themselves.
 
 WHAT THIS LIST DOES NOT COVER
 
-Only 858 of 1259 listings (68%) carry a Website, so
+Only 865 of 1266 listings (68%) carry a Website, so
 everything above is built from that third of the directory. The other
 401 have no URL recorded at all, which means nobody -- not you,
 not Darice, not a parent -- can go back and check them. They are permanently
@@ -622,7 +628,7 @@ So when you deepen an existing listing, recording its Website is worth more
 than almost anything else you could add. It is what makes a listing checkable
 ever again, and it is what puts the site into this queue.
 
-23 of the 565 domains here have never had a Last Verified on
+23 of the 571 domains here have never had a Last Verified on
 any of their listings. Those sit at the top of the list for a reason: we do
 not know whether they were ever right, only that they were right once.
 ```
