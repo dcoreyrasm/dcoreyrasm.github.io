@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-13T06:09:21.167Z",
+  "generated": "2026-12-13T12:08:30.401Z",
   "source": {
     "base": "appxUByKs5ULrDZQp",
     "table": "tbltzLo6IdBIfjkL7",
     "filter": "OR({Moderation Status} = \"Published\",AND({Submitted By} = \"Village Notes Research\",{Source Type} != \"\",{Moderation Status} != \"Flagged\",{Moderation Status} != \"Removed\"))"
   },
-  "count": 1312,
+  "count": 1351,
   "tracks": [
     "Elder Care",
     "Family & Childcare",
@@ -97,6 +97,7 @@
     "Respite Care",
     "School / Family Food Support",
     "School Uniform Exchanges",
+    "Seasonal Children's Consignment Sales",
     "Senior Center / Congregate Meals & Social Programs",
     "Senior Food Assistance",
     "Skilled Nursing / Rehab",
@@ -186,11 +187,13 @@
     "Bridgewater, Brookfield, New Milford, Roxbury and Sherman",
     "Bristol",
     "Brookfield",
+    "Brookfield service area; Newtown-based",
     "Brookfield-based mobile veterinary visits; Brookfield and Bridgewater explicitly served",
     "Brooklyn",
     "Burlington",
     "Canaan",
     "Canaan (Falls Village)",
+    "Canaan / Falls Village",
     "Canterbury",
     "Canton",
     "Central Connecticut",
@@ -214,10 +217,11 @@
     "Cromwell",
     "CTtransit service areas; not every Connecticut transit operator",
     "Danbury",
-    "Danbury office; service area includes Bridgewater",
+    "Danbury office; Bridgewater and Brookfield explicitly in service area",
     "Danbury service area including Bridgewater",
     "Danbury service area, explicitly including Bridgewater",
     "Danbury, Fairfield County",
+    "Danielson",
     "Danielson; open to Connecticut students, including Ashford residents",
     "Darien",
     "Darien, New Canaan, Norwalk, Stamford, Weston, Westport and Wilton",
@@ -312,6 +316,7 @@
     "Monroe",
     "Montville",
     "Moodus",
+    "Moosup",
     "Morris",
     "Mount Washington, Massachusetts; available to eligible Connecticut families",
     "Mystic",
@@ -420,6 +425,7 @@
     "Statewide; Ansonia is assigned to CT DVA District 3 in Milford",
     "Statewide; eight-county site links",
     "Statewide; local post office authorization required",
+    "Statewide; offices in several Connecticut towns",
     "Statewide; online and telephone options",
     "Statewide/national",
     "Sterling",
@@ -823,17 +829,18 @@
       "availability": "Income-eligible individuals and families in Windham and Tolland counties. Call for an appointment at a Willimantic or Danielson office. Community outreach schedules vary.",
       "cost": "Cost is not stated on the official program page. Rent payments, bus passes and incentives are only available when funds permit.",
       "website": "https://accessagency.org/case-management/",
-      "contact": "860-450-7400, press 2; access@accessagency.org",
+      "contact": "860-450-7400, press 2; appointments in Willimantic and Danielson",
       "townsServed": [
-        "Andover"
+        "Andover",
+        "Brooklyn"
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-28",
-      "notes": "Official provider page checked November 28, 2026. ACCESS serves income-eligible individuals and families in Windham and Tolland counties. Case managers offer intake, assessment, service planning, benefit coordination and application help for Child Support, Social Security, Access Health CT, HUSKY, TANF, SAGA and SNAP. The page also lists budgeting, customer advocacy and referrals. Bus passes, incentives and rent payments depend on available funds. An appointment is requested for office service. The source does not fully confirm cost, exact documents, languages or interpreters, ASL, accessible forms, transport, childcare, evening or weekend appointments, denial alternatives, intake capacity or the length of follow-up.",
+      "notes": "Official provider page checked November 28, 2026. ACCESS serves income-eligible individuals and families in Windham and Tolland counties. Case managers offer intake, assessment, service planning, benefit coordination and application help for Child Support, Social Security, Access Health CT, HUSKY, TANF, SAGA and SNAP. The page also lists budgeting, customer advocacy and referrals. Bus passes, incentives and rent payments depend on available funds. An appointment is requested for office service. The source does not fully confirm cost, exact documents, languages or interpreters, ASL, accessible forms, transport, childcare, evening or weekend appointments, denial alternatives, intake capacity or the length of follow-up. December 13, 2026 provider check confirms income-eligible Windham and Tolland County residents can request appointments. Call 860-450-7400 and press 2. Brooklyn residents qualify for county service consideration; funds, benefits and appointment availability are not guaranteed.",
       "registrationStatus": "Rolling / Ongoing",
       "financialAid": "Yes",
-      "lastVerified": "2026-11-28",
-      "tags": "benefits application help, case management, snap help, medicaid help, husky help, cash assistance, social security help, child support help, budgeting help, customer advocacy, andover, tolland county"
+      "lastVerified": "2026-12-13",
+      "tags": "benefits application help, case management, snap help, medicaid help, husky help, cash assistance, social security help, child support help, budgeting help, customer advocacy, andover, tolland county, brooklyn, windham county"
     },
     {
       "id": "rec0VwlIVm8VXwRex",
@@ -962,6 +969,28 @@
       "accessibility": "Cross-disability services include advocacy, peer support, information and referral, independent-living skills, youth transition, pre-vocational support, Deaf services, emergency preparation and transition from facilities to community living.",
       "lastVerified": "2026-10-31",
       "tags": "disability services, independent living, youth transition, peer support, advocacy, deaf services, assistive technology, housing support, benefits counseling, employment preparation, stratford"
+    },
+    {
+      "id": "recsFCQvj3sbd9cm4",
+      "name": "ACCESS: Home Energy Assistance for Windham and Tolland Counties",
+      "track": "Food & Basic Needs",
+      "specificType": "Current-season heating assistance application help for eligible county households.",
+      "town": "Danielson",
+      "address": "231 Broad Street, Danielson, CT 06239",
+      "ages": "Income-eligible Windham and Tolland County households.",
+      "hours": "Appointments during business hours, 8 AM–4 PM.",
+      "availability": "Contact provider for current access, capacity and intake.",
+      "cost": "Income-based heating benefits; eligibility and benefit amount require approval.",
+      "website": "https://accessagency.org/energy-assistance/",
+      "contact": "860-412-1600 or 860-450-7400, prompt 3",
+      "townsServed": [
+        "Brooklyn"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Applications are open for the 2026–2027 energy season. Apply by telephone, mail, in person or the state heating portal. A new application is needed each season. The provider requests recent household income documents, utility bills and a lease when heat is included in rent. Ask which documents apply to your household and about alternatives if documents or telephone access are unavailable. Benefits and deliveries are not guaranteed.",
+      "lastVerified": "2026-12-13",
+      "tags": "heating help, utility assistance, brooklyn, windham county, ceap, application help"
     },
     {
       "id": "recBdvLlOLxs76bdH",
@@ -1587,6 +1616,35 @@
       "tags": "car repair, transportation, employment support, family support"
     },
     {
+      "id": "recNbpsG8Hr4pqE2E",
+      "name": "Always Safe at Home In-Home Pet Sitting",
+      "track": "Pet Care & Resources",
+      "category": "Pet Sitting (In-Home)",
+      "specificType": "In-home pet visits, walks, overnight stays and house sitting in the listed service area.",
+      "town": "Brookfield service area; Newtown-based",
+      "ages": "Pet owners in the provider's listed Newtown, Sandy Hook, Southbury, Bethel and Brookfield area.",
+      "hours": "Provider advertises service 365 days a year; individual bookings subject to availability.",
+      "availability": "Contact provider for current access, capacity and intake.",
+      "cost": "Paid service; confirm current rates and additional charges.",
+      "website": "https://alwayssafeathome.com/home-page",
+      "contact": "203-770-2937",
+      "townsServed": [
+        "Brookfield",
+        "Newtown",
+        "Southbury",
+        "Bethel"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The provider explicitly includes Brookfield and describes care for dogs, cats, birds and farm animals. Confirm pet suitability, visit length, home-entry arrangements, cancellation terms and capacity before booking. Insurance and bonding are provider statements, not an independent certification.",
+      "servicesOffered": [
+        "Pet Sitting (In-Home)",
+        "Dog Walking"
+      ],
+      "lastVerified": "2026-12-13",
+      "tags": "pet sitting, in home pet care, dog walking, overnight pet care, brookfield, newtown"
+    },
+    {
       "id": "recp8xEIMvGQjXETm",
       "name": "Alzheimer's Association Connecticut Chapter Caregiver Support Groups",
       "track": "Elder Care",
@@ -1672,7 +1730,7 @@
       "hours": "Appointment required; photo ID and residency proof, income verification on request. No dental, pediatric, emergency, prenatal or mental health care.",
       "cost": "Clinic care free for eligible patients; some external specialty providers may charge.",
       "website": "https://americaresfreeclinics.org/patients/",
-      "contact": "203-658-9500; freeclinics@americares.org",
+      "contact": "Brookfield/Danbury-area clinic:203-748-6188; other service towns use the official clinic finder.",
       "townsServed": [
         "Bridgeport",
         "Danbury",
@@ -1681,9 +1739,9 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-08",
-      "notes": "Official provider/program source verified November 8, 2026: https://americaresfreeclinics.org/patients/. Dental/health services added at Darice's request. Confirm current availability directly. No suitable existing health/dental Category option; keywords stored in Tags.",
-      "lastVerified": "2026-11-08",
-      "tags": "free clinic, primary care, uninsured, chronic illness",
+      "notes": "Serves eligible uninsured adults18+ who are not Medicaid eligible. Photo ID, residency proof and income verification upon request are required; provider states income cutoff250%. Nonurgent and chronic care, tests and essential medications are provided or coordinated when available. No dental, pediatric, pregnancy, emergency or psychiatric/addiction treatment. Specialty referrals may charge. Brookfield residents are served by the Danbury clinic,76WestStreet,203-748-6188, weekdays9AM-5PM; appointments preferred. Confirm current eligibility and capacity. Danbury details: https://americaresfreeclinics.org/our-clinics/danbury/",
+      "lastVerified": "2026-12-13",
+      "tags": "free clinic, uninsured adults, primary care, chronic illness, eligibility required, brookfield, danbury",
       "accessDetails": [
         "Free"
       ]
@@ -5109,6 +5167,32 @@
       "tags": "pet boarding, dog boarding, cat boarding, paid pet care, brookfield"
     },
     {
+      "id": "recTvUeqa3OHNopON",
+      "name": "Brookfield FISH Volunteer Medical Rides",
+      "track": "Elder Care",
+      "category": "Elder Transportation",
+      "specificType": "Volunteer-driver medical transportation and driver-volunteer contact for Brookfield.",
+      "town": "Brookfield",
+      "ages": "Brookfield seniors and/or ambulatory people with disabilities.",
+      "hours": "Medical appointments9AM-2PM; request at least3 weekdays and no more than7days ahead.",
+      "availability": "Contact provider for current access, capacity and intake.",
+      "cost": "Ride charges are not stated on the official page.",
+      "website": "https://www.brookfieldct.gov/360/Brookfield-FISH",
+      "contact": "203-616-9678; leave a recorded request or volunteer-driver inquiry.",
+      "townsServed": [
+        "Brookfield"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Call within the stated booking window. Confirm trip area, return ride, vehicle access, attendant needs, fees and available drivers. This is not wheelchair transport or a guaranteed immediate ride. The same contact accepts volunteer-driver inquiries and questions.",
+      "servicesOffered": [
+        "Transportation",
+        "Volunteer Opportunity"
+      ],
+      "lastVerified": "2026-12-13",
+      "tags": "medical rides, volunteer drivers, ambulatory transportation, seniors, disability access, brookfield"
+    },
+    {
       "id": "rec6IWbqoJ72H6SRC",
       "name": "Brookfield Food Pantry",
       "track": "Food & Basic Needs",
@@ -5149,6 +5233,84 @@
       "tags": "public high school, student resources, school counseling, brookfield"
     },
     {
+      "id": "recR5DcNAlKIhACmz",
+      "name": "Brookfield Learning Center Academic Support",
+      "track": "Family & Childcare",
+      "category": "Tutoring / Academic Support",
+      "specificType": "Academic tutoring and homework help in reading, writing, math, science and other subjects.",
+      "town": "Brookfield",
+      "address": "270 Federal Road, Brookfield, CT 06804",
+      "ages": "Elementary, middle, high-school and college students; confirm subject and grade fit.",
+      "hours": "Arrange sessions directly.",
+      "availability": "Contact provider for current access, capacity and intake.",
+      "cost": "Paid tutoring; current rates and financial aid not stated on the checked page.",
+      "website": "https://www.brookfieldlearning.com/academic-support",
+      "contact": "203-740-7000; info@brookfieldlearning.com",
+      "townsServed": [
+        "Brookfield",
+        "Danbury",
+        "New Fairfield",
+        "Bethel"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Call or email to arrange sessions. The provider lists local school curriculum support, including many advanced subjects. Confirm instructor fit, format, fees, availability and disability accommodations before enrolling.",
+      "servicesOffered": [
+        "Literacy / Tutoring"
+      ],
+      "lastVerified": "2026-12-13",
+      "tags": "tutoring, homework help, reading support, math support, academic support, brookfield"
+    },
+    {
+      "id": "recmtBtBW1LiAzFgu",
+      "name": "Brookfield Library Laptop ConneCT Loans",
+      "track": "Family & Childcare",
+      "category": "Disability & Accessibility Services",
+      "specificType": "Free long-term laptop loans for eligible Brookfield adults through the library.",
+      "town": "Brookfield",
+      "address": "182 Whisconier Road, Brookfield, CT 06804",
+      "ages": "Brookfield residents18+ with current library card and participation in SNAP, CEAP, LIHEAP, Medicare or HUSKY.",
+      "hours": "Intake appointment and training session required; contact library for schedule.",
+      "availability": "Contact provider for current access, capacity and intake.",
+      "cost": "No participation charge; laptop loan, not a device gift.",
+      "website": "https://www.brookfieldlibrary.org/node/41692",
+      "contact": "203-775-6241",
+      "townsServed": [
+        "Brookfield"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Complete intake survey, attend appointment and training, and bring physical proof of a qualifying program. Devices are first-come for eligible applicants; signup does not guarantee one. No mobile hotspot or internet-service subsidy is included. Ask about loan agreement, return terms, stock and accessibility. Disability is not required.",
+      "lastVerified": "2026-12-13",
+      "tags": "laptop loan, laptop connect, computer access, benefits eligibility, digital skills, brookfield"
+    },
+    {
+      "id": "recmZzaIRnNLOsxAu",
+      "name": "Brookfield Senior Center Lunch and Social Programs",
+      "track": "Elder Care",
+      "category": "Senior Center / Congregate Meals & Social Programs",
+      "specificType": "Senior activities and weekday lunches with annual membership registration.",
+      "town": "Brookfield",
+      "address": "100 Pocono Road, Brookfield, CT 06804",
+      "ages": "Adults over 60. Nonresidents may participate when resident demand can be accommodated.",
+      "hours": "Lunch Mon-Thu noon, signup at least one week ahead. Office Mon-Wed 8 AM-4 PM, Thu until 6 PM, Fri until 1 PM.",
+      "availability": "Contact provider for current access, capacity and intake.",
+      "cost": "Posted lunch $5; resident membership free, nonresident membership $20/year.",
+      "website": "https://www.brookfieldct.gov/219/Senior-Center",
+      "contact": "203-775-5308",
+      "townsServed": [
+        "Brookfield"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "A November 16 notice says online registration remains down and December programs/lunches require walk-in paper signup. Check current arrangements before relying on the online form. In-person payment by check or card, no cash. Attend independently or with an attendant; ask about accommodations and current fees.",
+      "servicesOffered": [
+        "Senior Center"
+      ],
+      "lastVerified": "2026-12-13",
+      "tags": "senior center, lunch, older adults, social programs, paper registration, brookfield"
+    },
+    {
       "id": "recUASefK7UipzzYI",
       "name": "Brookfield Senior Center Memory Support Groups and Resources",
       "track": "Elder Care",
@@ -5175,6 +5337,29 @@
       "tags": "memory support, dementia, caregiver support, senior center, nonresidential, brookfield"
     },
     {
+      "id": "recrmt2iV5gQl4rZW",
+      "name": "Brookfield Social Services Heating and Benefits Application Help",
+      "track": "Food & Basic Needs",
+      "category": "Utility & Heating Assistance",
+      "specificType": "Local appointment and paperwork-help route for winter heating assistance.",
+      "town": "Brookfield",
+      "address": "100 Pocono Road, Brookfield, CT 06804",
+      "ages": "Brookfield residents subject to program income and household eligibility.",
+      "hours": "Appointments through Social Services. Office Mon-Wed 8 AM-4 PM, Thu until 6 PM, Fri until 1 PM.",
+      "availability": "Contact provider for current access, capacity and intake.",
+      "cost": "Assistance eligibility and benefit amounts require assessment; not full heating-bill coverage.",
+      "website": "https://www.brookfieldct.gov/218/Social-Services",
+      "contact": "203-775-7312",
+      "townsServed": [
+        "Brookfield"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The town assists Brookfield residents applying for local, state and federal programs, including heating assistance and senior Social Security, Medicare, housing and long-term-care applications. Call for an appointment; paperwork drop box is outside the Senior Center. CEAP applications begin annually in September; confirm current documents, eligibility and funds. No benefit award is guaranteed. Ask for language/disability access and help when documents or internet are unavailable.",
+      "lastVerified": "2026-12-13",
+      "tags": "heating assistance, ceap, benefits paperwork, social security, medicare, housing application help, brookfield"
+    },
+    {
       "id": "reczTaDIhufoi4tbI",
       "name": "Brooklyn Boe At Brooklyn Elementary School",
       "track": "Family & Childcare",
@@ -5196,6 +5381,32 @@
         "Preschool / Pre-K"
       ],
       "tags": "preschool / pre-k, childcare, brooklyn"
+    },
+    {
+      "id": "reclgeMipnsCseAJm",
+      "name": "Brooklyn Club Kidzone Before and After the Bell",
+      "track": "Family & Childcare",
+      "category": "Before/After School Care",
+      "specificType": "Municipal before/afterschool recreation at Brooklyn Elementary School.",
+      "town": "Brooklyn",
+      "ages": "Kindergarten-grade8; fully toilet-trained children able to follow program rules.",
+      "hours": "Scheduled school days:before7-8:30AM;after3:15-6PM. Closures and early-dismissal exceptions apply.",
+      "availability": "Contact provider for current access, capacity and intake.",
+      "cost": "2026-2027 full-week annual before$1,400 or after$2,000; monthly and fixed2/3-day plans listed; additional fees may apply.",
+      "website": "https://www.brooklynct.gov/665/Club-Kidzone-Before-the-Bell-After-the-B",
+      "contact": "860-779-3411 ext.7; recreation@brooklynct.org; program860-617-2465",
+      "townsServed": [
+        "Brooklyn"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Complete online registration; staffing/space may create a waitlist. No bus transport. No morning care on delayed openings and no care when school is canceled. Most scheduled early dismissals have no aftercare, with limited exceptions. Part-time schedules cannot be varied. Read2026-2027 parent manual for paperwork, payment and pickup rules.",
+      "servicesOffered": [
+        "Before- and After-School Care",
+        "Afterschool Enrichment"
+      ],
+      "lastVerified": "2026-12-13",
+      "tags": "before school, after school, recreation, school age childcare, brooklyn"
     },
     {
       "id": "recZncOm29rkWWIhs",
@@ -5245,6 +5456,52 @@
         "Robotics"
       ],
       "tags": "afterschool enrichment, westport"
+    },
+    {
+      "id": "recaxDK4Kzx30NCq8",
+      "name": "Brooklyn Schools High School Choice Information",
+      "track": "Teens & High School",
+      "category": "High School (Public)",
+      "specificType": "District guidance on designated, magnet, technical and other high-school choices.",
+      "town": "Brooklyn",
+      "address": "District office:119 Gorman Road, Brooklyn, CT06234",
+      "ages": "Brooklyn students and families planning high-school placement.",
+      "hours": "Contact district for current application and placement dates.",
+      "availability": "Contact provider for current access, capacity and intake.",
+      "cost": "Public-school placement rules vary; confirm transport and any family costs.",
+      "website": "https://brooklynschools.ss10.sharpschool.com/schools/high_school_choice",
+      "contact": "860-774-9732",
+      "townsServed": [
+        "Brooklyn"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The district lists Killingly High School and Woodstock Academy as designated choices. Magnet and technical options require applications. Other listed public options require superintendent approval and parent transportation. Confirm current deadlines, eligibility and designated options with the district; the linked site contains older calendars.",
+      "lastVerified": "2026-12-13",
+      "tags": "high school choice, public education, school applications, family information, brooklyn"
+    },
+    {
+      "id": "recSnWlT3BkadRjMS",
+      "name": "Brooklyn Town Library Reading and Book Club Services",
+      "track": "Family & Childcare",
+      "category": "Literacy / Reading Program",
+      "specificType": "Library books, eBooks, book club and children's reading/writing program information.",
+      "town": "Brooklyn",
+      "address": "10 Canterbury Road, Brooklyn, CT06234",
+      "ages": "Library readers and local families; individual program rules may vary.",
+      "hours": "Mon/Fri/Sat9:30AM-3PM; Tue/Wed/Thu noon-5:30PM; closedSunday. Book club firstMonday3PM, with holiday exceptions.",
+      "availability": "Contact provider for current access, capacity and intake.",
+      "cost": "Ask about card eligibility and any individual program/material costs.",
+      "website": "https://www.brooklyntownlibrary.org/",
+      "contact": "860-774-0649; info@brooklyntownlibrary.org",
+      "townsServed": [
+        "Brooklyn"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Library provides reading activities and a monthly book club; confirm the next meeting and current children's sessions. Online resources are free with a Brooklyn Library card: OverDrive/Libby, Palace and hoopla. Hoopla allows five titles per month and requires email, an account and library information. Call 860-774-0649 for login help and card eligibility. Device, internet, language and disability support, homebound service and current event registration need confirmation.",
+      "lastVerified": "2026-12-13",
+      "tags": "library, reading, book club, ebooks, audiobooks, hoopla, libby, palace, brooklyn"
     },
     {
       "id": "recmToUBcIAHvRYz1",
@@ -5379,6 +5636,74 @@
       "tags": "magnet / specialty school, teen resources, high school, bridgeport"
     },
     {
+      "id": "recPQ3HTPGvXxsKqE",
+      "name": "Burlington Academy of Learning: Infant and Waddler Care",
+      "track": "Family & Childcare",
+      "category": "Infant Care",
+      "specificType": "Infant and early toddler care with half-day and full-day options.",
+      "town": "Burlington",
+      "address": "10 Covey Road, Burlington, CT 06013",
+      "ages": "Children ages six weeks–18 months.",
+      "hours": "Monday–Friday 6:30 AM–6 PM; half-day or full-day options.",
+      "availability": "Contact provider for current intake and capacity.",
+      "cost": "Contact provider for tuition and financial assistance.",
+      "website": "https://www.burlingtonacademy.com/programs/infant-and-waddler-program/",
+      "contact": "860-675-3598; Mainoffice@burlingtonacademy.com",
+      "townsServed": [
+        "Burlington"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Provider describes infant and waddler care with Connecticut early-learning standards. Contact the main office about enrollment, current seats, fees, immunization and other documents, care subsidies, language access and disability accommodations. An enrollment link does not establish an available seat. Ask about alternatives if full and care during closures.",
+      "lastVerified": "2026-12-13",
+      "tags": "infant care, childcare, burlington, six weeks, full day, half day"
+    },
+    {
+      "id": "recpjAx479g2bYhR5",
+      "name": "Burlington Academy of Learning: Nursery School and Learning Support",
+      "track": "Family & Childcare",
+      "category": "Preschool / Pre-K",
+      "specificType": "Nursery school with an individual support coordination policy.",
+      "town": "Burlington",
+      "address": "10 Covey Road, Burlington, CT 06013",
+      "ages": "Nursery program for children turning three by December 31 of the academic year.",
+      "hours": "Monday–Friday 6:30 AM–6 PM; half-day or full-day.",
+      "availability": "Contact provider for current intake and capacity.",
+      "cost": "Tuition and assistance must be confirmed with the office.",
+      "website": "https://www.burlingtonacademy.com/programs/3-year-old-nursery-school/",
+      "contact": "860-675-3598; Mainoffice@burlingtonacademy.com",
+      "townsServed": [
+        "Burlington"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Toilet training is not required for the three-year-old nursery program. The separate additional-service-needs policy describes coordination with parents, private providers and Region 10 special services, including IEP support and possible classroom OT/PT/speech services or school-program transport. These are individualized arrangements, not guaranteed therapy, transport or an available placement. Ask about assessment, staffing, fees, subsidy eligibility, languages, documents and alternatives when full. Support policy: https://www.burlingtonacademy.com/programs/students-with-additional-service-needs/",
+      "lastVerified": "2026-12-13",
+      "tags": "preschool, nursery school, burlington, learning support, iep coordination, toilet training not required"
+    },
+    {
+      "id": "rec2GG0SAwg0ZOkSS",
+      "name": "Burlington and Canton Animal Control: Pet Adoption and Lost Animals",
+      "track": "Pet Care & Resources",
+      "specificType": "Municipal animal adoption inquiries after application review.",
+      "town": "Burlington",
+      "address": "200 Spielman Highway, Burlington Town Hall, Burlington, CT 06013",
+      "hours": "Adoptable animals are shown by appointment after application review.",
+      "availability": "Contact provider for current access, capacity and intake.",
+      "cost": "Ask about adoption fees and requirements.",
+      "website": "https://www.burlingtonct.gov/157/Animal-Control",
+      "contact": "860-960-6600; meskun.k@burlingtonct.gov; office 860-673-6789 extension 227",
+      "townsServed": [
+        "Burlington",
+        "Canton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Municipal animal control maintains the shelter and holds impounded stray or lost pets until reclaimed. It accepts reports of roaming dogs, bites, animal cruelty, injured animals and possible rabies exposure. Contact the officer at 860-960-6600 or meskun.k@burlingtonct.gov; office 860-673-6789 extension 227. Ask about reclaim documents, fees, hours and the shelter's visitation location before visiting. Adoption meetings require an application and officer review. Current animals, emergency response timing, fees, transport and accommodations require confirmation. Town hall is the listed office address, not confirmed shelter visitation location. This is not veterinary treatment.",
+      "lastVerified": "2026-12-13",
+      "tags": "pet adoption, lost pets, stray animals, animal control, burlington, canton, appointment required"
+    },
+    {
       "id": "recMahya28clLhtzu",
       "name": "Burlington Food Pantry",
       "track": "Food & Basic Needs",
@@ -5390,9 +5715,100 @@
       "website": "https://www.burlingtonct.gov/472/Burlington-Food-Pantry",
       "contact": "860-550-5415 or socialservices@burlingtonct.gov",
       "submittedBy": "Village Notes Research",
+      "notes": "Town Food and Fuel Bank page confirms alternating Tuesday groceries9:30–11AM and emergency appointments by telephone860-550-5415. Bring a driver's license or state ID for residency verification; ask about alternatives if unavailable. Holiday food baskets and gifts for children under18 are offered by application through Social Services. Confirm the current holiday deadline, eligibility, pickup, available supplies, delivery, food preparation needs, language and disability access, and alternatives when unavailable. No approved holiday application, ready-to-eat meals or guaranteed gift is claimed. Source: https://www.burlingtonct.gov/270/Food-Fuel-Bank",
       "accessibility": "Language access, transit, bringing children, help with paperwork and alternatives if food runs out are not confirmed.",
-      "lastVerified": "2026-12-05",
-      "tags": "food pantry, groceries, food assistance, emergency food, pantry delivery"
+      "lastVerified": "2026-12-13",
+      "tags": "food pantry, groceries, food assistance, emergency food, pantry delivery, holiday food baskets, gifts for children, burlington"
+    },
+    {
+      "id": "rec6O3dmfnOJc96vH",
+      "name": "Burlington Mobile Food Share",
+      "track": "Food & Basic Needs",
+      "category": "Mobile Food Distribution",
+      "specificType": "Alternating-Tuesday mobile grocery pickup at Town Hall.",
+      "town": "Burlington",
+      "address": "Town Hall parking lot, 200 Spielman Highway, Burlington, CT 06013",
+      "hours": "Every other Tuesday, 11–11:30 AM, on the town food pantry's distribution day. Confirm next date.",
+      "availability": "Contact provider for current intake and capacity.",
+      "cost": "Ask Social Services about eligibility and any costs.",
+      "website": "https://www.burlingtonct.gov/272/Mobile-Food-Share",
+      "contact": "Town Social Services: 860-550-5415; socialservices@burlingtonct.gov",
+      "townsServed": [
+        "Burlington"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Municipal page identifies a mobile grocery truck at Town Hall. Confirm the next operating date, holiday or weather changes, what to bring, residency or ID rules, accessible pickup and alternatives if food runs out. This is grocery pickup, not prepared meals or guaranteed delivery. The linked flyer is labeled 2026; do not assume 2027 dates.",
+      "lastVerified": "2026-12-13",
+      "tags": "mobile food, groceries, food pickup, burlington, alternating tuesday"
+    },
+    {
+      "id": "recI6GoVXgK9zRyD1",
+      "name": "Burlington Public Library",
+      "track": "Family & Childcare",
+      "category": "Literacy / Reading Program",
+      "specificType": "Library collections and current event information from the local library.",
+      "town": "Burlington",
+      "address": "34 Library Lane, Burlington, CT 06013",
+      "ages": "Community readers and families.",
+      "hours": "Monday–Thursday 10 AM–8 PM; Friday–Saturday 10 AM–5 PM. Closed Saturdays in July and August.",
+      "availability": "Contact provider for current intake and capacity.",
+      "cost": "Ask about card eligibility, borrowing charges and any event fees.",
+      "website": "https://burlingtonctlibrary.org/",
+      "contact": "860-673-3331; info@burlingtonctlibrary.org",
+      "townsServed": [
+        "Burlington"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Official library provides a searchable catalog and an upcoming-events calendar. Ask library staff about borrowing, card documents, digital access, current events and registration, language or disability support and alternatives without email or internet. Homepage event images alone do not confirm event admission details or dates for a separate listing.",
+      "lastVerified": "2026-12-13",
+      "tags": "library, books, reading, catalog, community events, burlington"
+    },
+    {
+      "id": "recf0gNJv9CovLodM",
+      "name": "Burlington Social Services: Local Energy Assistance",
+      "track": "Food & Basic Needs",
+      "category": "Utility & Heating Assistance",
+      "specificType": "Municipal energy assistance inquiries with application and approval.",
+      "town": "Burlington",
+      "address": "200 Spielman Highway, Burlington, CT 06013",
+      "ages": "Burlington residents experiencing financial hardship.",
+      "availability": "Contact provider for current intake and capacity.",
+      "cost": "Assistance requires application and approval; amounts and funding need confirmation.",
+      "website": "https://burlingtonct.gov/269/Social-Services",
+      "contact": "860-550-5415; socialservices@burlingtonct.gov",
+      "townsServed": [
+        "Burlington"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Town Social Services provides a local energy-assistance application and asks residents to arrange an appointment. Its Food and Fuel Bank supports essential needs for people with insufficient income or assets, including temporary hardship from illness or unemployment. Ask about current-season eligibility, required documents, funds, utility type, shutoff concerns, interpretation and nonphone application options. This does not guarantee a payment or certify the separate state CEAP application.",
+      "lastVerified": "2026-12-13",
+      "tags": "heating help, fuel assistance, local assistance, burlington, application required"
+    },
+    {
+      "id": "rec2fXHOHeBk6NbKd",
+      "name": "Burlington Veterinary Center",
+      "track": "Pet Care & Resources",
+      "category": "Veterinary Care",
+      "specificType": "Local veterinary care with weekday hours and appointment inquiries.",
+      "town": "Burlington",
+      "address": "17 Covey Road, Burlington, CT 06013",
+      "ages": "Pet owners in Burlington and surrounding communities.",
+      "hours": "Monday, Tuesday, Thursday 7:30 AM–6 PM; Wednesday, Friday 7:30 AM–4 PM; weekends closed.",
+      "availability": "Contact provider for current intake and capacity.",
+      "cost": "Ask clinic for examination and treatment fees.",
+      "website": "https://burlingtonvetctr.com/location",
+      "contact": "860-675-6009; burlingtonvetcenter@gmail.com",
+      "townsServed": [
+        "Burlington"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Provider offers veterinary care and pet microchipping. Request an appointment by phone or the provider website; current new-patient access is not confirmed. Outside business hours the practice directs owners to separate emergency hospitals. Ask about costs, payment options, records, transport, language support and disability access. This is not a confirmed low-cost or round-the-clock emergency clinic.",
+      "lastVerified": "2026-12-13",
+      "tags": "veterinary care, pets, microchipping, burlington, appointment request"
     },
     {
       "id": "recrinwI3jB9wL9k6",
@@ -5477,7 +5893,7 @@
       "track": "Food & Basic Needs",
       "category": "Utility & Heating Assistance",
       "specificType": "Energy-assistance applications and benefits case management for income-eligible people; Bridgewater is in the agency's service area.",
-      "town": "Danbury office; service area includes Bridgewater",
+      "town": "Danbury office; Bridgewater and Brookfield explicitly in service area",
       "address": "78 Triangle Street, Danbury, CT 06810",
       "availability": "Contact the agency for current intake and funding.",
       "cost": "Eligibility and any program-specific costs require confirmation; assistance is not guaranteed.",
@@ -5485,13 +5901,14 @@
       "contact": "203-744-4700; info@caawc.org",
       "townsServed": [
         "Bridgewater",
-        "Danbury"
+        "Danbury",
+        "Brookfield"
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-12-12",
       "notes": "Case managers help with DSS applications, housing and childcare searches, information and referrals. Individual programs have separate rules, funding and capacity. The agency lists office hours Monday-Friday 9 a.m.-5 p.m.; confirm appointment, documents and access arrangements before visiting. Housing referrals do not guarantee rent payments or a shelter bed. Service area: https://caawc.org/service-area/",
-      "lastVerified": "2026-12-12",
-      "tags": "energy assistance, heating assistance, benefits applications, case management, housing referrals, bridgewater, danbury"
+      "lastVerified": "2026-12-13",
+      "tags": "energy assistance, heating help, benefits applications, case management, community action agency, bridgewater, brookfield, danbury"
     },
     {
       "id": "recz4tfNdvdTPLeI7",
@@ -5510,9 +5927,9 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-25",
-      "notes": "Support is for foster, adoptive and kinship caregivers, with program-specific rules. Free open-adoption attorneys are limited to foster or pre-adoptive parents considering an agreement for a child in DCF custody; that service does not cover the adoption proceeding or other legal matters. Current language, disability access and response time should be confirmed.",
-      "lastVerified": "2026-11-29",
-      "tags": "foster care, adoption support, kinship care, peer support, caregiver support, support groups, caregiver helpline, open adoption, legal help, ansonia, statewide"
+      "notes": "Support is for foster, adoptive and kinship caregivers, with program-specific rules. Free open-adoption attorneys are limited to foster or pre-adoptive parents considering an agreement for a child in DCF custody; that service does not cover the adoption proceeding or other legal matters. Current language, disability access and response time should be confirmed. Provider's support-group page lists a statewide virtual relative-caregiver group on the second Tuesday, 6–8 PM; contact Jennifer Bellamy, 860-882-7814, to confirm the next meeting and eligibility. Office 860-258-3400 or info@cafafct.org, weekdays9–5. Ask about cost, registration, joining without internet and accommodations. No meeting seat is guaranteed. Source: https://cafafct.org/resources/support-groups/",
+      "lastVerified": "2026-12-13",
+      "tags": "foster care, adoption support, kinship care, peer support, caregiver support, support groups, caregiver helpline, open adoption, legal help, ansonia, statewide, virtual kinship group, relative caregivers, burlington"
     },
     {
       "id": "recm33ccmKUtds7u6",
@@ -6260,6 +6677,32 @@
       "notes": "Registration requests contact information, Connecticut location, work/education background and reporting details. Opting into services connects users by email to their local job center. Ask about course eligibility, dates, documents, support without internet and costs before enrolling. No job or free tuition is guaranteed.",
       "lastVerified": "2026-12-12",
       "tags": "job training, career support, american job center, statewide, brookfield"
+    },
+    {
+      "id": "recaF8WtdRanXGV6S",
+      "name": "Carelot Brooklyn Preschool Program",
+      "track": "Family & Childcare",
+      "category": "Preschool / Pre-K",
+      "specificType": "Preschool education and enrollment contact at Carelot's Brooklyn center.",
+      "town": "Brooklyn",
+      "address": "86 South Main Street, Brooklyn, CT06234",
+      "ages": "Preschool children ages3-5; individual enrollment assessment applies.",
+      "hours": "Center weekdays6:30AM-5:30PM; morning preschool option listed8:45-11:45AM.",
+      "availability": "Contact provider for current access, capacity and intake.",
+      "cost": "Paid tuition; Care4Kids, military-family support and sliding-fee slots are listed, subject to eligibility and availability.",
+      "website": "https://carelot.net/early-learning-centers/carelot-brooklyn/",
+      "contact": "860-779-0400; Brooklyn@carelot.net",
+      "townsServed": [
+        "Brooklyn"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Ask about current tuition, fees, health forms, toilet-training arrangements, available spaces and individual support needs. This listing covers preschool only. The same page's infant age ranges conflict and are not relied on here.",
+      "servicesOffered": [
+        "Preschool / Pre-K"
+      ],
+      "lastVerified": "2026-12-13",
+      "tags": "preschool, pre k, care4kids, early learning, brooklyn"
     },
     {
       "id": "recc3apTSqgPafxXb",
@@ -7451,9 +7894,9 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Access review 2026-11-26: Intake/capacity, exact documents beyond published requirements, interpreter/ASL availability, accessible forms, evening access, transport/childcare, denied-applicant alternatives and hands-on application completion/follow-up remain unconfirmed unless specifically stated. Source is official provider page. Online forms alone are not evidence of personal application help.",
-      "lastVerified": "2026-11-26",
-      "tags": "rural access, home support, minor repairs, transportation, technology help, older adults, disability support"
+      "notes": "Official provider explicitly includes Falls Village and North Canaan among13 towns. Non-medical support includes companionship, housekeeping, laundry, light meal preparation, minor repairs, technology help, transport and yardwork for older adults and people with disabilities. Contact860-435-9177 or Chore@choreservice.org for assessment and availability. Offices:15AcademyStreet,Salisbury and80DoyleRoad,Bantam; neither receives mail. Mailing addressPOBox522,LakevilleCT06039. The provider mentions client contributions; do not rely on an older referral directory's blanket no-charge description. Ask about contribution policy, documents, languages, accommodations, staffing and alternatives when unavailable. This is not nursing or clinical home health.",
+      "lastVerified": "2026-12-13",
+      "tags": "rural access, home support, minor repairs, transportation, technology help, older adults, disability support, falls village, canaan, companionship, housekeeping"
     },
     {
       "id": "recw5jaAiN4j1diPb",
@@ -7467,6 +7910,34 @@
       "lastVerified": "2026-10-13",
       "foodType": "Food Bank / Food Pantry",
       "tags": "food bank / food pantry, food pantry, new haven"
+    },
+    {
+      "id": "recm46NzuBKdLK17D",
+      "name": "Christian Life Academy Preschool and Little Blessings Child Care",
+      "track": "Family & Childcare",
+      "category": "Preschool / Pre-K",
+      "specificType": "Christian preschool and infant/toddler care with 2026-2027 program materials.",
+      "town": "Brookfield",
+      "address": "133 Junction Road, Brookfield, CT 06804",
+      "ages": "Infants six weeks to age three and preschool children ages three and four.",
+      "hours": "Infant/toddler care within 7:30 AM-5:30 PM. Preschool weekdays 8:15 AM-3 PM; age-three half-day option ends noon.",
+      "availability": "Contact provider for current access, capacity and intake.",
+      "cost": "Tuition applies; request current fees and financial-aid rules.",
+      "website": "https://brookfieldcla.org/academics/preschool-child-care/",
+      "contact": "203-775-5191",
+      "townsServed": [
+        "Brookfield"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The provider describes a Christian setting and states OEC licensing. Confirm admission requirements, current spaces, tuition, health forms, transportation and individual support needs. Do not assume a faith-based program is free or universally open.",
+      "servicesOffered": [
+        "Preschool / Pre-K",
+        "Infant Care",
+        "Toddler Care"
+      ],
+      "lastVerified": "2026-12-13",
+      "tags": "preschool, pre k, infant care, toddler care, christian childcare, brookfield"
     },
     {
       "id": "recR4ZRalYRUx7tGV",
@@ -10086,6 +10557,32 @@
       "tags": "case management, benefits, food pantry, fuel assistance, camperships, coventry"
     },
     {
+      "id": "recbR4xPgYGZFUIKK",
+      "name": "Creamery Brook Village Assisted Living",
+      "track": "Elder Care",
+      "category": "Assisted Living",
+      "specificType": "Assisted-living apartments with assessed support for daily activities.",
+      "town": "Brooklyn",
+      "address": "36 Vina Lane, Brooklyn, CT06234",
+      "ages": "Adults whose needs fit the provider's individual assisted-living assessment.",
+      "hours": "Resident-care aides described as available24/7; admissions/tours by arrangement.",
+      "availability": "Contact provider for current access, capacity and intake.",
+      "cost": "Monthly rental and care fees; request current rates and lease terms.",
+      "website": "https://piercecreamery.org/assisted-living/overview",
+      "contact": "860-779-8700",
+      "townsServed": [
+        "Brooklyn"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The provider lists help with dressing, grooming, hygiene and medication reminders, with three care levels and a nurse on duty or on call. Cottages are excluded from its apartment-based assisted-living program. Confirm assessment, fees, care limits, accessibility and waitlist; no vacancy or subsidy is established.",
+      "servicesOffered": [
+        "Assisted Living"
+      ],
+      "lastVerified": "2026-12-13",
+      "tags": "assisted living, older adults, daily living support, monthly fees, brooklyn"
+    },
+    {
       "id": "recGZVU5aADCtPKqa",
       "name": "Creating Connections Early Learning Center",
       "track": "Family & Childcare",
@@ -10938,6 +11435,28 @@
       "tags": "food bank / food pantry, food pantry, danbury"
     },
     {
+      "id": "recdNsY66nRDMr2sd",
+      "name": "Daly Perri Arnold & Knierim Elder Law and Estate Planning",
+      "track": "Elder Care",
+      "category": "Elder Law / Financial Planning",
+      "specificType": "Connecticut elder-law, estate-planning and special-needs legal practice serving Brooklyn among other towns.",
+      "town": "Statewide; offices in several Connecticut towns",
+      "ages": "Connecticut seniors, families, caregivers and people needing special-needs or estate-planning legal services.",
+      "hours": "Appointments by request.",
+      "availability": "Contact provider for current access, capacity and intake.",
+      "cost": "Private legal services; confirm consultation and representation fees.",
+      "website": "https://www.dalyperri.com/",
+      "contact": "860-236-7673; New Milford office860-350-0055; official appointment form.",
+      "townsServed": [
+        "Statewide (all of Connecticut)"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The firm explicitly lists Brooklyn in its statewide service area. Services include estate planning, long-term-care/Medicaid planning and probate matters. Request intake and fee terms; no free representation, eligibility outcome or benefit award is promised.",
+      "lastVerified": "2026-12-13",
+      "tags": "elder law, estate planning, special needs planning, paid legal services, statewide, brooklyn"
+    },
+    {
       "id": "recfXpJ97MvZHPdDN",
       "name": "Danbury Animal Welfare Society Low-Cost Spay/Neuter Clinic",
       "track": "Pet Care & Resources",
@@ -11230,6 +11749,29 @@
       "tags": "summer day camp, summer camp, darien"
     },
     {
+      "id": "recTOL4qOHctin3s7",
+      "name": "David M. Hunt Library: Books, Programs and Free Tech Help",
+      "track": "Family & Childcare",
+      "category": "Literacy / Reading Program",
+      "specificType": "Local library collections and free individual technology-help appointments.",
+      "town": "Canaan / Falls Village",
+      "address": "63 Main Street, Falls Village, CT 06031",
+      "ages": "Falls Village readers and community members seeking library or technology assistance.",
+      "hours": "Tuesday10AM–5PM; Wednesday1–5PM; Thursday10AM–7PM; Friday1–5PM; Saturday10AM–1PM.",
+      "availability": "Contact provider for current intake and capacity.",
+      "cost": "One-on-one tech help is free. Ask about card eligibility, printing and other service or event costs.",
+      "website": "https://www.huntlibrary.org/",
+      "contact": "860-824-7424; dmhuntlibrary@gmail.com. Tech appointments:860-269-5464; Digital.Navigator.Jennifer@gmail.com",
+      "townsServed": [
+        "Canaan"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Provider offers collections, programs for all ages and a current calendar. ConneCTing the Corner provides free30-minute tech-help appointments, with a confirmed December17,2026block3–6PM and a described Thursday-afternoon schedule. Book by phone/email with library staff or the specialist. Ask about future dates, holidays, documents, language or disability support and joining without email. No device gift or broadband subsidy is promised. Tech details: https://www.huntlibrary.org/event/connectingthecorner-2-2-3-2-2-2-2-2/",
+      "lastVerified": "2026-12-13",
+      "tags": "library, books, community programs, free tech help, device assistance, falls village, canaan, appointment required"
+    },
+    {
       "id": "recdpVzpqFtwjCVk3",
       "name": "Day Care Center of New Canaan",
       "track": "Family & Childcare",
@@ -11253,6 +11795,27 @@
       ],
       "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, new canaan"
+    },
+    {
+      "id": "recKTDK5mA34MSshh",
+      "name": "Day Kimball: Northeast Connecticut Cancer Fund",
+      "track": "Health & Dental",
+      "specificType": "Help paying for eligible Day Kimball cancer screening and treatment.",
+      "town": "Putnam",
+      "address": "320 Pomfret Street, Putnam, CT 06260",
+      "ages": "Eligible northeast Connecticut residents, including Brooklyn, needing cancer screening or treatment.",
+      "availability": "Contact provider for current access, capacity and intake.",
+      "cost": "Financial assistance subject to clinical and program eligibility.",
+      "website": "https://www.daykimball.org/resources/patient-and-family-support/nect-cancer-fund/",
+      "contact": "860-928-6541, extension 2518",
+      "townsServed": [
+        "Brooklyn"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Applicant needs a primary care physician with privileges at Day Kimball and a physician-determined need for cancer screening or related care. Contact the cancer care nurse for an eligibility review. Provider guidelines state insured patients may receive up to $500 per billed service and $2,000 annually; uninsured patients may receive up to $5,000 annually. Ask about required documents, current funds, covered services, language support, transport and other help if ineligible. This does not guarantee funding or an appointment.",
+      "lastVerified": "2026-12-13",
+      "tags": "cancer support, screening assistance, medical bills, brooklyn, northeast connecticut"
     },
     {
       "id": "rec41GiPjXczlxWw7",
@@ -12083,6 +12646,27 @@
       ],
       "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, killingly"
+    },
+    {
+      "id": "recVIMQXHfyEIZOz4",
+      "name": "EASTCONN: Eastern Connecticut Youth Employment and Training",
+      "track": "Teens & High School",
+      "specificType": "Youth work and career training inquiries for eligible eastern Connecticut residents.",
+      "town": "Danielson",
+      "address": "562 Westcott Road, Danielson, CT 06239",
+      "ages": "Eligible eastern Connecticut residents ages 14–24; Brooklyn is explicitly included.",
+      "availability": "Contact provider for current access, capacity and intake.",
+      "cost": "Program includes paid work opportunities; confirm eligibility and any participation costs.",
+      "website": "https://acp.eastconn.org/employment-training",
+      "contact": "Danielson American Job Center: 860-774-4077; ajc@eastconn.org",
+      "townsServed": [
+        "Brooklyn"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Provider describes year-round opportunities and links a youth employment interest form. Summer work is generally 80–100 hours in July and August at minimum wage; some placements last longer. Includes résumé writing, budgeting, career exploration and goal setting. This is an inquiry route, not a confirmed job offer or a 2027 summer enrollment announcement. Ask about income rules, required documents, transport, disability accommodations, current intake and available placements.",
+      "lastVerified": "2026-12-13",
+      "tags": "youth employment, paid work, career skills, brooklyn, eastern connecticut, ages 14–24"
     },
     {
       "id": "rec8GbEMWaBt8C6jg",
@@ -13102,9 +13686,10 @@
       "website": "https://www.canaanfallsvillage.org/entities/social-services",
       "contact": "860-824-9855 or socialservices@canaanfallsvillage.org",
       "submittedBy": "Village Notes Research",
+      "notes": "Town Social Services assists Falls Village/Canaan residents of all ages with needs assessment and referrals; home visits can be arranged. Senior center offers Thursday activities and hot lunch$4 with reservation by2PMTuesday,860-824-9855 or860-824-4863. Office107MainStreet; rear accessible entrance and elevator. The separate2026–2027CEAP notice directs Falls Village residents to860-824-9855 or socialservices@canaanfallsvillage.org for applications and questions, with May31,2027application deadline. Benefits require approval and are paid to the fuel supplier or utility. Ask staff to confirm current income limits, required documents, benefit amount, help completing forms and alternatives without email or telephone; older income figures elsewhere on the site are not current eligibility guidance. Source: https://www.canaanfallsvillage.org/articles/ct-energy-assistance-program-ceap-26-27",
       "accessibility": "Accessible parking and entrance at rear of building; elevator available. Transit, language assistance and weekend availability are not confirmed.",
-      "lastVerified": "2026-12-05",
-      "tags": "senior center, senior meals, municipal social services, benefits referrals, home visits, accessible entrance"
+      "lastVerified": "2026-12-13",
+      "tags": "senior center, senior meals, municipal social services, benefits referrals, home visits, accessible entrance, heating assistance, ceap, 2026–2027, application help"
     },
     {
       "id": "recVBXdrRjntm7zdn",
@@ -13244,6 +13829,32 @@
         "Preschool / Pre-K"
       ],
       "tags": "preschool / pre-k, childcare"
+    },
+    {
+      "id": "recXYGK2dRLSRDWUu",
+      "name": "Federal Road Apartments Pet Policy",
+      "track": "Pet Care & Resources",
+      "category": "Pet-Friendly Housing",
+      "specificType": "Commercial apartment community with a posted dog and cat policy.",
+      "town": "Brookfield",
+      "address": "857A Federal Road #1A-100, Brookfield, CT 06804",
+      "ages": "Prospective renters with dogs or cats, subject to leasing and pet restrictions.",
+      "hours": "Leasing Mon-Thu 9 AM-5 PM; Fri 8 AM-4 PM.",
+      "availability": "Contact provider for current access, capacity and intake.",
+      "cost": "Rent and deposit separate; posted pet fee $450/pet plus $65 monthly pet rent per pet.",
+      "website": "https://www.federalroadapts.com/apartments/ct/brookfield/pet-friendly",
+      "contact": "203-501-1720",
+      "townsServed": [
+        "Brookfield"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Maximum two pets per apartment. Many breed restrictions apply and individual dogs may be declined. Review the complete provider policy and contact leasing about assistance-animal procedures, current terms and availability. This listing does not confirm a vacancy, affordability, subsidy or application acceptance.",
+      "servicesOffered": [
+        "Pet-Friendly Housing"
+      ],
+      "lastVerified": "2026-12-13",
+      "tags": "pet friendly housing, paid apartments, dogs, cats, breed restrictions, brookfield"
     },
     {
       "id": "reck22oh1gZSrjpnP",
@@ -15905,9 +16516,9 @@
       "contact": "800-887-4673; info@homefrontprogram.org",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official sources checked2026-11-26. Six access questions: owner/residency/income documents required per provider, alternative if no ID/phone/internet/bank unknown; self-application route available, referral support confirm; children irrelevant to at-home repair but visit rules confirm; immediate/weekend repair not established; paperwork completion and no-funds alternative ask provider. Home service area verified, office transit unknown. Independently found lead Pending Review.",
-      "lastVerified": "2026-11-26",
-      "tags": "free home repairs, handyman assistance, low income homeowners, home safety"
+      "notes": "Free repairs for selected low-income homeowners in Fairfield, Hartford and New Haven counties. Home must be owner-occupied and the applicant's only year-round residence; taxes must be current or under a repayment agreement. Disclose all adult household income. Applicant should intend to remain five years. Condos, townhouses, co-ops and mobile homes are excluded. Selection depends on need, condition, volunteer skills and resources; reapplying does not guarantee acceptance. Contact info@homefrontprogram.org or800-887-4673. Brookfield Social Services also helps with applications at203-775-7312.",
+      "lastVerified": "2026-12-13",
+      "tags": "free home repairs, low income homeowners, home safety, owner occupied, application help, brookfield, fairfield county, hartford county, new haven county"
     },
     {
       "id": "recRokfiee2uuPnpz",
@@ -16088,6 +16699,60 @@
       "tags": "dog daycare, pet services, childcare, hartford"
     },
     {
+      "id": "receKGDLajNqFVELN",
+      "name": "Housatonic Valley Regional High School",
+      "track": "Teens & High School",
+      "category": "High School (Public)",
+      "specificType": "Region 1 public high school serving Falls Village and five neighboring towns.",
+      "town": "Canaan / Falls Village",
+      "address": "246 Warren Turnpike Road, Falls Village, CT 06031",
+      "ages": "High-school students in Region 1's six towns, including Falls Village (Canaan).",
+      "availability": "Contact provider for current intake and capacity.",
+      "cost": "Public school; ask about optional costs and fee support.",
+      "website": "https://www.hvrhs.org/",
+      "contact": "Region 1 Pupil Services: 860-824-5639; use the school website contact and registration links.",
+      "townsServed": [
+        "Canaan",
+        "North Canaan",
+        "Cornwall",
+        "Kent",
+        "Salisbury",
+        "Sharon"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "School explicitly identifies Falls Village (Canaan), North Canaan, Cornwall, Kent, Salisbury and Sharon as its communities. Website includes enrollment, counseling, special education, calendar, bus and food-service information. Ask the district about documents, school stability during housing changes, transport eligibility, language support and disability accommodations. A school listing does not guarantee a particular placement.",
+      "lastVerified": "2026-12-13",
+      "tags": "public high school, canaan, falls village, region 1, registration, student support"
+    },
+    {
+      "id": "recsbq07nKerJCgdX",
+      "name": "Housatonic Youth Service Bureau: School Youth Programs",
+      "track": "Teens & High School",
+      "category": "Youth Development Program",
+      "specificType": "School-based youth support and development program inquiries.",
+      "town": "Canaan / Falls Village",
+      "address": "246 Warren Turnpike, Falls Village, CT 06031",
+      "ages": "Youth and families in Region1, with individual programs serving particular schools or grades.",
+      "availability": "Contact provider for current intake and capacity.",
+      "cost": "Provider describes free youth empowerment and behavioral health services; confirm any activity-specific charges.",
+      "website": "https://hysb.org/youth-programs/",
+      "contact": "860-824-4720; info@hysbct.org",
+      "townsServed": [
+        "Canaan",
+        "North Canaan",
+        "Cornwall",
+        "Kent",
+        "Salisbury",
+        "Sharon"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Provider works in all six regional elementary/middle schools and Housatonic Valley Regional High School. Programs include social skills and groups supporting high-school students. Contact the bureau or school for current group enrollment, permission rules, meeting dates, age fit, accessibility and language support. Offerings vary by school and year. The summer internship description has no current-cycle deadline, seat or pay confirmation; do not treat it as an open paid job.",
+      "lastVerified": "2026-12-13",
+      "tags": "youth development, teen support, school groups, free programs, falls village, canaan, region 1"
+    },
+    {
       "id": "recbcC6gyfBeCS0Ol",
       "name": "Howell Cheney Technical High School",
       "track": "Teens & High School",
@@ -16230,6 +16895,33 @@
       "notes": "In-person, appointment drop-off and secure virtual filing routes are offered. Bring identification, SSN/ITIN information and tax records; bank information is for direct deposit. Joint filers must both sign. Ask about no-bank-account options, missing documents, complex-return limits, site dates and accessibility.",
       "lastVerified": "2026-12-12",
       "tags": "vita, free tax preparation, earned income tax credit, bristol, appointment required"
+    },
+    {
+      "id": "reciJcT1Ux0b2jOOh",
+      "name": "HRA: Homemaker and Companion Services for Homebound Seniors",
+      "track": "Elder Care",
+      "specificType": "In-home household and companion support for eligible seniors.",
+      "town": "Bristol",
+      "address": "55 South Street, Bristol, CT",
+      "ages": "Homebound adults age 60 or older in the listed towns.",
+      "hours": "Office Monday–Friday, 8:30 AM–4:30 PM.",
+      "availability": "Contact provider for current access, capacity and intake.",
+      "cost": "Ask about fees, financial eligibility and available hours.",
+      "website": "https://www.hranbct.org/programs/elderly-services/homemakers-and-companions/",
+      "contact": "860-584-8102",
+      "townsServed": [
+        "Burlington",
+        "Bristol",
+        "Farmington",
+        "New Britain",
+        "Plainville",
+        "Plymouth"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Provider explicitly serves Burlington and offers light housekeeping, meal preparation and companionship. Staff are bonded, insured and background checked. Telephone inquiries, appointments and walk-ins are accepted at the office. Confirm current service availability, assessment, cost, documents, languages, disability accommodations, transportation and alternatives when unavailable. This listing does not establish nursing care or emergency backup care.",
+      "lastVerified": "2026-12-13",
+      "tags": "senior support, companion services, homemaker, meal preparation, burlington, homebound"
     },
     {
       "id": "recufoHL0aNrSypVd",
@@ -18110,6 +18802,28 @@
       "tags": "pet-friendly housing, pet-friendly apartments, rental housing, market-rate housing, pet fee, application fee, security deposit, vacancy unknown, ansonia"
     },
     {
+      "id": "recBzKrMQgfW4NXR7",
+      "name": "Lewis S. Mills High School",
+      "track": "Teens & High School",
+      "specificType": "Public high-school information and enrollment inquiries for Region 10 families.",
+      "town": "Burlington",
+      "address": "24 Lyon Road, Burlington, CT 06013",
+      "ages": "High-school students served by Regional School District 10 in Burlington and Harwinton.",
+      "availability": "Contact provider for current access, capacity and intake.",
+      "cost": "Public school; ask about optional activity charges and fee support.",
+      "website": "https://lewis.region10ct.org/",
+      "contact": "860-673-0423",
+      "townsServed": [
+        "Burlington",
+        "Harwinton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Official school and district pages identify Lewis S. Mills as the public high school serving Burlington and Harwinton. School website provides registration, counseling, academic support, transportation and calendar links. Ask the district about residency documents, enrollment assistance, disability supports, language services, school stability during housing changes and transport eligibility. Admission or a specific placement is not guaranteed by this listing.",
+      "lastVerified": "2026-12-13",
+      "tags": "public high school, burlington, harwinton, region 10, school registration, academic support"
+    },
+    {
       "id": "recXIUJC1RbgBKLOR",
       "name": "Life Health & Wellness Center Little Pantry",
       "track": "Food & Basic Needs",
@@ -18375,6 +19089,31 @@
       ],
       "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hartford"
+    },
+    {
+      "id": "recu4klW19d0mxkaE",
+      "name": "Little Loop Children's Secondhand Pop-Up, January 2, 2027",
+      "track": "Food & Basic Needs",
+      "category": "Seasonal Children's Consignment Sales",
+      "specificType": "Dated children's resale event with free shopping entry and reserved paid vendor spaces.",
+      "town": "Brookfield",
+      "address": "Gliders LLC Indoor Play, 802 Federal Road Suite 5, Brookfield, CT 06804",
+      "ages": "Families buying or selling children's clothing, toys and gear; under-18 attendees need parent/guardian.",
+      "hours": "January 2, 2027, 9-10:30 AM Eastern.",
+      "availability": "Contact provider for current access, capacity and intake.",
+      "cost": "Shopping entry free; vendor space $25 for 4x4 feet.",
+      "website": "https://www.eventbrite.com/e/little-loop-kids-thrift-market-tickets-2005818398826",
+      "contact": "Make it Second Nature through organizer Contact button on the event page.",
+      "townsServed": [
+        "Brookfield"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Vendors set prices and keep proceeds; advance vendor registration required. Organizer advertises children's play 9-10 AM. Confirm shopper RSVP, available vendor spaces, accepted goods, accessibility and event status before traveling. This is a resale event, not a permanent shop or consignor-payout service.",
+      "lastVerified": "2026-12-13",
+      "event": "Little Loop children's secondhand pop-up, January 2, 2027, 9-10:30 AM Eastern",
+      "eventDate": "2027-01-02",
+      "tags": "children resale, kids clothing, baby gear, toys, resale event, free shopping entry, brookfield, january 2027"
     },
     {
       "id": "recrPuCnlSy63wbgx",
@@ -22423,6 +23162,31 @@
       "tags": "geriatric care manager, senior services, caregiver support, respite care, independent living, national family caregiver support program, north central connecticut, andover, hartford"
     },
     {
+      "id": "recIpb6FLwnpY4FSe",
+      "name": "Northwestern CT Transit: Falls Village Dial-A-Ride",
+      "track": "Elder Care",
+      "category": "Elder Transportation",
+      "specificType": "Scheduled accessible rides for eligible older adults and people with disabilities.",
+      "town": "Canaan / Falls Village",
+      "ages": "Adults60+ and people with disabilities in the service area.",
+      "hours": "Falls Village area:Tuesday,Thursday,Friday,8AM–4PM; confirm pickup. OfficeMon–Thu8–4,Fri8–1.",
+      "availability": "Contact provider for current intake and capacity.",
+      "cost": "$2one way;10-ride ticket$16. Personal care attendant rides free with passenger with disability; companions pay.",
+      "website": "https://www.nwcttransit.com/dial-a-ride-towns-served-hours-fares/",
+      "contact": "860-489-2535 or866-906-7433",
+      "townsServed": [
+        "Canaan",
+        "North Canaan",
+        "Sharon",
+        "Salisbury"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Wheelchair-accessible curb-to-curb rides support medical, nutrition, shopping and personal trips. Falls Village service lists local destinations, the senior center and Torrington. Reserve at least24hours ahead, first come first served; be ready30minutes before estimated pickup. Confirm eligibility documents, exact origin/destination, assistance needs, return-trip booking, holidays, weather changes, language access and alternatives when full. No same-day or emergency ride is promised.",
+      "lastVerified": "2026-12-13",
+      "tags": "dial a ride, medical rides, wheelchair accessible, senior transport, disability transport, falls village, canaan, advance booking"
+    },
+    {
       "id": "recSV0WMau2Dulavx",
       "name": "Norwalk Art Space: Free Art and Alon Music Classes",
       "track": "Family & Childcare",
@@ -23707,6 +24471,32 @@
       "tags": "in-home pet sitting, vacation pet care, dog visits, cat care, bird care, paid pet care, parts of ansonia, booking required"
     },
     {
+      "id": "recmY5HkJ9TPIWygh",
+      "name": "Paws n' Relax Grooming Salon",
+      "track": "Pet Care & Resources",
+      "category": "Pet Grooming",
+      "specificType": "Appointment-based dog grooming, baths, nail care and related services.",
+      "town": "Brookfield",
+      "address": "536 Federal Road, Brookfield, CT",
+      "ages": "Dogs accepted under the salon's grooming policies.",
+      "hours": "By appointment only; no walk-ins.",
+      "availability": "Contact provider for current access, capacity and intake.",
+      "cost": "Paid grooming. Listed prices are starting prices and vary by size, coat, temperament, style and time.",
+      "website": "https://pawsnrelaxct.com/services",
+      "contact": "203-362-7990 call/text",
+      "townsServed": [
+        "Brookfield"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Call or text to book and confirm final price, vaccination rules, accessibility and available times. Contact page: https://pawsnrelaxct.com/contact. Old event announcements do not establish a current appointment.",
+      "servicesOffered": [
+        "Pet Grooming"
+      ],
+      "lastVerified": "2026-12-13",
+      "tags": "dog grooming, pet grooming, appointment required, paid pet care, brookfield"
+    },
+    {
       "id": "recEvWmNkgG6Xk8x8",
       "name": "PCs for People: Discounted Computers and Eligibility Help",
       "track": "Food & Basic Needs",
@@ -23991,6 +24781,32 @@
       "accessDetails": [
         "Walk-ins Welcome"
       ]
+    },
+    {
+      "id": "recDbGDWOidsJRdYX",
+      "name": "Pierce Memorial Skilled Nursing, Rehabilitation and Respite",
+      "track": "Elder Care",
+      "category": "Skilled Nursing / Rehab",
+      "specificType": "Skilled nursing, short-term rehabilitation and respite care at Pierce Memorial.",
+      "town": "Brooklyn",
+      "address": "44 Canterbury Road, Brooklyn, CT06234",
+      "ages": "People whose assessed needs fit nursing, rehabilitation or caregiver-relief care.",
+      "hours": "Residential nursing services; admissions and respite booking by arrangement.",
+      "availability": "Contact provider for current access, capacity and intake.",
+      "cost": "Rates, insurance participation, deposits and individual coverage require confirmation.",
+      "website": "https://piercecreamery.org/pierce-memorial/overview",
+      "contact": "860-774-9050",
+      "townsServed": [
+        "Brooklyn"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The provider describes long-term nursing, recovery after hospitalization and short stays to relieve caregivers. Ask about referral/clinical assessment, length of stay, care limits, accessibility, costs and bed availability. No vacancy, coverage or dedicated dementia unit is confirmed.",
+      "servicesOffered": [
+        "Skilled Nursing"
+      ],
+      "lastVerified": "2026-12-13",
+      "tags": "skilled nursing, rehabilitation, respite care, caregiver relief, brooklyn"
     },
     {
       "id": "rec9pVWZUIEH5xU29",
@@ -24378,6 +25194,31 @@
       "tags": "free teen programs, creative space, leadership, willimantic"
     },
     {
+      "id": "recHpEskFiSZLofyk",
+      "name": "Project PIN Food Pantry: Groceries for Brooklyn and Nearby Towns",
+      "track": "Food & Basic Needs",
+      "specificType": "Monthly crisis groceries with walk-in distribution and a residency requirement.",
+      "town": "Moosup",
+      "address": "23 Village Center Circle, Moosup, CT 06354",
+      "ages": "Individuals and families in crisis living in the listed service communities.",
+      "hours": "Monday 10–11:30 AM; Wednesday 4:30–6 PM; Friday 1–2:30 PM.",
+      "availability": "Contact provider for current access, capacity and intake.",
+      "cost": "Ask pantry about any costs; fee information is not stated on the client page.",
+      "website": "https://www.projectpinfoodpantry.org/clients",
+      "contact": "860-564-5591; projectPINfoodpantry@gmail.com",
+      "townsServed": [
+        "Brooklyn",
+        "Canterbury",
+        "Plainfield",
+        "Sterling"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Five days of groceries including perishables once per household per month. Walk in during distribution hours; no appointment. Complete a financial acknowledgment and client profile and show proof of residency. Brooklyn, Canterbury, Central Village, Moosup, Oneco, Plainfield, Sterling and Wauregan are listed. Ask about acceptable residency documents, dietary needs, access without identification or a kitchen, transport, language support and alternatives if supplies run out.",
+      "lastVerified": "2026-12-13",
+      "tags": "food pantry, emergency groceries, family food, brooklyn, moosup, walk in, residency proof"
+    },
+    {
       "id": "recXeFIyP48Lw5dtp",
       "name": "Prospect Senior Center",
       "track": "Elder Care",
@@ -24615,6 +25456,29 @@
       "notes": "Official grant page checked 2026-11-26. U.S. applicants and animals eligible, including Connecticut. Requires current veterinary diagnosis, treatment plan, estimate, and favorable prognosis. Excludes exams/testing, routine care, ongoing conditions, and most/already completed treatment. One grant per household. Cannot assist when $500 or more is still needed for treatment to begin or continue. Responses may take 1-2 business days; seek immediate veterinary care when needed.",
       "lastVerified": "2026-11-26",
       "tags": "veterinary bills, emergency vet, pet financial assistance, urgent care grants"
+    },
+    {
+      "id": "recCKqsxtfUO6Q9Mo",
+      "name": "Region 1: Preschool Screening and Pre-K for Falls Village Families",
+      "track": "Family & Childcare",
+      "category": "Preschool / Pre-K",
+      "specificType": "Free developmental screening and preschool placement inquiries for ages three and four.",
+      "town": "Canaan / Falls Village",
+      "ages": "Children ages three and four in Region 1, including Falls Village (Canaan).",
+      "hours": "Programs Monday–Thursday, morning or afternoon half-day sessions; confirm screening appointment.",
+      "availability": "Contact provider for current intake and capacity.",
+      "cost": "Screening free. Provider lists $1,600 annual general tuition, $800 priority placement and no tuition for eligible special education; confirm current rate.",
+      "website": "https://region1schools.org/departments/pupil-services/preschool/",
+      "contact": "Pupil Services: 860-824-5639; North Canaan program teacher: 860-824-5153 extension 127",
+      "townsServed": [
+        "Canaan",
+        "North Canaan"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Falls Village children typically attend the North Canaan program. Screening comes first; placement may follow special education evaluation, priority recommendation or the general lottery, usually in June. Payment plans are available; ask about local financial assistance. Registration at the host school and immunization requirements apply. Transportation availability affects arrangements. Contact Pupil Services about documents, languages, accommodations, assessment and alternatives if no seat. No current seat or automatic eligibility is promised.",
+      "lastVerified": "2026-12-13",
+      "tags": "preschool screening, pre k, falls village, canaan, region 1, special education, lottery"
     },
     {
       "id": "recckTXHtijRvURsy",
@@ -25350,6 +26214,51 @@
       "tags": "summer day camp, family resources, hartford"
     },
     {
+      "id": "recT5k2Av7jwrvQpj",
+      "name": "Sand Road Animal Hospital",
+      "track": "Pet Care & Resources",
+      "category": "Veterinary Care",
+      "specificType": "Local veterinary care and new-patient appointment inquiries.",
+      "town": "Canaan / Falls Village",
+      "address": "136 Sand Road, Falls Village, CT 06031",
+      "ages": "Pets in Falls Village and surrounding communities.",
+      "hours": "Monday–Wednesday8AM–6PM; Thursday–Saturday8AM–5PM; Sundayclosed.",
+      "availability": "Contact provider for current intake and capacity.",
+      "cost": "Ask about veterinary fees, payment policies and financial help.",
+      "website": "https://www.sandroadanimals.com/",
+      "contact": "860-824-5223; sandroad@mvetpartners.com",
+      "townsServed": [
+        "Canaan"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Provider lists wellness, diagnostics, advanced care and surgery, and welcomes new-client appointment requests. Availability of a same-day or urgent slot is not guaranteed. Call about pet records, appointment timing, charges, transport and disability access. The hospital is closed Sundays; this listing does not establish24-hour emergency coverage. Boarding and grooming use the separately described pet-resort service.",
+      "lastVerified": "2026-12-13",
+      "tags": "veterinary care, pets, falls village, canaan, wellness, diagnostics"
+    },
+    {
+      "id": "rectB6JZfN1U5W3lm",
+      "name": "Sand Road Pet Resort: Boarding and Grooming",
+      "track": "Pet Care & Resources",
+      "category": "Pet Boarding",
+      "specificType": "Dog and cat lodging and grooming inquiries through the provider.",
+      "town": "Canaan / Falls Village",
+      "address": "136 Sand Road, Falls Village, CT 06031",
+      "ages": "Dog and cat owners seeking boarding or grooming.",
+      "availability": "Contact provider for current intake and capacity.",
+      "cost": "Paid service; request current rates and deposits.",
+      "website": "https://www.sandroadanimals.com/pet-resort/",
+      "contact": "860-824-5223; sandroad@mvetpartners.com",
+      "townsServed": [
+        "Canaan"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Provider lists canine and feline boarding, a separate cat lodging area, and grooming for most breeds. The older Sit Play Stay domain redirects to this provider page. Call about vaccinations, health and behavior rules, availability, pickup and drop-off hours, holiday charges, medication needs and disability access. Published hospital hours do not establish resort check-in hours. No current vacancy or emergency fostering is claimed.",
+      "lastVerified": "2026-12-13",
+      "tags": "pet boarding, cat boarding, grooming, falls village, canaan, paid services"
+    },
+    {
       "id": "recjnulgOQjVu5YUV",
       "name": "Santa Hernandez Family Child Care Home",
       "track": "Family & Childcare",
@@ -25971,6 +26880,32 @@
       "notes": "Cancer screening including breast, cervical, prostate, lung, skin, head and neck. Free/discounted breast and cervical screenings through state programs for eligible patients. Verified from official provider website on 2026-11-20. Confirm current dates and eligibility before visiting.",
       "lastVerified": "2026-11-20",
       "tags": "mammogram, prostate, cancer screening, low cost, women's health, men's health"
+    },
+    {
+      "id": "recFtGYVeLI4WhaO7",
+      "name": "Soapy Paws Grooming, Brooklyn",
+      "track": "Pet Care & Resources",
+      "category": "Pet Grooming",
+      "specificType": "Appointment-based grooming with baths, haircuts and nail care.",
+      "town": "Brooklyn",
+      "address": "59 North Society Road, Brooklyn, CT06234",
+      "ages": "Dogs accepted under provider grooming policies.",
+      "hours": "Tue8AM-3PM; Wed9AM-7PM; Thu8AM-5PM; Fri8AM-4PM; Sat7:30AM-3PM. ClosedSun/Mon.",
+      "availability": "Contact provider for current access, capacity and intake.",
+      "cost": "Paid service; small bath/brush listed$35, other sizes/services vary by coat and needs.",
+      "website": "https://book.heygoldie.com/Soapy-Paws-Grooming",
+      "contact": "Provider's online booking and Contact controls on the linked page.",
+      "townsServed": [
+        "Brooklyn"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Review cancellation and late-arrival rules. Pickup is required within30minutes of the given time or a late fee may apply. Salon closes after the last dog and explicitly does not provide daycare. Confirm price, vaccine requirements, dog suitability and current appointment availability.",
+      "servicesOffered": [
+        "Pet Grooming"
+      ],
+      "lastVerified": "2026-12-13",
+      "tags": "dog grooming, pet grooming, paid pet care, appointment required, brooklyn"
     },
     {
       "id": "recxUDPHPXI5drNjh",
@@ -27658,6 +28593,29 @@
       ],
       "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, waterbury"
+    },
+    {
+      "id": "recbxynHOWzIIwwLP",
+      "name": "The Brookfield Library Books and Digital Services",
+      "track": "Family & Childcare",
+      "category": "Literacy / Reading Program",
+      "specificType": "Books, digital borrowing, technology services and event calendars for children, teens and adults.",
+      "town": "Brookfield",
+      "address": "182 Whisconier Road, Brookfield, CT 06804",
+      "ages": "Library users of all ages; cards or registration may be needed for particular services.",
+      "hours": "Mon/Wed10AM-6PM; Tue/Thu10AM-8PM; Fri/Sat10AM-5PM; Sun noon-4PM mid-September to mid-June.",
+      "availability": "Contact provider for current access, capacity and intake.",
+      "cost": "Digital borrowing through Libby is free; confirm card rules and charges for other services.",
+      "website": "https://www.brookfieldlibrary.org/",
+      "contact": "203-775-6241",
+      "townsServed": [
+        "Brookfield"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The library lists Libby, hoopla, computer/technology services, home delivery and age-specific calendars. Individual programs may require registration or be full. Confirm eligibility, accessibility, appointment needs and costs before using a specific service.",
+      "lastVerified": "2026-12-13",
+      "tags": "library, books, ebooks, audiobooks, digital resources, technology help, brookfield"
     },
     {
       "id": "recU4R76QOIB4vRvg",
