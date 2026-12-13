@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-12T18:06:17.036Z",
+  "generated": "2026-12-13T06:09:21.167Z",
   "source": {
     "base": "appxUByKs5ULrDZQp",
     "table": "tbltzLo6IdBIfjkL7",
     "filter": "OR({Moderation Status} = \"Published\",AND({Submitted By} = \"Village Notes Research\",{Source Type} != \"\",{Moderation Status} != \"Flagged\",{Moderation Status} != \"Removed\"))"
   },
-  "count": 1266,
+  "count": 1312,
   "tracks": [
     "Elder Care",
     "Family & Childcare",
@@ -171,6 +171,7 @@
     "Bridgeport and listed surrounding catchment towns",
     "Bridgeport and surrounding communities",
     "Bridgeport library locations; confirm session branch",
+    "Bridgeport office; Bridgewater incidents assigned to Southwest Region",
     "Bridgeport online town group",
     "Bridgeport, Danbury, Norwalk and Stamford",
     "Bridgeport, Danbury, Stamford, Torrington and Waterbury",
@@ -182,8 +183,10 @@
     "Bridgeport; regional clinical service with no residency limit published",
     "Bridgewater",
     "Bridgewater and the provider's Greater New Milford service area",
+    "Bridgewater, Brookfield, New Milford, Roxbury and Sherman",
     "Bristol",
     "Brookfield",
+    "Brookfield-based mobile veterinary visits; Brookfield and Bridgewater explicitly served",
     "Brooklyn",
     "Burlington",
     "Canaan",
@@ -211,6 +214,9 @@
     "Cromwell",
     "CTtransit service areas; not every Connecticut transit operator",
     "Danbury",
+    "Danbury office; service area includes Bridgewater",
+    "Danbury service area including Bridgewater",
+    "Danbury service area, explicitly including Bridgewater",
     "Danbury, Fairfield County",
     "Danielson; open to Connecticut students, including Ashford residents",
     "Darien",
@@ -326,6 +332,7 @@
     "New London and Windham counties",
     "New London, New London County",
     "New Milford",
+    "New Milford and online throughout Connecticut",
     "Newington",
     "Newtown",
     "Newtown, including Sandy Hook",
@@ -360,6 +367,7 @@
     "Prospect",
     "Putnam",
     "Redding",
+    "Regional School District 12: Bridgewater, Roxbury and Washington",
     "Ridgefield",
     "Rocky Hill",
     "Roxbury",
@@ -2264,10 +2272,11 @@
       "town": "Westport",
       "address": "1 Turkey Hill Road South, Westport, CT 06880",
       "website": "https://aroundtherosy.com/",
-      "notes": "Children's clothing consignment; official store page confirms address and fall consignments. Checked 2026-10-14.",
-      "lastVerified": "2026-10-14",
+      "contact": "475-348-7800; Aroundtherosy@gmail.com",
+      "notes": "Children's consignment in Westport. New consignors need an appointment and electronic contract. Existing consignor drop-offs are limited to ten items per day; unaccepted items are donated rather than returned. Appointments are limited to thirty items. Active accounts incur a posted $1 monthly fee. Confirm seasonal acceptance, payout terms, dates and current stock before visiting. Provider policy: https://aroundtherosy.com/consignment",
+      "lastVerified": "2026-12-12",
       "shoppingType": "Children's Resale / Consignment",
-      "tags": "children's consignment, kids clothing, baby gear, toys, resale, westport"
+      "tags": "children's consignment, kids clothing, resale, consignor appointments, account fee, westport"
     },
     {
       "id": "recU8K5HDKId7mk7Y",
@@ -2605,6 +2614,32 @@
       ],
       "lastVerified": "2026-11-28",
       "tags": "dog training, behavior support, private dog training, in-home dog training, board and train, basic obedience, leash skills, reactivity, resource guarding, aggression support, ansonia, statewide connecticut"
+    },
+    {
+      "id": "recz3fgxt8Tj0WJfP",
+      "name": "BARC Non-Vocational Adult Day Programs",
+      "track": "Elder Care",
+      "category": "Adult Day Program",
+      "specificType": "Day activities and nursing support for adults with intellectual and developmental disabilities.",
+      "town": "Bristol",
+      "ages": "Adults with intellectual and developmental disabilities in Bristol and surrounding communities.",
+      "hours": "Contact BARC for the schedule and assigned program location.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "Funding, fees and referral requirements must be confirmed with BARC.",
+      "website": "https://bristolarc.org/non-vocational-programs/",
+      "contact": "860-261-5592; day programs 860-582-9102; Day Support Options 860-584-0061",
+      "townsServed": [
+        "Bristol"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "Recreation, social activities, education and nursing support for complex medical needs are described. Ask about intake, funding, transportation, accessibility, staffing and current openings. This is not a general drop-in senior day center.",
+      "servicesOffered": [
+        "Adult Day Program",
+        "Disability Support"
+      ],
+      "lastVerified": "2026-12-12",
+      "tags": "adult day program, developmental disability, nursing support, bristol"
     },
     {
       "id": "recgy8GCsda4WfSIU",
@@ -3035,6 +3070,32 @@
       ],
       "lastVerified": "2026-11-28",
       "tags": "summer day camp, youth camp, teen summer program, childcare, scholarship application, care4kids denial required, health form, medication form, ansonia, 2027 not announced"
+    },
+    {
+      "id": "rechejfZ0kvU76NnI",
+      "name": "Boys & Girls Club of Bristol School-Based Clubhouses",
+      "track": "Family & Childcare",
+      "category": "Before/After School Care",
+      "specificType": "School-based extended day care and academic enrichment for kindergarten through fifth grade.",
+      "town": "Bristol",
+      "ages": "Kindergarten through grade 5 at participating schools.",
+      "hours": "6:30 AM to school start and school dismissal to 6 PM. Lake Garda starts at 7 AM.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "2026-2027 registration fee $50 plus weekly tuition; Care4Kids for eligible families; stated military and sibling discounts.",
+      "website": "https://www.bbgc.org/programs/school-based-clubhouses",
+      "contact": "SchoolBased@BBGC.org; disability accommodation contact barbara@bbgc.org, 860-540-3140",
+      "townsServed": [
+        "Bristol"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "The provider lists 2026-2027 registration and individual school locations. Health assessment and applicable medication or special-care documents are required. Contact the program for tuition, openings, school eligibility and accommodation requests. Registration does not guarantee a space.",
+      "servicesOffered": [
+        "Before- and After-School Care",
+        "Afterschool Enrichment"
+      ],
+      "lastVerified": "2026-12-12",
+      "tags": "before school, after school, academic enrichment, care4kids, kindergarten, elementary school, bristol"
     },
     {
       "id": "rec08eX7f1jYsaUfj",
@@ -4260,6 +4321,28 @@
       "tags": "school age child care, after school care, after school enrichment, homework help, bridgewater"
     },
     {
+      "id": "recAlmqdn7pFdaG4x",
+      "name": "Bridgewater Assessor: Veterans Property-Tax Benefit Information",
+      "track": "Elder Care",
+      "category": "Veterans Benefits Counseling",
+      "specificType": "Municipal information and application links for veterans, active-duty personnel and disability-related property-tax exemptions.",
+      "town": "Bridgewater",
+      "address": "Town Hall, 44 Main Street South, Bridgewater, CT 06752",
+      "ages": "Veterans and active-duty residents seeking municipal property-tax exemption information; benefit-specific eligibility applies.",
+      "availability": "Contact the Assessor about the applicable filing period and required documents; no benefit award is guaranteed.",
+      "cost": "Service fees are not stated; exemption amounts and eligibility require Assessor confirmation.",
+      "website": "https://www.bridgewater-ct.gov/1223/Veterans",
+      "contact": "Use the Veterans page and its Assessor department link for current filing help.",
+      "townsServed": [
+        "Bridgewater"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "The town describes discharge or service evidence, disability documentation and income-based application requirements for different exemptions. Ask the Assessor for current rules, income limits, deadlines, forms and help completing paperwork. This listing covers municipal tax-benefit information, not accredited VA claims representation. The page's printed income amounts are not treated as current eligibility guarantees. Office hours, appointments, language support and accessibility need confirmation.",
+      "lastVerified": "2026-12-12",
+      "tags": "veterans, property tax exemptions, tax benefits, application information, municipal assessor, bridgewater"
+    },
+    {
       "id": "recjrPrRYSmVDGXKA",
       "name": "Bridgewater Hilltop Senior Center",
       "track": "Elder Care",
@@ -4527,6 +4610,32 @@
       "tags": "center-based daycare, childcare, trumbull"
     },
     {
+      "id": "recixID3nVzKPuIYC",
+      "name": "Bristol Animal Control Lost and Found Dog Services",
+      "track": "Pet Care & Resources",
+      "category": "Lost & Found Pet Services",
+      "specificType": "City animal-control contact for stray dogs, shelter inquiries and animal safety concerns.",
+      "town": "Bristol",
+      "address": "Animal shelter on Vincent P. Kelly Road, Bristol, CT",
+      "ages": "Bristol residents reporting roaming dogs, bites or animal safety concerns.",
+      "hours": "Mon 7 AM-3 PM; Tue-Fri 7 AM-9 PM; Sat 8 AM-4 PM; Sun 7-11 AM.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "City lists redemption and quarantine fees; confirm current amounts.",
+      "website": "https://www.bristolct.gov/191/Animal-Control",
+      "contact": "Shelter 860-584-3087; emergency or roaming-dog/bite complaint 860-584-3011.",
+      "townsServed": [
+        "Bristol"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "Leave a shelter message if unanswered. The city states it does not pick up stray cats except public-safety, abuse or neglect cases. It refers unwanted or stray cat inquiries to Connecticut Humane Society. Call to confirm reclaim documents and fees.",
+      "servicesOffered": [
+        "Lost & Found Pet Services"
+      ],
+      "lastVerified": "2026-12-12",
+      "tags": "animal control, lost dogs, found dogs, municipal shelter, bristol"
+    },
+    {
       "id": "recVGzXxliONC9gkx",
       "name": "Bristol BOE at Edgewood PreK Academy",
       "track": "Family & Childcare",
@@ -4565,6 +4674,29 @@
       "accessibility": "Ask about disability and language access, bringing children, help with paperwork, weekend appointments and alternatives if supplies are out.",
       "lastVerified": "2026-12-05",
       "tags": "diapers, baby wipes, infant formula, baby food, toiletries, baby supplies"
+    },
+    {
+      "id": "rec4xvojfVFIOJC4y",
+      "name": "Bristol Central High School",
+      "track": "Teens & High School",
+      "category": "High School (Public)",
+      "specificType": "Bristol public high school with current handbook, course selection and school contacts.",
+      "town": "Bristol",
+      "address": "480 Wolcott Street, Bristol, CT 06010",
+      "ages": "Public high-school students assigned or eligible under Bristol district enrollment rules.",
+      "hours": "Consult the current school calendar and bell schedule.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "Public school; confirm any activity costs with the school.",
+      "website": "https://bchs.bristol.k12.ct.us/",
+      "contact": "860-584-7735",
+      "townsServed": [
+        "Bristol"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "The official site links the 2026-2027 handbook, calendar and course selection. Enrollment eligibility, required records and accommodations should be confirmed with the district. No open admission beyond district rules is implied.",
+      "lastVerified": "2026-12-12",
+      "tags": "public high school, student resources, bristol"
     },
     {
       "id": "recGqly00Cy7u29DK",
@@ -4641,6 +4773,28 @@
       "tags": "center-based daycare, childcare, bristol"
     },
     {
+      "id": "recWGqIm6aZ0RmFck",
+      "name": "Bristol Community Services Benefits Application Assistance",
+      "track": "Food & Basic Needs",
+      "category": "Legal/HR Resource",
+      "specificType": "City staff help residents complete public-benefit applications and connect with community resources.",
+      "town": "Bristol",
+      "ages": "Bristol residents needing help with benefits and community services.",
+      "hours": "Contact staff for an appointment and current office hours.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "Application-help charges are not stated; ask staff.",
+      "website": "https://www.bristolct.gov/944/Government-Assistance-Resources",
+      "contact": "860-314-4690; JeffreyArduini@bristolct.gov",
+      "townsServed": [
+        "Bristol"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "The city states staff assist with state financial and medical assistance, SNAP and Social Security applications, plus Medicare counseling through CHOICES. Ask which documents to bring, how to apply without phone or internet, language access, appointment availability and follow-up after a denial.",
+      "lastVerified": "2026-12-12",
+      "tags": "benefits paperwork, snap application help, social security, medicare counseling, bristol"
+    },
+    {
       "id": "rec3p7QOsICzUjEDI",
       "name": "Bristol Grace Baptist Church Food Pantry",
       "track": "Food & Basic Needs",
@@ -4653,6 +4807,101 @@
       "tags": "food bank / food pantry, food pantry, bristol"
     },
     {
+      "id": "recN0EfyZLTS2SjqK",
+      "name": "Bristol Health Cancer Care Patient and Family Support",
+      "track": "Health & Dental",
+      "specificType": "Cancer support group, counseling referrals and complementary support for patients and families.",
+      "town": "Bristol",
+      "ages": "Cancer patients and family members; ask about group participation rules.",
+      "hours": "Support group listed for the second Wednesday monthly; call for time and current arrangements.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "Group and therapy costs are not stated; financial assistance is available for eligible patients.",
+      "website": "https://www.bristolhealth.org/services/specialty-care/cancer-care/support-services",
+      "contact": "860-585-3400",
+      "townsServed": [
+        "Bristol"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "The Cancer Care Center lists an ongoing monthly support group. Confirm date, time, location, registration, accessibility and cost before attending. Clinical services and complementary therapies may have separate access and charges. These services are not presented as cancer treatment substitutes.",
+      "lastVerified": "2026-12-12",
+      "tags": "cancer support, patient support, caregiver support, family support, bristol"
+    },
+    {
+      "id": "recDMObqNzgvVXamV",
+      "name": "Bristol Health Hospice and Family Bereavement Support",
+      "track": "Elder Care",
+      "category": "Hospice / Palliative Care",
+      "specificType": "Hospice at home or an appropriate care setting, with support for family caregivers and bereavement.",
+      "town": "Bristol",
+      "ages": "People with life-threatening illness and their family caregivers; hospice eligibility assessment required.",
+      "hours": "Contact the hospice team for intake and clinical coverage.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "Medicare, Medicaid and many insurance plans cover eligible hospice services; confirm individual coverage.",
+      "website": "https://www.bristolhealth.org/services/home-based-short-long-term-care/hospice-care",
+      "contact": "Bristol Health main line 860-585-3000; ask for Home Care and Hospice.",
+      "townsServed": [
+        "Bristol"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "The provider describes nursing, symptom management, social work, spiritual care, aides and volunteers. Bereavement support includes phone or office contact and support-group referrals. Ask about eligibility, service area, current group access and meeting dates; no open community drop-in group is promised.",
+      "servicesOffered": [
+        "Hospice"
+      ],
+      "lastVerified": "2026-12-12",
+      "tags": "hospice, bereavement, family caregivers, home based care, bristol"
+    },
+    {
+      "id": "rec860NZDCsQ0VcM1",
+      "name": "Bristol Health WIC Breastfeeding and Nutrition Support",
+      "track": "Family & Childcare",
+      "category": "Lactation Support",
+      "specificType": "WIC nutrition and breastfeeding information, referrals and food benefits in Bristol.",
+      "town": "Bristol",
+      "address": "11 Bellevue Avenue, Bristol, CT 06010",
+      "ages": "Eligible pregnant or recently postpartum residents and children under five, subject to income and nutrition assessment.",
+      "hours": "Mon/Tue/Thu 8 AM-5 PM; Wed until 6 PM; Fri 8 AM-1 PM; fourth Saturday 9 AM-1 PM.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "WIC benefits for eligible families; confirm current income eligibility.",
+      "website": "https://www.bristolhealth.org/services/specialty-care/labor-delivery/wic",
+      "contact": "860-585-3280; bristolwic@bristolhospital.org",
+      "townsServed": [
+        "Bristol"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "New participants can use the application link or call; prior participants should call. The provider requests identity, residency and income evidence, participating family members and applicable medical records. Ask about alternatives if documents are missing and language or disability assistance.",
+      "lastVerified": "2026-12-12",
+      "tags": "wic, breastfeeding support, nutrition, pregnancy, infants, bristol"
+    },
+    {
+      "id": "recajFzLbdq9Z4DIB",
+      "name": "Bristol Public Library and Manross Branch",
+      "track": "Family & Childcare",
+      "category": "Literacy / Reading Program",
+      "specificType": "Books, reading programs, digital resources, computers and event calendars for all ages.",
+      "town": "Bristol",
+      "address": "Main: 5 High Street, Bristol; Manross: 260 Central Street, Forestville, CT",
+      "ages": "Library users of all ages; borrowing and digital resources may require a library card.",
+      "hours": "Both branches Mon-Thu 8:30 AM-8 PM, Fri-Sat 8:30 AM-5 PM. Main only: Sundays 1-5 PM Jan 10-Mar 21, 2027.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "Contact library for card eligibility, borrowing rules and any service charges.",
+      "website": "https://bristollib.com/",
+      "contact": "Main 860-584-7787, bristollibrary@bristolct.gov; Manross 860-584-7790, manrosslibrary@bristolct.gov",
+      "townsServed": [
+        "Bristol"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "The website links adult, teen and children's calendars, museum passes and computer services. Confirm individual event registration, accessibility, device access and card requirements. January Sunday hours are announced for the main branch only.",
+      "servicesOffered": [
+        "Literacy / Tutoring"
+      ],
+      "lastVerified": "2026-12-12",
+      "tags": "library, books, reading, computers, digital resources, family programs, bristol, forestville"
+    },
+    {
       "id": "recB6V72CdRtZOo8B",
       "name": "Bristol Salvation Army Food Pantry and Kitchen",
       "track": "Food & Basic Needs",
@@ -4663,6 +4912,32 @@
       "lastVerified": "2026-10-13",
       "foodType": "Food Bank / Food Pantry",
       "tags": "food bank / food pantry, food pantry, bristol"
+    },
+    {
+      "id": "rec7Bj4w8TYQ3fM4O",
+      "name": "Bristol Senior Center Congregate Meals and Social Services",
+      "track": "Elder Care",
+      "category": "Senior Center / Congregate Meals & Social Programs",
+      "specificType": "Senior Center lunch, social programs and benefits counseling contacts.",
+      "town": "Bristol",
+      "address": "240 Stafford Avenue, Bristol, CT 06010",
+      "ages": "Older adults; stated meal donation applies to ages 60 and older.",
+      "hours": "Weekday lunch noon, excluding holidays; reserve one week ahead.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "Posted meal contribution $2.50 for ages 60+; guest under 60 $5. Confirm current amounts and meal format.",
+      "website": "https://www.bristolct.gov/552/Senior-Center-Services",
+      "contact": "Meals 860-584-7894 ext. 7114; main 860-584-7895",
+      "townsServed": [
+        "Bristol"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "The city page includes both lunch service and a grab-and-go notice, so confirm the current meal format before visiting. Some activities and clinics have separate fees or appointment rules. This lunch listing is separate from home-delivered Meals on Wheels.",
+      "servicesOffered": [
+        "Senior Center"
+      ],
+      "lastVerified": "2026-12-12",
+      "tags": "senior center, congregate meals, older adults, benefits counseling, bristol"
     },
     {
       "id": "recQ0vc6DbylcOaP4",
@@ -4681,6 +4956,54 @@
       "notes": "Official provider/program source verified November 8, 2026: https://www.bristolct.gov/552/Senior-Center-Services. Dental/health services added at Darice's request. Confirm current availability directly. No suitable existing health/dental Category option; keywords stored in Tags.",
       "lastVerified": "2026-11-08",
       "tags": "dental, seniors, low cost dental, cleanings"
+    },
+    {
+      "id": "rece5UoMJUhoNMFF0",
+      "name": "Bristol Senior Center Meals on Wheels",
+      "track": "Elder Care",
+      "category": "Meal Delivery",
+      "specificType": "Senior Center contact for weekday home-delivered meal eligibility and intake.",
+      "town": "Bristol",
+      "address": "240 Stafford Avenue, Bristol, CT 06010",
+      "ages": "Residents meeting the program's meal-delivery eligibility criteria.",
+      "hours": "Meal delivery Monday-Friday, 10 AM-1 PM.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "Home-delivery charges or suggested contribution are not stated; ask intake.",
+      "website": "https://www.bristolct.gov/552/Senior-Center-Services",
+      "contact": "860-584-7895 ext. 7116",
+      "townsServed": [
+        "Bristol"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "Call the meal-delivery contact for criteria, service area, application and availability. The congregate-meal donation listed elsewhere on the page should not be assumed to be the delivery cost. Weekend meals, special diets, documents and alternatives when full are not stated.",
+      "servicesOffered": [
+        "Meal Delivery"
+      ],
+      "lastVerified": "2026-12-12",
+      "tags": "meals on wheels, home delivered meals, older adults, bristol"
+    },
+    {
+      "id": "recwaQZvEUqiSu3P2",
+      "name": "Bristol TEC Apprenticeship and Extension Evening Courses",
+      "track": "Teens & High School",
+      "category": "Apprenticeship",
+      "specificType": "Classroom related instruction and extension classes for trade training.",
+      "town": "Bristol",
+      "ages": "Registered and nonregistered apprentices; students under 18 need parent permission.",
+      "hours": "Evening courses; consult Spring 2027 catalog for the Bristol schedule.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "Registered apprentice: $325 in person or $345 online, plus $50 registration/technology fee. Other students: $350 or $370 plus $50. Online Tech Tutor fee $20.",
+      "website": "https://bristol.cttech.org/apprenticeship-and-extension",
+      "contact": "860-584-8433 ext. 28380; Donald.Mason@cttech.org; Cristina.Stisser@cttech.org",
+      "townsServed": [
+        "Bristol"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "Bristol is a listed program location, including manufacturing instruction. School enrollment precedes class registration with a 24-hour hold. Employer-sponsored on-the-job hours remain separate. Confirm Bristol course selection and seats in the current catalog; this is not job placement.",
+      "lastVerified": "2026-12-12",
+      "tags": "apprenticeship, extension classes, trade training, manufacturing, evening education, bristol"
     },
     {
       "id": "recUdMDHCcnefguyw",
@@ -4704,6 +5027,31 @@
         "Career Exploration"
       ],
       "tags": "job training program, teen resources, high school, job training, bristol"
+    },
+    {
+      "id": "recexG4410XqsYvnI",
+      "name": "Bristol Youth Services Bureau Development and Employment Training",
+      "track": "Teens & High School",
+      "category": "Youth Development Program",
+      "specificType": "City youth development, employment training, counseling and outreach contact.",
+      "town": "Bristol",
+      "ages": "Bristol youth and families; specific age and program eligibility vary.",
+      "hours": "Contact Youth and Community Services for intake.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "Fees and funding eligibility are not stated.",
+      "website": "https://www.bristolct.gov/296/Youth-Community-Services",
+      "contact": "860-314-4690; StephenBynum@bristolct.gov",
+      "townsServed": [
+        "Bristol"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "The city identifies direct youth employment training and positive youth development services. Ask about current cohorts, age rules, documents, costs and availability. This is an inquiry route, not a job offer or confirmed paid placement.",
+      "servicesOffered": [
+        "Youth Employment"
+      ],
+      "lastVerified": "2026-12-12",
+      "tags": "youth development, employment training, family support, bristol"
     },
     {
       "id": "recuIv6y2sN99xlsP",
@@ -4735,6 +5083,32 @@
       "tags": "memory care, dementia, residential care, private pay, south windsor, paid service"
     },
     {
+      "id": "rec4SOx2flFntE6nl",
+      "name": "Brookfield Animal Hospital Pet Boarding",
+      "track": "Pet Care & Resources",
+      "category": "Pet Boarding",
+      "specificType": "Dog and cat boarding at Brookfield Animal Hospital by phone reservation.",
+      "town": "Brookfield",
+      "address": "329 Federal Road, Brookfield, CT 06804",
+      "ages": "Dogs and cats accepted under the hospital's boarding requirements.",
+      "hours": "Hospital Mon-Fri 8 AM-6 PM, Sat 8 AM-1 PM; Sunday closed. Confirm boarding pickup/drop-off separately.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "Paid boarding; current rates and package charges require confirmation.",
+      "website": "https://brookfieldanimalhospital.com/pet-boarding-brookfield-ct/",
+      "contact": "203-775-3679 call/text; myvet@brookfieldanimalhospital.com",
+      "townsServed": [
+        "Brookfield"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "Call to reserve. The boarding form only shortens check-in and does not reserve a space. Cats have a separate room; dogs have runs and outdoor exercise. Confirm vaccines, medication needs, available space, prices, holiday arrangements and cancellation rules. Boarding is separate from after-hours veterinary emergency care.",
+      "servicesOffered": [
+        "Pet Boarding"
+      ],
+      "lastVerified": "2026-12-12",
+      "tags": "pet boarding, dog boarding, cat boarding, paid pet care, brookfield"
+    },
+    {
       "id": "rec6IWbqoJ72H6SRC",
       "name": "Brookfield Food Pantry",
       "track": "Food & Basic Needs",
@@ -4750,6 +5124,55 @@
       "accessibility": "Non-car access, language assistance, bringing children and help with forms are not confirmed.",
       "lastVerified": "2026-12-05",
       "tags": "food pantry, groceries, drive-through pickup, food assistance"
+    },
+    {
+      "id": "recaDiFL0SsXSDMrE",
+      "name": "Brookfield High School",
+      "track": "Teens & High School",
+      "category": "High School (Public)",
+      "specificType": "Public high school with school administration, counseling and new-student registration routes.",
+      "town": "Brookfield",
+      "address": "45 Longmeadow Hill Road, Brookfield, CT 06804",
+      "ages": "High-school students eligible under Brookfield Public Schools enrollment rules.",
+      "hours": "Consult current school calendar and bell schedule.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "Public school; confirm any activity fees.",
+      "website": "https://bhs.brookfieldps.org/56531_2",
+      "contact": "203-775-7725",
+      "townsServed": [
+        "Brookfield"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "The official school site links student registration, family resources, counseling and school-based health information. Confirm residency, required student records, placement, transportation and accommodation needs with the district. This is not a private school.",
+      "lastVerified": "2026-12-12",
+      "tags": "public high school, student resources, school counseling, brookfield"
+    },
+    {
+      "id": "recUASefK7UipzzYI",
+      "name": "Brookfield Senior Center Memory Support Groups and Resources",
+      "track": "Elder Care",
+      "category": "Memory Care",
+      "specificType": "Senior Center memory-support group registration and dementia resource contacts.",
+      "town": "Brookfield",
+      "address": "100 Pocono Road, Brookfield, CT 06804",
+      "ages": "People affected by memory loss or dementia and their caregivers; group rules must be confirmed.",
+      "hours": "Groups require registration; contact center for dates. Office Mon-Wed 8 AM-4 PM, Thu until 6 PM, Fri until 1 PM.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "Group fees are not stated; ask center.",
+      "website": "https://www.brookfieldct.gov/348/Memory-Care-Services",
+      "contact": "203-775-5308",
+      "townsServed": [
+        "Brookfield"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "This is community support, not a residential memory-care facility. Register before attending groups. The page includes older state respite income/asset figures effective 2023; confirm current eligibility directly rather than relying on those figures. Meeting dates, care needs, transport and accessibility should be discussed with the center.",
+      "servicesOffered": [
+        "Caregiver Support"
+      ],
+      "lastVerified": "2026-12-12",
+      "tags": "memory support, dementia, caregiver support, senior center, nonresidential, brookfield"
     },
     {
       "id": "reczTaDIhufoi4tbI",
@@ -4993,6 +5416,84 @@
       "tags": "museum passes, affordable recreation, library resources, litchfield county, check eligibility first"
     },
     {
+      "id": "rec3MeMCGPLQliw2L",
+      "name": "Burnham Library: Laptop ConneCT Long-Term Loans",
+      "track": "Family & Childcare",
+      "category": "Disability & Accessibility Services",
+      "specificType": "Five-year laptop loans for qualifying Connecticut residents through the participating library.",
+      "town": "Bridgewater",
+      "availability": "Contact provider to confirm current access and capacity.",
+      "cost": "Confirm program-specific costs and eligibility.",
+      "website": "https://burnhamlibrary.org/laptop-connect/",
+      "contact": "860-354-6937; jkallay@burnhamlibrary.org",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "Applicants must be at least 18, have a valid library card and participate in a listed assistance program such as SNAP, CEAP, LIHEAP, HUSKY or Medicare. Library intake confirms eligibility. Two meetings are required: eligibility/intake, then skills training and device distribution. This is a long-term loan, not a giveaway. Confirm current stock, fees, documents, pickup and accessibility before relying on availability.",
+      "lastVerified": "2026-12-12",
+      "tags": "laptop loan, computer access, digital inclusion, skills training, library card, bridgewater"
+    },
+    {
+      "id": "rec3pqaQ1wZzLNya0",
+      "name": "Burnham Library: Library of Things and Hotspot Loans",
+      "track": "Family & Childcare",
+      "category": "Literacy / Reading Program",
+      "specificType": "Borrowable technology, games, learning materials and Wi-Fi hotspots through the library collection.",
+      "town": "Bridgewater",
+      "availability": "Contact provider to confirm current access and capacity.",
+      "cost": "Confirm program-specific costs and eligibility.",
+      "website": "https://burnhamlibrary.org/library-of-things/",
+      "contact": "860-354-6937; jkallay@burnhamlibrary.org",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "The collection lists one-week hotspot and iPad loans, and other equipment with item-specific terms. Borrowers must follow the Library of Things agreement. Availability, fees, card eligibility and any data-use limits require confirmation. A hotspot loan is not a permanent home internet subscription or a device giveaway.",
+      "lastVerified": "2026-12-12",
+      "tags": "library of things, wifi hotspot, internet access, technology loans, learning materials, bridgewater"
+    },
+    {
+      "id": "recp69rJFixaNO7X3",
+      "name": "Burnham Library: Youth Reading and Learning Programs",
+      "track": "Family & Childcare",
+      "category": "Literacy / Reading Program",
+      "specificType": "Youth reading spaces, story time, crafts and STEM activities, plus library-linked homework and academic research resources.",
+      "town": "Bridgewater",
+      "address": "62 Main Street South, Bridgewater, CT 06752",
+      "ages": "Children of all ages and their adults; 1000 Books program is for birth until kindergarten.",
+      "availability": "Contact the provider to confirm current access and availability.",
+      "cost": "Cost or applicable fees are not confirmed.",
+      "website": "https://burnhamlibrary.org/sbylc/",
+      "contact": "860-354-6937",
+      "townsServed": [
+        "Bridgewater"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "The 1000 Books Before Kindergarten program accepts children from birth until kindergarten; register for a reading log and track reading at your own pace: https://burnhamlibrary.org/1000books/. Check the library calendar for individual activity dates, registration, fees and age limits. Ask about card requirements, language support, transportation and accessibility. Homework resources: https://burnhamlibrary.org/homework-help-and-more/ . The library states that at-home researchIT database access requires a library card. Its homework page links curriculum reference tools and learning resources. These are academic support materials, not a confirmed live tutoring appointment.",
+      "lastVerified": "2026-12-12",
+      "tags": "library, reading, literacy, early literacy, story time, stem, crafts, children, homework help, academic research, library card, bridgewater"
+    },
+    {
+      "id": "recpJAPCsGss1csZ4",
+      "name": "CAAWC: Energy Assistance and Benefits Case Management",
+      "track": "Food & Basic Needs",
+      "category": "Utility & Heating Assistance",
+      "specificType": "Energy-assistance applications and benefits case management for income-eligible people; Bridgewater is in the agency's service area.",
+      "town": "Danbury office; service area includes Bridgewater",
+      "address": "78 Triangle Street, Danbury, CT 06810",
+      "availability": "Contact the agency for current intake and funding.",
+      "cost": "Eligibility and any program-specific costs require confirmation; assistance is not guaranteed.",
+      "website": "https://caawc.org/programs/",
+      "contact": "203-744-4700; info@caawc.org",
+      "townsServed": [
+        "Bridgewater",
+        "Danbury"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "Case managers help with DSS applications, housing and childcare searches, information and referrals. Individual programs have separate rules, funding and capacity. The agency lists office hours Monday-Friday 9 a.m.-5 p.m.; confirm appointment, documents and access arrangements before visiting. Housing referrals do not guarantee rent payments or a shelter bed. Service area: https://caawc.org/service-area/",
+      "lastVerified": "2026-12-12",
+      "tags": "energy assistance, heating assistance, benefits applications, case management, housing referrals, bridgewater, danbury"
+    },
+    {
       "id": "recz4tfNdvdTPLeI7",
       "name": "CAFAF – Foster, Adoptive and Kinship Caregiver Support",
       "track": "Family & Childcare",
@@ -5189,6 +5690,35 @@
         "Dogs"
       ],
       "tags": "dog daycare, pet services, childcare, stamford"
+    },
+    {
+      "id": "rec6UlndDrnp2OYLy",
+      "name": "Camp Canine Dog Daycare, Boarding and Grooming",
+      "track": "Pet Care & Resources",
+      "category": "Dog Daycare",
+      "specificType": "Supervised group dog daycare in Bristol with advance reservations and health requirements.",
+      "town": "Bristol",
+      "address": "74 Broderick Road, Bristol, CT 06010",
+      "ages": "Friendly dogs at least 10 pounds; dogs older than seven months must be spayed or neutered.",
+      "hours": "Monday-Saturday, pickup by 6 PM; new-dog introduction Monday-Friday 7-7:15 AM by reservation.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "One dog $37/day; two same-family dogs $57/day; under five hours $27/dog, tax included.",
+      "website": "https://campcaninect.com/daycare.asp",
+      "contact": "860-582-6847",
+      "townsServed": [
+        "Bristol"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "Call for first visits, after 90 days away, or following medical absence. Signed pet profile, actual rabies certificate, distemper and Bordetella records, and current town dog license are required. First Bordetella vaccination must precede attendance by 7-10 days. Ask about space and individual suitability. Late pickup adds overnight charges. Boarding requires advance paperwork and a preparation day before the first stay. See https://campcaninect.com/lodging.asp for food-container, medication and cancellation rules. Grooming requires a pet profile and rabies proof; price varies by weight and coat. See https://campcaninect.com/grooming.asp. Confirm capacity, exact prices and appointment policies. Dog training includes a six-week Kindergarten course listed at $150, with an owner-only first class, and a $20 playgroup introduction. Check current dates and prerequisites: https://campcaninect.com/training.classes.asp",
+      "servicesOffered": [
+        "Dog Daycare",
+        "Pet Boarding",
+        "Pet Grooming",
+        "Training & Behavior Support"
+      ],
+      "lastVerified": "2026-12-12",
+      "tags": "dog daycare, boarding, grooming, dog training, behavior support, paid pet care, bristol"
     },
     {
       "id": "recdLMP8G1hdVjVzo",
@@ -5708,6 +6238,28 @@
       "submittedBy": "Ash K",
       "notes": "Community submission (Ash K, 2026-09-27), cleaned up 2026-10-31. Submitter's description: CareClinic is an online health journal for families and caregivers. It helps people track symptoms, mood, medications, appointments, and day-to-day wellness in one organized place. It can support Connecticut families who want a clear record to bring to conversations with a clinician or care team. Online tool, not a Connecticut provider; pricing and data-privacy terms not yet reviewed.",
       "tags": "health journal, symptom tracker, medication tracker, appointments, caregiver, caregiver support, online, app"
+    },
+    {
+      "id": "recVSlG7jfMf79OF4",
+      "name": "Career ConneCT Training and Career Support",
+      "track": "Teens & High School",
+      "category": "Job Training Program",
+      "specificType": "Connecticut career portal linking job seekers with training and local American Job Center support.",
+      "town": "Statewide",
+      "ages": "People seeking employment or training in Connecticut, including Brookfield residents; individual courses have eligibility rules.",
+      "hours": "Online portal; course dates and coaching hours vary.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "Portal is free. Approved short-term training may be low-cost or free when eligible; degree programs may charge tuition.",
+      "website": "https://portal.ct.gov/careerconnect/about-the-career-connect-program",
+      "contact": "Use the official portal's Contact Us or Portal Support Partners route for the local American Job Center.",
+      "townsServed": [
+        "Statewide (all of Connecticut)"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "Registration requests contact information, Connecticut location, work/education background and reporting details. Opting into services connects users by email to their local job center. Ask about course eligibility, dates, documents, support without internet and costs before enrolling. No job or free tuition is guaranteed.",
+      "lastVerified": "2026-12-12",
+      "tags": "job training, career support, american job center, statewide, brookfield"
     },
     {
       "id": "recc3apTSqgPafxXb",
@@ -6846,6 +7398,32 @@
       "tags": "center-based daycare, family resources, childcare, wolcott"
     },
     {
+      "id": "rec1gXaVD3rCL7Ab5",
+      "name": "Chippens Hill Veterinary Hospital Emergency and Urgent Care",
+      "track": "Pet Care & Resources",
+      "category": "Emergency Veterinary Care",
+      "specificType": "Business-hours urgent veterinary care with referral to outside emergency hospitals when needed.",
+      "town": "Bristol",
+      "address": "595 Clark Avenue, Bristol, CT 06010",
+      "ages": "Pet owners needing urgent veterinary assessment.",
+      "hours": "Monday-Friday 8 AM-5:30 PM; closed weekends.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "Fees apply; call for estimates and payment options.",
+      "website": "https://chippenshillvet.com/emergency-urgent-care/",
+      "contact": "860-583-9271",
+      "townsServed": [
+        "Bristol"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "Call before arriving. Same-day urgent care may be available but is not guaranteed. This clinic does not provide overnight or weekend emergency treatment. The official page lists outside emergency hospitals for after-hours care.",
+      "servicesOffered": [
+        "Emergency Veterinary Care"
+      ],
+      "lastVerified": "2026-12-12",
+      "tags": "urgent veterinary care, business hours, paid pet care, bristol"
+    },
+    {
       "id": "rec8FTgWriRhDD9xo",
       "name": "Chore Service: Northwest Connecticut Help at Home",
       "track": "Elder Care",
@@ -6889,6 +7467,29 @@
       "lastVerified": "2026-10-13",
       "foodType": "Food Bank / Food Pantry",
       "tags": "food bank / food pantry, food pantry, new haven"
+    },
+    {
+      "id": "recR4ZRalYRUx7tGV",
+      "name": "CHRO Southwest Region: Discrimination Complaint Intake",
+      "track": "Family & Childcare",
+      "category": "Legal/HR Resource",
+      "specificType": "State complaint intake for employment, public accommodations and credit discrimination. Bridgewater incidents are assigned to the Southwest Region office.",
+      "town": "Bridgeport office; Bridgewater incidents assigned to Southwest Region",
+      "address": "350 Fairfield Avenue, Sixth Floor, Bridgeport, CT 06604",
+      "ages": "People reporting discrimination; office assignment depends on where the incident occurred.",
+      "availability": "Contact the provider to confirm current access and availability.",
+      "cost": "Cost or applicable fees are not confirmed.",
+      "website": "https://portal.ct.gov/chro/about-us/find-your-office",
+      "contact": "203-579-6246; chro.southwest@ct.gov",
+      "townsServed": [
+        "Bridgewater",
+        "Bridgeport"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "Housing discrimination complaints go to the statewide Housing Discrimination Unit, 860-541-3403, chro.housing@ct.gov. Office contacts: https://portal.ct.gov/chro/about-us/contact-offices/. This agency does not provide general legal representation or routine HR advice. Call about filing requirements, deadlines, appointments, documents, language assistance and disability access.",
+      "lastVerified": "2026-12-12",
+      "tags": "discrimination complaints, employment discrimination, housing discrimination, civil rights, complaint intake, bridgewater"
     },
     {
       "id": "rec797EqjtvXXXqW6",
@@ -7367,6 +7968,23 @@
       "tags": "food bank / food pantry, food pantry, danbury"
     },
     {
+      "id": "rectYOn6RiuppNFY1",
+      "name": "Community Caring in Bridgewater: Household Help and Volunteering",
+      "track": "Elder Care",
+      "category": "Household Help",
+      "specificType": "Community volunteer opportunities for household and seasonal tasks, plus a network of home-service professionals.",
+      "town": "Bridgewater",
+      "availability": "Contact provider to confirm current access and capacity.",
+      "cost": "Confirm program-specific costs and eligibility.",
+      "website": "https://www.ccbridgewater.org/volunteer-1",
+      "contact": "860-355-5758; info@ccbridgewater.org",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "The organization welcomes volunteers, including high school students completing service requirements. Its professional referral network includes home maintenance and repair trades. Ask about requesting help, scope, screening, availability and costs. Professional referrals are separate from volunteer tasks; free or immediate repairs are not promised.",
+      "lastVerified": "2026-12-12",
+      "tags": "household help, seasonal chores, volunteer opportunities, high school community service, home repair referrals, bridgewater"
+    },
+    {
       "id": "recVKaqAgSc39ErMY",
       "name": "Community Childrens Center",
       "track": "Family & Childcare",
@@ -7440,6 +8058,29 @@
       "notes": "Official provider/program source verified November 8, 2026: https://www.chc1.com/what-we-do/our-services/. Dental/health services added at Darice's request. Confirm current availability directly. No suitable existing health/dental Category option; keywords stored in Tags.",
       "lastVerified": "2026-11-08",
       "tags": "dental, mobile dental, seniors, children"
+    },
+    {
+      "id": "rec3aCZBTjF100ECn",
+      "name": "Community Health Center of Bristol Medical Care and Screenings",
+      "track": "Health & Dental",
+      "category": "Free / Low-Cost Medical Clinic",
+      "specificType": "Primary care, behavioral health, dental hygiene and breast/cervical cancer screening with financial assistance.",
+      "town": "Bristol",
+      "address": "395 North Main Street, Bristol, CT 06010",
+      "ages": "Adults and children in Bristol and surrounding towns; insured and uninsured patients.",
+      "hours": "Mon/Wed/Fri 8:30 AM-5 PM; Tue/Thu until 7 PM; third Saturday 8 AM-noon.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "Sliding fee discounts for eligible households; charges depend on service and coverage.",
+      "website": "https://www.chc1.com/locations/bristol/",
+      "contact": "860-585-5000; billing/estimates 888-270-6698",
+      "townsServed": [
+        "Bristol"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "The N. Main at Center Street bus stop is about a minute away. Contact staff for appointments and screening eligibility. CHC's payment policy allows insured or uninsured households to apply for income-based discounts; full charges apply until documents are provided, with self-declaration available when written income proof is unavailable. Policy: https://www.chc1.com/for-patients/resources/paying-for-care/",
+      "lastVerified": "2026-12-12",
+      "tags": "primary care, health screening, dental hygiene, sliding scale, uninsured, evening hours, bristol"
     },
     {
       "id": "recwIkD7HMI6Lp80m",
@@ -7548,25 +8189,26 @@
       "category": "Spay/Neuter Assistance",
       "specificType": "State vaccination and sterilization voucher programs for qualifying residents, municipal-pound adopters, and eligible feral-cat organizations.",
       "town": "Statewide",
-      "availability": "The official state page says the low-income voucher program is expected to open in mid-January 2027. Funding is limited, and applying does not guarantee a voucher.",
+      "availability": "Low-income applications are scheduled to reopen in mid-January 2027. After submission, the state lists email notification in four to six weeks and online status checks. Limited funding; no guaranteed award.",
       "cost": "Voucher amounts vary by animal and program. Owners pay any amount above the voucher and the cost of added procedures or medication.",
       "website": "https://portal.ct.gov/doag/regulatory/regulatory/animal-population-control-program",
+      "contact": "860-713-2507; agr.apcp@ct.gov; Monday-Friday 8 a.m.-4 p.m.",
       "townsServed": [
         "Statewide (all of Connecticut)"
       ],
       "submittedBy": "Village Notes Research",
-      "notes": "The Connecticut Animal Population Control Program provides spay or neuter and vaccination vouchers for qualifying low-income Connecticut residents and eligible dogs or cats adopted from municipal impound facilities. The low-income application is scheduled to open in mid-January 2027. Approved services must be completed by a participating veterinarian. An older official list included an Ansonia veterinary practice, but current participation must be confirmed before scheduling. An application does not guarantee funding.",
+      "notes": "The program provides sterilization and vaccination vouchers for qualifying low-income Connecticut residents and eligible municipal-pound adopters. Low-income applicants must receive a listed DSS benefit such as SNAP, HUSKY A/C/D, SAGA, TFA or State Supplement. The main program page announces reopening in mid-January 2027, while the general FAQ still describes FY2026 closure. Use the main program notice for the next opening. Applicants are notified by email within four to six weeks after submission and can check their account online. Funding is limited and applications do not guarantee vouchers. All covered procedures must be done by a participating veterinarian; owners pay any excess and added procedures or medication. Confirm current participating practices and rules before scheduling.",
       "registrationStatus": "Registration Opens Later",
       "financialAid": "Yes",
       "servicesOffered": [
         "Spay/Neuter Assistance"
       ],
-      "lastVerified": "2026-11-28",
+      "lastVerified": "2026-12-12",
       "animals": [
         "Dogs",
         "Cats"
       ],
-      "tags": "spay neuter vouchers, low-cost veterinary care, pet vaccinations, low-income pet owners, connecticut residents, participating veterinarians, opening january 2027, funding limited, ansonia"
+      "tags": "spay neuter vouchers, pet vaccinations, low-income pet owners, connecticut residents, participating veterinarians, opening january 2027, funding limited, application status"
     },
     {
       "id": "recXVcMLis4XaQdli",
@@ -7638,15 +8280,15 @@
       "hours": "Call the Connecticut Department of Public Health or a listed contracted provider to confirm eligibility and locate the nearest screening site.",
       "cost": "Free for eligible participants, generally income at or below 250% federal poverty level and qualifying insurance gap/high deductible.",
       "website": "https://portal.ct.gov/dph/cedpp/connecticut-breast-and-cervical-cancer-early-detection-program",
-      "contact": "860-509-7804",
+      "contact": "860-509-7804; DPH-CEDPPFAX@ct.gov",
       "townsServed": [
         "Statewide (all of Connecticut)"
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-08",
-      "notes": "The current official page confirms free breast and cervical screening, diagnostic services and treatment referrals through contracted providers statewide. Eligibility varies by age, income and insurance status.",
-      "lastVerified": "2026-11-14",
-      "tags": "free health screening, mammogram, breast cancer screening, cervical cancer screening, pap test, hpv test, breast ultrasound, diagnostic services, uninsured, underinsured, income eligible, statewide",
+      "notes": "Free qualifying breast and cervical screening and diagnostic services are offered through contracted providers statewide. Age, income and insurance rules apply. The page's dollar-income chart is explicitly based on 2024 federal guidelines; ask the program for the current household threshold rather than treating that old chart as today's limit. Contact DPH or a contracted provider for local intake, appointments and accommodations.",
+      "lastVerified": "2026-12-12",
+      "tags": "breast cancer screening, cervical cancer screening, mammogram, pap test, diagnostic services, uninsured, underinsured, income eligible, statewide",
       "accessDetails": [
         "Free"
       ]
@@ -9180,20 +9822,20 @@
       "availability": "Available year-round through regional Workforce Development Boards. Current application, placement and worksite availability must be confirmed.",
       "cost": "The state page describes paid work experience and does not list a participant fee. Wages, hours and placement vary by program.",
       "website": "https://portal.ct.gov/dol/divisions/workforce-innovation-and-opportunity-act-wioa-administration-unit/ct-youth-employment-information",
-      "contact": "Ansonia region: The WorkPlace, 203-610-8500. State program contacts are listed on the official page.",
+      "contact": "Use the CTDOL regional Workforce Development Board links for the correct local program contact.",
       "submittedBy": "Village Notes Research",
-      "notes": "The Connecticut Department of Labor lists a year-round program that connects people ages 14-24 with work experience, paid jobs, job-readiness support and resume development through regional workforce boards. Ansonia is in The WorkPlace region. Applying does not guarantee eligibility, placement, hours or wages. Required documents, language access, disability accommodations, transportation and current openings must be confirmed.",
+      "notes": "Connecticut's year-round youth employment program offers paid work experience for ages 14-24 through regional Workforce Development Boards. Use the official board list to find the relevant program; regional rules, documents, wages, hours and placement availability vary. An application is not a job guarantee. Confirm local intake, transportation and accommodations with the board.",
       "registrationStatus": "Rolling / Ongoing",
       "servicesOffered": [
         "Youth Employment"
       ],
       "programYear": "Ongoing",
-      "lastVerified": "2026-11-28",
+      "lastVerified": "2026-12-12",
       "teenOpportunity": [
         "Paid Youth Employment",
         "Career Exploration"
       ],
-      "tags": "youth employment, paid work experience, job readiness, resume support, ages 14-24, workforce development board, the workplace, statewide, ansonia"
+      "tags": "youth employment, paid work experience, job readiness, ages 14-24, workforce development boards, statewide"
     },
     {
       "id": "rece3E9iViIofKAuP",
@@ -12055,7 +12697,7 @@
       "specificType": "Free eviction legal advice, self-help and form tools statewide. Full representation is limited to eligible tenants in currently covered towns or special qualifying groups.",
       "town": "Statewide advice and self-help; full representation is limited to currently listed towns and special eligibility groups. Ansonia is not in the current covered-town list.",
       "ages": "Connecticut tenants facing eviction or housing subsidy loss. Full representation depends on the current town list, household eligibility, case facts and program capacity.",
-      "availability": "Ansonia residents may use the hotline, self-help materials and form filler. The current site says full representation is temporarily unavailable for towns not listed, and Ansonia is not listed. Call for case-specific advice and rental-assistance referral.",
+      "availability": "Call intake to confirm representation eligibility. Conflicting town lists are published; advice or forms access is not a guarantee of a lawyer.",
       "cost": "Free legal representation for eligible tenants; not a rent-payment program.",
       "website": "https://evictionhelpct.org/",
       "contact": "1-800-559-1565",
@@ -12064,10 +12706,10 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-25",
-      "notes": "Representation is not guaranteed. The program checks location, income or special eligibility, case facts and capacity. The site offers an online form filler and an application route through Statewide Legal Services. Language access, disability accommodations, court costs, evening or weekend help and case follow-up should be confirmed for the individual matter.",
+      "notes": "Free advice and self-help remain available statewide; full representation depends on location, household criteria, case facts and capacity. The homepage contains two different covered-town lists. Bridgewater appears in the longer list but not the shorter list, so confirm its current representation eligibility through intake. Do not assume every Connecticut tenant qualifies. Existing Ansonia limitations remain subject to current intake confirmation.",
       "registrationStatus": "Rolling / Ongoing",
-      "lastVerified": "2026-11-29",
-      "tags": "eviction prevention, tenant legal help, right to counsel, housing subsidy, rental assistance referrals, free legal advice, court forms, text application, self help, ansonia, statewide",
+      "lastVerified": "2026-12-12",
+      "tags": "eviction prevention, tenant legal help, right to counsel, housing subsidy, legal advice, court forms, statewide",
       "accessDetails": [
         "Free"
       ]
@@ -15562,6 +16204,34 @@
       "tags": "center-based daycare, family resources, childcare, bristol"
     },
     {
+      "id": "recLruZyJru30pWgQ",
+      "name": "HRA VITA Free Income Tax Preparation",
+      "track": "Food & Basic Needs",
+      "category": "Legal/HR Resource",
+      "specificType": "IRS-certified volunteers prepare eligible tax returns, including Bristol households.",
+      "town": "Bristol",
+      "ages": "Individuals and families with total household income $71,000 or less in listed service towns.",
+      "hours": "By appointment; provider lists April 15, 2027 filing deadline.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "Free for eligible tax returns.",
+      "website": "https://www.hranbct.org/programs/financial/income-tax-assistance/",
+      "contact": "Appointments 860-356-2000; questions 860-826-2277",
+      "townsServed": [
+        "Bristol",
+        "Farmington",
+        "Meriden",
+        "New Britain",
+        "Plymouth",
+        "Wallingford",
+        "Vernon"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "In-person, appointment drop-off and secure virtual filing routes are offered. Bring identification, SSN/ITIN information and tax records; bank information is for direct deposit. Joint filers must both sign. Ask about no-bank-account options, missing documents, complex-return limits, site dates and accessibility.",
+      "lastVerified": "2026-12-12",
+      "tags": "vita, free tax preparation, earned income tax credit, bristol, appointment required"
+    },
+    {
       "id": "recufoHL0aNrSypVd",
       "name": "Hudson Country Montessori School",
       "track": "Family & Childcare",
@@ -15832,6 +16502,61 @@
       "notes": "Official provider/municipal source checked2026-11-26: https://www.ihspputnam.org/ihsp-diaper-bank-of-nect. County: Windham. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.",
       "lastVerified": "2026-11-26",
       "tags": "diapers, wipes, baby supplies, low income families, northeastern connecticut, putnam"
+    },
+    {
+      "id": "recacrFkJi7LfQ2kA",
+      "name": "Imagine Nation Mixed-Age Infant and Toddler Program",
+      "track": "Family & Childcare",
+      "category": "Infant Care",
+      "specificType": "Full-time mixed-age infant and toddler care with 2026-2027 registration forms.",
+      "town": "Bristol",
+      "address": "One Pleasant Street, Bristol, CT 06010",
+      "ages": "Children ages six weeks to under three years.",
+      "hours": "Full-time program; confirm daily hours with Early Learning School.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "Care4Kids accepted for eligible families. Listed $25 nonrefundable registration and $50 enrollment deposit; confirm infant tuition.",
+      "website": "https://www.imaginenation.org/preschool-registration",
+      "contact": "860-314-1400; kaylee.dupee@imaginenation.org",
+      "townsServed": [
+        "Bristol"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "Complete the registration packet and a current pediatric health assessment. Medication forms apply when needed. The preschool sliding scale should not be assumed to be infant tuition. Confirm openings, daily hours, accommodations and exact charges. The official FAQ says children with special needs are accepted and staff work with Birth to Three and the Bristol Board of Education. Families should discuss individual care needs and support capacity. FAQ: https://www.imaginenation.org/faqs",
+      "servicesOffered": [
+        "Infant Care",
+        "Toddler Care",
+        "Full-Day Childcare",
+        "Disability Support"
+      ],
+      "lastVerified": "2026-12-12",
+      "tags": "infant care, toddler care, care4kids, early learning, special needs childcare, bristol"
+    },
+    {
+      "id": "recHJ37FkeHiX8Gn2",
+      "name": "Imagine Nation School Readiness Preschool",
+      "track": "Family & Childcare",
+      "category": "Preschool / Pre-K",
+      "specificType": "School Readiness preschool with income-based tuition and 2026-2027 registration materials.",
+      "town": "Bristol",
+      "address": "One Pleasant Street, Bristol, CT 06010",
+      "ages": "Children ages 3-5; Bristol and out-of-town residents.",
+      "hours": "Year-round program; confirm daily schedule.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "Preschool sliding scale based on household size and gross income; Care4Kids accepted when eligible.",
+      "website": "https://www.imaginenation.org/preschool-registration",
+      "contact": "860-314-1400; kaylee.dupee@imaginenation.org",
+      "townsServed": [
+        "Bristol"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "This preschool serves a different age group from the mixed-age infant room. A registration packet and current health assessment are required. Ask about seats, deposits, specific tuition and accommodation needs before enrolling.",
+      "servicesOffered": [
+        "Preschool / Pre-K"
+      ],
+      "lastVerified": "2026-12-12",
+      "tags": "preschool, pre k, school readiness, sliding scale, care4kids, bristol"
     },
     {
       "id": "recsRVeUDZWf9Re7A",
@@ -16504,6 +17229,33 @@
       "tags": "home daycare licensed, childcare, hartford"
     },
     {
+      "id": "reclGKNuKPSqU86K5",
+      "name": "Jessica's Pet Sitting",
+      "track": "Pet Care & Resources",
+      "category": "Pet Sitting (In-Home)",
+      "specificType": "Paid in-home pet visits, overnight sitting and short dog walks in Bristol and Plainville.",
+      "town": "Bristol",
+      "ages": "Pet owners in Bristol, Plainville and surrounding areas; non-smoking homes only.",
+      "hours": "By booking; allow up to 72 hours for replies.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "20-minute drop-in $20; 30-minute $30; in-home overnight $75/12 hours. Extra pets, distance, holidays and short notice add fees.",
+      "website": "https://www.jessicaspetsitting.com/services",
+      "contact": "860-322-6181 call/text; J.PetsCT@gmail.com",
+      "townsServed": [
+        "Bristol",
+        "Plainville"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "A first meet-and-greet is required. Overnight dogs must be at least 18 months, house-trained and non-destructive. Prices start with one animal within the normal radius. Confirm availability, pet eligibility, home-access arrangements and total charges.",
+      "servicesOffered": [
+        "Pet Sitting (In-Home)",
+        "Dog Walking"
+      ],
+      "lastVerified": "2026-12-12",
+      "tags": "pet sitting, dog walking, overnight care, paid pet care, bristol, plainville"
+    },
+    {
       "id": "recbKrUwAP9tyRxCw",
       "name": "Jissel Hernandez-Batista Family Child Care Home",
       "track": "Family & Childcare",
@@ -17070,12 +17822,35 @@
       "specificType": "Volunteer feeding information and peer support, local and virtual meetings. Babies and nursing children welcome; not clinical medical treatment.",
       "town": "Statewide",
       "cost": "Meetings and accredited-volunteer assistance free; optional membership/donations separate.",
-      "website": "https://www.lllct.org/",
-      "contact": "860-222-0990; help@lllct.org; Spanish ayuda@lllct.org",
+      "website": "https://www.lllct.org/local-support",
+      "contact": "help@LLLct.org; use the official local-group or virtual-meeting links",
       "submittedBy": "Village Notes Research",
-      "notes": "Official homepage checked. Direct contact offered, Spanish resources linked. Current meeting dates and space not confirmed. Address/ID/phone/internet/bank requirements, children accompanying beyond stated policy, tonight/weekend timing, paperwork assistance and no-capacity alternatives unknown. Confirm accommodations, languages and transit before attending.",
-      "lastVerified": "2026-11-26",
-      "tags": "breastfeeding support, lactation, parent support, virtual meetings, spanish, statewide"
+      "notes": "Local groups and a virtual-meeting calendar are linked on the Connecticut support page. Woodbury is the listed Litchfield County group; a dedicated Bridgewater meeting is not listed. Meetings and accredited-volunteer assistance have no charge, and babies and nursing children are welcome. Contact help@LLLct.org for support or use the current virtual calendar. This is volunteer peer support, not a clinical service. Individual meeting dates, technology requirements, languages and accommodations need confirmation.",
+      "lastVerified": "2026-12-12",
+      "tags": "breastfeeding support, lactation, parent support, free peer support, virtual meetings, statewide"
+    },
+    {
+      "id": "rec0Tt21CBxW6QJjS",
+      "name": "LaCava's Mobile Veterinary Service",
+      "track": "Pet Care & Resources",
+      "category": "Mobile Veterinary Service",
+      "specificType": "Veterinary home visits for well visits, preventive care, diagnostics, quality-of-life assessments and end-of-life care.",
+      "town": "Brookfield-based mobile veterinary visits; Brookfield and Bridgewater explicitly served",
+      "ages": "Pets in the published Western Connecticut service area; confirm species and individual needs.",
+      "hours": "Monday-Thursday 9 a.m.-5 p.m.; Friday limited hours; Saturday and Sunday closed.",
+      "availability": "Contact the provider to confirm current access and availability.",
+      "cost": "Cost or applicable fees are not confirmed.",
+      "website": "https://lacavamobilevet.com/",
+      "contact": "203-417-1744; call or text for an appointment",
+      "townsServed": [
+        "Bridgewater",
+        "Brookfield"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "Brookfield and Bridgewater are explicitly included in the provider's routine service towns. The practice generally does not travel more than 20 miles beyond Brookfield Center and does not serve New York. Monday-Thursday 9 a.m.-5 p.m.; limited Friday hours; closed weekends. Fees, appointment capacity, emergency response and home-access requirements must be confirmed before booking.",
+      "lastVerified": "2026-12-12",
+      "tags": "mobile veterinarian, veterinary home visits, preventive care, diagnostics, end of life pet care, bridgewater, brookfield"
     },
     {
       "id": "recLquDkqjjgOyFF3",
@@ -18463,6 +19238,32 @@
       "tags": "magnet / specialty school, teen resources, high school, groton"
     },
     {
+      "id": "recIaPQyLCkqwgjgl",
+      "name": "Marta's Vineyard Canine Resort Dog Daycare",
+      "track": "Pet Care & Resources",
+      "category": "Dog Daycare",
+      "specificType": "Social playdate or personalized dog daycare by appointment in Brookfield.",
+      "town": "Brookfield",
+      "address": "519 Federal Road, Brookfield, CT 06804",
+      "ages": "Dogs suited to either social play or individual staff attention; provider assessment needed.",
+      "hours": "Monday-Sunday by appointment.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "Full day $38; half day $27; two hours $18. Packages also listed; confirm total charges.",
+      "website": "https://martasvineyard.com/doggie-daycare",
+      "contact": "203-775-4404; martasvineyardcr@gmail.com",
+      "townsServed": [
+        "Brookfield"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "The provider offers different formats for dogs who enjoy other dogs and those who prefer people. Confirm vaccine records, temperament requirements, booking, drop-off windows, current capacity and cancellation terms before arranging care.",
+      "servicesOffered": [
+        "Dog Daycare"
+      ],
+      "lastVerified": "2026-12-12",
+      "tags": "dog daycare, personalized pet care, paid pet care, brookfield"
+    },
+    {
       "id": "recwrDw1ZIojbjXo4",
       "name": "Marvin Children's Center",
       "track": "Family & Childcare",
@@ -18828,6 +19629,29 @@
       "notes": "Official source reviewed November 25, 2026. Apply through Sound Communities/Norwalk Housing Authority, 24.5 Monroe Street, Norwalk, or published email. Household occupancy rules, pets and unit accessibility require confirmation.",
       "lastVerified": "2026-11-25",
       "tags": "affordable housing, waitlist, family housing, income limits, norwalk"
+    },
+    {
+      "id": "rec4acIEF5OFNesir",
+      "name": "Meals for Neighbors Food Pantry and Community Supper",
+      "track": "Food & Basic Needs",
+      "category": "Community Meals / Soup Kitchen",
+      "specificType": "Free evening meals and choice-based grocery pantry at the Faith Lutheran Annex.",
+      "town": "Bristol",
+      "address": "27 Judd Street, Bristol, CT 06010",
+      "ages": "People facing food insecurity in greater Bristol. Meals welcome everyone without conditions.",
+      "hours": "Hot meals Monday-Wednesday 4:30 PM; pantry Tuesday-Thursday 10-10:30 AM.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "Free meals and groceries.",
+      "website": "https://faithbristolct.org/mfn/",
+      "contact": "860-589-7744; mealsforneighborsbristol@gmail.com; church office 860-583-5809",
+      "townsServed": [
+        "Bristol"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "The food site is the former Zion Lutheran Church at Judd Street. Pantry document rules, stock, accessibility and takeout options are not stated. Ask the provider about those details. Clothing donations go to 1125 Stafford Avenue, not the meal site.",
+      "lastVerified": "2026-12-12",
+      "tags": "food pantry, free meals, soup kitchen, evening food, bristol"
     },
     {
       "id": "recZuffvoutN22jL3",
@@ -21326,6 +22150,29 @@
       "tags": "preschool / pre-k, childcare, new london"
     },
     {
+      "id": "reciwHXwCgA38RbsY",
+      "name": "New Milford Counseling Center: Maternal Mental Health",
+      "track": "Family & Childcare",
+      "category": "Perinatal Mental Health",
+      "specificType": "Maternal mental health counseling offered in person in New Milford and online throughout Connecticut.",
+      "town": "New Milford and online throughout Connecticut",
+      "address": "41 South Main Street, New Milford, CT 06776",
+      "ages": "Women seeking mental health support during pregnancy, postpartum or other stages of parenting.",
+      "availability": "Contact the provider to confirm current access and availability.",
+      "cost": "A free consultation is advertised; ongoing counseling fees and insurance terms need confirmation.",
+      "website": "https://www.newmilfordcounselingcenter.com/counseling-services/maternal-mental-health/",
+      "contact": "860-740-2228 ext. 1; rebecca@nmccct.com",
+      "townsServed": [
+        "Statewide (all of Connecticut)",
+        "New Milford"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "Contact the practice to request an appointment. Current openings, treatment fees, insurance participation, age eligibility, referrals, languages and accommodations must be confirmed. A free consultation is advertised; this does not mean ongoing counseling is free. This listing is for appointment-based counseling.",
+      "lastVerified": "2026-12-12",
+      "tags": "maternal mental health, perinatal mental health, postpartum support, counseling, telehealth, connecticut"
+    },
+    {
       "id": "recMP3V8uUzKzS7tf",
       "name": "New Opportunities Meals on Wheels",
       "track": "Elder Care",
@@ -22163,10 +23010,10 @@
       "address": "99 Farmington Ave, Bristol, CT 06010",
       "website": "https://onceuponachild.com/locations/bristol-ct/",
       "contact": "860-584-8131",
-      "notes": "Provider/official source reviewed October 14 2026. Buys and sells used children's clothing, shoes, toys and baby gear. Address and phone confirmed against the Google business listing 2026-10-31.",
-      "lastVerified": "2026-10-31",
+      "notes": "Buys and sells gently used children's clothing, shoes, toys, furniture and baby gear. The Bristol store page offers cash for accepted items with no appointment needed. Not every item is accepted; ask about safety, condition, accepted brands, buying hours and current stock. This is a year-round resale store, not a verified seasonal consignment event.",
+      "lastVerified": "2026-12-12",
       "shoppingType": "Children's Resale / Consignment",
-      "tags": "children s resale / consignment, secondhand shopping, kids clothing, baby gear, bristol"
+      "tags": "children resale, baby gear, kids clothing, cash for accepted items, no appointment, bristol"
     },
     {
       "id": "recGMQVeh3TNfVGBc",
@@ -22928,6 +23775,33 @@
       "notes": "Official source checked November 25, 2026: https://p2phelps.org/get-help/. Appointment required; assistance/funds not guaranteed. Detailed language availability, disability accommodations, fees and intake must be confirmed where unknown. Existing closest category used; no new categories created.",
       "lastVerified": "2026-11-25",
       "tags": "food assistance, clothing, diapers, basic needs, emergency financial help"
+    },
+    {
+      "id": "recdykhmMcPw58I2E",
+      "name": "Pet Hotel CT: Boarding and Pet Pickup",
+      "track": "Pet Care & Resources",
+      "category": "Pet Boarding",
+      "specificType": "Paid boarding in the provider's Bridgewater home, with pet pickup and drop-off available for an additional charge.",
+      "town": "Bridgewater",
+      "address": "179 Clatter Valley Road, Bridgewater, CT 06752",
+      "ages": "Dogs and cats; ask about other animals and individual care needs.",
+      "availability": "Contact to confirm booking and pickup capacity. Posted rates are not a reservation or availability guarantee.",
+      "cost": "Posted dog rates: $50/day for first two days, then $40/day; cats $25/day. Holiday/additional-pet rates differ. Pickup/drop-off $20 each way up to 20 miles; confirm quote.",
+      "website": "https://www.pethotelct.com/",
+      "contact": "312-509-5897; call, text or WhatsApp Lorraine",
+      "townsServed": [
+        "Bridgewater"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "The provider accepts social, non-aggressive dogs with current rabies and distemper-parvovirus vaccination records on file before their first stay. Owners supply food. Payment is due on arrival; cash or personal checks are accepted. Cancellation notice is required 72 hours ahead, otherwise a two-day charge applies. Ask about dates, space, species-specific requirements, accessibility and travel arrangements before booking. Policies: https://www.pethotelct.com/policies/payment-cancellations-the-fine-print/ . Contact: https://www.pethotelct.com/contact/contact-and-location-information/ .",
+      "servicesOffered": [
+        "Pet Boarding",
+        "Pet Transportation",
+        "Overnight Pet Care"
+      ],
+      "lastVerified": "2026-12-12",
+      "tags": "pet boarding, overnight pet care, dogs, cats, pet pickup, pet transportation, bridgewater"
     },
     {
       "id": "rec5i9PuE7aDvO6Iu",
@@ -23743,6 +24617,29 @@
       "tags": "veterinary bills, emergency vet, pet financial assistance, urgent care grants"
     },
     {
+      "id": "recckTXHtijRvURsy",
+      "name": "Region 12 Child Find and School Therapy Access",
+      "track": "Family & Childcare",
+      "category": "Pediatric Therapy (OT/PT/Speech)",
+      "specificType": "School-based speech, occupational and physical therapy services and Child Find evaluation information through Regional School District 12.",
+      "town": "Regional School District 12: Bridgewater, Roxbury and Washington",
+      "ages": "Children and students with potential special education needs; Child Find responsibilities cover birth through age 21.",
+      "availability": "Contact the provider to confirm current access and availability.",
+      "cost": "Cost or applicable fees are not confirmed.",
+      "website": "https://www.region-12.org/central-office/pupil-personnel-department",
+      "contact": "Pupil Personnel Office: 860-868-6100",
+      "townsServed": [
+        "Bridgewater",
+        "Roxbury",
+        "Washington"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "District therapists work across all four schools and support assessments and school functioning. These are education-related services, subject to individual evaluation, rather than an open outpatient clinic. Parents of children age three or older not enrolled in district schools may contact the Pupil Personnel Office about developmental concerns. Children under three may qualify through Connecticut Birth to Three. Ask about evaluation steps, documentation, timelines, interpreter access and transportation.",
+      "lastVerified": "2026-12-12",
+      "tags": "child find, special education, school therapy, speech therapy, occupational therapy, physical therapy, developmental evaluation, bridgewater"
+    },
+    {
       "id": "recZ2xTknQLsyvopz",
       "name": "Region 12 REACH Preschool",
       "track": "Family & Childcare",
@@ -23760,6 +24657,31 @@
       "notes": "Regional developmental preschool with half-day or extended-day options. Use the district enrollment portal and ask about eligibility, evaluation, peer enrollment, transportation and current space. Location is in Washington, not Bridgewater.",
       "lastVerified": "2026-12-05",
       "tags": "preschool, pre-k, developmental preschool, early childhood special education, bridgewater, roxbury, washington"
+    },
+    {
+      "id": "recNsill7Nd8d19MG",
+      "name": "Regional Animal Control: Bridgewater and Neighboring Towns",
+      "track": "Pet Care & Resources",
+      "category": "Lost & Found Pet Services",
+      "specificType": "Regional municipal animal control serves Bridgewater, Brookfield, New Milford, Roxbury and Sherman.",
+      "town": "Bridgewater, Brookfield, New Milford, Roxbury and Sherman",
+      "ages": "Residents with domestic animal welfare and animal-control concerns.",
+      "availability": "Contact the provider to confirm current access and availability.",
+      "cost": "Cost or applicable fees are not confirmed.",
+      "website": "https://www.bridgewater-ct.gov/1429/Animal-Control",
+      "contact": "Cynthia Wilcox, 860-354-2138",
+      "townsServed": [
+        "Bridgewater",
+        "Brookfield",
+        "New Milford",
+        "Roxbury",
+        "Sherman"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "The town names the regional officer and direct phone for domestic animal welfare and rabies enforcement. Contact the officer to report a lost or found pet and confirm the reporting process. Response hours, shelter intake, fees, transport and after-hours response are not published. The Connecticut Humane Society advises contacting local animal control about lost and found domestic pets: https://cthumane.org/lost-found-pets/.",
+      "lastVerified": "2026-12-12",
+      "tags": "animal control, lost pets, found pets, domestic animal welfare, bridgewater, brookfield, new milford, roxbury, sherman"
     },
     {
       "id": "recXkcKl6RfDxLL8f",
@@ -24034,6 +24956,32 @@
         "Cats"
       ],
       "tags": "pet food assistance, pet services, pet food, ridgefield"
+    },
+    {
+      "id": "rec6cVF4FZPFF9LFu",
+      "name": "Roberts Property Park Off-Leash Dog Park",
+      "track": "Pet Care & Resources",
+      "category": "Dog Park",
+      "specificType": "Municipal park with an off-leash dog area, walking trail and passive recreation space.",
+      "town": "Bristol",
+      "address": "416 Perkins Street, Bristol, CT 06010",
+      "ages": "Dog owners and park visitors.",
+      "hours": "Dawn to 10 PM.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "Admission or permit charges are not stated on the facility page.",
+      "website": "https://bristolct.myrec.com/info/facilities/details.aspx?FacilityID=14060",
+      "contact": "860-584-6160; parksandrecreation@bristolct.gov",
+      "townsServed": [
+        "Bristol"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "The city facility page lists the park as open. Confirm current dog-area rules, permits, accessibility and temporary closures with Parks and Recreation. No reservation or immediate access guarantee is implied.",
+      "servicesOffered": [
+        "Dog Park"
+      ],
+      "lastVerified": "2026-12-12",
+      "tags": "dog park, off leash, walking trail, bristol"
     },
     {
       "id": "recMRcLwP5GxSPrEo",
@@ -25469,6 +26417,29 @@
       "tags": "center-based daycare, childcare, bridgeport"
     },
     {
+      "id": "recDiw9kZgGVXxLSV",
+      "name": "St. Paul Catholic High School",
+      "track": "Teens & High School",
+      "category": "High School (Private)",
+      "specificType": "Private Catholic high school in Bristol with admissions and family inquiry routes.",
+      "town": "Bristol",
+      "address": "1001 Stafford Avenue, Bristol, CT 06010",
+      "ages": "High-school applicants and families.",
+      "hours": "Standard office weekdays 7 AM-3 PM; summer 9 AM-1 PM.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "Tuition school; confirm current tuition, financial aid and application fees.",
+      "website": "https://spchs.com/contact-us",
+      "contact": "860-584-0911; official contact form on school website.",
+      "townsServed": [
+        "Bristol"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "The official site provides admissions, transfer and financial-aid information. Contact admissions about application dates, requirements, transportation and accommodations. An inquiry does not establish admission or aid.",
+      "lastVerified": "2026-12-12",
+      "tags": "private high school, catholic school, admissions, financial aid inquiry, bristol"
+    },
+    {
       "id": "recFDQcO3NS2QIXYQ",
       "name": "St. Paul's Child Development Center",
       "track": "Family & Childcare",
@@ -26721,12 +27692,13 @@
       "specificType": "Family-focused secondhand shopping",
       "town": "Darien",
       "address": "282 Tokeneke Rd, Darien, CT 06820",
+      "hours": "Posted store hours: Tuesday-Saturday 10 a.m.-4 p.m.; closed Sunday-Monday. Confirm holiday changes.",
       "website": "https://www.thechildrensattic.com/",
       "contact": "203-655-4192",
-      "notes": "Provider/official source reviewed October 14 2026. Children's consignment clothing, toys and youth sports items. Address and phone confirmed against the Google business listing 2026-10-31 (listing shows no hours).",
-      "lastVerified": "2026-10-31",
+      "notes": "The provider describes a family-owned children's consignment shop carrying clothing, toys, decor and youth sports equipment, plus some new items. Consignments require an appointment; the page lists up to twenty items, accepted 10:30 a.m.-3 p.m. on the appointment day. Confirm current acceptance and hours because an old special-closure announcement remains on the page.",
+      "lastVerified": "2026-12-12",
       "shoppingType": "Children's Resale / Consignment",
-      "tags": "children s resale / consignment, secondhand shopping, kids clothing, baby gear, darien"
+      "tags": "children's consignment, kids clothing, toys, youth sports equipment, secondhand shopping, darien"
     },
     {
       "id": "recDrXi2MkgXatfLh",
@@ -26874,6 +27846,32 @@
       "notes": "Official program source checked. Email-based application follow-up; provider requests5–7business days processing. Peer support, not assumed individual therapy. Exact site placement, ID/address/bank requirements, phone/internet alternatives, siblings, evening/weekend meetings, paperwork help, no-seat alternatives, transit and accommodations unknown. No dated teen event claimed, scheduleTBD.",
       "lastVerified": "2026-11-26",
       "tags": "grief support, bereavement, children, teens, family support, free, statewide"
+    },
+    {
+      "id": "recsJZxXCREMy5yBl",
+      "name": "The Dog Walkerer",
+      "track": "Pet Care & Resources",
+      "category": "Dog Walking",
+      "specificType": "Dog walking and pet sitting with a Bristol professional association profile linked by the provider.",
+      "town": "Bristol",
+      "ages": "Dog owners; provider advertises work with powerful breeds and special-needs dogs.",
+      "hours": "Arrange directly with provider.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "Paid service; current prices are not published on the checked page.",
+      "website": "https://www.thedogwalkerer.org/",
+      "contact": "860-462-1175; info@thedogwalkerer.org",
+      "townsServed": [
+        "Bristol"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "The provider describes structured walks and pet sitting and links its Bristol profile. Confirm the exact service radius, pricing, availability, dog needs and home-access arrangements directly. Insurance, bonding and first-aid statements are provider claims, not independently certified here.",
+      "servicesOffered": [
+        "Dog Walking",
+        "Pet Sitting (In-Home)"
+      ],
+      "lastVerified": "2026-12-12",
+      "tags": "dog walking, pet sitting, paid pet care, bristol"
     },
     {
       "id": "rec4uYA26x0B3HyTc",
@@ -28934,6 +29932,33 @@
       "tags": "veterinary care, pet services, dental care, norwalk"
     },
     {
+      "id": "recCHGefMl5Mo8rTe",
+      "name": "VCA Bristol Animal Hospital Pet Loss Support",
+      "track": "Pet Care & Resources",
+      "category": "Pet Loss & Grief Support",
+      "specificType": "Veterinary staff support for clients facing pet illness or loss, with referrals when needed.",
+      "town": "Bristol",
+      "address": "865 Terryville Avenue, Bristol, CT 06010",
+      "ages": "Clients managing a pet's serious illness or loss.",
+      "hours": "Mon-Fri 8 AM-6 PM; Sat 8 AM-1 PM; closed Sunday.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "Support fees are not stated; veterinary care may have separate charges.",
+      "website": "https://vcahospitals.com/bristol/services/primary-care/pet-loss-support",
+      "contact": "860-583-4641",
+      "townsServed": [
+        "Bristol"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "Staff discuss treatment choices and caring for a sick pet and may refer clients to a pet-loss support group. The page does not advertise a recurring Bristol group or licensed mental-health counseling. Call for access and referral details. The hospital also lists appointment-based microchipping: https://vcahospitals.com/bristol/services/preventive-care/microchipping. Confirm price, chip registration and appointment requirements. No free public vaccination event is confirmed.",
+      "servicesOffered": [
+        "Pet Loss & Grief Support",
+        "Vaccination & Microchip Clinic"
+      ],
+      "lastVerified": "2026-12-12",
+      "tags": "pet loss, grief support, microchipping, veterinary care, bristol"
+    },
+    {
       "id": "recgU4SlZFYl6h0rz",
       "name": "VCA Shoreline Veterinary Referral and Emergency Center",
       "track": "Pet Care & Resources",
@@ -28995,6 +30020,32 @@
       ],
       "lastVerified": "2026-08-31",
       "tags": "emergency veterinary care, pet services, norwalk"
+    },
+    {
+      "id": "recvOTvA1pJ1WXCU2",
+      "name": "VCA Veterinary Specialists of CT: Pet Loss Support Group",
+      "track": "Pet Care & Resources",
+      "category": "Pet Loss & Grief Support",
+      "specificType": "Free monthly pet-loss peer support group; limited to ten people and pre-registration requested.",
+      "town": "West Hartford",
+      "address": "993 North Main Street, West Hartford, CT 06117",
+      "ages": "Adults over 18 experiencing the loss of a pet.",
+      "hours": "Second Thursday of each month, 6:30 p.m.; confirm the specific meeting before attending.",
+      "availability": "Pre-registration requested; maximum ten people. Next meeting and available space require confirmation.",
+      "cost": "No attendance charge; optional donations.",
+      "website": "https://vcahospitals.com/veterinary-specialists-ct/primary/services/primary-care/pet-loss-support",
+      "contact": "860-236-3273; call to pre-register",
+      "townsServed": [
+        "West Hartford"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "The provider lists the second Thursday of each month at 6:30 p.m. in its hospital conference room. Call to confirm the next meeting, space and attendance requirements before traveling. Donations are optional. Transportation, language assistance, disability access and remote attendance are not confirmed. Hospital opening hours do not establish group availability.",
+      "servicesOffered": [
+        "Pet Loss & Grief Support"
+      ],
+      "lastVerified": "2026-12-12",
+      "tags": "pet loss, pet grief, bereavement support, free support group, adults, west hartford"
     },
     {
       "id": "recnJLqYoyKEujyRA",
@@ -29881,6 +30932,46 @@
       "notes": "Official source checked November 25, 2026: https://waterburyyouthservices.org/chap/. Not general open youth housing. Current capacity unknown; confirm duration and benefits. Language/accessibility, documents, denial alternatives, evening/weekend availability and coordination unknown unless explicitly stated. Closest existing category used; no new categories.",
       "lastVerified": "2026-11-25",
       "tags": "former foster youth, young adults, transition support, life skills, case management"
+    },
+    {
+      "id": "rec47KdLm6uHh0OiO",
+      "name": "WCMHN Danbury: Adult Mental Health and Addiction Intake",
+      "track": "Health & Dental",
+      "category": "Disability & Accessibility Services",
+      "specificType": "Licensed-clinician intake assessment and outpatient behavioral health and addiction services for people eligible for DMHAS care.",
+      "town": "Danbury service area including Bridgewater",
+      "availability": "Contact provider to confirm current access and capacity.",
+      "cost": "Confirm program-specific costs and eligibility.",
+      "website": "https://portal.ct.gov/DMHAS/WCMHN/Agency-Files/WCMHN-Danbury",
+      "contact": "203-448-3200",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "Bridgewater is explicitly in the Danbury service area. Intake clinicians assess needs and eligibility before program admission. Outpatient services may include assessment, therapy, medication monitoring and case management. No one is denied for inability to pay; confirm individual coverage and eligibility. Appointment capacity, documents, referral requirements, transport and accommodations need confirmation. This adult intake is separate from Young Adult Services.",
+      "lastVerified": "2026-12-12",
+      "tags": "mental health, addiction services, clinical intake, outpatient therapy, case management, bridgewater, danbury"
+    },
+    {
+      "id": "reczB6Zoh1Bj0pgS5",
+      "name": "WCMHN Danbury: Young Adult Mental Health Services",
+      "track": "Teens & High School",
+      "category": "Teen Program",
+      "specificType": "Clinical young-adult behavioral health support, including therapy, case management and independent-living skills, subject to intake assessment.",
+      "town": "Danbury service area, explicitly including Bridgewater",
+      "address": "78 Triangle Street, Building I-4, Danbury, CT 06810",
+      "ages": "Young Adult Services clients age 25 and under who meet DMHAS eligibility; confirm minimum age and individual admission criteria.",
+      "availability": "Intake assessment required. A general service description does not confirm acceptance or an available appointment.",
+      "cost": "The state says inability to pay will not cause denial. Confirm individual coverage, fees and admission eligibility.",
+      "website": "https://portal.ct.gov/DMHAS/WCMHN/Agency-Files/WCMHN-Danbury",
+      "contact": "203-448-3200; request intake eligibility information",
+      "townsServed": [
+        "Bridgewater",
+        "Danbury"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "The official service-area list explicitly includes Bridgewater. Licensed clinicians assess applicants and assign eligible people to the appropriate level of care. Young Adult Services may include individual, group and family treatment, psychosocial skill development, outreach and rehabilitation. This is a clinical program, not a general youth recreation group. No one is denied service for inability to pay; Medicaid and Medicare are accepted. Individual fees, appointment availability, referral steps, documents, transport and accommodations need confirmation.",
+      "lastVerified": "2026-12-12",
+      "tags": "young adult mental health, behavioral health, therapy, case management, independent living skills, dmhas, danbury, bridgewater"
     },
     {
       "id": "recnbSRRy0xAIz8X8",
@@ -31177,6 +32268,32 @@
       ],
       "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, bethel"
+    },
+    {
+      "id": "recypUet4AzweoiaW",
+      "name": "YMCA Greenknoll School Age Care",
+      "track": "Family & Childcare",
+      "category": "Before/After School Care",
+      "specificType": "Before and after school care with homework help and recreation for school-age children.",
+      "town": "Brookfield",
+      "ages": "Children entering kindergarten through age 12, serving Brookfield and Danbury schools.",
+      "hours": "Monday-Friday 7:30 AM-6 PM full-day window; ask about school-day schedules.",
+      "availability": "Contact provider for current capacity and intake.",
+      "cost": "Current tuition must be confirmed. The page's fee and scholarship tables are labeled 2025-2026.",
+      "website": "https://regionalymca.org/programs/child-care-programs/school-age-care/greenknoll-childrens-center/",
+      "contact": "203-775-4444 ext. 103; sturner@regionalymca.org",
+      "townsServed": [
+        "Brookfield",
+        "Danbury"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-12",
+      "notes": "YMCA membership is not required. Brookfield school buses serve the program; Danbury families provide their own transportation. Registration and current health/immunization forms are required; medication and individual-care forms apply when needed. Ask about current-year fees, spaces, closures and assistance.",
+      "servicesOffered": [
+        "Before- and After-School Care"
+      ],
+      "lastVerified": "2026-12-12",
+      "tags": "before school, after school, childcare, homework help, brookfield, danbury"
     },
     {
       "id": "recWA4n84NhSYX0PH",
