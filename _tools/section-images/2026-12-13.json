@@ -1,0 +1,29 @@
+{
+  "outdir": "assets/blog/2026-12-13",
+  "sections": [
+    {
+      "platform": "Claude",
+      "accent": "#d97757",
+      "icon": "doc_stack",
+      "label": "Thumbs Up or Down on a Claude Reply"
+    },
+    {
+      "platform": "ChatGPT",
+      "accent": "#10a37f",
+      "icon": "doc_stack",
+      "label": "Thumbs Up or Down in ChatGPT"
+    },
+    {
+      "platform": "Copilot",
+      "accent": "#2e7df6",
+      "icon": "doc_stack",
+      "label": "Feedback on Copilot in Microsoft 365 Apps"
+    },
+    {
+      "platform": "Gemini",
+      "accent": "#9168e8",
+      "icon": "doc_stack",
+      "label": "Rate a Gemini Response"
+    }
+  ]
+}
