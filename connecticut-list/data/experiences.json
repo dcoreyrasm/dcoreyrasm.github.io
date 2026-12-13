@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T18:24:12.846Z",
-  "count": 482,
+  "generated": "2026-12-13T18:28:15.919Z",
+  "count": 479,
   "regions": [
     "Central CT",
     "Connecticut Shoreline",
@@ -96,6 +96,7 @@
     "Monroe",
     "Montville",
     "Moodus",
+    "Multiple towns",
     "Multiple towns (Wolcott to Cornwall)",
     "Mystic",
     "Naugatuck",
@@ -177,7 +178,6 @@
     "Windsor",
     "Windsor Locks",
     "Winsted",
-    "Woodbridge",
     "Woodbury",
     "Woodstock"
   ],
@@ -437,6 +437,20 @@
       "tryThis": "Find the strangest or most unexpected timepiece in the galleries and learn what problem its design was meant to solve.",
       "dateAdded": "2026-09-17",
       "slug": "american-clock-and-watch-museum"
+    },
+    {
+      "name": "American Legion and Peoples State Forest Trails",
+      "town": "Barkhamsted",
+      "region": "Litchfield Hills",
+      "categories": [
+        "Longer Hikes",
+        "Parks & Preserves",
+        "Scenic Views"
+      ],
+      "whyGo": "A 14-mile trail network with cliffs, waterfalls and river valley views.",
+      "officialWebsite": "https://ctwoodlands.org/trails/american-legion-and-peoples-state-forest-trails/",
+      "dateAdded": "2026-12-13",
+      "slug": "american-legion-and-peoples-state-forest-trails"
     },
     {
       "name": "American Mural Project Five-Story Art Visit",
@@ -1182,19 +1196,6 @@
       "slug": "branford-river-spa-couples-massage-experience"
     },
     {
-      "name": "Branford Shop, Sip & Stroll 2026",
-      "town": "Branford",
-      "categories": [
-        "Festivals & Events"
-      ],
-      "officialWebsite": "https://branfordarts.org/event/shop-sip-stroll-at-the-baca-gallery-thursday-12-10/",
-      "address": "1004 Main Street, Branford, CT 06405",
-      "notes": "Source: user-provided @grub.couple December events screenshot.",
-      "dateAdded": "2026-11-28",
-      "eventStart": "2026-12-10",
-      "slug": "branford-shop-sip-and-stroll-2026"
-    },
-    {
       "name": "Breakfast with Santa at the Marriott Hartford 2026",
       "town": "Hartford",
       "categories": [
@@ -1325,18 +1326,6 @@
       "notes": "Current posted hours through September 7 are Monday-Friday 8 AM-5 PM and Saturday 8 AM-3 PM, closed Sunday. Seasonal hours may change after September 7, so check the farm's official site or call before driving out.",
       "dateAdded": "2026-09-07",
       "slug": "buells-orchard-fall-apple-picking-and-cider-donuts"
-    },
-    {
-      "name": "Buoy Tree Lighting Ceremony at Lisman Landing 2026",
-      "town": "Milford",
-      "categories": [
-        "Festivals & Events"
-      ],
-      "officialWebsite": "https://milfordarts.org/event/buoy-tree-lighting-ceremony-2/",
-      "notes": "Source: user-provided @grub.couple December events screenshot.",
-      "dateAdded": "2026-11-28",
-      "eventStart": "2026-12-06",
-      "slug": "buoy-tree-lighting-ceremony-at-lisman-landing-2026"
     },
     {
       "name": "Butler-McCook House & Victorian Garden",
@@ -2163,7 +2152,7 @@
         "Date Night"
       ],
       "bestTime": "Winter",
-      "officialWebsite": "https://www.ct-trolley.org/visitor-s-guide",
+      "officialWebsite": "https://www.ct-trolley.org/visitors-guide",
       "address": "58 North Road, East Windsor, CT",
       "notes": "2026 Winterfest appears in official museum season list; exact 2026 dates and ticket slots unverified because detailed page shows 2025 schedule. Historic trolley car access varies; call museum for accessibility needs. Do not reuse prior-year hours or ticket rates.",
       "dateAdded": "2026-08-17",
@@ -2556,18 +2545,6 @@
       "address": "40 Bridgeport Ave, Milford, CT 06460",
       "dateAdded": "2026-08-21",
       "slug": "dockside-brewery-and-waterfront-biergarten"
-    },
-    {
-      "name": "Downtown Mystic Holiday Stroll 2026",
-      "town": "Mystic",
-      "categories": [
-        "Festivals & Events"
-      ],
-      "officialWebsite": "https://business.mysticchamber.org/holiday-happenings",
-      "notes": "Source: user-provided @grub.couple December events screenshot.",
-      "dateAdded": "2026-11-28",
-      "eventStart": "2026-12-08",
-      "slug": "downtown-mystic-holiday-stroll-2026"
     },
     {
       "name": "Earthplace Craft & Sip Basket Weaving Date Night",
@@ -3035,18 +3012,6 @@
       "slug": "fenwick-golf-course"
     },
     {
-      "name": "Festival of Lights at Olde Mistick Village 2026",
-      "town": "Mystic",
-      "categories": [
-        "Festivals & Events"
-      ],
-      "officialWebsite": "https://oldemistickvillage.com/new-england-christmas-villages-markets/",
-      "notes": "Source: user-provided @grub.couple December events screenshot.",
-      "dateAdded": "2026-11-28",
-      "eventStart": "2026-12-11",
-      "slug": "festival-of-lights-at-olde-mistick-village-2026"
-    },
-    {
       "name": "Floral Notes Farm Flower Arranging Class",
       "town": "Clinton",
       "audiences": [
@@ -3274,6 +3239,22 @@
       "eventStart": "2026-12-12",
       "eventEnd": "2026-12-13",
       "slug": "garde-arts-center-the-nutcracker-2026"
+    },
+    {
+      "name": "Garde Arts Center: Tig Notaro 2026",
+      "town": "New London",
+      "region": "Mystic & Southeastern CT",
+      "categories": [
+        "Theater & Movies",
+        "Festivals & Events"
+      ],
+      "bestTime": "Specific event/date",
+      "whyGo": "Live comedy on December 19 at 8 PM; tickets $44.50–$79.50 plus fees.",
+      "officialWebsite": "https://gardearts.org/events/tig-notaro/",
+      "address": "325 State Street, New London, CT",
+      "dateAdded": "2026-12-13",
+      "eventStart": "2026-12-19",
+      "slug": "garde-arts-center-tig-notaro-2026"
     },
     {
       "name": "Gay City State Park Linked Hiking Trails",
@@ -3590,6 +3571,12 @@
     {
       "name": "Harkness Memorial State Park",
       "town": "Waterford",
+      "region": "Mystic & Southeastern CT",
+      "categories": [
+        "Gardens & Arboretums",
+        "Parks & Preserves",
+        "Scenic Views"
+      ],
       "audiences": [
         "Date Night"
       ],
@@ -3938,6 +3925,19 @@
       "notes": "Free visitor parking is available in the CT State Housatonic garage. Call ahead on the day of the visit because the college may close for holidays or weather.",
       "dateAdded": "2026-08-31",
       "slug": "housatonic-museum-of-art-free-campus-art-visit"
+    },
+    {
+      "name": "House of Books & Games",
+      "town": "Windsor",
+      "region": "Hartford Area",
+      "categories": [
+        "Bookstores"
+      ],
+      "whyGo": "Browse books and games; open Saturdays and Sundays 11 AM–5 PM.",
+      "officialWebsite": "https://www.houseofbooksandgames.com/visit/",
+      "address": "1073 Palisado Ave, Windsor, CT",
+      "dateAdded": "2026-12-13",
+      "slug": "house-of-books-and-games"
     },
     {
       "name": "House of Books Independent Bookshop",
@@ -4919,22 +4919,16 @@
       "slug": "merles-record-rack"
     },
     {
-      "name": "Merry Market Weekend at New England Brewing Co. 2026",
-      "town": "Branford / Woodbridge",
-      "region": "New Haven Area",
+      "name": "Metacomet Trail",
+      "town": "Multiple towns",
       "categories": [
-        "Festivals & Events"
+        "Longer Hikes",
+        "Scenic Views"
       ],
-      "officialWebsite": "https://www.newenglandbrewing.com/event-details/merry-market-weekend",
-      "notes": "Source: user-provided @grub.couple December events screenshot.",
-      "dateAdded": "2026-11-28",
-      "eventStart": "2026-12-04",
-      "eventEnd": "2026-12-06",
-      "towns": [
-        "Branford",
-        "Woodbridge"
-      ],
-      "slug": "merry-market-weekend-at-new-england-brewing-co-2026"
+      "whyGo": "Choose a section of the 62-mile traprock ridge trail; some sections are steep and challenging.",
+      "officialWebsite": "https://ctwoodlands.org/trails/metacomet-trail/",
+      "dateAdded": "2026-12-13",
+      "slug": "metacomet-trail"
     },
     {
       "name": "Mianus River & Natural Park River Trail",
@@ -5438,6 +5432,20 @@
       "slug": "naugatuck-railroad-santa-express-2026"
     },
     {
+      "name": "Nayantaquit Trail",
+      "town": "Lyme",
+      "region": "Connecticut Shoreline",
+      "categories": [
+        "Longer Hikes",
+        "Parks & Preserves",
+        "Scenic Views"
+      ],
+      "whyGo": "A 4.6-mile loop system through Nehantic State Forest, with rocky terrain, streams and views from Nickerson Hill.",
+      "officialWebsite": "https://ctwoodlands.org/trails/nayantaquit-trail/",
+      "dateAdded": "2026-12-13",
+      "slug": "nayantaquit-trail"
+    },
+    {
       "name": "Nehantic Trail: Pachaug Forest Long Hikes",
       "town": "Griswold / Voluntown",
       "region": "Mystic & Southeastern CT",
@@ -5772,18 +5780,6 @@
       "address": "115 Newgate Road, East Granby, CT 06026",
       "dateAdded": "2026-08-17",
       "slug": "old-new-gate-prison-and-copper-mine"
-    },
-    {
-      "name": "Old Saybrook Torchlight Parade 2026",
-      "town": "Old Saybrook",
-      "categories": [
-        "Festivals & Events"
-      ],
-      "officialWebsite": "https://www.oldsaybrooktorchlight.com/",
-      "notes": "Source: user-provided @grub.couple December events screenshot.",
-      "dateAdded": "2026-11-28",
-      "eventStart": "2026-12-12",
-      "slug": "old-saybrook-torchlight-parade-2026"
     },
     {
       "name": "Old Saybrook Winter Shoreline + Fresh Salt",
@@ -6565,7 +6561,8 @@
         "Scenic Views",
         "Free / Low-Cost",
         "Date Night",
-        "Only in Connecticut"
+        "Only in Connecticut",
+        "Longer Hikes"
       ],
       "audiences": [
         "Group Activities",
@@ -7419,36 +7416,6 @@
       "slug": "submarine-veterans-wwii-national-memorial-east"
     },
     {
-      "name": "Suffield Holiday Lantern Walking Tours 2026",
-      "town": "Suffield",
-      "region": "Hartford Area",
-      "experienceTypes": [
-        "Fall & Seasonal",
-        "Music & Events"
-      ],
-      "categories": [
-        "Festivals & Events",
-        "Easy Walks",
-        "Date Night",
-        "Something Different"
-      ],
-      "audiences": [
-        "Family",
-        "Date Night",
-        "Individual Exploration"
-      ],
-      "bestTime": "Specific event/date",
-      "whyGo": "Costumed guides lead a one-mile historic holiday walking tour past decorated Main Street homes while sharing local history.",
-      "officialWebsite": "https://ctlandmarks.org/event/holiday-lantern-tour-suffields-main-street-3/",
-      "address": "55 South Main Street, Suffield, CT 06078",
-      "tryThis": "Walk with a lantern or flashlight and learn about Suffield's historic Main Street.",
-      "notes": "Two separate performances, December 5 and December 6, 2026, each 4–5 PM; tickets $15–$20 per CT Landmarks. Starting venue Phelps-Hatheway House. Outdoor and weather-dependent; walking one mile does not establish wheelchair accessibility.",
-      "dateAdded": "2026-11-08",
-      "eventStart": "2026-12-05",
-      "eventEnd": "2026-12-06",
-      "slug": "suffield-holiday-lantern-walking-tours-2026"
-    },
-    {
       "name": "Sunny Valley Preserve Blue-Blazed Trails",
       "town": "New Milford / Bridgewater",
       "region": "Litchfield Hills",
@@ -8168,21 +8135,6 @@
         "Middletown"
       ],
       "slug": "wadsworth-falls-state-park"
-    },
-    {
-      "name": "Wadsworth Mansion Holiday Bazaar 2026",
-      "town": "Middletown",
-      "region": "Central CT",
-      "categories": [
-        "Festivals & Events",
-        "Free / Low-Cost"
-      ],
-      "whyGo": "Dec 6, 10 AM–3 PM; $2 admission, handmade goods, refreshments available, guest parking only; no shuttle.",
-      "officialWebsite": "https://www.wadsworthmansion.com/event-calendar/holiday-bazaar/",
-      "address": "421 Wadsworth Street, Middletown, CT 06457",
-      "dateAdded": "2026-11-29",
-      "eventStart": "2026-12-06",
-      "slug": "wadsworth-mansion-holiday-bazaar-2026"
     },
     {
       "name": "Wall to Wall: New London Mural Walk",
