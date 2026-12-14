@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-13T18:06:28.515Z",
+  "generated": "2026-12-14T00:16:09.605Z",
   "source": {
     "base": "appxUByKs5ULrDZQp",
     "table": "tbltzLo6IdBIfjkL7",
     "filter": "OR({Moderation Status} = \"Published\",AND({Submitted By} = \"Village Notes Research\",{Source Type} != \"\",{Moderation Status} != \"Flagged\",{Moderation Status} != \"Removed\"))"
   },
-  "count": 1486,
+  "count": 1541,
   "tracks": [
     "Elder Care",
     "Family & Childcare",
@@ -248,7 +248,6 @@
     "Eligible Connecticut households; federal program",
     "Ellington",
     "Enfield",
-    "Enfield/surrounding community",
     "Essex",
     "Fairfield",
     "Fairfield and Bridgeport",
@@ -1373,6 +1372,28 @@
       "accessDetails": [
         "Free"
       ]
+    },
+    {
+      "id": "recxESg4ob8PyFiMM",
+      "name": "All American Assisted Living at Enfield",
+      "track": "Elder Care",
+      "category": "Assisted Living",
+      "specificType": "All American Assisted Living at Enfield",
+      "town": "Enfield",
+      "address": "118 Hazard Avenue, Enfield, CT 06082",
+      "ages": "Older adults needing residential daily-living support; memory care serves residents with Alzheimer’s or other dementia. Assessment required.",
+      "hours": "Provider describes 24-hour resident support. Tours seven days a week by appointment.",
+      "cost": "Request current written pricing, deposits, care-level charges and contract terms. A 2025 rate sheet is not used as a current quote.",
+      "website": "https://allamericanatenfield.com/service/assisted-living/",
+      "contact": "860-962-4100",
+      "townsServed": [
+        "Enfield"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The provider describes help with dressing, bathing and medication management, plus dining, housekeeping and activities. Its memory-care page describes a secure setting, supervision and individualized support. Call about assessment, room availability, accessibility, staffing, payment options and current rates. Tours do not establish acceptance or availability. This listing does not promise skilled nursing, hospice or care delivered in a private home.",
+      "lastVerified": "2026-12-13",
+      "tags": "assisted living, memory care, residential senior support, dementia care, caregiver support"
     },
     {
       "id": "recJc8eiiRyt6wpMh",
@@ -6917,28 +6938,28 @@
       "id": "recHtp9bvnFeAzcjp",
       "name": "Care & Share of East Lyme",
       "track": "Food & Basic Needs",
-      "category": "Emergency / Seasonal Food Assistance",
-      "specificType": "Year-round food and emergency support with seasonal food baskets, winter clothing and a free holiday gift store for eligible local clients.",
+      "category": "Food Bank / Food Pantry",
+      "specificType": "Care & Share of East Lyme",
       "town": "East Lyme",
       "address": "12 Roxbury Road, Niantic, CT 06357",
-      "ages": "Individuals and families in East Lyme, Niantic and Salem.",
-      "hours": "Telephone responses Monday–Friday 9:00 AM–4:00 PM. Food donation intake Saturday 11:00 AM–1:00 PM. Holiday Store operates from early November through mid-December.",
-      "cost": "Holiday Store shopping is free for clients. Other assistance costs are not stated.",
-      "website": "https://www.careandshareofel.org/about-us.html",
-      "contact": "860-739-8502",
+      "ages": "Individuals and families in East Lyme/Niantic and Salem; assistance is assessed individually.",
+      "hours": "Calls are returned Monday-Friday, 9 AM-4 PM. Pickup or delivery is arranged after a request is approved.",
+      "cost": "Emergency assistance depends on eligibility and available funds; financial payments go directly to vendors.",
+      "website": "https://www.careandshareofel.org/receiving.html",
+      "contact": "860-739-8502; leave name, phone number, requested help and best callback time.",
       "townsServed": [
         "East Lyme",
         "Salem"
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-07",
-      "notes": "Official pages confirm food, financial and emergency support; holiday baskets; warm winter wear; gifts; and a free holiday store. Contact the provider to request assistance.",
+      "notes": "The provider offers food and limited financial support for rent, utilities, heating, medication and clothing. Approved food help may be delivered or collected by arrangement. Financial help is case-by-case and depends on the budget; repeat aid is generally not expected within six months. Ongoing designated support requires an application by November 1; do not assume that window is currently open. Holiday support includes food baskets, winter wear and gifts; ask about this year's application and stock. Camperships and education scholarships have separate processes. The provider also lists childcare financial assistance for clients working or studying. No grant, food stock, delivery, camp place or childcare space is guaranteed.",
       "registrationStatus": "Rolling / Ongoing",
       "servicesOffered": [
         "Parent / Family Support"
       ],
-      "lastVerified": "2026-11-07",
-      "tags": "food assistance, food pantry, seasonal food baskets, winter coats, warm clothing, holiday gifts, free holiday store, emergency assistance, housing help, energy help, family support, east lyme, niantic, salem"
+      "lastVerified": "2026-12-13",
+      "tags": "food pantry, emergency groceries, rent help, heating help, school snacks, winter coats, holiday support, childcare assistance, volunteer opportunities"
     },
     {
       "id": "rec23tNM3vi2Cx1wg",
@@ -7062,27 +7083,29 @@
       "name": "Carelot Children's Center East Lyme",
       "track": "Family & Childcare",
       "category": "Center-Based Daycare",
-      "specificType": "A child care center in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 16 infant and toddler spots, 10 preschool spots and 20 school-age spots here. These are funded spots, not current openings.",
+      "specificType": "Carelot Children's Center East Lyme",
       "town": "East Lyme",
-      "address": "315 Flanders Rd, East Lyme, CT, 06333",
-      "ages": "Infant/Toddler; Preschool; School age",
+      "address": "315 Flanders Road, East Lyme, CT 06333",
+      "ages": "Infants, toddlers, preschool ages 3-5 and school age K-5. Infant minimum age conflicts between the program list and tuition table; confirm directly.",
+      "hours": "Monday-Friday, 6:30 AM-5:30 PM.",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
-      "cost": "Reduced state-set fee for eligible families in a funded space.",
-      "contact": "Susan Purcell | (860) 425-6566",
+      "cost": "Tuition and fees apply. The undated table lists rates and $70 activity/registration fees; request a current written quote.",
+      "website": "https://carelot.net/early-learning-centers/carelot-east-lyme/",
+      "contact": "860-691-1527; Eastlyme@carelot.net",
       "townsServed": [
         "East Lyme"
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 16 infant/toddler and 10 preschool and 20 school-age. An allocation, not current openings. Licence/registry: DCCC.15426; Registry 1547. Local partner: New London LGP -- Kelly Davis | kdavis@learn.k12.ct.us | 860-434-4800 ext. 1128. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "The provider's local page confirms location, hours and program bands. It lists infant care as 3-18 months in one section and 6 weeks-12 months in the fee table. Confirm the minimum age before enrolling. The provider states it accepts Care 4 Kids and Child Care Aware for military families and has TVCCA sliding-fee slots, with a 10% military discount. Funding, eligibility and specific spaces must be confirmed. The page's 2025-26 enrollment notice and generic summer offer do not verify a 2027 camp cycle. Licensing/accreditation numbers on the page were not independently checked.",
       "servicesOffered": [
         "Child Care",
         "Infant Care",
         "Preschool / Pre-K",
         "Toddler Care"
       ],
-      "lastVerified": "2026-12-01",
-      "tags": "center-based daycare, childcare, east lyme"
+      "lastVerified": "2026-12-13",
+      "tags": "daycare, infant care, toddlers, preschool, school age care, care 4 kids, military family childcare"
     },
     {
       "id": "recwlkAWZajjKkOxC",
@@ -9634,7 +9657,7 @@
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-08-25",
       "notes": "Anyone, including a parent, may refer a child for evaluation; family consent is required. Evaluation and eligible services have no out-of-pocket family cost. Program choice depends on town residency. For Ashford, the official program finder lists EASTCONN Birth to Three for comprehensive early-intervention support, along with statewide autism and Deaf or Hard of Hearing programs. EASTCONN lists Rebecca Breen at 860-455-1557 and an office at 376 Hartford Turnpike in Hampton. A referral leads to evaluation, not automatic eligibility or an immediate appointment. Children nearing age three may be directed to local preschool special-education services. Current appointment capacity, assigned-provider language availability, transportation, evening or weekend service and detailed appeal support were not published.\n\nBridgeport families can use the town-filtered program finder at https://www.birth23.org/programs/?town=bridgeport. It lists comprehensive early intervention programs as well as autism and Deaf or Hard of Hearing specialists. Start with the statewide referral process; the list does not establish openings or wait times.\n\nFor Bridgewater residents, the state program finder lists EdAdvance for comprehensive early intervention, with autism and Deaf or Hard of Hearing specialty options also listed. See https://www.birth23.org/programs/?town=bridgewater. Use the statewide referral route; current provider capacity is not stated.",
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-13",
       "tags": "birth to three, early intervention, developmental delays, infant support, toddler support, parent referral, statewide connecticut, ansonia, ashford, town based provider choice, eastconn birth to three, autism support, deaf and hard of hearing support, bridgeport, bridgewater, edadvance"
     },
     {
@@ -10406,7 +10429,7 @@
       "website": "https://ciba.easthartford.org/",
       "contact": "860-622-5590",
       "submittedBy": "Village Notes Research",
-      "lastVerified": "2026-08-31",
+      "lastVerified": "2026-12-13",
       "gradeRange": "9-12",
       "schoolDistrict": "East Hartford Public Schools",
       "programSetting": [
@@ -11701,20 +11724,23 @@
       "name": "Crescent Point at Niantic",
       "track": "Elder Care",
       "category": "Assisted Living",
-      "specificType": "Assisted living and memory care community in Niantic with respite care and personalized support.",
+      "specificType": "Crescent Point at Niantic",
       "town": "East Lyme",
       "address": "417 Main Street, Niantic, CT 06357",
+      "ages": "Adults seeking assessed assisted living, memory care or short-term respite.",
+      "hours": "Contact provider for current schedule.",
+      "cost": "Private-pay pricing varies. The checked page lists starting memory-care studio pricing of $8,060/month and assisted-living studio pricing of $8,975/month; obtain a full current quote.",
       "website": "https://www.benchmarkseniorliving.com/senior-living/ct/niantic/crescent-point-at-niantic/",
       "contact": "860-451-9094",
       "submittedBy": "Village Notes Research",
-      "notes": "Provider confirms assisted living, Mind & Memory Care and respite care at the Niantic location.",
+      "notes": "The provider's local page confirms assisted living, memory care and respite at this Niantic community. Contact admissions for care assessment, full fees, short-stay minimums and current availability. No vacant room, Medicaid coverage or guaranteed acceptance is confirmed. Residential housekeeping and transport are amenities for residents, not general public home-help or ride programs.",
       "servicesOffered": [
         "Assisted Living",
         "Caregiver Support",
         "Elder Care"
       ],
-      "lastVerified": "2026-08-31",
-      "tags": "assisted living, senior services, caregiver support, east lyme"
+      "lastVerified": "2026-12-13",
+      "tags": "assisted living, memory care, respite care, senior residential care, niantic"
     },
     {
       "id": "rec5aHf7opnZ92bU1",
@@ -14331,6 +14357,202 @@
       "tags": "east haddam, moodus, youth employment, job bank, work experience, youth development, parent permission, part time jobs"
     },
     {
+      "id": "recii0U8ROVvnloCF",
+      "name": "East Hampton Animal Control Lost Dog Help",
+      "track": "Pet Care & Resources",
+      "category": "Lost & Found Pet Services",
+      "specificType": "East Hampton Animal Control Lost Dog Help",
+      "town": "East Hampton",
+      "ages": "East Hampton residents reporting a lost dog.",
+      "hours": "Contact provider for current schedule.",
+      "cost": "Ask provider about fees.",
+      "website": "https://easthamptonct.gov/1224/Lost-Dogs",
+      "contact": "860-873-5044; dispatcher routes to on-duty Animal Control Officer.",
+      "townsServed": [
+        "East Hampton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Town official lost-dog page directs callers to dispatch with name, color, breed, description, tag number, last-seen area and medical/distinctive features. Reunification is not guaranteed. Ask Animal Control about found animals, shelter viewing/intake, fees and current on-call response. Wildlife reports go toDEEP860-424-3011 per Town AnimalControl page; no veterinary treatment or public microchip clinic is implied.",
+      "lastVerified": "2026-12-13",
+      "tags": "lost dog, animal control, lost pets, found dog"
+    },
+    {
+      "id": "recF5LT9ARf8FQPKD",
+      "name": "East Hampton Community Cares Volunteer Help",
+      "track": "Elder Care",
+      "category": "Companion Services",
+      "specificType": "East Hampton Community Cares Volunteer Help",
+      "town": "East Hampton",
+      "ages": "East Hampton residents age70+ or adults with disabilities.",
+      "hours": "Contact provider for current schedule.",
+      "cost": "Free volunteer assistance.",
+      "website": "https://easthamptonct.gov/1411/Working-Group---EH-Community-Cares",
+      "contact": "coachair@easthamptonct.gov",
+      "townsServed": [
+        "East Hampton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Town program matches volunteers with eligible residents for companionship, housework, yard work and rides. Contact program to request a match. Current volunteer availability, response time and task limits must be confirmed. This is volunteer assistance; licensed care, respite supervision and urgent rides are not confirmed. The Town page links to UR Community Cares and a2025flyer; current page describes the program.",
+      "lastVerified": "2026-12-13",
+      "tags": "companionship, volunteer help, housework, yard work, rides, seniors, disability"
+    },
+    {
+      "id": "recPQnMAdF9bBxkbC",
+      "name": "East Hampton Food Bank",
+      "track": "Food & Basic Needs",
+      "category": "Food Bank / Food Pantry",
+      "specificType": "East Hampton Food Bank",
+      "town": "East Hampton",
+      "ages": "Contact provider for eligibility.",
+      "hours": "Town hours page lists Monday and Thursday9AM-noon; confirm pickup arrangements by phone.",
+      "cost": "Ask provider about fees.",
+      "website": "https://easthamptonct.gov/1703/Food-Bank",
+      "contact": "860-365-5978",
+      "townsServed": [
+        "East Hampton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Official Town source identifies volunteer-run Food Bank and phone. Monetary donations can be mailed toEastHamptonFoodandFuelBank,43WestHighStreet,EastHamptonCT06424; this is a stated donation mailing address, not a confirmed client pickup address. Ask for pickup location, residency/income/ID requirements, enrollment and current food availability before traveling. Food donations accepted at the frontdoor per Town page; confirm drop-off address/hours first. Groceries are not promised prepared meals or delivery.",
+      "lastVerified": "2026-12-13",
+      "tags": "food bank, food pantry, groceries, food donations"
+    },
+    {
+      "id": "recE32X5KxazwFvFJ",
+      "name": "East Hampton High School",
+      "track": "Teens & High School",
+      "category": "High School (Public)",
+      "specificType": "East Hampton High School",
+      "town": "East Hampton",
+      "address": "15 North Maple Street, East Hampton, CT06424",
+      "ages": "Grades9-12; public district highschool.",
+      "hours": "Contact provider for current schedule.",
+      "cost": "Ask provider about fees.",
+      "website": "https://www.easthamptonps.org/o/ehhs",
+      "contact": "860-365-4030",
+      "townsServed": [
+        "East Hampton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The official school describes a four-year comprehensive public highschool serving grades9-12. Contact district registration for residency/document requirements and current admission. School-day hours, transport eligibility and student support arrangements must be confirmed; no open-enrollment or immediate placement claim.",
+      "lastVerified": "2026-12-13",
+      "schoolDistrict": "East Hampton Public Schools",
+      "tags": "public high school, grades 9-12, east hampton schools"
+    },
+    {
+      "id": "recUtgWCNhP051eu3",
+      "name": "East Hampton Public Library Reading and Learning",
+      "track": "Family & Childcare",
+      "category": "Literacy / Reading Program",
+      "specificType": "East Hampton Public Library Reading and Learning",
+      "town": "East Hampton",
+      "address": "105 Main Street, East Hampton, CT06424",
+      "ages": "Children, teens and adults; individual programs have their own age/registration rules.",
+      "hours": "Monday-Wednesday10AM-8PM, Thursday-Saturday10AM-5PM; Sundayclosed. Holidayhours mayvary.",
+      "cost": "Ask provider about fees.",
+      "website": "https://easthamptonpubliclibrary.org/",
+      "contact": "860-267-6621; teen questions klancelot@easthamptonct.gov",
+      "townsServed": [
+        "East Hampton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Official library program pages confirm1000BooksBeforeKindergarten sign-up online/inChildren'sRoom and reading-log milestones. Homework help includes staff help locating materials and using free databases, not guaranteed individual tutoring. Many digital resources require a library card. Teen Advisory Board accepts applications; contact librarian for next meeting/age rules. Eight public computers include three for children; no card needed, time limits may apply. Free Wi-Fi requires no password/registration; free scanning; printing/copying10cblackwhite90ccolor and fax50cpage. Hotspots:7devices, firstcome, validCTpubliclibrarycard, over17, finesunder$10, onehousehold, oneweek/no renewal; no stock promise. $150lost/damagedhotspot and up-to$20accessoryreplacement. Home delivery is for town residents temporarily/permanently homebound by illness/disability/age with library card; ask to enroll. No overdue fines but lost/damageditems charged. Adult volunteers can propose educational sessions or helpFriends events/fundraising/booksales. Teens can apply toAdvisoryBoard or volunteer throughhighschoolInteract; ask librarian about current tasks. Notary service Mon-Fri byappointment,$5,requires two current signed IDs including governmentphotoID; English communication/documents, allsigners present and ownwitness ifrequired. Staff cannot provide legal advice or certifiedvitalrecordcopies; notaryservice does not replace obtaining identification.",
+      "lastVerified": "2026-12-13",
+      "tags": "library, reading, books, homework help, teen advisory board, early literacy, public computers, free wifi, hotspot loans, volunteer opportunities, library home delivery"
+    },
+    {
+      "id": "recD1jRbKyJnYgcOw",
+      "name": "East Hampton Senior and Disability Transportation",
+      "track": "Elder Care",
+      "category": "Elder Transportation",
+      "specificType": "East Hampton Senior and Disability Transportation",
+      "town": "East Hampton",
+      "address": "105 Main Street, East Hampton, CT06424",
+      "ages": "Town residents60+ or adults18+ with a disability; registered membership and emergency contacts required.",
+      "hours": "Contact provider for current schedule.",
+      "cost": "Ask provider about fees.",
+      "website": "https://www.easthamptonct.gov/1307/Senior-Transportation-ADA-Written-Requir",
+      "contact": "860-267-4426",
+      "townsServed": [
+        "East Hampton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Municipal curb-to-curb rides serve the Senior Center, in-town medical appointments and pharmacies. Out-of-town medical appointments in Hebron, Marlborough and Middletown depend on the schedule. Wheelchair lift and securement are available. Passengers need an aide if they cannot travel independently; drivers cannot provide hands-on help or escort passengers inside. Service animals and necessary oxygen equipment are permitted. Call for booking lead time, fare and ride hours; no immediate trip guaranteed.",
+      "lastVerified": "2026-12-13",
+      "tags": "senior transportation, disability rides, wheelchair lift, medical rides, pharmacy, curb to curb"
+    },
+    {
+      "id": "reclet02eVKKhXH1g",
+      "name": "East Hampton Senior Center and Nutrition Help",
+      "track": "Elder Care",
+      "category": "Senior Center / Congregate Meals & Social Programs",
+      "specificType": "East Hampton Senior Center and Nutrition Help",
+      "town": "East Hampton",
+      "address": "105 Main Street, East Hampton, CT06424",
+      "ages": "Older adults; congregate nutrition donation protection applies to age60+.",
+      "hours": "Center Mon-Thu8:30AM-4PM, Fri9AM-4PM. Congregate lunch Mon-Fri noon; reserve at least24hours ahead and call before10:30AM.",
+      "cost": "Congregate lunch requests $3 donation; no one60+ turned away for inability to donate. Home-meal costs/eligibility require Senior Resources confirmation.",
+      "website": "https://easthamptonct.gov/1310/Elderly-Nutrition-Programs",
+      "contact": "Senior Center860-267-4426; home-meal questions Senior Resources860-373-6834",
+      "townsServed": [
+        "East Hampton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Town nutrition page identifies Senior Resources as cafe manager and The Kitchen at Futures as meal caterer. Participants complete Form5 before reserving. Phone, kiosk and MyActiveCenter reservations are listed. Home-delivered meals are supplied by Mom's Meals; ask Senior Resources about assessment, eligibility, cost, delivery frequency and availability. Center hours are separate from lunch and delivery hours. No general all-age free meal or guaranteed home-delivery enrollment claim.",
+      "lastVerified": "2026-12-13",
+      "tags": "senior center, congregate meals, senior lunch, meals on wheels, home meal delivery, senior activities"
+    },
+    {
+      "id": "recxniHsQYQbId6w1",
+      "name": "East Hampton Social Services Benefits Assistance",
+      "track": "Food & Basic Needs",
+      "category": "Utility & Heating Assistance",
+      "specificType": "East Hampton Social Services Benefits Assistance",
+      "town": "East Hampton",
+      "address": "1 Community Drive, East Hampton, CT06424",
+      "ages": "Contact provider for eligibility.",
+      "hours": "Appointment required. Town says lengthy applications prevent walk-ins.",
+      "cost": "Ask provider about fees.",
+      "website": "https://easthamptonct.gov/1206/Social-Services",
+      "contact": "860-267-9982; Christine Wiesner860-267-4468ext3208",
+      "townsServed": [
+        "East Hampton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Town department helps residents obtain energy, food and medical assistance and eviction-prevention resources. Contact intake to assess eligibility and paperwork; a referral or appointment does not guarantee funding, legal representation or housing. Town energy-appointment checklist requests recent paystubs, account statements, household SocialSecuritynumbers, rent/mortgage and electric-bill evidence; confirm current requirements and alternatives if documents unavailable. Linked WRAP item currently leads to an old2020tax-help article, so weatherization details are not adopted. CEAP and GenerationPowerCT are separate programs with their own rules and intake dates.",
+      "lastVerified": "2026-12-13",
+      "tags": "energy assistance, heating help, benefits paperwork, social services, eviction prevention referrals"
+    },
+    {
+      "id": "recC4DJ3dKeVkCEL5",
+      "name": "East Hartford Animal Control Lost Pet Help",
+      "track": "Pet Care & Resources",
+      "category": "Lost & Found Pet Services",
+      "specificType": "East Hartford Animal Control Lost Pet Help",
+      "town": "East Hartford",
+      "address": "31 School Street, East Hartford, CT 06108",
+      "ages": "People reporting lost, stray, injured or dangerous animals in East Hartford.",
+      "hours": "Contact provider for current schedule.",
+      "cost": "Ask provider about fees.",
+      "website": "https://www.easthartfordct.gov/animal-control",
+      "contact": "860-291-7572",
+      "townsServed": [
+        "East Hartford"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The Town Animal Control Unit handles stray and injured animals, takes lost pets to a shelter for owners to reclaim, investigates animal cruelty and helps place unclaimed animals. Call for reporting instructions, shelter location, reclaim requirements and fees. Adoption applications and animal listings are linked; current animals and appointment availability must be confirmed. The office address is not represented as a public animal drop-off location. This is not a veterinary hospital.",
+      "lastVerified": "2026-12-13",
+      "tags": "animal control, lost pets, stray animals, animal welfare, pet adoption information"
+    },
+    {
       "id": "recgGSsohK7BctcUn",
       "name": "East Hartford Boe At the Early Learning Center at Hockanum School",
       "track": "Family & Childcare",
@@ -14365,7 +14587,7 @@
       "website": "https://ehhs.easthartford.org/",
       "contact": "860-622-5200",
       "submittedBy": "Village Notes Research",
-      "lastVerified": "2026-09-08",
+      "lastVerified": "2026-12-13",
       "gradeRange": "9-12",
       "schoolDistrict": "East Hartford Public Schools",
       "programSetting": [
@@ -14392,59 +14614,511 @@
       "tags": "municipal/parks rec camp, summer camp, east hartford"
     },
     {
+      "id": "rec8GSKM7r2zxR5n1",
+      "name": "East Hartford Public Library Reading and Digital Access",
+      "track": "Family & Childcare",
+      "category": "Literacy / Reading Program",
+      "specificType": "East Hartford Public Library Reading and Digital Access",
+      "town": "East Hartford",
+      "address": "Raymond Library, 840 Main Street; Wickham Library, 656 Burnside Avenue, East Hartford, CT 06108",
+      "ages": "All ages for library services; Laptop ConneCT loans have separate adult eligibility rules.",
+      "hours": "Raymond: Mon/Fri 9 AM-5 PM, Tue-Thu 9 AM-8 PM, Sat 10 AM-2 PM, Sun 1-5 PM September-May. Wickham: Mon/Wed 10 AM-5 PM, Tue/Thu 1-8 PM. Confirm holiday closures.",
+      "cost": "Ask provider about fees.",
+      "website": "https://www.easthartfordct.gov/east-hartford-public-library",
+      "contact": "Raymond: 860-290-4330; Wickham: 860-291-7760; laptop intake: 860-471-1484, ehpldigitalnavigators@easthartfordct.gov",
+      "townsServed": [
+        "East Hartford"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Books, early literacy kits and digital borrowing require a valid library card. Public computers need no appointment; free Wi-Fi and staff computer help are available. Ask about printing, scanning and fax fees; fax is at Raymond only. Lost or damaged items may be charged despite the fine-free policy. Laptop ConneCT offers a free five-year laptop loan while allocated devices last. Applicants must be 18+, live in East Hartford with a local library card, have no comparable household computer, and receive SNAP, CEAP/LIHEAP, Medicare or HUSKY Health. Adults may borrow for a minor in their household. Intake and digital skills assessment/training require 2-3 meetings. Contact the digital team to begin; stock is not guaranteed. Laptops do not include a hotspot, home internet or an internet subsidy. This is a loan, not a gift.",
+      "lastVerified": "2026-12-13",
+      "tags": "library, books, early literacy, ebooks, public computers, free wifi, laptop loans, digital skills, computer help"
+    },
+    {
+      "id": "recMDlv8cwgCDDxrb",
+      "name": "East Hartford Senior and Disability Dial-a-Ride",
+      "track": "Elder Care",
+      "category": "Elder Transportation",
+      "specificType": "East Hartford Senior and Disability Dial-a-Ride",
+      "town": "East Hartford",
+      "address": "15 Milbrook Drive, East Hartford, CT06108",
+      "ages": "East Hartford residents60+ and residents with disabilities; call to register.",
+      "hours": "Mon-Thu8AM firstpickup-4:30PM lastreturn; Fri8AM-1:30PM.",
+      "cost": "Town Dial-a-Ride is free for eligible residents.",
+      "website": "https://www.easthartfordct.gov/health-and-human-services/senior-services/pages/senior-transportation-services",
+      "contact": "860-870-7940 registration/booking; SeniorCenter860-291-7460",
+      "townsServed": [
+        "East Hartford"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Town partners withHockanumValleyCommunityCouncil for curb-to-curb rides toSeniorCenter, localgroceries and medicalappointments inEastHartford,Glastonbury,SouthWindsor. Drivers secure wheelchairs and assist lift boarding; passengers need their own escort for help entering/exiting home. Limit3shoppingbags; driver may carry to exterior, not inside/upstairs. Call as soon as trip known; no emergency medicaltransport. Cancel at least1hour before;2no-shows in30days may suspendservice30days. Separate ADAparatransit section has different approval/fare/servicearea; those terms are not applied to this free municipalprogram.",
+      "lastVerified": "2026-12-13",
+      "tags": "free rides, dial a ride, seniors, disability transportation, wheelchair lift, medical rides, grocery rides"
+    },
+    {
+      "id": "recPV5KEBFm4qiZGn",
+      "name": "East Hartford Senior Center Meals and Support",
+      "track": "Elder Care",
+      "category": "Senior Center / Congregate Meals & Social Programs",
+      "specificType": "East Hartford Senior Center Meals and Support",
+      "town": "East Hartford",
+      "address": "15 Milbrook Drive, East Hartford, CT06108",
+      "ages": "Town residents55+ and caregivers; ask about membership and individual program rules.",
+      "hours": "Mon/Wed/Fri8:30AM-4:30PM,Tue/Thu8:30AM-7:30PM,Sat8:30AM-noon. HomecookedlunchWednesdaynoon.",
+      "cost": "No annual membership fee. Wednesdaymeal$3; register/pay atfrontdesk, seatinglimited. Otherclassfees vary.",
+      "website": "https://www.easthartfordct.gov/health-and-human-services/senior-services/pages/facility-activities",
+      "contact": "860-291-7460; caseworker860-291-7491; coordinator860-291-7493",
+      "townsServed": [
+        "East Hartford"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Town center offers programs, fitness/socialactivities and Wednesdaymeal(main/beverage/dessert). Membershipcontact andmonthlynewsletter give currentclassdetails. Seniorcaseworkers offer CHOICES/Medicarecounseling, housing/benefitapplication assistance, shorttermcasework and caregiverconsultations. Homecare/light-housekeeping/grocerydelivery are referrals, not confirmed directstaffcare or preparedmeal delivery. Volunteers canapply atfrontdesk for cafe,program,event,welcome or fitnessroles; placementnotguaranteed. No all-agefree-meal or respiteplacementclaim.",
+      "lastVerified": "2026-12-13",
+      "tags": "senior center, senior meals, senior activities, caregiver consultations, benefits help, volunteer opportunities"
+    },
+    {
       "id": "recCPybaa69ibLQax",
       "name": "East Hartford Town Food Pantry",
       "track": "Food & Basic Needs",
       "category": "Food Bank / Food Pantry",
+      "specificType": "East Hartford Town Food Pantry",
       "town": "East Hartford",
+      "address": "Community Center, lower level, 50 Chapman Place, East Hartford, CT 06108",
+      "ages": "Any Connecticut resident who self-declares a need for food. East Hartford residency is not required.",
+      "hours": "Second and fourth Thursday, 4-5 PM; third Monday, 11:30 AM-12:30 PM. First come until supplies run out.",
+      "cost": "The Town lists Connecticut residency and self-declared need as the requirements for food assistance.",
       "website": "https://www.easthartfordct.gov/FoodPantry",
-      "notes": "Food & Basic Needs. Verified official source October 13, 2026. Town confirms all Connecticut residents eligible through self declaration; bring bags.",
-      "lastVerified": "2026-10-13",
+      "contact": "Youth & Social Services: 860-291-7248",
+      "townsServed": [
+        "East Hartford",
+        "Statewide (all of Connecticut)"
+      ],
+      "notes": "Bring bags for food and hygiene items. Staple and frozen foods are available; produce, meat, dairy and toiletries depend on donations. Food and hygiene donations go to the Youth & Social Services office at the same address. Call for donation hours and help carrying items. Supplies, prepared meals and delivery are not guaranteed. The pantry is open to residents of any Connecticut town.",
+      "lastVerified": "2026-12-13",
       "foodType": "Food Bank / Food Pantry",
-      "tags": "food bank / food pantry, food pantry, east hartford"
+      "tags": "food pantry, groceries, hygiene supplies, toiletries, food donations, any connecticut resident"
     },
     {
-      "id": "recYDSIXPOJu3LVdx",
-      "name": "East Haven Boe At Overbrook Early Learning Center",
-      "track": "Family & Childcare",
-      "category": "Preschool / Pre-K",
-      "specificType": "A public school program in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 150 preschool spots here. These are funded spots, not current openings.",
+      "id": "recYmlTvkCkEGkvw2",
+      "name": "East Hartford Youth and Social Services Assistance",
+      "track": "Food & Basic Needs",
+      "category": "Utility & Heating Assistance",
+      "specificType": "East Hartford Youth and Social Services Assistance",
+      "town": "East Hartford",
+      "address": "Community Center, lower level B17, 50 Chapman Place, East Hartford, CT 06108",
+      "ages": "East Hartford residents; financial eligibility depends on the program.",
+      "hours": "Contact provider for current schedule.",
+      "cost": "Ask provider about fees.",
+      "website": "https://www.easthartfordct.gov/health-and-human-services/youth-and-social-services/pages/energy-fuel-water-assistance-program",
+      "contact": "860-291-7248; CRT CEAP appointments: 860-560-5800",
+      "townsServed": [
+        "East Hartford"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The Town offers energy/fuel assistance information and limited emergency fuel help when funds are available. CRT handles local CEAP appointments. Contact the Town for documents and current intake. Its older GPCT calendar is not used to claim year-round open applications. GPCT is a separate program with its own current windows and eligibility. Counseling coordination provides assessment and links residents age 6 and older to individual, group or family behavioral health services. Submit the Town referral form or call for a phone or in-person assessment. This is a care-linkage service, not a confirmed therapist opening, addiction treatment bed or grant award. Renters' rebate and tax relief have seasonal filing dates; confirm the current cycle.",
+      "lastVerified": "2026-12-13",
+      "tags": "social services, energy assistance, benefits paperwork, fuel help, mental health referrals, counseling coordination"
+    },
+    {
+      "id": "recagDMFq1rfix0oE",
+      "name": "East Haven and North Branford Animal Shelter",
+      "track": "Pet Care & Resources",
+      "category": "Lost & Found Pet Services",
+      "specificType": "East Haven and North Branford Animal Shelter",
       "town": "East Haven",
-      "address": "54 Gerrish Ave, East Haven, CT, 06512",
-      "ages": "Preschool",
-      "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
-      "cost": "Reduced state-set fee for eligible families in a funded space.",
-      "contact": "Marissa Velazquez | (203) 468-3305",
+      "address": "183 Commerce Street, East Haven, CT 06512",
+      "ages": "Municipal animal shelter serves East Haven and North Branford.",
+      "hours": "Contact provider for current schedule.",
+      "cost": "Ask provider about fees.",
+      "website": "https://easthaven-ct.gov/256/Animal-Control",
+      "contact": "203-468-3249",
+      "townsServed": [
+        "East Haven",
+        "North Branford"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The Town identifies a municipal shelter serving East Haven and North Branford and describes animal control and adoption work. Call the office for lost/found reporting, shelter hours, reclaim documents and fees, adoption availability and intake rules. No emergency foster placement, veterinary treatment or animal surrender space is guaranteed.",
+      "lastVerified": "2026-12-13",
+      "tags": "animal shelter, animal control, lost pets, stray animals, animal adoption information"
+    },
+    {
+      "id": "recF5d5JTwjcHQ7cJ",
+      "name": "East Haven Food Pantry",
+      "track": "Food & Basic Needs",
+      "category": "Food Bank / Food Pantry",
+      "specificType": "East Haven Food Pantry",
+      "town": "East Haven",
+      "address": "39 Park Place, East Haven, CT 06512",
+      "ages": "East Haven residents needing supplemental or emergency food; proof of local residency requested.",
+      "hours": "Tuesday and Saturday, 9-11 AM. Up to two visits per calendar month.",
+      "cost": "Ask provider about fees.",
+      "website": "https://easthaven-ct.gov/477/Food-Assistance",
+      "contact": "203-467-4668",
       "townsServed": [
         "East Haven"
       ],
-      "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
-      "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 150 preschool. An allocation, not current openings. Licence/registry: DCEX.80747; Registry 7715. Local partner: East Haven LGP -- Marissa Velazquez | mvelazquez@east-haven.k12.ct.us | 203-468-3261. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
-      "servicesOffered": [
-        "Preschool / Pre-K"
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The Town confirms a three-day emergency food supply and supplemental assistance. Bring current photo ID, utility bill, mail or tenancy agreement showing East Haven residency. Contact the pantry about alternatives if documents are unavailable, current food stock and possible homebound delivery eligibility. Delivery is not automatic. Holiday assistance is described generally; no upcoming holiday distribution date is confirmed. This is groceries, not a guaranteed prepared meal.",
+      "lastVerified": "2026-12-13",
+      "tags": "food pantry, emergency groceries, food assistance, homebound food referrals"
+    },
+    {
+      "id": "recCJT8hFk7mIhvdN",
+      "name": "East Haven Heating Assistance Intake",
+      "track": "Food & Basic Needs",
+      "category": "Utility & Heating Assistance",
+      "specificType": "East Haven Heating Assistance Intake",
+      "town": "East Haven",
+      "address": "91 Taylor Avenue, East Haven, CT",
+      "ages": "Income-eligible East Haven households; eligibility depends on state income and household size rules.",
+      "hours": "Contact provider for current schedule.",
+      "cost": "Ask provider about fees.",
+      "website": "https://easthaven-ct.gov/474/Energy-Assistance-Program",
+      "contact": "203-468-3277",
+      "townsServed": [
+        "East Haven"
       ],
-      "lastVerified": "2026-12-01",
-      "tags": "preschool / pre-k, childcare, east haven"
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "For the 2026-27 winter season, the Town accepts local CEAP intake and forwards applications to CAANH for processing and approval. The Town lists May 31, 2027 as the deadline but leaves the opening date to be determined. Call for an appointment, current intake status, documents and any deadline changes. This is an application route, not confirmation of an open appointment, award or emergency fuel delivery.",
+      "lastVerified": "2026-12-13",
+      "tags": "heating assistance, ceap, energy help, application assistance, winter heating"
+    },
+    {
+      "id": "recxDfarhL9b8SU7e",
+      "name": "East Haven High School",
+      "track": "Teens & High School",
+      "category": "High School (Public)",
+      "specificType": "East Haven High School",
+      "town": "East Haven",
+      "address": "35 Wheelbarrow Lane, East Haven, CT 06513",
+      "ages": "High school students; district registration determines eligibility.",
+      "hours": "Contact provider for current schedule.",
+      "cost": "Ask provider about fees.",
+      "website": "https://ehhs.easthavenschools.org/",
+      "contact": "203-468-3254",
+      "townsServed": [
+        "East Haven"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The official district school page confirms the high school, address and contact. It links registration, bus routes, school hours, academic programs and student supports. Contact the school about residency, required documents, enrollment and accommodations. No immediate placement, open enrollment or specific support arrangement is guaranteed.",
+      "lastVerified": "2026-12-13",
+      "schoolDistrict": "East Haven Public Schools",
+      "tags": "public high school, east haven schools, student support, school registration"
+    },
+    {
+      "id": "recxzVZvC6CgkOFJW",
+      "name": "East Haven Housing Rehabilitation Loans",
+      "track": "Elder Care",
+      "category": "Home Modification / Fall Prevention",
+      "specificType": "East Haven Housing Rehabilitation Loans",
+      "town": "East Haven",
+      "address": "Town Hall, upper level, 250 Main Street, East Haven, CT 06512",
+      "ages": "Homeowners with household income at or below 80% of area median income, subject to program rules.",
+      "hours": "Town office Monday-Friday, 8:30 AM-4:30 PM.",
+      "cost": "Interest-free home repair loan, repaid when title transfers. This is not a grant.",
+      "website": "https://easthaven-ct.gov/212/Housing-Rehabilitation-Loan-Program",
+      "contact": "Urban Renewal: 203-468-3371",
+      "townsServed": [
+        "East Haven"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The Town uses CDBG funding for home repairs and renovations. Applications can be mailed or completed at the Urban Renewal office. Ask about eligible repairs, ownership requirements, current income limits, available funding, wait times and contractor approval. A listed application does not guarantee acceptance or funding. Specific accessibility work must be approved by the program; the page does not promise an immediate ramp, fall assessment or free handyman service.",
+      "lastVerified": "2026-12-13",
+      "tags": "home repair, housing rehabilitation, home renovation, deferred loan, low income homeowners"
+    },
+    {
+      "id": "recKWik6gqJK8UwEf",
+      "name": "East Haven Senior Center Community Programs",
+      "track": "Elder Care",
+      "category": "Senior Center / Congregate Meals & Social Programs",
+      "specificType": "East Haven Senior Center Community Programs",
+      "town": "East Haven",
+      "address": "91 Taylor Avenue, East Haven, CT 06512",
+      "ages": "Older East Haven residents; call for membership and individual program rules.",
+      "hours": "Monday-Friday, 7:30 AM-4 PM. Meal and activity times vary.",
+      "cost": "Ask provider about fees.",
+      "website": "https://easthaven-ct.gov/215/Senior-Center",
+      "contact": "203-468-3277",
+      "townsServed": [
+        "East Haven"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The Town lists social, fitness, arts and wellness activities and December 2026 schedules. Call for current registration, meal arrangements and fees. A technology initiative for residents 55+ includes training and a tablet after successful completion; ask about current cohorts and spaces. The food-assistance page describes free Friday pickup of two frozen weekend meals for local residents 55+, but its provider registration link is broken; call the center to confirm current enrollment and pickup before relying on that option. The center's office hours are not meal hours.",
+      "lastVerified": "2026-12-13",
+      "tags": "senior center, senior activities, senior meal information, social services, technology training"
+    },
+    {
+      "id": "recABxD4k7YzhCvI8",
+      "name": "East Haven Senior Center Transportation",
+      "track": "Elder Care",
+      "category": "Elder Transportation",
+      "specificType": "East Haven Senior Center Transportation",
+      "town": "East Haven",
+      "address": "91 Taylor Avenue, East Haven, CT 06512",
+      "ages": "East Haven residents age 55 and older; Senior Center membership application required.",
+      "hours": "Monday-Friday, 8:30 AM-4 PM.",
+      "cost": "No fare.",
+      "website": "https://easthaven-ct.gov/443/Transportation",
+      "contact": "203-468-3277",
+      "townsServed": [
+        "East Haven"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The Town's 2026 transport overview confirms rides to the Senior Center, shopping and special events in East Haven. Buses have wheelchair lifts. Caregivers may accompany riders; service animals and assistive devices are welcome. Drivers cannot help people enter or leave their homes. Call for membership and booking details. Medical trips outside East Haven and emergency transport are not confirmed by this overview.",
+      "lastVerified": "2026-12-13",
+      "tags": "free senior rides, wheelchair lift, senior transportation, shopping rides, curb to curb"
+    },
+    {
+      "id": "reczEp3N1IPJjOWAX",
+      "name": "East Lyme High School",
+      "track": "Teens & High School",
+      "category": "High School (Public)",
+      "specificType": "East Lyme High School",
+      "town": "East Lyme",
+      "address": "30 Chesterfield Road, East Lyme, CT 06333",
+      "ages": "Public high school students; district registration determines eligibility.",
+      "hours": "Contact provider for current schedule.",
+      "cost": "Ask provider about fees.",
+      "website": "https://highschool.eastlymeschools.org/",
+      "contact": "860-739-6946",
+      "townsServed": [
+        "East Lyme"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The official school page confirms the location, contact and district enrollment, transportation, health and counseling links. Ask about residency, required documents, support needs and current enrollment. No open-enrollment or immediate placement guarantee.",
+      "lastVerified": "2026-12-13",
+      "schoolDistrict": "East Lyme Public Schools",
+      "tags": "public high school, east lyme schools, school registration, student support"
+    },
+    {
+      "id": "recjYXEiwBDEpsbs4",
+      "name": "East Lyme Public Library Reading and Technology Help",
+      "track": "Family & Childcare",
+      "category": "Literacy / Reading Program",
+      "specificType": "East Lyme Public Library Reading and Technology Help",
+      "town": "East Lyme",
+      "address": "39 Society Road, Niantic, CT 06357",
+      "ages": "Contact provider for eligibility.",
+      "hours": "Mon-Wed 9 AM-8 PM, Thu/Fri 9 AM-5 PM, Sat 9 AM-4 PM; Sunday closed.",
+      "cost": "Ask provider about fees.",
+      "website": "https://www.eastlymepubliclibrary.org/services",
+      "contact": "860-739-6926",
+      "townsServed": [
+        "East Lyme"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The library lists catalog access, e-books, technology help, mobile printing, exam proctoring, homebound delivery and interlibrary loan. Call about cards, eligibility, fees and appointments. Specific device loans and free home internet are not confirmed. If an online service or form is unavailable, call the library for access help.",
+      "lastVerified": "2026-12-13",
+      "tags": "library, books, reading, technology help, homebound library delivery, printing"
+    },
+    {
+      "id": "recwEOknt0SmjcNW1",
+      "name": "East Lyme Public Schools Child Care Programs",
+      "track": "Family & Childcare",
+      "category": "Before/After School Care",
+      "specificType": "East Lyme Public Schools Child Care Programs",
+      "town": "East Lyme",
+      "address": "Flanders Elementary, Lillie B. Haynes and Niantic Center schools; contact office at165BostonPostRoad,EastLyme,CT06333",
+      "ages": "Elementary school children in the listed programs; ask about school, grade and enrollment requirements.",
+      "hours": "2026-27 school-year listings run August26,2026-June14,2027. Before/after care and selected non-school days have separate schedules.",
+      "cost": "Fees apply; confirm current2026-27rate sheet and billing rules.",
+      "website": "https://elps.ce.eleyo.com/child-care/1/east-lyme-child-care-programs",
+      "contact": "860-334-0553; Andrea.Scott@elpsk12.org",
+      "townsServed": [
+        "East Lyme"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The district's registration site confirms programs at three elementary schools and selected half/full professional-development days, conference days and specified vacation days. Activities include snacks, homework support, play, arts and enrichment. Ask for the exact non-school dates, daily hours, transport, accessibility and current spaces before registering. This does not establish care on every holiday or immediate enrollment. Summer material still describes2026; no2027camp dates or open registration are inferred.",
+      "lastVerified": "2026-12-13",
+      "tags": "before school care, after school care, non school day care, elementary childcare, homework support"
+    },
+    {
+      "id": "recKexCPjlrcyig7Q",
+      "name": "East Lyme Senior Center Transportation",
+      "track": "Elder Care",
+      "category": "Elder Transportation",
+      "specificType": "East Lyme Senior Center Transportation",
+      "town": "East Lyme",
+      "address": "37 Society Road, Niantic, CT 06357",
+      "ages": "East Lyme residents who meet the relevant transport program's registration and eligibility rules; ask the center.",
+      "hours": "Local transit Mon-Fri, 9 AM-3 PM, with appointments preferably 10 AM-2 PM. Separate medical grant rides have different hours and restrictions.",
+      "cost": "Local rides are provided regardless of ability to pay; donations go to the center office, not drivers. Medical grant trips have no fare but annual ride limits.",
+      "website": "https://eltownhall.com/community/senior-center/transportation-information/",
+      "contact": "860-739-5859",
+      "townsServed": [
+        "East Lyme"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The Town confirms in-town trips, specified Waterford medical destinations, Tuesday errands and Monday New London/Waterford trips. Register before requesting rides. A separate southern New London County medical grant can fund 24-hour, seven-day medical trips only when other options cannot meet the need, with annual ride limits. This is not an always-available taxi or emergency transport. Confirm age, disability eligibility, accessible vehicle needs, booking notice and trip availability.",
+      "lastVerified": "2026-12-13",
+      "tags": "senior transportation, medical rides, shopping rides, local transit, registration required"
+    },
+    {
+      "id": "rechQ2yi37aPWyJ3U",
+      "name": "East Lyme Senior Nutrition and Meals on Wheels",
+      "track": "Elder Care",
+      "category": "Senior Center / Congregate Meals & Social Programs",
+      "specificType": "East Lyme Senior Nutrition and Meals on Wheels",
+      "town": "East Lyme",
+      "address": "37 Society Road, Niantic, CT 06357",
+      "ages": "Senior nutrition participants; ask the center or TVCCA about age, homebound assessment and enrollment requirements.",
+      "hours": "Congregate meals Tuesday/Thursday at 11:45 AM, reserve a day ahead. Meals on Wheels is listed five days per week.",
+      "cost": "Congregate meal suggested donation $3. Ask about home-delivery contributions and eligibility.",
+      "website": "https://eltownhall.com/community/senior-center/regularly-occurring-programs/",
+      "contact": "860-739-5859",
+      "townsServed": [
+        "East Lyme"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The Town identifies TVCCA as the nutrition program administrator. Home-delivered offerings include hot lunch, frozen dinners, weekend/holiday and emergency meals. Contact intake for current eligibility, dietary needs, delivery schedule, fees, available routes and alternatives if no place is available. No same-day food, weekend delivery or automatic enrollment is promised. The delivery program and twice-weekly cafe have separate schedules.",
+      "lastVerified": "2026-12-13",
+      "tags": "senior meals, meals on wheels, home delivered meals, congregate meals, tvcca"
+    },
+    {
+      "id": "reclh0TS8UwOzsZbq",
+      "name": "East Lyme Youth, Family and Human Services",
+      "track": "Family & Childcare",
+      "category": "Caregiver Support Group",
+      "specificType": "East Lyme Youth, Family and Human Services",
+      "town": "East Lyme",
+      "ages": "East Lyme and Salem residents; individual programs have separate ages and intake requirements.",
+      "hours": "Contact provider for current schedule.",
+      "cost": "Ask provider about fees.",
+      "website": "https://eltownhall.com/government/departments/youth-family-and-human-services/",
+      "contact": "860-739-6788; sfirmin@eltownhall.com",
+      "townsServed": [
+        "East Lyme"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The Town lists a Grandparents Helping Raise Grandchildren support group, family resources, counseling, preschool ages 2-4, an after-school open center for grades 5-8 and youth leadership programs. Contact the department for current meetings, registration, fees, referral and access requirements. Ellen Bailey handles counseling referrals at ebailey@eltownhall.com. No immediate therapy opening, childcare placement or paid job is guaranteed.",
+      "lastVerified": "2026-12-13",
+      "tags": "parent support, grandparents raising grandchildren, caregiver support group, counseling referrals, youth programs"
+    },
+    {
+      "id": "recWFfjGC2NKqRgCz",
+      "name": "East Windsor Animal Shelter and Adoption Information",
+      "track": "Pet Care & Resources",
+      "category": "Adoption & Rescue",
+      "specificType": "East Windsor Animal Shelter and Adoption Information",
+      "town": "East Windsor",
+      "address": "27 Mill Street, Broad Brook, CT 06016",
+      "ages": "Contact provider for eligibility.",
+      "hours": "Contact provider for current schedule.",
+      "cost": "Ask provider about fees.",
+      "website": "https://www.eastwindsor-ct.gov/1226/East-Windsor-Animal-Shelter",
+      "contact": "Animal Control 860-292-1962; police dispatch 860-292-8240",
+      "townsServed": [
+        "East Windsor"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Town Animal Control places suitable unclaimed dogs for adoption and investigates animal welfare complaints. Shelter hours vary; call dispatch for access instructions and confirm available animals, adoption requirements and fees. Do not leave an animal at the shelter without instructions. For an injured or sick animal or a bite requiring immediate response, call police dispatch. This is not a veterinary hospital.",
+      "lastVerified": "2026-12-13",
+      "tags": "animal shelter, dog adoption, stray dogs, lost pets, animal control"
+    },
+    {
+      "id": "recsx4ecN8FOcAyW0",
+      "name": "East Windsor High School",
+      "track": "Teens & High School",
+      "category": "High School (Public)",
+      "specificType": "East Windsor High School",
+      "town": "East Windsor",
+      "address": "76 South Main Street, East Windsor, CT 06088",
+      "ages": "Grades 9-12; district enrollment determines eligibility.",
+      "hours": "School days Monday-Friday 7:15AM-2:05PM; follow the school calendar.",
+      "cost": "Ask provider about fees.",
+      "website": "https://www.eastwindsork12.org/east-windsor-high-school-gopanthers/",
+      "contact": "860-623-3361; registration 860-623-3346 ext. 7415; registrar@ewct.org",
+      "townsServed": [
+        "East Windsor"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Enrollment starts with a district form and registrar appointment. Supporting identity, residency and school health documents are listed. Ask about missing documents and individual circumstances. The school lists courses and college preparation; enrollment and individual course placement are not guaranteed.",
+      "lastVerified": "2026-12-13",
+      "tags": "public high school, grades 9-12, school registration, college preparation"
+    },
+    {
+      "id": "reci9xooTW6I9CVHj",
+      "name": "East Windsor Senior and Disability Transportation",
+      "track": "Elder Care",
+      "category": "Elder Transportation",
+      "specificType": "East Windsor Senior and Disability Transportation",
+      "town": "East Windsor",
+      "address": "Senior Services, 28 Abbe Road, East Windsor, CT",
+      "ages": "Qualified East Windsor older adults and residents with disabilities; confirm individual eligibility.",
+      "hours": "Contact provider for current schedule.",
+      "cost": "Ask provider about fees.",
+      "website": "https://www.eastwindsor-ct.gov/1324/Transportation-Services",
+      "contact": "Transportation Coordinator 860-292-8261",
+      "townsServed": [
+        "East Windsor"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Town Senior Services provides scheduled transportation to support daily living. Arrange trips in advance. Call to confirm destinations, hours, eligibility, accessibility, companion needs and charges or donation policy. This is not emergency transportation and no same-day ride is guaranteed.",
+      "lastVerified": "2026-12-13",
+      "tags": "senior transportation, disability transportation, scheduled rides"
+    },
+    {
+      "id": "recKq35yfTjJIYDn9",
+      "name": "East Windsor Senior Center Nutrition and Social Programs",
+      "track": "Elder Care",
+      "category": "Senior Center / Congregate Meals & Social Programs",
+      "specificType": "East Windsor Senior Center Nutrition and Social Programs",
+      "town": "East Windsor",
+      "address": "28 Abbe Road, East Windsor, CT",
+      "ages": "Center programs welcome East Windsor residents55+; Meals on Wheels generally requires60+, inability to attend a community meal site and a homebound assessment.",
+      "hours": "Center Mon-Fri8AM-3PM, closed weekends and holidays. Meal reservations and delivery times require confirmation.",
+      "cost": "No center dues or membership fee. Meals on Wheels has no required charge; $3per meal donations are voluntary. Ask about other program costs.",
+      "website": "https://www.eastwindsor-ct.gov/1326/Nutrition-Services",
+      "contact": "Nutrition and center 860-292-8262; program coordinator 860-698-1415",
+      "townsServed": [
+        "East Windsor"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Town Senior Services administers CRT elderly nutrition, including community cafes and home-delivered meals. Meals on Wheels lists a hot lunch and cold supper on weekdays, with weekend meals delivered Friday. Physician diet orders and eligible therapeutic diets are supported. Complete the CRT eligibility/application process; current openings and start dates are not guaranteed. Call for cafe schedules, meal reservations and volunteer arrangements.",
+      "lastVerified": "2026-12-13",
+      "tags": "senior center, meals on wheels, homebound meals, community cafe, senior social programs"
     },
     {
       "id": "recLF08T9bKB3Vaaq",
-      "name": "East Windsor: Food, Fuel and Community Meal Connections",
+      "name": "East Windsor Social Services Food and Fuel Connections",
       "track": "Food & Basic Needs",
-      "category": "Community Meals / Soup Kitchen",
-      "specificType": "Five Corner Cupboard, 124 Scantic Road, offers supplemental groceries and hygiene items to residents. Pauline’s Stock Pot Kitchen serves meals at Wesley United Methodist Church, 55 N Main Street. The town also lists emergency fuel help and SNAP application assistance.",
+      "category": "Utility & Heating Assistance",
+      "specificType": "Town intake for heating assistance, benefits and income-qualified school-family food support, with separate food pantry and meal referrals.",
       "town": "East Windsor",
-      "hours": "Pantry: one Tuesday per month, 9–11:45 a.m. or 1–5:30 p.m. Doors open at 8:30 a.m. December 2026: Dec. 15 and 22 scheduled; closed Dec. 29. Kitchen: regular Wednesday lunch 12:30–2 p.m. and Friday takeout 3:30–5 p.m. Confirm holiday exceptions.",
+      "address": "Community Center, 28 Abbe Road, East Windsor, CT. Confirm pickup locations separately.",
+      "ages": "East Windsor residents; each program has household income, residency and other requirements.",
+      "hours": "Office Mon-Wed8:30AM-4:30PM; Thu8:30AM-7PM; Fri8:30AM-1PM. CEAP by appointment. Confirm program pickup times.",
       "availability": "Call about appointments, supplies, fuel funds and holiday changes. No availability guaranteed.",
-      "cost": "Fees not confirmed.",
-      "website": "https://www.eastwindsor-ct.gov/1314/Food-Fuel-Clothes-Assistance",
-      "contact": "Pantry: 860-623-1747. Kitchen: 860-623-0198. End Hunger CT! SNAP help: 866-974-7627.",
+      "cost": "Eligibility and funding determine assistance. Power Packs is free to approved families. No award or immediate service guaranteed.",
+      "website": "https://www.eastwindsor-ct.gov/1210/Social-Services",
+      "contact": "Social Services intake 860-623-2430; listed food partners: Five Corner Cupboard 860-623-1747; Pauline's Stock Pot 860-623-0198",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Can someone use it without an address, ID, phone, internet or bank account? Requirements unknown.\nDoes it accept self-referrals, or must an agency refer them? Contact programs directly to check referral rules.\nCan children come along? Not confirmed.\nIs help available tonight or this weekend? No weekend hours confirmed. Confirm holiday service.\nWho helps complete the paperwork? End Hunger CT! helps with SNAP applications and redeterminations. Other assistance unknown.\nWhat happens if there are no beds, appointments or funds? No alternative or appeal confirmed.\nPantry calendar: https://www.eastwindsor-ct.gov/DocumentCenter/View/5534/Pantry-Schedule-for-2026?bidId=",
+      "notes": "The Town directly administers CEAP and Renters' Rebate. The2026-27 heating page says applications are by appointment and cover the primary heating source; obtain the current document list from intake. Power Packs provides weekend food to income-qualified households with children in East Windsor schools. Its page lists ID, address, household income, utility and bank documents, but still names the older25SchoolStreet location, while the department page names28AbbeRoad. Call before applying or collecting food. Published2026holiday food/gift registration deadlines have passed; late applications are not promised. Renters' Rebate is seasonal, not a currently open December intake. The Town lists Five Corner Cupboard and Pauline's Stock Pot as separate providers; call them to confirm their own schedules, eligibility and current supplies. No emergency delivery or meal is guaranteed. Ask about missing documents, language/access needs and alternatives when funds are unavailable.",
       "accessibility": "Language support, interpreters, physical access and accessible transit routes or return trips are unconfirmed.",
-      "lastVerified": "2026-12-12",
-      "tags": "prepared meals, takeout meals, food pantry, groceries, hygiene items, fuel assistance, snap application help, east windsor"
+      "lastVerified": "2026-12-13",
+      "tags": "heating assistance, ceap, social services, food referrals, school family food, benefits paperwork"
     },
     {
       "id": "reciCeR5F93P9tA2Y",
@@ -14754,20 +15428,157 @@
       "tags": "eastford, public library, reading, storytime, book club, children, library programs, holiday closures"
     },
     {
+      "id": "recC4IFYN2YXerygZ",
+      "name": "Easton Creative Coding and Robotics After School",
+      "track": "Family & Childcare",
+      "category": "Afterschool Enrichment",
+      "specificType": "Easton Creative Coding and Robotics After School",
+      "town": "Easton",
+      "address": "Samuel Staples Elementary School, classroom to be determined, Easton, CT",
+      "ages": "Grades3-5.",
+      "hours": "FridaysJanuary22-March5,2027,3:50-4:50PM; no classFebruary19.",
+      "cost": "$237residents/$260nonresidents per listed session. Late pickup fee$10per15minutes.",
+      "website": "https://eastonct.myrec.com/info/activities/program_details.aspx?ProgramID=29513",
+      "contact": "Easton Parks & Recreation203-268-7200; pickup issues203-261-8705",
+      "townsServed": [
+        "Easton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Municipal program is provided by Brooklyn Robot Foundry. Registration and school dismissal-manager instructions are required; children meet the instructor at3:40PM. Authorized pickup and identification rules apply. Contact the office for openings, accessibility and cancellation terms. This is a one-hour weekly after-school class, not a full-day camp or school-break care.",
+      "lastVerified": "2026-12-13",
+      "event": "Coding and robotics session begins January22; Fridays throughMarch5, exceptFebruary19. Registration required.",
+      "eventDate": "2027-01-22",
+      "tags": "after school enrichment, coding, robotics, grades 3-5, stem classes"
+    },
+    {
+      "id": "recB5dlWNSEGZoWLW",
+      "name": "Easton Dog Park",
+      "track": "Pet Care & Resources",
+      "category": "Dog Park",
+      "specificType": "Easton Dog Park",
+      "town": "Easton",
+      "address": "360 Sport Hill Road, Easton, CT 06612",
+      "ages": "Dogs with current rabies vaccination; owners must meet posted rules.",
+      "hours": "Sunrise to sunset.",
+      "cost": "No annual use fee.",
+      "website": "https://www.eastonct.gov/1283/Dog-Park-Information",
+      "contact": "Easton Parks & Recreation: 203-268-7200",
+      "townsServed": [
+        "Easton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The Town requires supervision and limits each person to two dogs. Dogs over six months must wear a license/tag. Dogs under four months, dogs in heat, sick or aggressive dogs are excluded. Children under 16 need an adult. Leash dogs when entering or leaving; clean up waste. Pets other than dogs, food, strollers and bikes are not allowed. Follow posted rules and ask Parks & Recreation about closures or access questions.",
+      "lastVerified": "2026-12-13",
+      "tags": "dog park, off leash dog area, free dog park, rabies vaccination required"
+    },
+    {
+      "id": "recL3TWRxbUYEAmng",
+      "name": "Easton Extended Day Before and After School Care",
+      "track": "Family & Childcare",
+      "category": "Before/After School Care",
+      "specificType": "Easton Extended Day Before and After School Care",
+      "town": "Easton",
+      "address": "Samuel Staples Elementary School, room139, Easton, CT. Confirm arrival directions with the program.",
+      "ages": "Grades K-6 in the listed school program; confirm eligibility and spaces.",
+      "hours": "2026-27 listings: before care7-8:40AM, after care3:40-6PM on scheduled school days. Half days require separate registration.",
+      "cost": "$50new-family registration plus program fees. Approved drop-ins have separate rates and require48hours notice; request a current quote.",
+      "website": "https://eastonct.myrec.com/info/activities/program_details.aspx?ProgramID=28800",
+      "contact": "203-261-8705; extendedday139@gmail.com; Parks & Recreation203-268-7200",
+      "townsServed": [
+        "Easton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "New families must pay registration and submit paperwork and an emergency contact form before attending. Afternoon monthly fixed-schedule registration is prioritized on days1-15, with individual days opening on16. Availability is not guaranteed. School dismissal manager must list the program. Closed when school closes for snow and during weather-related early dismissals; delayed openings shift the morning schedule. Existing participants may request approved drop-ins with48hours notice. This is not emergency care or all-holiday childcare.",
+      "lastVerified": "2026-12-13",
+      "tags": "before school care, after school care, extended day, grades k-6, school day childcare"
+    },
+    {
       "id": "rec4CMDl3ijE01mnk",
       "name": "Easton Public Library: Library of Things and Hotspots",
       "track": "Family & Childcare",
       "category": "Literacy / Reading Program",
-      "specificType": "Loans include games, baking pans, memory kits, hotspots/laptops and youth learning kits. Hotspot/laptop borrowers18+ need active library card and signed agreement;14-day loans, no holds/renewals. Other item terms vary; stock unknown.",
+      "specificType": "Easton Public Library: Library of Things and Hotspots",
       "town": "Easton",
-      "cost": "Confirm fees/loss liability and borrower eligibility; items are loans.",
+      "address": "691 Morehouse Road, Easton, CT 06612",
+      "ages": "Library patrons; specific loans and teen programs have separate age/card requirements.",
+      "hours": "Mon-Wed10AM-6PM,Thu10AM-7PM,Fri10AM-5PM,Sat10AM-3PM.",
+      "cost": "Free Wi-Fi. Copies10cblack-and-white/50ccolor; ask loan agreements about fees and loss charges.",
       "website": "https://www.eastonlibrary.org/library-of-things",
       "contact": "203-261-0134",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official source checked2026-11-26. Current stock, intake, documents, disability/language access, denied-applicant alternatives, off-hours/transport and application follow-up unknown unless specifically confirmed. Independently found lead, Pending Review. Existing closest category; description/tags specify precise service.",
-      "lastVerified": "2026-11-26",
-      "tags": "library of things, hotspots, laptop loans, sensory kits, memory kits, easton"
+      "notes": "The library confirms games, puzzles, baking pans, memory kits and other loan items with varying return and renewal rules. Hotspots have14-day loans without renewals or holds; coverage depends on T-Mobile service. Ordinary laptop loans require an active card, age18+ and an agreement; return them inside, not in the book drop. Laptop ConneCT has separate benefit-based eligibility and intake/training meetings. Six patron computers and password-free indoor/outdoor Wi-Fi are available. Ask about one-to-one device help, cards, stock and accessibility. Teen Advisory Group serves grades7-12; volunteer applications are for grades8-12 in2026-27. Older school FAQ content is not used as current individual tutoring access.",
+      "lastVerified": "2026-12-13",
+      "tags": "library of things, hotspots, laptop loans, memory kits, sensory kits, books, public computers, free wifi, technology help, teen programs"
+    },
+    {
+      "id": "rec2pLky9FJtfHONJ",
+      "name": "Easton Senior Center Social Programs",
+      "track": "Elder Care",
+      "category": "Senior Center / Congregate Meals & Social Programs",
+      "specificType": "Easton Senior Center Social Programs",
+      "town": "Easton",
+      "address": "650 Morehouse Road, Easton, CT 06612",
+      "ages": "Adults of all ages, particularly retirees, seniors and adults with physical disabilities; ask about program membership.",
+      "hours": "Monday-Friday8AM-3PM, the change posted as effectiveNovember2,2026.",
+      "cost": "Ask provider about fees.",
+      "website": "https://www.eastonct.gov/1213/Senior-Center",
+      "contact": "203-268-1145",
+      "townsServed": [
+        "Easton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The Town describes an educational, cultural and social center and confirms its address and current office hours. Contact the center for class schedules, registration, fees, meals and accommodations. Older November sale and vaccine notices are not advertised as upcoming. Office hours do not establish meal times. A Town-linked transport flyer mentions equipment loans, but current inventory, accepted donations, fees and delivery terms remain unconfirmed.",
+      "lastVerified": "2026-12-13",
+      "tags": "senior center, social programs, adult activities, senior resources"
+    },
+    {
+      "id": "recO72rvLz2hG5lg3",
+      "name": "Easton Senior Center Transportation",
+      "track": "Elder Care",
+      "category": "Elder Transportation",
+      "specificType": "Easton Senior Center Transportation",
+      "town": "Easton",
+      "address": "650 Morehouse Road, Easton, CT 06612",
+      "ages": "Town-linked flyer lists Easton residents55+ and residents with disabilities; an aide may be needed.",
+      "hours": "Arrange rides in advance. Current center office hours are Mon-Fri8AM-3PM. The undated flyer describes24/7service; confirm any trip outside office hours.",
+      "cost": "Town-linked flyer describes free rides; confirm the current trip arrangements.",
+      "website": "https://www.eastonct.gov/2033/Transportation",
+      "contact": "203-268-1145",
+      "townsServed": [
+        "Easton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The municipal flyer lists doctor/hospital trips, therapy, dialysis, pharmacies, errands, shopping and center visits, with wheelchair ramp/lift access. Surgery return trips need a family member, friend or aide. The flyer is undated and names older staff, so confirm current destinations, booking notice, eligibility and hours directly with the center. It is not a guarantee of immediate or around-the-clock pickup. Equipment pickup/delivery is mentioned; specific items, loan rules and stock require confirmation.",
+      "lastVerified": "2026-12-13",
+      "tags": "senior rides, disability transportation, medical rides, wheelchair lift, advance booking"
+    },
+    {
+      "id": "recZQh80hrEicPSfx",
+      "name": "Easton Social Services Food and Benefits Help",
+      "track": "Food & Basic Needs",
+      "category": "Food Bank / Food Pantry",
+      "specificType": "Easton Social Services Food and Benefits Help",
+      "town": "Easton",
+      "address": "Senior Center building, 650 Morehouse Road, Easton, CT 06612",
+      "ages": "Easton individuals and families seeking confidential assistance; program eligibility varies.",
+      "hours": "Director's page lists8:30AM-3:30PM and appointments at other mutually convenient times. The center posts8AM-3PM building hours; call before visiting.",
+      "cost": "Ask provider about fees.",
+      "website": "https://www.eastonct.gov/1212/Social-Services",
+      "contact": "Social Services Director Daniel Simonelli: 203-268-1137",
+      "townsServed": [
+        "Easton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The Town offers a nonperishable food closet and help with fuel assistance through Alliance for Community Empowerment, care resources and applications. The social worker can arrange a discussion, application help or food pickup by appointment. Ask about documents, eligibility, stock, funding and alternatives if a program cannot help. Referrals do not guarantee care enrollment or an energy award. No fresh food, prepared meal, delivery or current holiday distribution is promised. The office and building hours differ on the Town pages, so confirm an appointment first.",
+      "lastVerified": "2026-12-13",
+      "tags": "food pantry, nonperishable groceries, benefits paperwork, fuel assistance referrals, confidential social services"
     },
     {
       "id": "recGxgtHp8gJ5yVrK",
@@ -14936,51 +15747,210 @@
       "tags": "magnet / specialty school, teen resources, high school, groton"
     },
     {
+      "id": "recbRK16Cb4BjBURw",
+      "name": "Ellington Animal Control Adoption and Lost Pet Services",
+      "track": "Pet Care & Resources",
+      "category": "Adoption & Rescue",
+      "specificType": "Ellington Animal Control Adoption and Lost Pet Services",
+      "town": "Ellington",
+      "address": "Municipal shelter on Main Street behind the fire station, Ellington, CT. Call for exact arrival directions.",
+      "ages": "Contact provider for eligibility.",
+      "hours": "Posted public shelter hours Mon-Fri noon-2PM; weekends/holidays10AM-noon. Adoption visits require appointments.",
+      "cost": "Town page lists$50 adoption under the Animal Population Control Program, including a vaccination/sterilization voucher; confirm eligibility and any additional fees.",
+      "website": "https://www.ellington-ct.gov/departments-and-services/animal-control",
+      "contact": "860-870-3155 or860-870-3156; urgent animal response through Resident Troopers860-875-1522",
+      "townsServed": [
+        "Ellington"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Officers take lost/found reports by phone and evaluate unclaimed animals before adoption. Do not report solely through social media. Call for reclaim rules, animal availability and adoption appointments. The Town lists low-income state sterilization voucher applications, but current state funding and acceptance need confirmation. An annual June rabies/microchip clinic is mentioned without a future date; it is not advertised as an upcoming clinic. This is not a veterinary hospital.",
+      "lastVerified": "2026-12-13",
+      "tags": "animal adoption, lost pets, stray dogs, municipal shelter, animal welfare"
+    },
+    {
+      "id": "recH0QDlNhKyJPG2c",
+      "name": "Ellington High School",
+      "track": "Teens & High School",
+      "category": "High School (Public)",
+      "specificType": "Ellington High School",
+      "town": "Ellington",
+      "address": "37 Maple Street, Ellington, CT 06029",
+      "ages": "Public high school students; district registration determines eligibility.",
+      "hours": "Contact provider for current schedule.",
+      "cost": "Ask provider about fees.",
+      "website": "https://www.ellingtonpublicschools.org/ellington-high-school",
+      "contact": "860-896-2352; district860-896-2300",
+      "townsServed": [
+        "Ellington"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The official school page confirms address, phone and academic, counseling, health and special education service links. Ask district registration about residency, documents, individual supports and course placement. No immediate enrollment or open placement is guaranteed.",
+      "lastVerified": "2026-12-13",
+      "tags": "public high school, school counseling, school registration, student services"
+    },
+    {
+      "id": "rec2Zzv4JG4m6lCsP",
+      "name": "Ellington Human Services Food Pantry and Pantry to Porch",
+      "track": "Food & Basic Needs",
+      "category": "Food Bank / Food Pantry",
+      "specificType": "Ellington Human Services Food Pantry and Pantry to Porch",
+      "town": "Ellington",
+      "address": "31 Arbor Way, Ellington, CT 06029",
+      "ages": "Monthly pantry requires Ellington residency and income eligibility. Pantry to Porch supports qualifying local families with students. Grandma's Pantry is available to anyone needing food.",
+      "hours": "Main pantry by appointment during Town business hours. Office Mon8AM-6:30PM; Tue-Thu8AM-4:30PM; Fri closed. Pantry to Porch Thursday afternoons. Outdoor little pantry accessible at any time.",
+      "cost": "Ask intake about current program terms. Outdoor little pantry: take what you need or give what you can.",
+      "website": "https://www.ellington-ct.gov/departments-and-services/human-services/food-bank",
+      "contact": "860-870-3128",
+      "townsServed": [
+        "Ellington"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Town directly operates monthly food distribution by appointment and accepts unexpired nonperishable donations. Grandma's Pantry near the front parking lot can be accessed without waiting for office hours; stock is not guaranteed. Pantry to Porch provides weekly Thursday doorstep groceries for eligible families with students. Call to enroll and confirm residency/income documents, service area, capacity, access needs and delivery arrangements. Mobile Foodshare and other pantries are separate referral leads until their own current schedule is confirmed. Holiday programs have separate eligibility, timing and limited donations; no immediate holiday award is promised.",
+      "lastVerified": "2026-12-13",
+      "tags": "food pantry, groceries, pantry to porch, student family food, outdoor pantry, food donations"
+    },
+    {
+      "id": "rec9jpIlO5Y4OJFMf",
+      "name": "Ellington Human Services Heating and Fuel Bank Assistance",
+      "track": "Food & Basic Needs",
+      "category": "Utility & Heating Assistance",
+      "specificType": "Ellington Human Services Heating and Fuel Bank Assistance",
+      "town": "Ellington",
+      "address": "31 Arbor Way, Ellington, CT 06029",
+      "ages": "Eligible Ellington households; income, heat source and individual program requirements apply.",
+      "hours": "Appointments required. Office Mon8AM-6:30PM; Tue-Thu8AM-4:30PM; Fri closed. Ask about current heating-season intake.",
+      "cost": "Assistance depends on eligibility, funding and prior benefits; no guaranteed award.",
+      "website": "https://www.ellington-ct.gov/departments-and-services/human-services/energy-assistance",
+      "contact": "860-870-3128",
+      "townsServed": [
+        "Ellington"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The Town assists with heat-source energy applications and sends a document list when scheduling. Deliverable-fuel appointments normally begin September, utility/included-heat appointments November. A one-time fuel-bank delivery can be up to100gallons or$500 for eligible households after other benefits are exhausted or in qualifying exceptional circumstances. Staff can discuss utility payment programs and help with Generation Power CT applications. Separate program funds, deadlines and individual utility arrangements require confirmation. Call about missing documents, accessibility and alternatives if funds are unavailable.",
+      "lastVerified": "2026-12-13",
+      "tags": "heating assistance, fuel bank, utility shutoff help, benefits applications, energy assistance"
+    },
+    {
+      "id": "recbLmxf5JNmryriu",
+      "name": "Ellington Human Services Meals on Wheels and Elder Outreach",
+      "track": "Elder Care",
+      "category": "Meal Delivery",
+      "specificType": "Ellington Human Services Meals on Wheels and Elder Outreach",
+      "town": "Ellington",
+      "address": "Human Services,31 Arbor Way, Ellington, CT 06029",
+      "ages": "Homebound Ellington seniors60+ may qualify for meal delivery; assessment/referral required.",
+      "hours": "Meals page lists lunch delivery10AM-1PM. Human Services office Mon8AM-6:30PM; Tue-Thu8AM-4:30PM; Fri closed.",
+      "cost": "$3per meal suggested donation. The Town says inability to pay does not lead to denial of a meal.",
+      "website": "https://www.ellington-ct.gov/departments-and-services/human-services/elderly-outreach",
+      "contact": "860-870-3128; Stephen Clapp sclapp@ellington-ct.gov",
+      "townsServed": [
+        "Ellington"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Town Human Services provides meal enrollment assistance and information about Medicare, SNAP, home care and state respite programs. Special diets/textures, cold dinners and double meals may be available. Contact intake to confirm assessment, delivery schedule, start date, diet needs and capacity. Respite and home care are referrals with separate eligibility, not an immediate caregiver placement.",
+      "lastVerified": "2026-12-13",
+      "tags": "meals on wheels, homebound seniors, elder outreach, benefits assistance, caregiver referrals"
+    },
+    {
       "id": "recFq01Y3V3z6sMnT",
-      "name": "Ellington Boe At Crystal Lake Elementary School",
+      "name": "Ellington Public Schools Preschool at Crystal Lake",
       "track": "Family & Childcare",
       "category": "Preschool / Pre-K",
-      "specificType": "A public school program in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 5 preschool spots here. These are funded spots, not current openings.",
+      "specificType": "Ellington Public Schools Preschool at Crystal Lake",
       "town": "Ellington",
-      "address": "59 South Rd, Ellington, CT, 06029",
-      "ages": "Preschool",
+      "address": "59 South Road, Ellington, CT 06029",
+      "ages": "Ellington residents who turned3by September1,2026; lottery/waitlist and program requirements apply.",
+      "hours": "Full day8:40AM-2:45PM Monday-Friday on school days.",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
-      "cost": "Reduced state-set fee for eligible families in a funded space.",
-      "contact": "Sara Spak | (860) 896-2300",
+      "cost": "2026-27posted tuition: morning$465/month, afternoon$410/month, full day$900/month. Early Start income-based support may apply; $50accepted-place deposit.",
+      "website": "https://www.ellingtonpublicschools.org/preschool-program",
+      "contact": "Megan Davis860-896-2329; mdavis@ellingtonschools.net; district860-896-2300",
       "townsServed": [
         "Ellington"
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 5 preschool. An allocation, not current openings. Licence/registry: EXEMPT; Registry 8684. Local partner: Windsor Locks LGP -- Linda Zamal | lzamal@wlps.org | 860-907-8154. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "The district page confirms this preschool site and current program details. Admission uses a lottery and waiting list; no current opening is guaranteed. Families complete registration, age/residency/health documentation and an Early Start application after acceptance. The district reports22funded Early Start slots across its preschool program, not current openings or a confirmed allocation to this site. Before/after care and preschool transportation are not provided by this program. For children3-5with developmental concerns, contact Megan Davis. Ask staff about missing documents and individual circumstances.",
       "servicesOffered": [
         "Preschool / Pre-K"
       ],
-      "tags": "preschool / pre-k, childcare, ellington"
+      "lastVerified": "2026-12-13",
+      "tags": "preschool, early start, school readiness, public school preschool, tuition assistance"
     },
     {
       "id": "rec5sQm2guMAbMfNK",
-      "name": "Ellington Boe At Windermere Elementary School",
+      "name": "Ellington Public Schools Preschool at Windermere",
       "track": "Family & Childcare",
       "category": "Preschool / Pre-K",
-      "specificType": "A public school program in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 21 preschool spots here. These are funded spots, not current openings.",
+      "specificType": "Ellington Public Schools Preschool at Windermere",
       "town": "Ellington",
-      "address": "2 Abbot Rd, Ellington, CT, 06029",
-      "ages": "Preschool",
+      "address": "2 Abbott Road, Ellington, CT 06029",
+      "ages": "Ellington residents who turned3by September1,2026; lottery/waitlist and program requirements apply.",
+      "hours": "Morning8:40-11:40AM; afternoon12:15-2:45PM; full day8:40AM-2:45PM, Monday-Friday on school days.",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
-      "cost": "Reduced state-set fee for eligible families in a funded space.",
-      "contact": "Sara Spak | (860) 896-2300",
+      "cost": "2026-27posted tuition: morning$465/month, afternoon$410/month, full day$900/month. Early Start income-based support may apply; $50accepted-place deposit.",
+      "website": "https://www.ellingtonpublicschools.org/preschool-program",
+      "contact": "Megan Davis860-896-2329; mdavis@ellingtonschools.net; district860-896-2300",
       "townsServed": [
         "Ellington"
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 21 preschool. An allocation, not current openings. Licence/registry: EXEMPT; Registry 8683. Local partner: Windsor Locks LGP -- Linda Zamal | lzamal@wlps.org | 860-907-8154. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "The district page confirms this preschool site and current program details. Admission uses a lottery and waiting list; no current opening is guaranteed. Families complete registration, age/residency/health documentation and an Early Start application after acceptance. The district reports22funded Early Start slots across its preschool program, not current openings or a confirmed allocation to this site. Before/after care and preschool transportation are not provided by this program. For children3-5with developmental concerns, contact Megan Davis. Ask staff about missing documents and individual circumstances.",
       "servicesOffered": [
         "Preschool / Pre-K"
       ],
-      "lastVerified": "2026-12-01",
-      "tags": "preschool / pre-k, childcare, ellington"
+      "lastVerified": "2026-12-13",
+      "tags": "preschool, early start, school readiness, public school preschool, tuition assistance"
+    },
+    {
+      "id": "recK6SlMlmIE25iC0",
+      "name": "Ellington Senior Center and Maple Street Cafe",
+      "track": "Elder Care",
+      "category": "Senior Center / Congregate Meals & Social Programs",
+      "specificType": "Ellington Senior Center and Maple Street Cafe",
+      "town": "Ellington",
+      "address": "40 Maple Street, Ellington, CT 06029",
+      "ages": "Center welcomes residents and nonresidents55+ or adults18+ on Social Security Disability. Membership form required.",
+      "hours": "Center Mon8:30AM-6PM; Tue-Thu8:30AM-4PM; Fri8:30AM-12:30PM. Cafe lunch Tue-Thu11AM-12:30PM; breakfastFri9-10AM. Check closures.",
+      "cost": "No membership fee. Cafe specials/salads/sandwiches$6; soup$2cup/$3bowl. Breakfast items separately priced. Classes may charge fees.",
+      "website": "https://seniorcenter.ellington-ct.gov/maple-street-cafe",
+      "contact": "860-870-3133",
+      "townsServed": [
+        "Ellington"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Regular cafe lunch needs no reservation; menus can change. Special events require advance ticket or signup. Weather delays or closures cancel that day's lunch. Center programs generally require registration, with local residents prioritized for limited spaces. Cash/checks accepted for center programs; credit cards are not accepted. The annual holiday dinner is sold out and is not advertised as available. Home-delivered meals are a separate Human Services referral, not cafe delivery.",
+      "lastVerified": "2026-12-13",
+      "tags": "senior center, community cafe, senior meals, social programs, disability inclusion"
+    },
+    {
+      "id": "recsVrFJ2lpCwCVRp",
+      "name": "Ellington Senior Center Scheduled Transportation",
+      "track": "Elder Care",
+      "category": "Elder Transportation",
+      "specificType": "Ellington Senior Center Scheduled Transportation",
+      "town": "Ellington",
+      "address": "40 Maple Street, Ellington, CT 06029",
+      "ages": "Direct center page lists Ellington residents60+ or18+ on Social Security Disability. A separate Town page says65+; confirm eligibility with the center.",
+      "hours": "Request at least two weeks ahead; Wednesday callbacks confirm whether scheduled. Obtain current service handbook for ride hours.",
+      "cost": "Suggested$30 annual donation and$3per ride. Confirm registration and current arrangements.",
+      "website": "https://seniorcenter.ellington-ct.gov/transportation",
+      "contact": "860-870-3133",
+      "townsServed": [
+        "Ellington"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Curb-to-curb round trips support medical appointments, groceries, local errands and senior center activities. Outpatient procedures are excluded. Drivers cannot assist inside homes or destinations; riders must be independent/oriented or have an adult companion. Drivers help with the vehicle lift. Membership form and agency Form5 are required. This is not on-demand or emergency transport, and a request does not guarantee a ride. The direct center's60+ age differs from the Town Human Services65+ summary, so call before relying on eligibility.",
+      "lastVerified": "2026-12-13",
+      "tags": "senior rides, disability transportation, medical appointments, grocery rides, wheelchair lift"
     },
     {
       "id": "recIIiDTTO3ttm9SY",
@@ -15060,6 +16030,28 @@
       "tags": "magnet specialty school, technical high school, career education, grade 9, grade 10 transfer, applications open, 2027-2028, ansonia"
     },
     {
+      "id": "recPe1VO0H5ICuJD9",
+      "name": "Enfield Animal Control Adoption and Lost Pet Help",
+      "track": "Pet Care & Resources",
+      "category": "Adoption & Rescue",
+      "specificType": "Enfield Animal Control Adoption and Lost Pet Help",
+      "town": "Enfield",
+      "address": "Animal Control office293ElmStreet, Enfield, CT06082. Impounded animals are sheltered on ParsonsRoad; confirm shelter directions before visiting.",
+      "ages": "Contact provider for eligibility.",
+      "hours": "Posted Animal Control hours Mon-Fri8AM-8PM; Sat-Sun8AM-4PM. Confirm shelter/adoption visit arrangements.",
+      "cost": "Ask provider about fees.",
+      "website": "https://www.enfield-ct.gov/184/Animal-Control",
+      "contact": "860-763-8944",
+      "townsServed": [
+        "Enfield"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The Town confirms that Animal Control handles domestic/wild animal complaints and cares for impounded animals at the Parsons Road shelter. Its official page links available adoption animals. Call for current animals, adoption applications, fees and visit arrangements. Office hours are not a guarantee of walk-in shelter access. Do not leave animals without staff instructions. This service is not a public veterinary clinic.",
+      "lastVerified": "2026-12-13",
+      "tags": "animal adoption, lost pets, animal control, municipal animal shelter"
+    },
+    {
       "id": "recvxoASZ8A3rvy18",
       "name": "Enfield Boe At Stowe Early Learning Center",
       "track": "Family & Childcare",
@@ -15083,40 +16075,156 @@
       "tags": "preschool / pre-k, childcare, enfield"
     },
     {
+      "id": "recedEnyVUaxvJdQn",
+      "name": "Enfield Dial-A-Ride Senior and Disability Transportation",
+      "track": "Elder Care",
+      "category": "Elder Transportation",
+      "specificType": "Enfield Dial-A-Ride Senior and Disability Transportation",
+      "town": "Enfield",
+      "address": "299 Elm Street, Enfield, CT 06082",
+      "ages": "Enfield residents 60+ or with a physical disability that prevents driving. Annual membership required.",
+      "hours": "Monday-Friday 8 AM-4 PM, excluding listed holidays. Book at least two business days ahead.",
+      "cost": "Latest Town page lists a $50 suggested annual membership donation starting January1. Confirm the applicable year's policy with the dispatcher.",
+      "website": "https://enfield-ct.gov/231/Dial-A-Ride",
+      "contact": "860-272-3545; enfieldtransit@enfield.org",
+      "townsServed": [
+        "Enfield"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The Town provides in-town medical and daily-living trips. Medical/dental appointments receive priority. Drivers assist wheelchair users on and off the vehicle but cannot enter buildings. Riders needing more help may bring an adult aide at no fare if arranged with the dispatcher. Prepare 45 minutes before an appointment. Weather may cancel trips. Confirm booking and access needs; a request is not a guaranteed ride or emergency transport.",
+      "lastVerified": "2026-12-13",
+      "tags": "dial a ride, senior transportation, disability rides, medical rides, wheelchair access, advance reservations"
+    },
+    {
       "id": "recuUctFEiib8hEjm",
       "name": "Enfield High School",
       "track": "Teens & High School",
       "category": "High School (Public)",
-      "specificType": "Comprehensive public high school.",
+      "specificType": "Enfield High School",
       "town": "Enfield",
       "address": "1264 Enfield Street, Enfield, CT 06082",
-      "ages": "Grades 9-12",
+      "ages": "Public high school students; district registration and residency rules apply.",
+      "hours": "Official page says period 1 begins 7:25 AM. Follow the current school calendar for dismissal and exceptions.",
+      "cost": "Ask the district about any activity-specific fees.",
       "website": "https://enfieldhigh.sharpschool.com/",
       "contact": "860-253-5540",
       "submittedBy": "Village Notes Research",
-      "lastVerified": "2026-09-08",
+      "notes": "The official school page confirms address, phone and 2026-27 student handbook/program-of-studies links, plus counseling, registration and school-based health resources. Ask district staff about enrollment documents, individual support and course placement. Older parking and summer-school notices are not used as current enrollment or upcoming-event claims.",
+      "lastVerified": "2026-12-13",
       "gradeRange": "9-12",
       "schoolDistrict": "Enfield Public Schools",
       "programSetting": [
         "Public School"
       ],
-      "tags": "high school public, teen resources, high school, enfield"
+      "tags": "public high school, enfield schools, school registration, college planning, student support"
     },
     {
       "id": "recMcncz2ojA4PSHN",
-      "name": "Enfield Loaves & Fishes: Community Meals",
+      "name": "Enfield Loaves & Fishes Community Meals",
       "track": "Food & Basic Needs",
-      "category": "Food Bank / Food Pantry",
-      "specificType": "Independent organization, not affiliated with New Haven Loaves & Fishes. Official site describes no-charge meals/companionship7days/week and no-questions approach. Confirm exact meal times/location and holiday hours before travel.",
-      "town": "Enfield/surrounding community",
-      "cost": "Meals described no charge; current capacity unknown.",
+      "category": "Community Meals / Soup Kitchen",
+      "specificType": "Enfield Loaves & Fishes Community Meals",
+      "town": "Enfield",
+      "address": "23 North Main Street, Enfield, CT06082",
+      "ages": "People needing meals in the surrounding community; provider describes a no-questions approach.",
+      "hours": "Sunday-Friday4-5PM;Saturday11:30AM-12:30PM. Confirm holiday exceptions.",
+      "cost": "Meals and companionship at no charge.",
       "website": "https://www.enfieldloavesandfishes.org/",
-      "contact": "Official contact page",
+      "contact": "860-741-0226; info@enfieldloavesandfishes.org",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
-      "notes": "Official source checked2026-11-26. Regular schedule not Thanksgiving confirmation. Six access questions: ID/address/phone/internet/bank rules, self-referral/children, paperwork and no-capacity alternatives unknown unless stated. Language/ASL/physical access/transit route and return-trip details unconfirmed. Independently found lead Pending Review.",
-      "lastVerified": "2026-11-26",
-      "tags": "free meals, community kitchen, weekend meals, no kitchen needed, enfield"
+      "notes": "The provider describes meals seven days a week and confirms the physical address and current serving hours. It is independent from other similarly named organizations. Call about current capacity, family/child access, disability/language needs, missing documents, takeout or special diets and alternatives if food runs out. No home delivery or a guaranteed holiday meal is promised. Mailing address differs from the physical meal site.",
+      "lastVerified": "2026-12-13",
+      "tags": "free meals, community kitchen, weekend meals, no kitchen needed, enfield, meal companionship"
+    },
+    {
+      "id": "rec5ezlrOW6rZGF0s",
+      "name": "Enfield Public Library Reading and Homebound Delivery",
+      "track": "Family & Childcare",
+      "category": "Literacy / Reading Program",
+      "specificType": "Enfield Public Library Reading and Homebound Delivery",
+      "town": "Enfield",
+      "address": "Central Library 104 MiddleRoad; Pearl Street Branch 159 PearlStreet, Enfield, CT 06082.",
+      "ages": "Library users; Words on Wheels requires Enfield residency, library card and homebound qualification.",
+      "hours": "Central Mon-Thu 9 AM-8 PM, Fri-Sat 9 AM-5 PM. Pearl Mon-Thu 10 AM-8 PM, Fri noon-6 PM. Posted Christmas closureDec 24-26, 2026.",
+      "cost": "Words on Wheels homebound material delivery is free. Confirm card, borrowing and other service fees.",
+      "website": "https://www.enfieldpubliclibrary.org/",
+      "contact": "Central 860-763-7510; Reference 860-763-7511; PearlStreet 860-253-6433; homebound service LisaSprague 860-763-7418",
+      "townsServed": [
+        "Enfield"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The library confirms books, digital materials, research tools and two locations. Libby/Overdrive requires a library barcode and password; contact the Reference Desk for setup help. Words on Wheels offers monthly delivery/pickup of loan materials to eligible homebound residents with permanent or temporary illness/disability. A healthcare-provider certification is normally required, waived for residents in convalescent homes or assisted living. Staff can help obtain a library card. Ask about applications, availability, languages and accommodations. Library programs are not supervised childcare.",
+      "lastVerified": "2026-12-13",
+      "tags": "library, reading, books, ebooks, homebound delivery, disability access, research help"
+    },
+    {
+      "id": "rec9j9DxFrH8gFciR",
+      "name": "Enfield Senior Center Social Programs and Meal Connections",
+      "track": "Elder Care",
+      "category": "Senior Center / Congregate Meals & Social Programs",
+      "specificType": "Enfield Senior Center Social Programs and Meal Connections",
+      "town": "Enfield",
+      "address": "299 Elm Street, Enfield, CT06082",
+      "ages": "Center programs for adults50+. Separate Mark Twain weekend/holiday meal program for Enfield residents60+.",
+      "hours": "Town lists Mon/Wed/Thu8AM-8PM;Tue/Fri8AM-5PM. Confirm activities, meals and weather closures.",
+      "cost": "Ask about center program fees. Town describes the60+MarkTwain weekend/holiday meal program as free, with advance reservations.",
+      "website": "https://enfield-ct.gov/432/Senior-Center",
+      "contact": "860-763-7425; seniorcenter@enfield.org. Mark Twain meal reservations860-749-4816.",
+      "townsServed": [
+        "Enfield"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The Town confirms senior education, social and recreation programs. The separate Mark Twain congregate meal program requires weekend/holiday reservations by the preceding Wednesday at2PM. Call for location, meal times, eligibility, current capacity and holiday exceptions. This is not home delivery. Center office hours do not establish meal times. For benefits application help, Town Social Services is860-253-6395. Ask about accommodations and missing documents.",
+      "lastVerified": "2026-12-13",
+      "tags": "senior center, social activities, senior meal referrals, weekend meals, holiday meals, advance reservations"
+    },
+    {
+      "id": "reclK0arouf9tLDBc",
+      "name": "Enfield Social Services Care Coordination",
+      "track": "Food & Basic Needs",
+      "category": "Utility & Heating Assistance",
+      "specificType": "Enfield Social Services Care Coordination",
+      "town": "Enfield",
+      "address": "Alcorn Building,1010 Enfield Street,Enfield,CT06082",
+      "ages": "Enfield residents of all ages seeking benefits, basic-needs or short-term counseling support.",
+      "hours": "Office Mon-Fri9AM-5PM; request referral/appointment.",
+      "cost": "Ask provider about fees.",
+      "website": "https://enfield-ct.gov/442/Care-Coordination",
+      "contact": "860-253-6395; clinical coordinator860-741-4024",
+      "townsServed": [
+        "Enfield"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "Town staff help residents with applications, basic needs, short-term counseling and connections to mental health or substance-use treatment. Call the main office to request a referral or use the official page's referral form. Ask about service eligibility, appointment capacity, costs, documents, language and disability access. Referrals do not guarantee treatment, benefits or funds. This is not emergency housing, a legal representative or an immediate clinical appointment.",
+      "lastVerified": "2026-12-13",
+      "tags": "benefits paperwork, social services, care coordination, short term counseling, basic needs referrals"
+    },
+    {
+      "id": "recVjt6LLsAJjJsTt",
+      "name": "ERfC Before and After School Programs",
+      "track": "Family & Childcare",
+      "category": "Before/After School Care",
+      "specificType": "ERfC Before and After School Programs",
+      "town": "Enfield",
+      "address": "Six Enfield elementary school morning sites; afternoon sites at Enfield Street, Hazardville Memorial and Henry Barnard. Administrative office:174 South Road, Suite 200, Enfield, CT 06082.",
+      "ages": "Enfield elementary students; assigned school and program rules determine placement.",
+      "hours": "2026-27 school calendar; half days included, vacation days excluded. Confirm each site's morning and afternoon hours.",
+      "cost": "2026-27 weekly rates:3-day AM$55, 5-day AM$75; 3-day PM$94, 5-day PM$140; 3-day combined$109, 5-day combined$165. Care 4 Kids accepted; confirm the family fee.",
+      "website": "https://www.erfcinc.org/erfc-edge",
+      "contact": "860-253-9935; mychild@erfc.us",
+      "townsServed": [
+        "Enfield"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The provider confirms academic support, enrichment and recreation with a snack and drink. Morning care is listed at all six elementary schools. Grades 3-5 are bused to assigned K-2 afternoon sites. Register for the child's school and submit required forms. Ask about openings, accommodations, exact hours and current payment/refund terms. Vacation days need separate registration. A registration link is not a guarantee of space. The separate JFK teen page contains elementary-location text that conflicts with its title; confirm that program's location before relying on it.",
+      "lastVerified": "2026-12-13",
+      "tags": "before school care, after school care, homework help, enrichment, care 4 kids, school day childcare"
     },
     {
       "id": "recGSN0fgvmgCVzsD",
@@ -15195,6 +16303,28 @@
       "accessDetails": [
         "Free"
       ]
+    },
+    {
+      "id": "recLImT4h3BKy8aC4",
+      "name": "Fair Haven Community Health Care Regional Services",
+      "track": "Health & Dental",
+      "category": "Free / Low-Cost Medical Clinic",
+      "specificType": "Fair Haven Community Health Care Regional Services",
+      "town": "New Haven",
+      "address": "374 Grand Avenue campus, New Haven, CT. Confirm the department's appointment location.",
+      "ages": "Provider service area includes East Haven, New Haven and eight other named localities. Children and adults may enroll, subject to service requirements.",
+      "hours": "Day and evening appointments; confirm department hours and location. On-call coverage is not a walk-in clinic.",
+      "cost": "Insurance and sliding-fee options based on family size/income; proof of income required for discounts. Care is not universally free.",
+      "website": "https://www.fhchc.org/faq",
+      "contact": "Patient access: 203-777-7411; dental appointments: 203-974-0121",
+      "townsServed": [
+        "New Haven"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The provider confirms primary care, pediatric, dental, mental health and addiction medicine services. Dental services include preventive and restorative care, extractions and prosthetics; ask about clinical assessment and appointments. The FAQ specifically includes East Haven in its service area and explains insurance enrollment help and sliding fees. Ask about current appointments, required documents, language support and accessibility. Staff speak multiple languages and arrange language help for care; this is not general document translation. This listing describes regional services, not an unrestricted East Haven branch, mobile stop or guaranteed appointment.",
+      "lastVerified": "2026-12-13",
+      "tags": "community health center, primary care, dental care, sliding scale, uninsured, mental health, addiction medicine, medical language support"
     },
     {
       "id": "recqRHAudSML1eEC8",
@@ -17019,22 +18149,23 @@
       "name": "Goodwin University Dental Hygiene Clinic",
       "track": "Health & Dental",
       "category": "Dental Care",
-      "specificType": "Free dental hygiene services for children and adults: cleanings, X-rays, fluoride, sealants and periodontal scaling.",
+      "specificType": "Goodwin University Dental Hygiene Clinic",
       "town": "East Hartford",
-      "ages": "Children and adults",
-      "hours": "Appointment required; day, evening and Saturday hours.",
-      "cost": "Free; supervised student appointments average three hours and may require multiple visits.",
+      "address": "403 Main Street, East Hartford, CT",
+      "ages": "Children and adults in Greater Hartford.",
+      "hours": "Appointments required; day, evening and Saturday hours. Visits average about 3 hours and may require multiple appointments.",
+      "cost": "Provider states that all listed dental hygiene clinic services are free.",
       "website": "https://www.goodwin.edu/majors/dental-hygiene/clinic",
-      "contact": "860-218-1800",
+      "contact": "860-218-1800; appointment request form on provider website",
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-08",
-      "notes": "Official provider/program source verified November 8, 2026: https://www.goodwin.edu/majors/dental-hygiene/clinic. Dental/health services added at Darice's request. Confirm current availability directly. No suitable existing health/dental Category option; keywords stored in Tags.",
+      "notes": "Supervised dental hygiene students provide assessments, cleanings, scaling, sealants, fluoride, oral cancer screening, basic vital checks, X-rays and education. The provider appointment page confirms the clinic address and free services. Ask about current appointments, documents, accessibility and treatment suitability. Fillings, extractions, dentures and emergency dental treatment are not confirmed by this hygiene clinic page. Community outreach is described, but no specific future mobile stop is verified.",
       "scheduleWindow": [
         "Evening",
         "Weekend"
       ],
-      "lastVerified": "2026-11-08",
-      "tags": "dental, free dental, cleanings, x-rays",
+      "lastVerified": "2026-12-13",
+      "tags": "free dental hygiene, dental cleaning, oral cancer screening, sealants, fluoride, dental x rays, children and adults",
       "accessDetails": [
         "Free"
       ]
@@ -17541,6 +18672,28 @@
       "tags": "home repair, ramps, grab bars, accessibility modifications, veterans, seniors, hartford county, tolland county"
     },
     {
+      "id": "recRM367HOiuYXfGe",
+      "name": "Hagaman Memorial Library Reading and Community Programs",
+      "track": "Family & Childcare",
+      "category": "Literacy / Reading Program",
+      "specificType": "Hagaman Memorial Library Reading and Community Programs",
+      "town": "East Haven",
+      "address": "227 Main Street, East Haven, CT 06512",
+      "ages": "Children, teens and adults; each program has its own age and registration rules.",
+      "hours": "Mon/Fri 10 AM-5 PM; Tue-Thu 10 AM-8 PM; Sat 10 AM-5 PM except July-August; Sunday closed. Outside Wi-Fi is available 24 hours.",
+      "cost": "Ask provider about fees.",
+      "website": "https://hagamanlibrary.org/",
+      "contact": "203-468-3890",
+      "townsServed": [
+        "East Haven"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The official library site lists reading groups, children's activities, teen advisory and gaming programs, digital collections and free JobNow job-search support. Call about cards, fees and individual event registration. Outdoor Wi-Fi covers the building perimeter and parking lot. December 12 activities are past; the December 14 mystery book club and December 15 game night are future as of December 13. Crochet is full with a waiting list; knitting resumes January 12, 2027. Library activities are not childcare or a camp. Laptop ConneCT is described as a five-year loan; eligibility and stock require a separate check. Laptop ConneCT applications began October 27, 2026. Eligible East Haven residents must be 18+, have a valid Hagaman card and receive SNAP, CEAP/LIHEAP, Medicare or HUSKY Health. Register by phone or in person, not email. Intake and training require two meetings. Dell Pro 16 devices are five-year loans with warranty; ask about remaining devices or waiting-list access. Questions: hagamanlaptopconnect@biblio.org. The library also lists free Tuesday chair yoga, 10:15-11:15 AM; ask about class access. Teen Advisory Group serves ages 12-18; its displayed November 5 date is past, so ask ekalotai@hagamanlibrary.org for the current meeting.",
+      "lastVerified": "2026-12-13",
+      "tags": "library, books, reading, teen programs, free wifi, job search resources, book clubs, laptop loans, digital skills, free chair yoga, teen advisory group, community service hours"
+    },
+    {
       "id": "recOAbBm8ZKeLH1Nu",
       "name": "Hale Early Education Center",
       "track": "Family & Childcare",
@@ -17562,6 +18715,28 @@
         "Preschool / Pre-K"
       ],
       "tags": "preschool / pre-k, childcare, coventry"
+    },
+    {
+      "id": "recaoRNl6Rx5g7Aum",
+      "name": "Hall Memorial Library Public Technology and Reading Services",
+      "track": "Family & Childcare",
+      "category": "Literacy / Reading Program",
+      "specificType": "Hall Memorial Library Public Technology and Reading Services",
+      "town": "Ellington",
+      "address": "93 Main Street, Ellington, CT 06029",
+      "ages": "Contact provider for eligibility.",
+      "hours": "Mon-Thu10AM-8PM; Fri10AM-5PM; Sat10AM-5PM September-June or10AM-1PM July-August; Sun1-5PM October-May.",
+      "cost": "Scanning free; black-and-white copies10c/page, color25c/page; fax$1. Ask about other fees.",
+      "website": "https://library.ellington-ct.gov/services/public-technology-access-and-services",
+      "contact": "860-870-3160; technology appointments with Amanda: aduhamel@ellington-ct.gov",
+      "townsServed": [
+        "Ellington"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The library confirms ten public computers, Microsoft Office, scanners, copying and open Wi-Fi inside and in front parking lot. Book a device-help session and bring device, charger and needed account information. Staff do not repair broken devices or remove viruses. The YA area serves grades6-12 with reading materials, seating and study tables; it is not promised supervised childcare or tutoring. Volunteer applications are available on paper at the main desk; online forms are unavailable. Check borrowing and program registration rules directly.",
+      "lastVerified": "2026-12-13",
+      "tags": "library, books, public computers, wifi, technology help, teen reading, volunteers"
     },
     {
       "id": "recjnLElKz8b6efrN",
@@ -20163,6 +21338,29 @@
       ],
       "lastVerified": "2026-12-01",
       "tags": "home daycare licensed, childcare, waterbury"
+    },
+    {
+      "id": "recHN2w2Fa0fl8llb",
+      "name": "Joel Barlow High School",
+      "track": "Teens & High School",
+      "category": "High School (Public)",
+      "specificType": "Joel Barlow High School",
+      "town": "Redding",
+      "address": "100 Black Rock Turnpike, Redding, CT 06896",
+      "ages": "Regional public high school serving Easton and Redding; district registration applies.",
+      "hours": "Contact provider for current schedule.",
+      "cost": "Ask provider about fees.",
+      "website": "https://www.joelbarlowps.org/contactus",
+      "contact": "203-938-2508",
+      "townsServed": [
+        "Redding"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The school's official contact page confirms location and phone. The Region9 board page explicitly confirms that the school serves Easton and Redding. The school is physically in Redding. Ask registration staff about residency, documents, supports and enrollment; no guaranteed placement or open enrollment is claimed.",
+      "lastVerified": "2026-12-13",
+      "schoolDistrict": "Regional School District9",
+      "tags": "public high school, regional school district 9, easton students, redding students"
     },
     {
       "id": "recZfVGa7EYZBGYp8",
@@ -26173,27 +27371,28 @@
       "id": "recJNsGMqeCQHG9Sa",
       "name": "Old Stone Church Thrift Shop",
       "track": "Family & Childcare",
-      "category": "Clothing & Household Resale",
-      "specificType": "Church-run affordable thrift shop selling clothing, household goods, books and other donated items.",
+      "category": "Family Thrift Store",
+      "specificType": "Old Stone Church Thrift Shop",
       "town": "East Haven",
-      "address": "251 Main Street, East Haven, CT 06512",
-      "hours": "Saturday 10:00 a.m.–3:00 p.m. Limited Sunday opening may be requested in advance through the church office.",
-      "cost": "Official page describes affordable prices and advertises a $2 discount on a purchase over $10.",
+      "address": "251 Main Street, entrance on Messina Drive behind the church, East Haven, CT 06512",
+      "ages": "Contact provider for eligibility.",
+      "hours": "Saturday 10 AM-3 PM. Sunday 11-11:30 AM only if requested through the church office during the week.",
+      "cost": "Low-cost resale; prices vary. Ask about coupon terms.",
       "website": "https://oldstonechurchucc.org/thrift-shop/",
-      "contact": "203-467-2907; oldstonechurch97@gmail.com",
+      "contact": "203-467-2907",
       "townsServed": [
         "East Haven"
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-10-31",
-      "notes": "Proceeds support church community programs and charitable initiatives. Donations are accepted Saturdays during shop hours.",
+      "notes": "The church confirms sales of clothing, household goods, books and other items, with proceeds supporting community and charitable work. Donations should be brought only on Saturdays, 10 AM-3 PM. Ask about accepted items before delivery. Volunteers may contact the church office. This is a donated-goods resale shop; no consignment payout, free clothing entitlement or current stock is promised. The page gives conflicting short coupon wording, so no automatic discount is guaranteed.",
       "registrationStatus": "Rolling / Ongoing",
       "scheduleWindow": [
         "Weekend"
       ],
-      "lastVerified": "2026-10-31",
+      "lastVerified": "2026-12-13",
       "shoppingType": "Clothing & Household Resale",
-      "tags": "church thrift, affordable clothing, household goods, used books, donation shop, community programs, east haven"
+      "tags": "thrift shop, clothing, household goods, books, church thrift, donations, volunteer opportunities"
     },
     {
       "id": "rec0DmN5bnnEAuTfG",
@@ -26639,6 +27838,32 @@
       "registrationStatus": "Rolling / Ongoing",
       "lastVerified": "2026-11-28",
       "tags": "reuse shop, furniture resale, home decor, repurposed furniture, household goods, local artisans, furniture donations, andover"
+    },
+    {
+      "id": "recYDSIXPOJu3LVdx",
+      "name": "Overbrook Early Learning Center",
+      "track": "Family & Childcare",
+      "category": "Preschool / Pre-K",
+      "specificType": "Overbrook Early Learning Center",
+      "town": "East Haven",
+      "address": "54 Gerrish Avenue, East Haven, CT 06512",
+      "ages": "Provider lists ages 2.8-5 years.",
+      "hours": "Program 8:45 AM-3:15 PM; breakfast 9 AM. Ask about days, school calendar and extended care.",
+      "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
+      "cost": "Ask provider about fees.",
+      "website": "https://overbrook.easthavenschools.org/350828_2",
+      "contact": "203-468-3305",
+      "townsServed": [
+        "East Haven"
+      ],
+      "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
+      "dateSubmitted": "2026-08-25",
+      "notes": "The official program overview confirms certified early childhood educators, CPR/First Aid trained staff and a 1:10 adult-to-child ratio. It identifies NAEYC-accredited classrooms; a separate accreditation registry was not checked. Ask the school about tuition, Care 4 Kids, registration, residency and current spaces. Earlier state-funded allocation is not an opening guarantee. The website and program hours are now recorded; no before/after care or summer placement is assumed.",
+      "servicesOffered": [
+        "Preschool / Pre-K"
+      ],
+      "lastVerified": "2026-12-13",
+      "tags": "preschool, pre k, early learning, east haven public schools, breakfast"
     },
     {
       "id": "reckWhS1juDN9JEmr",
@@ -27128,16 +28353,20 @@
       "id": "rec5i9PuE7aDvO6Iu",
       "name": "PetSmart PetsHotel & Doggie Day Camp, East Hartford",
       "track": "Pet Care & Resources",
-      "category": "Pet Boarding",
+      "category": "Dog Daycare",
+      "specificType": "PetSmart PetsHotel & Doggie Day Camp, East Hartford",
       "town": "East Hartford",
-      "address": "5 Main Street, East Hartford, CT 06118",
-      "hours": "Monday–Saturday 7:00 AM–9:00 PM; Sunday 8:00 AM–7:00 PM. Boarding is available overnight.",
+      "address": "5 Main Street, East Hartford, CT06118",
+      "ages": "Dogs for group/individual daycare; dogs andcats forovernightboarding andcatdaycare perlocalproviderpage.",
+      "hours": "Localpage lists Mon-Sat7AM-9PM,Sun8AM-7PM. Confirm boardingdropoff/pickupandholidayhours.",
+      "cost": "Ask provider about fees.",
       "website": "https://stores.petsmart.com/ct/east-hartford/east-hartford/petshotel-doggie-day-camp",
       "contact": "860-895-1816",
       "townsServed": [
         "East Hartford"
       ],
       "submittedBy": "Village Notes Research",
+      "notes": "Localofficialpage confirmsPetsHotel overnightdog/catboarding, DoggieDayCamp groupplay organizedby temperament/size, individualdaycare options and grooming/training links. Ask currentrates, vaccinationpapers, assessment, ageandhealthrequirements beforebooking; no reservationconfirmed. On-callveterinaryaccess forboardedpets is not publicemergencyvetcare. Removed misleading human-summercamp tag. Generalwebsite prices/packages and offers are not universal localfees.",
       "servicesOffered": [
         "Pet Boarding",
         "Dog Daycare",
@@ -27152,12 +28381,12 @@
         "Overnight",
         "Weekend"
       ],
-      "lastVerified": "2026-08-27",
+      "lastVerified": "2026-12-13",
       "animals": [
         "Dogs",
         "Cats"
       ],
-      "tags": "pet boarding, pet services, summer camp, east hartford"
+      "tags": "dog daycare, pet boarding, cat boarding, pet grooming, dog training, east hartford"
     },
     {
       "id": "recUpFaGrBzvCuv8J",
@@ -27591,21 +28820,25 @@
       "name": "POA SPAY!",
       "track": "Pet Care & Resources",
       "category": "Spay/Neuter Assistance",
+      "specificType": "POA SPAY!",
       "town": "East Hartford",
-      "address": "144 Main Street, Unit E, East Hartford, CT 06118",
-      "cost": "Published low-cost packages include cat spay/neuter from $85 for feral cats and $160 for tame cats. Dog packages vary by age and weight.",
+      "address": "144 Main Street, UnitE, East Hartford, CT",
+      "ages": "Cats/dogs subject to surgeon assessment; normally12weeks/3lbminimum. Ask aboutolderpets becauseFAQ andservicepage age rules conflict.",
+      "hours": "Surgerybyappointment. Catdropoff7:45AM/pickup4:45PM; dog8:30AM/3:30PM. Confirm appointmentinstructions.",
+      "cost": "Tamecatpackage$160; feralcat$85 with requiredcoveredhumane trap/eartip. Dogprices varybyage/weight; askquote. $100bookingdeposit for tamecats/dogs;48hourcancellationrule.",
       "website": "https://poaspay.org/",
-      "contact": "860-206-7922; info@poaspay.org",
+      "contact": "860-206-7922",
       "townsServed": [
         "East Hartford"
       ],
       "submittedBy": "Village Notes Research",
+      "notes": "The clinic offers cat and dog spay/neuter surgery by appointment. Cat packages include rabies and distemper vaccination. Microchips cost $25 and are available only during surgery, not as a separate walk-in service. Ask about state APCP vouchers and current funding. The cat and dog service pages exclude pets over age 8, while the FAQ describes bloodwork for ages 8 and older. Confirm older-pet eligibility directly. This is not a full-service or emergency veterinary hospital.",
       "servicesOffered": [
         "Spay/Neuter Assistance",
         "Low-Cost Veterinary Clinic",
         "Veterinary Care"
       ],
-      "lastVerified": "2026-08-27",
+      "lastVerified": "2026-12-13",
       "animals": [
         "Dogs",
         "Cats"
@@ -27613,7 +28846,7 @@
       "petRequirements": [
         "Membership or Registration Required"
       ],
-      "tags": "spay/neuter assistance, pet services, east hartford"
+      "tags": "spay neuter, low cost pet surgery, cats, dogs, animal population control voucher, rabies with surgery, microchip with surgery"
     },
     {
       "id": "recwOWbwZ9Q6YV36E",
@@ -30813,20 +32046,21 @@
       "name": "Swaddlejoy Night and Day Care",
       "track": "Family & Childcare",
       "category": "Center-Based Daycare",
-      "specificType": "A child care center in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 2 infant and toddler spots and 16 preschool spots here. These are funded spots, not current openings.",
+      "specificType": "Swaddlejoy Night and Day Care",
       "town": "East Hartford",
-      "address": "1184 Burnside Ave, East Hartford, CT, 06108",
-      "ages": "Children ages 6 weeks to 5 years",
+      "address": "1184 Burnside Avenue, East Hartford, CT06108",
+      "ages": "Children6weeks-5years; provider says enrolling, confirm current openings.",
+      "hours": "Monday-Friday6:30AM-5:30PM per current provider homepage/footer; no nights/weekends confirmed.",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
-      "cost": "Reduced state-set fee for eligible families in a funded space.",
+      "cost": "Ask provider about fees.",
       "website": "https://www.swaddlejoy.com/",
-      "contact": "Fauy Ellis Gordon | (860) 938-8526",
+      "contact": "860-206-0334",
       "townsServed": [
         "East Hartford"
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 2 infant/toddler and 16 preschool. This is an allocation, not current openings. License/registry: DCCC.70330; Registry 7782. Local partner: East Hartford LGP, Thomas Anderson, anderson.t@easthartford.org, 860-622-5107. Connecticut Office of Early Childhood Early Start CT FY26 map accessed August 25, 2026. The provider site states it is enrolling children ages 6 weeks to 5 years and lists 860-206-0334. It publishes conflicting hours, Monday through Friday 6:30 a.m. to 5:30 p.m. in one section and nights/weekends 6:30 a.m. to 8:30 p.m. daily in another, so hours remain blank pending confirmation.",
+      "notes": "Current provider homepage and repeated footer sections now consistently show weekdays6:30AM-5:30PM. Earlier nights/weekends conflict is resolved on this checked page; do not infer nightcare from the business name. Provider advertises enrollment for6weeks-5years, which is not a guarantee of a specific space. Prior OEC FY26allocation2infant/toddler and16preschool spaces and licenseDCCC.70330/registry7782 are historical allocation data, not reverified licensing or current openings. Contact provider for fees, registration documents, Care4Kids, accessibility and available schedules. Provider's NAEYC statement is reported as its own statement; no separate accreditation registry check.",
       "registrationStatus": "Open",
       "servicesOffered": [
         "Child Care",
@@ -30834,8 +32068,8 @@
         "Preschool / Pre-K",
         "Toddler Care"
       ],
-      "lastVerified": "2026-09-09",
-      "tags": "center-based daycare, childcare, east hartford"
+      "lastVerified": "2026-12-13",
+      "tags": "center-based daycare, childcare, infants, toddlers, preschool, east hartford"
     },
     {
       "id": "recT1f7fL75L6ofLL",
@@ -32517,27 +33751,29 @@
       "name": "Town of Enfield Child Development Center",
       "track": "Family & Childcare",
       "category": "Center-Based Daycare",
-      "specificType": "A child care center in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 27 infant and toddler spots, 56 preschool spots and 71 school-age spots here. These are funded spots, not current openings.",
+      "specificType": "Town of Enfield Child Development Center",
       "town": "Enfield",
-      "address": "117 Post Office Rd, Enfield, CT, 06082",
-      "ages": "Infant/Toddler; Preschool; School age",
+      "address": "117 Post Office Road, Enfield, CT 06082",
+      "ages": "Children from 8 weeks through age 12 or 5 thgrade, in age-specific programs; enrollment conditions apply.",
+      "hours": "Monday-Friday 6:30 AM-5:30 PM; confirm holiday and program closures.",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
-      "cost": "Reduced state-set fee for eligible families in a funded space.",
-      "contact": "Karen Edelson | (860) 763-7043",
+      "cost": "Ask for a current fee assessment and subsidy eligibility. Care 4 Kids application resources are linked; no current funded space is guaranteed.",
+      "website": "https://enfield-ct.gov/186/Enfield-Child-Development-Center",
+      "contact": "860-763-7003",
       "townsServed": [
         "Enfield"
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 27 infant/toddler and 56 preschool and 71 school-age. An allocation, not current openings. Licence/registry: DCCC.16068; Registry 7496. Local partner: Enfield KITE (Key Initiatives to Early Education) -- Hannah Song | hsong@enfield.org | 860-253-6502. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "The Town confirms full-time infant/toddler and preschool programs plus kindergarten/school-age care. Breakfast, lunch and snack are provided through CACFP. Preschool toilet training is not required. Application and family handbook are linked; an expectant family's infant letter of intent is not a placement guarantee. Ask about residency, required documents, licensing, current openings, wait time, fees, accommodations and closures. The historical FY 26 allocation is not a current opening. Call the center for enrollment help.",
       "servicesOffered": [
         "Child Care",
         "Infant Care",
         "Preschool / Pre-K",
         "Toddler Care"
       ],
-      "lastVerified": "2026-12-01",
-      "tags": "center-based daycare, childcare, enfield"
+      "lastVerified": "2026-12-13",
+      "tags": "child development center, infant care, toddler care, preschool, school age care, care 4 kids, enfield"
     },
     {
       "id": "recAkhrmQxmWtgbqv",
@@ -34542,6 +35778,28 @@
       ],
       "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, hartford"
+    },
+    {
+      "id": "recmgkcIPRnTTdGZm",
+      "name": "Warehouse Point Library Public Computers and Laptop Loans",
+      "track": "Family & Childcare",
+      "category": "Literacy / Reading Program",
+      "specificType": "Warehouse Point Library Public Computers and Laptop Loans",
+      "town": "East Windsor",
+      "address": "107 Main Street, East Windsor, CT 06088",
+      "ages": "Library users; Laptop ConneCT requires East Windsor residency, age18+, valid card and a qualifying assistance program.",
+      "hours": "Mon-Tue10AM-8PM; Wed10AM-6PM; Thu-Fri10AM-5PM; Sat10AM-3PM.",
+      "cost": "Ask provider about fees.",
+      "website": "https://www.warehousepointlibrary.info/",
+      "contact": "860-623-5482; warehousepointlibrary@libraryconnection.info; Laptop ConneCT intake via Social Services 860-623-2430",
+      "townsServed": [
+        "East Windsor"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-13",
+      "notes": "The library provides adult and child public computers, printing access and Wi-Fi inside and in the parking lot on network LAWP. Computers shut down15minutes before closing and shared use may be limited when busy. Laptop ConneCT offers long-term lending to eligible adults participating in SNAP, CEAP, LIHEAP, Medicare or HUSKY; contact Town Social Services for intake and available stock. Volunteers are most needed in the children's department and annual book sale. The volunteer page lists no jobs or internships; volunteer acceptance requires confirmation.",
+      "lastVerified": "2026-12-13",
+      "tags": "library, books, public computers, wifi, laptop loans, volunteer opportunities"
     },
     {
       "id": "recpaUcP1fF6bUKeL",
