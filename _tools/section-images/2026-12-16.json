@@ -1,0 +1,29 @@
+{
+  "outdir": "assets/blog/2026-12-16",
+  "sections": [
+    {
+      "platform": "Claude",
+      "accent": "#d97757",
+      "icon": "doc_stack",
+      "label": "Set Standing Rules for Claude Duet"
+    },
+    {
+      "platform": "ChatGPT",
+      "accent": "#10a37f",
+      "icon": "doc_stack",
+      "label": "Know What Your Dot Checks With You First"
+    },
+    {
+      "platform": "Copilot",
+      "accent": "#2e7df6",
+      "icon": "doc_stack",
+      "label": "Approve Each Cowork Action Before It Runs"
+    },
+    {
+      "platform": "Gemini",
+      "accent": "#9168e8",
+      "icon": "doc_stack",
+      "label": "Check the Guardrails on Gemini Tasks"
+    }
+  ]
+}
