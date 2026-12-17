@@ -379,9 +379,9 @@ async function main() {
 
   fs.mkdirSync(path.dirname(OUT_PATH), { recursive: true });
 
-  // `generated` changes on every run, so comparing the whole file would
-  // produce a commit every six hours even when nothing moved. Compare the
-  // listings themselves and keep the existing timestamp when they match.
+  // A successful read must remain visible even on quiet days. Limit
+  // timestamp-only commits while keeping the public refresh under one day.
+  const refreshIntervalMs = 12 * 60 * 60 * 1000;
   let previous = null;
   try {
     previous = JSON.parse(fs.readFileSync(OUT_PATH, 'utf8'));
@@ -390,7 +390,9 @@ async function main() {
     // invalid). Either way, write a fresh one.
   }
 
-  if (previous && JSON.stringify(previous.resources) === JSON.stringify(payload.resources)) {
+  const ageMs = previous ? Date.parse(payload.generated) - Date.parse(previous.generated) : NaN;
+  if (ageMs >= 0 && ageMs < refreshIntervalMs &&
+      JSON.stringify(previous.resources) === JSON.stringify(payload.resources)) {
     console.log(`No change: ${payload.count} published ${payload.count === 1 ? 'listing' : 'listings'}.`);
     reportShapeChanges();
     reportEvents(resources);
