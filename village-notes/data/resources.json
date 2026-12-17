@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-17T11:49:52.147Z",
+  "generated": "2026-12-17T12:02:33.045Z",
   "source": {
     "base": "appxUByKs5ULrDZQp",
     "table": "tbltzLo6IdBIfjkL7",
     "filter": "OR({Moderation Status} = \"Published\",AND({Submitted By} = \"Village Notes Research\",{Source Type} != \"\",{Moderation Status} != \"Flagged\",{Moderation Status} != \"Removed\"))"
   },
-  "count": 1554,
+  "count": 1574,
   "tracks": [
     "Elder Care",
     "Family & Childcare",
@@ -6069,6 +6069,24 @@
       "tags": "foster care, adoption support, kinship care, peer support, caregiver support, support groups, caregiver helpline, open adoption, legal help, ansonia, statewide, virtual kinship group, relative caregivers, burlington"
     },
     {
+      "id": "rec5wWXErLlkg54Gc",
+      "name": "Call-A-Ride of Greenwich",
+      "track": "Elder Care",
+      "category": "Elder Transportation",
+      "specificType": "Free rides within Greenwich for seniors age 60 and older. Call to request a trip and confirm availability and any accessibility needs.",
+      "town": "Greenwich",
+      "availability": "Confirm current service hours, access needs and availability before traveling.",
+      "website": "https://www.callaridegreenwich.org/",
+      "contact": "203-661-6633",
+      "townsServed": [
+        "Greenwich"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "senior rides, free transportation, local trips, age 60 and older"
+    },
+    {
       "id": "recm33ccmKUtds7u6",
       "name": "Calvin Hill Day Care Center",
       "track": "Family & Childcare",
@@ -11461,6 +11479,26 @@
       "tags": "cornwall, childcare, infant toddler, preschool, enrollment"
     },
     {
+      "id": "recjyMhsyBM8vIcwm",
+      "name": "Cos Cob Community Preschool",
+      "track": "Family & Childcare",
+      "category": "Preschool / Pre-K",
+      "specificType": "Greenwich residents only. The 2026–27 program offers three, four or five mornings per week for children who turned three by September 1, 2026, four-year-olds and those turning five after that date. Ask about current openings and fees.",
+      "town": "Greenwich",
+      "address": "54 Bible Street, Cos Cob, CT 06807",
+      "hours": "Monday through Friday 9 am to noon on selected days.",
+      "availability": "Confirm current service hours, access needs and availability before traveling.",
+      "website": "https://www.greenwichct.gov/2161/Cos-Cob-Community-Preschool",
+      "contact": "203-661-0182",
+      "townsServed": [
+        "Greenwich"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "preschool, mornings, greenwich residents, early childhood"
+    },
+    {
       "id": "recAjxMNXrPrTN6Ks",
       "name": "Covenant Soup Kitchen and Food Pantry Cooperative",
       "track": "Food & Basic Needs",
@@ -15224,6 +15262,36 @@
       "tags": "free classes, adult education, esl, citizenship, childcare, device loans, windham, andover, reading support, basic skills"
     },
     {
+      "id": "recNBuXS5syf1bStn",
+      "name": "Eastern Connecticut Transportation Consortium Medical Dial-A-Ride",
+      "track": "Elder Care",
+      "category": "Elder Transportation",
+      "specificType": "Registered residents age 60 and older and adults with disabilities in participating towns can request medical rides. Book at least two business days and up to two weeks ahead. Skilled nursing facility residents are excluded. Use Medicaid rides if eligible. Funding can run out.",
+      "town": "Griswold",
+      "availability": "Confirm current service hours, access needs and availability before traveling.",
+      "website": "https://www.ectcinc.org/municipal-grant-medical-dial-a-ride",
+      "contact": "860-848-5910 ext. 2",
+      "townsServed": [
+        "Bozrah",
+        "East Lyme",
+        "Franklin",
+        "Griswold",
+        "Groton",
+        "Ledyard",
+        "Lisbon",
+        "New London",
+        "North Stonington",
+        "Salem",
+        "Preston",
+        "Stonington",
+        "Waterford"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "medical rides, senior transportation, disability, advance reservations"
+    },
+    {
       "id": "recxhSK3jeCsaenzO",
       "name": "Eastern Connecticut Workforce Investment Board CT Youth Employment Program",
       "track": "Teens & High School",
@@ -18336,6 +18404,44 @@
       "tags": "library, home delivery, books, reading, outreach"
     },
     {
+      "id": "recgsWRgmsWrWoeR7",
+      "name": "Granby Community Meal at South Congregational Church",
+      "track": "Food & Basic Needs",
+      "category": "Community Meals / Soup Kitchen",
+      "specificType": "Free Wednesday meal. Walk in without an eligibility screening. Donations are optional. Confirm holiday changes with the town.",
+      "town": "Granby",
+      "address": "242 Salmon Brook Street, Granby, CT",
+      "hours": "Wednesday 4:30 to 6:30 pm",
+      "availability": "Confirm current service hours, access needs and availability before traveling.",
+      "website": "https://granby-ct.gov/229/Food-Assistance",
+      "contact": "Granby Town Hall 860-844-5240",
+      "townsServed": [
+        "Granby"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "community meal, free dinner, walk in, no qualification"
+    },
+    {
+      "id": "rec2BXWiRMTitWVVp",
+      "name": "Granby Food Pantry",
+      "track": "Food & Basic Needs",
+      "category": "Food Bank / Food Pantry",
+      "specificType": "Granby residents must first qualify through Social Services. Call for an appointment. Bring photo ID, proof of residency and proof of income for everyone in the household. Farmington Valley VNA runs the pantry.",
+      "town": "Granby",
+      "availability": "Confirm current service hours, access needs and availability before traveling.",
+      "website": "https://granby-ct.gov/229/Food-Assistance",
+      "contact": "860-844-5350",
+      "townsServed": [
+        "Granby"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "food pantry, groceries, appointment, proof of income, residency, photo id"
+    },
+    {
       "id": "recsWX59HSkNC5jyN",
       "name": "Granby Memorial High School",
       "track": "Teens & High School",
@@ -18352,6 +18458,26 @@
       "dateSubmitted": "2026-12-17",
       "lastVerified": "2026-12-17",
       "tags": "public high school, student registration, enrollment"
+    },
+    {
+      "id": "recnMImKXCYV0A8Ew",
+      "name": "Granby Mobile FoodShare",
+      "track": "Food & Basic Needs",
+      "category": "Mobile Food Distribution",
+      "specificType": "No qualification required. The mobile stop is behind South Congregational Church. Park behind the church away from the cones and truck. Use the Nurses’ building only. Confirm the next date before traveling.",
+      "town": "Granby",
+      "address": "Behind South Congregational Church, Granby, CT",
+      "hours": "Every other Tuesday. Confirm the next stop and time.",
+      "availability": "Confirm current service hours, access needs and availability before traveling.",
+      "website": "https://granby-ct.gov/229/Food-Assistance",
+      "contact": "Granby Town Hall 860-844-5240",
+      "townsServed": [
+        "Granby"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "mobile food pantry, groceries, no qualification, walk in"
     },
     {
       "id": "recHSHaE3eg9Rmuyf",
@@ -18539,6 +18665,25 @@
       "tags": "summer day camp, summer camp, waterbury"
     },
     {
+      "id": "recZVGuSuLFnJkvYN",
+      "name": "Greenwich Animal Control Adoptions",
+      "track": "Pet Care & Resources",
+      "category": "Adoption & Rescue",
+      "specificType": "The town evaluates unclaimed animals for adoption. Check available pets and the cat or dog adoption forms online, or contact Animal Control before visiting.",
+      "town": "Greenwich",
+      "address": "393 N Street, Greenwich, CT 06830",
+      "availability": "Confirm current service hours, access needs and availability before traveling.",
+      "website": "https://www.greenwichct.gov/415/Animal-Adoption",
+      "contact": "203-622-8299",
+      "townsServed": [
+        "Greenwich"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "animal adoption, dogs, cats, animal control"
+    },
+    {
       "id": "recz7Y5BsUZoP8Gzo",
       "name": "Greenwich High School",
       "track": "Teens & High School",
@@ -18661,6 +18806,24 @@
       "tags": "preschool / pre-k, family resources, childcare, griswold"
     },
     {
+      "id": "recmNyh7C8JsOn4XH",
+      "name": "Griswold High School",
+      "track": "Teens & High School",
+      "category": "High School (Public)",
+      "specificType": "The district school list links to the high school and the School Registration page. Ask the district about residency documents and placement.",
+      "town": "Griswold",
+      "availability": "Ask the district about enrollment and accessibility.",
+      "website": "https://www.griswoldpublicschools.org/schools",
+      "contact": "Select School Registration on the district site.",
+      "townsServed": [
+        "Griswold"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "public high school, registration, enrollment"
+    },
+    {
       "id": "recDKjkkOQsxuzS4g",
       "name": "Groton Community Meals: Free Family Dinners",
       "track": "Food & Basic Needs",
@@ -18754,6 +18917,63 @@
       ],
       "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, guilford"
+    },
+    {
+      "id": "rech4PqYxZIMDTCDg",
+      "name": "Guilford Food Bank",
+      "track": "Food & Basic Needs",
+      "category": "Food Bank / Food Pantry",
+      "specificType": "Guilford residents must call Social Services on weekdays to register and reserve a pickup time. Boxes are sized for the household. Ask about perishables, toiletries and cleaning supplies.",
+      "town": "Guilford",
+      "address": "45 Stone House Lane, Guilford, CT",
+      "hours": "Friday distribution 1 to 4 pm by appointment.",
+      "availability": "Confirm current service hours, access needs and availability before traveling.",
+      "website": "https://www.givct.org/guilford-food-bank",
+      "contact": "203-453-8009",
+      "townsServed": [
+        "Guilford"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "food pantry, groceries, appointment, toiletries, cleaning supplies"
+    },
+    {
+      "id": "recjgOBlyEyIpWztY",
+      "name": "Guilford Free Library Homebound Delivery",
+      "track": "Family & Childcare",
+      "category": "Literacy / Reading Program",
+      "specificType": "The library delivers materials to people who cannot get to the library. Call to ask about participation and the next delivery date.",
+      "town": "Guilford",
+      "availability": "Confirm current service hours, access needs and availability before traveling.",
+      "website": "https://guilfordfreelibrary.org/services/homebound-delivery/",
+      "contact": "203-453-8282",
+      "townsServed": [
+        "Guilford"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "books, homebound, delivery, library"
+    },
+    {
+      "id": "recnoCeFBG6jVPhev",
+      "name": "Guilford High School",
+      "track": "Teens & High School",
+      "category": "High School (Public)",
+      "specificType": "Contact the public high school by phone or through the school contact form. Ask about enrollment, required documents and support services.",
+      "town": "Guilford",
+      "address": "605 New England Road, Guilford, CT 06437",
+      "availability": "Ask the district about enrollment and accessibility.",
+      "website": "https://ghs.guilfordschools.org/apps/contact/",
+      "contact": "203-453-2741",
+      "townsServed": [
+        "Guilford"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "public high school, enrollment, school contact"
     },
     {
       "id": "recOKK1AroM3Lsq2P",
@@ -18853,6 +19073,60 @@
       "notes": "Official sources checked2026-11-26. Six access questions: owner/residency/income documents required per provider, alternative if no ID/phone/internet/bank unknown; self-application route available, referral support confirm; children irrelevant to at-home repair but visit rules confirm; immediate/weekend repair not established; paperwork completion and no-funds alternative ask provider. Home service area verified, office transit unknown. Independently found lead Pending Review.",
       "lastVerified": "2026-11-26",
       "tags": "home repair, ramps, grab bars, accessibility modifications, veterans, seniors, hartford county, tolland county"
+    },
+    {
+      "id": "recV83ZywBEGYqpyN",
+      "name": "Haddam Emergency Food Bank",
+      "track": "Food & Basic Needs",
+      "category": "Food Bank / Food Pantry",
+      "specificType": "New and existing clients in Haddam, Higganum and Haddam Neck can arrange pickup through Social Services. The pantry offers shelf-stable food, seasonal produce and hygiene items. Ask about pet food and alternate pickup arrangements.",
+      "town": "Haddam",
+      "availability": "Confirm current service hours, access needs and availability before traveling.",
+      "website": "https://www.haddam.org/549/Emergency-Food-Bank",
+      "contact": "Town office 860-345-8531. Ask for Social Services.",
+      "townsServed": [
+        "Haddam"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "food bank, groceries, personal hygiene, pet food, seasonal produce"
+    },
+    {
+      "id": "rec5yNBZCtw6YOQ2k",
+      "name": "Haddam Emergency Fuel Bank",
+      "track": "Food & Basic Needs",
+      "category": "Utility & Heating Assistance",
+      "specificType": "Haddam Social Services offers a one-time heating grant for individuals or households who have exhausted other aid. The program runs year-round. Call to check current funding.",
+      "town": "Haddam",
+      "availability": "Confirm current service hours, access needs and availability before traveling.",
+      "website": "https://www.haddam.org/548/Emergency-Fuel-Bank",
+      "contact": "Town office 860-345-8531. Ask for Social Services.",
+      "townsServed": [
+        "Haddam"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "emergency fuel, heating assistance, one-time grant"
+    },
+    {
+      "id": "recqaGYtU4BtCyb2n",
+      "name": "Haddam-Killingworth High School",
+      "track": "Teens & High School",
+      "category": "High School (Public)",
+      "specificType": "Regional School District 17 lists Haddam-Killingworth High School in its school directory. Select the high school link for information and confirm registration requirements with the district.",
+      "town": "Haddam",
+      "availability": "Ask the district about enrollment and accessibility.",
+      "website": "https://www.rsd17.org/schools",
+      "contact": "Use Contact Us on the district website.",
+      "townsServed": [
+        "Haddam"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "public high school, regional school, district 17"
     },
     {
       "id": "recRM367HOiuYXfGe",
@@ -19099,6 +19373,24 @@
       "tags": "preschool / pre-k, childcare, hamden"
     },
     {
+      "id": "recAwfl4BYpIAEMEo",
+      "name": "Hamden Community Services Utility Assistance",
+      "track": "Food & Basic Needs",
+      "category": "Utility & Heating Assistance",
+      "specificType": "Hamden households struggling to pay utility bills may qualify for financial assistance. Call Community Services to confirm eligibility, available funds and required documents.",
+      "town": "Hamden",
+      "availability": "Confirm current service hours, access needs and availability before traveling.",
+      "website": "https://www.hamden.com/824/Utility-Assistance",
+      "contact": "203-562-5129 ext. 1110",
+      "townsServed": [
+        "Hamden"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "utility bills, financial help, household assistance"
+    },
+    {
       "id": "recLdwOR1Z7qOGEIB",
       "name": "Hamden Food Bank at Keefe Community Center",
       "track": "Food & Basic Needs",
@@ -19110,6 +19402,43 @@
       "lastVerified": "2026-10-13",
       "foodType": "Food Bank / Food Pantry",
       "tags": "food bank / food pantry, food assistance, food pantry, hamden"
+    },
+    {
+      "id": "recSvS6ZcqPrGbHoy",
+      "name": "Hamden High School",
+      "track": "Teens & High School",
+      "category": "High School (Public)",
+      "specificType": "The registration page lists required forms. Incoming ninth graders must also complete a course selection form. Contact the school for current submission instructions.",
+      "town": "Hamden",
+      "address": "2040 Dixwell Avenue, Hamden, CT 06514",
+      "availability": "Ask the district about enrollment and accessibility.",
+      "website": "https://hamdenhigh.hamden.org/registration-forms",
+      "contact": "Use the school registration page and its Registration Requirements link.",
+      "townsServed": [
+        "Hamden"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "public high school, registration forms, course selection, ninth grade"
+    },
+    {
+      "id": "recNj4NzwHB1SjJ93",
+      "name": "Hamden Public Library Homebound Delivery",
+      "track": "Family & Childcare",
+      "category": "Literacy / Reading Program",
+      "specificType": "Free delivery of books and other library materials for Hamden residents physically unable to visit. Call the information desk to ask about enrollment.",
+      "town": "Hamden",
+      "availability": "Confirm current service hours, access needs and availability before traveling.",
+      "website": "https://hamdenlibrary.org/homebound-delivery-service/",
+      "contact": "203-287-2680",
+      "townsServed": [
+        "Hamden"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "books, library, free delivery, homebound"
     },
     {
       "id": "recNvJla2VFA7OQhr",
@@ -19133,6 +19462,24 @@
         "Preschool / Pre-K"
       ],
       "tags": "preschool / pre-k, childcare, hampton"
+    },
+    {
+      "id": "rechJ7rrM2wwE9hFq",
+      "name": "Hampton Congregational Church Food Pantry",
+      "track": "Food & Basic Needs",
+      "category": "Food Bank / Food Pantry",
+      "specificType": "The town lists a church food pantry at 263 Main Street. Call the church to confirm hours, eligibility, access and food availability before traveling.",
+      "town": "Hampton",
+      "availability": "Confirm current service hours, access needs and availability before traveling.",
+      "website": "https://www.hamptonct.org/group/social-services/",
+      "contact": "860-455-9677",
+      "townsServed": [
+        "Hampton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "food pantry, groceries, church, food assistance"
     },
     {
       "id": "rec8dPYwCssx0h7bm",
@@ -25933,6 +26280,25 @@
       "tags": "eastford, northeastern connecticut, senior transportation, disability transportation, dial-a-ride, wheelchair lift, eligibility application"
     },
     {
+      "id": "recQitUDfmXIgRueM",
+      "name": "Neighbor to Neighbor Greenwich Food Pantry",
+      "track": "Food & Basic Needs",
+      "category": "Food Bank / Food Pantry",
+      "specificType": "An approved agency must qualify and refer each client. Ask Greenwich Human Services or the public schools about a referral. Forms are available in English and Spanish.",
+      "town": "Greenwich",
+      "hours": "Monday through Friday 8 am to 1 pm. Confirm holiday hours.",
+      "availability": "Confirm current service hours, access needs and availability before traveling.",
+      "website": "https://www.ntngreenwich.org/need-help/",
+      "contact": "203-622-9208",
+      "townsServed": [
+        "Greenwich"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "food pantry, groceries, agency referral, spanish forms"
+    },
+    {
       "id": "rece4CLfHzTBMD006",
       "name": "Neighborhood Health Project - Free Diabetes and Hypertension Screening",
       "track": "Health & Dental",
@@ -29936,6 +30302,24 @@
       "notes": "The provider lists regular veterinary, dental, diagnostic and surgical care. Call for appointments, current capacity and urgent-care instructions. These hours do not establish overnight emergency admission.",
       "lastVerified": "2026-12-13",
       "tags": "Canton, veterinary care, pets"
+    },
+    {
+      "id": "recQVr8fFvtwU0nJd",
+      "name": "Robert E. Fitch High School",
+      "track": "Teens & High School",
+      "category": "High School (Public)",
+      "specificType": "The school provides a New Students link for families enrolling in Groton Public Schools. Check with the district for placement and registration documents.",
+      "town": "Groton",
+      "availability": "Ask the district about enrollment and accessibility.",
+      "website": "https://fhs.grotonschools.org/about-us",
+      "contact": "Use the New Students link on the school site.",
+      "townsServed": [
+        "Groton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "public high school, enrollment, registration"
     },
     {
       "id": "rec6cVF4FZPFF9LFu",
