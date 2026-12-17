@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-17T12:02:33.045Z",
+  "generated": "2026-12-17T13:06:53.732Z",
   "source": {
     "base": "appxUByKs5ULrDZQp",
     "table": "tbltzLo6IdBIfjkL7",
     "filter": "OR({Moderation Status} = \"Published\",AND({Submitted By} = \"Village Notes Research\",{Source Type} != \"\",{Moderation Status} != \"Flagged\",{Moderation Status} != \"Removed\"))"
   },
-  "count": 1574,
+  "count": 1609,
   "tracks": [
     "Elder Care",
     "Family & Childcare",
@@ -847,6 +847,24 @@
       "tags": "benefits application help, case management, snap help, medicaid help, husky help, cash assistance, social security help, child support help, budgeting help, customer advocacy, andover, tolland county, brooklyn, windham county, canterbury"
     },
     {
+      "id": "recdecn4DqAY7xrgb",
+      "name": "Access Community Action Agency Mobile Food Pantry",
+      "track": "Food & Basic Needs",
+      "category": "Mobile Food Distribution",
+      "specificType": "Check the mobile schedule for stops in Windham and Tolland counties. Bring a bag and complete a short sign-in form. Mobile distribution requires no appointment, ID or proof of income. Danielson and Willimantic site-based pantries are in transition. Call before visiting a fixed site.",
+      "town": "Windham and Tolland counties",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "website": "https://accessagency.org/food-pantries-site-based-and-mobile/",
+      "contact": "Use the Mobile Food Pantry schedule and Contact Us on the provider page.",
+      "townsServed": [
+        "Killingly"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "killingly, mobile food pantry, groceries, no id required, no income proof, danielson, windham county, tolland county"
+    },
+    {
       "id": "rec0VwlIVm8VXwRex",
       "name": "ACCESS Community Action Emergency Shelter",
       "track": "Food & Basic Needs",
@@ -1340,6 +1358,24 @@
         "Behavioral Support"
       ],
       "tags": "school student support, youth development, school counseling, parent support, andover, columbia, hebron, marlborough, self referral, parent consent"
+    },
+    {
+      "id": "recJhE4bnvhp9mjGt",
+      "name": "AHM Youth and Family Clinical Services",
+      "track": "Health & Dental",
+      "specificType": "Children, teens and young adults through age 26 can ask about individual or family therapy for concerns including anxiety, grief, family conflict and substance use. Contact the clinical team about intake, fees and scheduling.",
+      "town": "Hebron",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "cost": "AHM lists HUSKY and several private plans. Confirm coverage and out-of-pocket costs.",
+      "website": "https://ahmyouth.org/programs-services/clinical-services/",
+      "contact": "Use Contact Us on the AHM website to request clinical services.",
+      "townsServed": [
+        "Hebron"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "hebron, mental health, family therapy, youth counseling, substance use, grief, husky"
     },
     {
       "id": "recvBfqW3mePW0YRh",
@@ -5239,6 +5275,24 @@
       "lastVerified": "2026-10-13",
       "foodType": "Community Meals / Soup Kitchen",
       "tags": "community meals / soup kitchen, community meals, bristol"
+    },
+    {
+      "id": "reckZLXnW6yrBh5Wk",
+      "name": "Bronc Callahan Community Fund Hardship Assistance",
+      "track": "Food & Basic Needs",
+      "category": "Utility & Heating Assistance",
+      "specificType": "Harwinton residents facing an unexpected hardship such as job loss, illness or fire may qualify for help with heating oil, utilities, food or medical bills. Ask the town how to reach the fund and confirm application steps and available funds.",
+      "town": "Harwinton",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "website": "https://www.harwinton.gov/495/Bronc-Callahan-Community-Fund",
+      "contact": "Town Hall 860-485-9051. Ask for the current fund contact.",
+      "townsServed": [
+        "Harwinton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "harwinton, utility assistance, emergency food, heating oil, financial hardship, medical bills, job loss"
     },
     {
       "id": "rec3jQenlXVAnvLnC",
@@ -11284,6 +11338,25 @@
       "tags": "youth employment, paid work experience, job readiness, ages 14-24, workforce development boards, statewide"
     },
     {
+      "id": "recrf7klhScL1upqG",
+      "name": "ConnectiKids Tutoring and Mentoring",
+      "track": "Family & Childcare",
+      "category": "Tutoring / Academic Support",
+      "specificType": "Students meet individually with a mentor for 75 minutes each week for homework help and learning activities. Call to confirm participating schools, grade eligibility and space.",
+      "town": "Hartford",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "cost": "The provider lists a one-time $25 registration fee. Ask about financial assistance.",
+      "website": "https://ct-kids.org/programs/tutoring-mentoring/",
+      "contact": "860-522-8710",
+      "townsServed": [
+        "Hartford"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "hartford, tutoring, mentoring, homework help, educational support"
+    },
+    {
       "id": "recnRhkqgUs2LFgEk",
       "name": "Consignment Originals,Cheshire Consigning and Shopping",
       "track": "Family & Childcare",
@@ -13246,21 +13319,31 @@
       "specificType": "Help paying for eligible Day Kimball cancer screening and treatment.",
       "town": "Putnam",
       "address": "320 Pomfret Street, Putnam, CT 06260",
-      "ages": "Eligible northeast Connecticut residents, explicitly including Brooklyn, Canterbury and Chaplin, needing cancer screening or treatment.",
+      "ages": "Residents of Ashford, Brooklyn, Canterbury, Chaplin, Danielson, Dayville, Eastford, Hampton, Killingly, Moosup, Plainfield, Pomfret, Putnam, Sterling, Thompson or Woodstock who need cancer screening or related care.",
       "availability": "Contact provider for current access, capacity and intake.",
-      "cost": "Financial assistance subject to clinical and program eligibility.",
+      "cost": "Eligible insured patients may receive up to $500 per billed service and up to $2,000 per year. Eligible uninsured patients may receive up to $5,000 per year. Funding is not guaranteed.",
       "website": "https://www.daykimball.org/resources/patient-and-family-support/nect-cancer-fund/",
       "contact": "860-928-6541, extension 2518",
       "townsServed": [
+        "Ashford",
         "Brooklyn",
         "Canterbury",
-        "Chaplin"
+        "Chaplin",
+        "Eastford",
+        "Hampton",
+        "Killingly",
+        "Plainfield",
+        "Pomfret",
+        "Putnam",
+        "Sterling",
+        "Thompson",
+        "Woodstock"
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-12-13",
-      "notes": "Provider explicitly lists Chaplin, Brooklyn and Canterbury. Applicants need a primary care physician with Day Kimball privileges and physician-determined need for cancer screening or related care. Call860-928-6541extension2518 for eligibility review. Published guidelines allow up to$500per billed service/$2,000annually for insured eligible patients, or up to$5,000annually for uninsured patients. Ask about documentation, current funds, covered services, appointment access, language support and transportation. This is funding assistance for eligible care, not guaranteed funding or a universal free screening.",
-      "lastVerified": "2026-12-13",
-      "tags": "cancer support, screening assistance, medical bills, brooklyn, canterbury, chaplin, northeast connecticut"
+      "notes": "You need a primary care physician with Day Kimball Hospital privileges and a medical need for cancer screening or related care confirmed by your physician. Call 860-928-6541, ext. 2518 for an eligibility review. Ask about current funding, documents, covered services and any language or accessibility needs.",
+      "lastVerified": "2026-12-17",
+      "tags": "cancer support, screening assistance, medical bills, brooklyn, canterbury, chaplin, northeast connecticut, hampton, killingly, dayville, danielson, moosup"
     },
     {
       "id": "recku6N48nY1MCqO5",
@@ -15200,26 +15283,27 @@
       "name": "EASTCONN Danielson Head Start",
       "track": "Family & Childcare",
       "category": "Center-Based Daycare",
-      "specificType": "A child care center in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 8 infant and toddler spots here. These are funded spots, not current openings.",
+      "specificType": "EASTCONN offers center-based Early Head Start and Head Start at 562 Westcott Road in Danielson. Early Head Start runs year-round for eligible families from pregnancy through age 3. Call to ask about enrollment.",
       "town": "Killingly",
       "address": "562 Westcott Rd, Killingly, CT, 06239",
-      "ages": "Infant/Toddler",
+      "ages": "Income-eligible pregnant people, children from birth through preschool and their families.",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
       "cost": "Reduced state-set fee for eligible families in a funded space.",
-      "contact": "Kimberly Mansfield | N/A",
+      "website": "https://www.eastconn.org/index.php/early-head-start-head-start?catid=2&id=137%3Akillingly-early-head-start-head-start-in-danielson&view=article",
+      "contact": "860-779-0410",
       "townsServed": [
         "Killingly"
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 8 infant/toddler. An allocation, not current openings. Licence/registry: DCCC.16287; Registry 1326. Local partner: Northeast Early Childhood Council (NECC) -- Kristine Cicchetti | mrscicch95@sbcglobal.net | 860-431-0830. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "The 2025–26 Early Start CT allocation listed eight infant and toddler spaces. That historical allocation does not indicate current openings. Ask about current eligibility, documentation, hours, language support and accessible entry.",
       "servicesOffered": [
         "Child Care",
         "Infant Care",
         "Toddler Care"
       ],
-      "lastVerified": "2026-12-01",
-      "tags": "center-based daycare, childcare, killingly"
+      "lastVerified": "2026-12-17",
+      "tags": "killingly, danielson, early head start, head start, infant care, toddler care, preschool, center-based daycare, family support"
     },
     {
       "id": "recVIMQXHfyEIZOz4",
@@ -17758,6 +17842,26 @@
       "tags": "center-based daycare, childcare, greenwich"
     },
     {
+      "id": "recXiww3kLmE1HHnu",
+      "name": "Gather55 Community Café at Hands On Hartford",
+      "track": "Food & Basic Needs",
+      "category": "Community Meals / Soup Kitchen",
+      "specificType": "Everyone is welcome for breakfast or lunch. Ask staff on arrival about volunteering for a meal voucher. Daily volunteer spots are limited and offered in order of arrival.",
+      "town": "Hartford",
+      "hours": "Monday through Thursday, 9 a.m. to 2 p.m. Confirm holiday hours.",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "cost": "Guests can pay menu prices, contribute at least $3 for a reduced-price meal or use an accepted meal voucher.",
+      "website": "https://handsonhartford.org/programs/gather55/",
+      "contact": "860-728-3201",
+      "townsServed": [
+        "Hartford"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "hartford, community meals, breakfast, lunch, meal vouchers, volunteer opportunities, reduced price meals"
+    },
+    {
       "id": "reciCm0phr1T9A7EY",
       "name": "Geer Nursing and Rehabilitation Center",
       "track": "Elder Care",
@@ -17843,6 +17947,25 @@
       "financialAid": "Yes",
       "lastVerified": "2026-11-28",
       "tags": "community health center, primary care, preventive care, uninsured patients, sliding fee, husky, medicaid, pediatrics, health screenings, telehealth, spanish, willimantic, eastern connecticut"
+    },
+    {
+      "id": "recYjGsDtZlPVEQxh",
+      "name": "Generations Family Health Center Danielson Medical Services",
+      "track": "Health & Dental",
+      "category": "Free / Low-Cost Medical Clinic",
+      "specificType": "Call the Danielson medical office at 42 Reynolds Street to request a new patient appointment. Ask what to bring to apply for reduced fees, and confirm services at this location.",
+      "town": "Killingly",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "cost": "Generations offers a sliding fee scale based on income and family size. Ask about your expected cost.",
+      "website": "https://genhealth.org/locations/",
+      "contact": "860-774-7501",
+      "townsServed": [
+        "Killingly"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "killingly, danielson, primary care, medical clinic, sliding fee scale, low cost medical care"
     },
     {
       "id": "recFdU5sS36RGY07M",
@@ -19613,6 +19736,25 @@
       "tags": "center-based daycare, childcare, hamden"
     },
     {
+      "id": "recAzy2k4nEl34ARw",
+      "name": "Hartford Animal Control Dog Adoption and Reclaim Services",
+      "track": "Pet Care & Resources",
+      "category": "Adoption & Rescue",
+      "specificType": "Call for an adoption appointment. Hartford houses adoptable dogs at the Simon Foundation in Bloomfield. For a missing or impounded dog, call Animal Control before traveling.",
+      "town": "Hartford",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "cost": "The city lists a $50 dog adoption fee, payable by money order. Confirm current fees when scheduling.",
+      "website": "https://www.hartfordct.gov/Government/Departments/Police/Police-Services/Animal-Control",
+      "contact": "Adoptions 860-757-4395. Animal Control 860-757-4000.",
+      "townsServed": [
+        "Hartford"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "hartford, dog adoption, stray dogs, lost dogs, reclaim a dog, animal control"
+    },
+    {
       "id": "recMKnl7UijcjIQAP",
       "name": "Hartford Boe At Kennelly School",
       "track": "Family & Childcare",
@@ -20083,6 +20225,43 @@
       "tags": "youth development program, hartford"
     },
     {
+      "id": "recJBJD50ahLH3325",
+      "name": "Hartland and Granby Animal Control",
+      "track": "Pet Care & Resources",
+      "category": "Lost & Found Pet Services",
+      "specificType": "The two towns share an animal control officer. Call about a stray or missing pet and confirm where to go before traveling. Ask about proof of ownership, pickup requirements and fees.",
+      "town": "Hartland",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "website": "https://granby-ct.gov/219/Animal-Control",
+      "contact": "860-844-5335. To leave the officer a message, use extension 5513.",
+      "townsServed": [
+        "Granby",
+        "Hartland"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "hartland, granby, animal control, missing pets, stray dogs, lost cats"
+    },
+    {
+      "id": "recgE0HChfo3YOrIz",
+      "name": "Hartland Public Library Books and Family Programs",
+      "track": "Family & Childcare",
+      "category": "Literacy / Reading Program",
+      "specificType": "The volunteer-run library offers book checkout, e-books, audiobooks and a calendar of local programs. Check the calendar for age limits and registration before attending.",
+      "town": "Hartland",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "website": "https://www.hartlandctlibrary.com/",
+      "contact": "860-238-4400",
+      "townsServed": [
+        "Hartland"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "hartland, library, reading, books, audiobooks, ebooks, family programs, volunteers"
+    },
+    {
       "id": "recIRq7d4bJMqSLxv",
       "name": "Harvard H. Ellis Technical High School",
       "track": "Teens & High School",
@@ -20112,6 +20291,125 @@
       "tags": "magnet / specialty school, teen resources, high school, killingly"
     },
     {
+      "id": "recKU6TDFe7Fsq9lP",
+      "name": "Harwinton Food Pantry",
+      "track": "Food & Basic Needs",
+      "category": "Food Bank / Food Pantry",
+      "specificType": "Harwinton residents can apply online, pick up a form at the pantry or First Selectman’s Office, or call for a mailed form. The town shares the distribution schedule with clients.",
+      "town": "Harwinton",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "website": "https://www.harwinton.gov/274/Food-Pantry-Latest-Updates",
+      "contact": "First Selectman’s Office 860-485-9051",
+      "townsServed": [
+        "Harwinton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "harwinton, food pantry, groceries, food assistance, mailed application, food donations"
+    },
+    {
+      "id": "recIetf4a3zmjRKAz",
+      "name": "Harwinton Public Library Reading Programs",
+      "track": "Family & Childcare",
+      "category": "Literacy / Reading Program",
+      "specificType": "The library welcomes residents and nonresidents. Check the events calendar for book discussions, age groups and any registration requirements.",
+      "town": "Harwinton",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "website": "https://www.harwintonlibrary.org/",
+      "contact": "860-485-9113",
+      "townsServed": [
+        "Harwinton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "harwinton, books, reading, book discussions, library events"
+    },
+    {
+      "id": "recMZxE9elmgcge4T",
+      "name": "Harwinton Regional Animal Control",
+      "track": "Pet Care & Resources",
+      "category": "Lost & Found Pet Services",
+      "specificType": "Call to report a roaming or stray dog or an injured domestic animal. An officer may not be available immediately. Ask where to bring a found animal before traveling.",
+      "town": "Harwinton",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "website": "https://www.harwinton.gov/166/Animal-Control",
+      "contact": "860-485-2931, press 1",
+      "townsServed": [
+        "Harwinton",
+        "Litchfield",
+        "Morris",
+        "Winchester",
+        "New Hartford",
+        "Bethlehem"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "harwinton, stray dogs, animal control, found animals, lost pets, injured pets"
+    },
+    {
+      "id": "recL7jQSrSFgZ7T16",
+      "name": "Harwinton Regional Animal Pet Pantry",
+      "track": "Pet Care & Resources",
+      "category": "Pet Food Assistance",
+      "specificType": "Residents facing financial hardship can email the completed pet pantry application to Animal Control. Assistance is limited to four times per fiscal year, while supplies last. Shelters, breeders and feral animal feeding are excluded.",
+      "town": "Harwinton",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "cost": "Free pet food, subject to availability.",
+      "website": "https://www.harwinton.gov/250/Harwinton-Regional-Animal-Pet-Pantry",
+      "contact": "860-485-2931, press 1",
+      "townsServed": [
+        "Harwinton",
+        "Litchfield",
+        "Morris",
+        "Winchester",
+        "New Hartford"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "harwinton, pet food, pet pantry, financial hardship, free pet supplies, emergency pet food"
+    },
+    {
+      "id": "reclXGP6vaHzECdWI",
+      "name": "Harwinton Safe Harbor Youth Service",
+      "track": "Teens & High School",
+      "category": "Youth Development Program",
+      "specificType": "The town offers activities for young people and families. Call Safe Harbor to ask which programs are running, who can participate and whether a referral is needed.",
+      "town": "Harwinton",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "website": "https://www.harwinton.gov/180/Safe-Harbor-Youth-Service",
+      "contact": "860-485-9051",
+      "townsServed": [
+        "Harwinton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "harwinton, youth development, family support, youth activities"
+    },
+    {
+      "id": "recRbgzqgRN6BBTrf",
+      "name": "Harwinton Senior Center Activities and Ride Information",
+      "track": "Elder Care",
+      "category": "Senior Center / Congregate Meals & Social Programs",
+      "specificType": "Adults 55 and older may join, including nonresidents. Complete the application and Form 5. For Dial-A-Ride, call Northwest Transit at least 24 hours ahead and confirm the fare and pickup area.",
+      "town": "Harwinton",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "cost": "The center lists $10 per household per year for membership. Transportation is separate.",
+      "website": "https://www.harwinton.gov/181/Senior-Center",
+      "contact": "Center 860-689-1951. Ride requests 860-489-2535.",
+      "townsServed": [
+        "Harwinton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "harwinton, senior center, recreation, older adults, dial a ride, senior transportation"
+    },
+    {
       "id": "recFvCPhAJyzYObA2",
       "name": "Havenly Fellowship",
       "track": "Family & Childcare",
@@ -20127,6 +20425,24 @@
       "notes": "Official source checked November 25, 2026: https://havenlynhv.org/pages/fellowship. Costs, current openings, detailed eligibility, transportation and accessibility require provider confirmation unless specified.",
       "lastVerified": "2026-11-25",
       "tags": "refugee support, immigrant support, women, job training, paid classes, english classes, digital literacy, financial literacy"
+    },
+    {
+      "id": "recY3ulXxxDSKWfqw",
+      "name": "Hebron Animal Control",
+      "track": "Pet Care & Resources",
+      "category": "Lost & Found Pet Services",
+      "specificType": "Contact the town about roaming or injured dogs. If your dog is missing, ask whether it has been reported and what you need to reclaim it.",
+      "town": "Hebron",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "website": "https://hebronct.com/town-departments/animal-control-officer/",
+      "contact": "860-228-5971, extension 150",
+      "townsServed": [
+        "Hebron"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "hebron, animal control, roaming dogs, injured dogs, lost pets"
     },
     {
       "id": "rec5hZ2BUyPGva37f",
@@ -20150,6 +20466,62 @@
         "Preschool / Pre-K"
       ],
       "tags": "preschool / pre-k, childcare, hebron"
+    },
+    {
+      "id": "recItkat6P6mcbQZJ",
+      "name": "Hebron Interfaith Human Services Community Food Pantry",
+      "track": "Food & Basic Needs",
+      "category": "Food Bank / Food Pantry",
+      "specificType": "Bring reusable bags to 26 Pendleton Drive. Income-eligible Hebron and Amston families may shop weekly. Out-of-town families may shop twice a month. Registration involves some paperwork. Ask about student backpacks, holiday meal help and fuel assistance guidance.",
+      "town": "Hebron",
+      "hours": "Tuesday and Thursday 9 a.m. to 6 p.m., Friday noon to 5 p.m. Confirm holiday changes.",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "website": "https://www.hihsct.org/",
+      "contact": "860-228-1681",
+      "townsServed": [
+        "Hebron"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "hebron, food pantry, groceries, student backpacks, holiday meals, fuel assistance guidance, amston"
+    },
+    {
+      "id": "recrpDwdmahBRYZXc",
+      "name": "Hebron Mobile Foodshare Produce Distribution",
+      "track": "Food & Basic Needs",
+      "category": "Mobile Food Distribution",
+      "specificType": "The produce van stops at the Church of Hope red barn at Routes 85 and 66. Everyone is welcome. Bring bags. The mobile stop requires no forms. Check the food truck calendar before traveling.",
+      "town": "Hebron",
+      "hours": "Every other Tuesday, 11:15 to 11:45 a.m. Confirm the next date.",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "website": "https://hebronct.com/town-departments/senior-center/nutrition/",
+      "contact": "Hebron Interfaith Human Services 860-228-1681",
+      "townsServed": [
+        "Hebron"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "hebron, mobile food pantry, fresh produce, foodshare, no forms, bring bags"
+    },
+    {
+      "id": "rec8FnMFllmPkJ8uy",
+      "name": "Hebron Russell Mercier Senior Center Transportation",
+      "track": "Elder Care",
+      "category": "Elder Transportation",
+      "specificType": "Older adults and adults with disabilities can call the senior center to arrange rides for medical care, shopping and other needs. Accessible vans are available. Confirm destination, scheduling, cost and any assistance needed.",
+      "town": "Hebron",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "website": "https://hebronct.com/town-departments/senior-center/transportation/",
+      "contact": "860-228-1700",
+      "townsServed": [
+        "Hebron"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "hebron, senior rides, accessible transportation, dial a ride, medical appointments, grocery shopping"
     },
     {
       "id": "reco3wXsDfRU9pUrx",
@@ -22074,6 +22446,115 @@
       "tags": "clothing household resale, secondhand shopping, newington"
     },
     {
+      "id": "recSNsDegs6kT2Dwe",
+      "name": "Kent Community Fund Emergency Grants",
+      "track": "Food & Basic Needs",
+      "category": "Utility & Heating Assistance",
+      "specificType": "Kent residents can ask Town Social Services for a referral after other assistance has been used. The fund may pay providers directly for heating, utilities, rent, repairs or medical expenses. A committee reviews requests confidentially. Funding is not guaranteed.",
+      "town": "Kent",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "website": "https://www.kentctcommunityfund.org/what-we-do",
+      "contact": "Kent Community Fund 860-927-4057. Ask about the referral process.",
+      "townsServed": [
+        "Kent"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "kent, emergency grants, heating oil, utilities, rent assistance, medical expenses, home repairs, financial hardship"
+    },
+    {
+      "id": "rec5AXMuncQU4IY2E",
+      "name": "Kent Community Nursery School",
+      "track": "Family & Childcare",
+      "category": "Center-Based Daycare",
+      "specificType": "Full-day and half-day programs serve children from 32 months through age 6. Children 32 to 35 months need director approval. Ask about tuition, openings and current licensing.",
+      "town": "Kent",
+      "hours": "The school lists 8 a.m. to 5 p.m. Confirm session times and calendar.",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "website": "https://www.kcnschool.org/",
+      "contact": "860-927-1294",
+      "townsServed": [
+        "Kent"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "kent, nursery school, preschool, half day, full day, child care"
+    },
+    {
+      "id": "recnjcEirf7m0DpxO",
+      "name": "Kent Food Bank at Kent Community House",
+      "track": "Food & Basic Needs",
+      "category": "Food Bank / Food Pantry",
+      "specificType": "The town operates a food bank on the lower level of Kent Community House. The Kent Community Fund supports the pantry. Ask the fund for the current town contact, hours, eligibility and accessible entry before going.",
+      "town": "Kent",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "website": "https://www.kentctcommunityfund.org/kent-food-bank",
+      "contact": "Kent Community Fund 860-927-4057 for referral information",
+      "townsServed": [
+        "Kent"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "kent, food bank, food pantry, groceries, food donations, kent community house"
+    },
+    {
+      "id": "recie3XrhJH4jiELg",
+      "name": "Kent Memorial Library Books and Digital Resources",
+      "track": "Family & Childcare",
+      "category": "Literacy / Reading Program",
+      "specificType": "The library offers e-books and in-person services. Check the library’s hours and ask how to get a card or access digital materials.",
+      "town": "Kent",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "website": "https://www.kentmemoriallibrary.org/about-the-library/hours-and-location/",
+      "contact": "860-927-3761",
+      "townsServed": [
+        "Kent"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "kent, library, books, ebooks, digital resources, reading"
+    },
+    {
+      "id": "recQaBwuwsOZFUFle",
+      "name": "Kent Parks and Recreation Senior Activities",
+      "track": "Elder Care",
+      "category": "Senior Center / Congregate Meals & Social Programs",
+      "specificType": "The town lists senior art and bingo programs. Select an activity in the registration catalog to check meeting dates, fees and enrollment requirements.",
+      "town": "Kent",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "website": "https://kentct.myrec.com/info/activities/default.aspx",
+      "contact": "860-927-1003",
+      "townsServed": [
+        "Kent"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "kent, senior activities, bingo, art, older adults, recreation"
+    },
+    {
+      "id": "reclyvj4oimbRl6b5",
+      "name": "Kent School Admissions and Financial Aid",
+      "track": "Teens & High School",
+      "category": "High School (Private)",
+      "specificType": "Independent day and boarding school for grades 9 through 12 and postgraduate students. The admissions page links to applications, visits, tuition and financial aid.",
+      "town": "Kent",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "website": "https://www.kent-school.edu/admissions",
+      "contact": "860-927-6111",
+      "townsServed": [
+        "Kent"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "kent, private high school, day school, boarding school, admissions, financial aid"
+    },
+    {
       "id": "recZgwbkixGfbvjNW",
       "name": "Kenzie's Camp by Choose Kindness",
       "track": "Family & Childcare",
@@ -22283,6 +22764,25 @@
       "tags": "preschool / pre-k, childcare, killingly"
     },
     {
+      "id": "reccd8f76GYzHgLdx",
+      "name": "Killingly Childcare Program",
+      "track": "Family & Childcare",
+      "category": "Before/After School Care",
+      "specificType": "The district offers supervised activities, homework help and enrichment outside school hours. Return the enrollment packet and handbook receipt to the Family Resource Center at Goodyear. A waitlist may apply.",
+      "town": "Killingly",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "cost": "Fee-based. Ask about schedules, rates and financial assistance.",
+      "website": "https://www.killinglyschools.org/departments/killingly-childcare-program",
+      "contact": "860-779-6773",
+      "townsServed": [
+        "Killingly"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "killingly, school age care, before and after school, homework help, enrichment, summer care"
+    },
+    {
       "id": "recpPXzvfMez13Dkl",
       "name": "Killingly Head Start",
       "track": "Family & Childcare",
@@ -22304,6 +22804,99 @@
       ],
       "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, killingly"
+    },
+    {
+      "id": "rec8AsobjTTuv8tOL",
+      "name": "Killingly High School",
+      "track": "Teens & High School",
+      "category": "High School (Public)",
+      "specificType": "Public high school serving Killingly. Use the school directory to ask about registration, academic programs and student support.",
+      "town": "Killingly",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "website": "https://khs.killinglyschools.org/about-us",
+      "contact": "Use the Faculty/Staff Directory on the school website.",
+      "townsServed": [
+        "Killingly"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "killingly, public high school, students, danielson, dayville, school registration"
+    },
+    {
+      "id": "recFdKamlNEzO2fFy",
+      "name": "Killingworth Animal Control",
+      "track": "Pet Care & Resources",
+      "category": "Lost & Found Pet Services",
+      "specificType": "Call the animal control officer about a lost or found domestic animal. Leave your name, number and reason for calling. Messages are checked during business hours.",
+      "town": "Killingworth",
+      "hours": "Messages checked Monday through Friday 7 a.m. to 3 p.m. and Saturday 7 a.m. to noon.",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "website": "https://townofkillingworth.com/town-services/",
+      "contact": "860-663-1765, extension 219",
+      "townsServed": [
+        "Killingworth"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "killingworth, lost pets, found pets, animal control, domestic animals"
+    },
+    {
+      "id": "recGS9znUz6Rmekxs",
+      "name": "Killingworth Helping Hands Food Pantry",
+      "track": "Food & Basic Needs",
+      "category": "Food Bank / Food Pantry",
+      "specificType": "Pick up free groceries at 242 Route 81 on the circle. The pantry lists no qualification process. Visit once or weekly. If you cannot make pickup hours, call or email. River Valley Transit and Dial-A-Ride serve the pantry.",
+      "town": "Killingworth",
+      "hours": "Thursday 3 to 5:30 p.m. Confirm holiday changes.",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "website": "https://www.kwoct.org/helping-hands-food-pantry/",
+      "contact": "860-663-1765, extension 401 or helpinghands@kwoct.org",
+      "townsServed": [
+        "Killingworth"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "killingworth, food pantry, free groceries, fresh produce, no qualification process, dial a ride, seasonal food"
+    },
+    {
+      "id": "rectXsHbv62OXX76e",
+      "name": "Killingworth Nursery School",
+      "track": "Family & Childcare",
+      "category": "Preschool / Pre-K",
+      "specificType": "Preschool for ages 3 to 5 offers two to five days per week, from 9 a.m. to 2 p.m. Ask about fees, openings, licensing and the separate weekly class for younger children.",
+      "town": "Killingworth",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "website": "https://killingworthnurseryschool.com/enrollment-2/",
+      "contact": "860-663-2950",
+      "townsServed": [
+        "Killingworth"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "killingworth, nursery school, preschool, early childhood, part time, toddler class"
+    },
+    {
+      "id": "rec2P3US9qIZT5ZB5",
+      "name": "Killingworth Weekly Senior Luncheon",
+      "track": "Elder Care",
+      "category": "Senior Center / Congregate Meals & Social Programs",
+      "specificType": "The town lists a Wednesday lunch at 11 a.m. at Killingworth Congregational Church for adults over 60. Reserve by Tuesday morning. Confirm the date and current price before going.",
+      "town": "Killingworth",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "cost": "The town lists $3 for the subsidized meal.",
+      "website": "https://townofkillingworth.com/weekly-senior-luncheon/",
+      "contact": "860-388-1611, extension 216",
+      "townsServed": [
+        "Killingworth"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "killingworth, senior lunch, community meals, older adults, congregate meals, the estuary"
     },
     {
       "id": "recwUopk5m2RnV8ly",
@@ -22827,6 +23420,27 @@
       "tags": "lifeline, cell phone service, internet discount, affordable broadband, application assistance, phone bills, low income, connecticut"
     },
     {
+      "id": "recsX6MJosia1ih1x",
+      "name": "Lighthouse Church Feed the Need Mobile Pantry",
+      "track": "Food & Basic Needs",
+      "category": "Mobile Food Distribution",
+      "specificType": "The outreach team provides lunch, pantry items and personal care supplies. The church lists a first Saturday stop at Academy and Mechanic streets in Danielson. Call before traveling to confirm the time and any changes.",
+      "town": "Killingly",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "website": "https://lighthousechurchct.com/feed-the-need",
+      "contact": "Church office 860-564-0445. Donations and volunteering 860-367-7501.",
+      "townsServed": [
+        "Killingly",
+        "Brooklyn",
+        "Griswold",
+        "Plainfield"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "killingly, danielson, mobile food pantry, lunch, hygiene supplies, volunteer, food donations"
+    },
+    {
       "id": "recstUpZs5OnQl5jt",
       "name": "Lil Critters Preschool",
       "track": "Family & Childcare",
@@ -22939,6 +23553,24 @@
       "notes": "Official provider evidence checked2026-11-26; source: https://thecommunitycenter.org/event/community-artists-group/2026-12-01/. No current opening guaranteed. Unless stated above, unknown: use without address/ID/phone/internet/bank account; self-referral rules; children accompanying adults; evening/weekend access; paperwork help; alternatives when full; language/ASL/disability accommodations; public-transit routes.",
       "lastVerified": "2026-11-26",
       "tags": "free classes, arts, crafts, all ages, litchfield"
+    },
+    {
+      "id": "recuP2wbxQp1rmNmx",
+      "name": "Litchfield County Learning Center",
+      "track": "Family & Childcare",
+      "category": "Center-Based Daycare",
+      "specificType": "The center offers infant, toddler, preschool and prekindergarten programs in Harwinton. Use the contact page to arrange a tour and ask about age groups, fees, schedule and openings. Confirm current licensing with Connecticut’s Office of Early Childhood.",
+      "town": "Harwinton",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "website": "https://litchfieldcountylearningcenter.com/",
+      "contact": "Use Contact on the provider website to request a tour.",
+      "townsServed": [
+        "Harwinton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "harwinton, child care, infant care, toddler care, preschool, prekindergarten"
     },
     {
       "id": "recZ48qJiaAseMmXy",
@@ -27395,6 +28027,25 @@
       "tags": "geriatric care manager, senior services, caregiver support, respite care, independent living, national family caregiver support program, north central connecticut, andover, hartford"
     },
     {
+      "id": "recCo3KEaDf2SWa6C",
+      "name": "Northwestern CT Transit Dial-A-Ride for Kent and Warren",
+      "track": "Elder Care",
+      "category": "Elder Transportation",
+      "specificType": "Curb-to-curb service for adults 60 and older and people with disabilities. Trips can include medical visits, meals and shopping. Call ahead to verify available days, destination, cost and pickup arrangements.",
+      "town": "Kent",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "website": "https://www.nwcttransit.com/about-dial-a-ride/",
+      "contact": "860-489-2535",
+      "townsServed": [
+        "Kent",
+        "Warren"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "kent, warren, dial a ride, medical transportation, older adults, disability transportation, rural transit"
+    },
+    {
       "id": "recIpb6FLwnpY4FSe",
       "name": "Northwestern CT Transit: Falls Village Dial-A-Ride",
       "track": "Elder Care",
@@ -30250,6 +30901,24 @@
       "tags": "center-based daycare, childcare, hartford"
     },
     {
+      "id": "recGj2zW7cjQxoWrJ",
+      "name": "River Valley Transit Dial-A-Ride in Killingworth",
+      "track": "Elder Care",
+      "category": "Elder Transportation",
+      "specificType": "Shared curb-to-curb rides serve trips outside regular bus routes. Anyone can request a ride. Call to check the trip and set up a rider account. Mention mobility devices. The senior fare program requires additional information.",
+      "town": "Killingworth",
+      "availability": "Contact the provider to confirm availability, hours and any accessibility needs.",
+      "website": "https://rivervalleytransit.com/dial-a-ride/",
+      "contact": "860-510-0429",
+      "townsServed": [
+        "Killingworth"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "killingworth, public transit, senior fare, dial a ride, shared rides, transportation, mobility devices"
+    },
+    {
       "id": "recd5B0sAvepsa67F",
       "name": "ROAR Ridgefield Pet Food Assistance",
       "track": "Pet Care & Resources",
@@ -31076,24 +31745,27 @@
     },
     {
       "id": "recQFynoyDWNycF6b",
-      "name": "Shared Services Integrated Preschool for Colebrook Families",
+      "name": "Shared Services Integrated Preschool at Barkhamsted Elementary",
       "track": "Family & Childcare",
       "category": "Preschool / Pre-K",
-      "specificType": "Integrated preschool options at Barkhamsted Elementary for Colebrook families.",
+      "specificType": "Half-day classes for children ages 3 to 5 bring children with special needs and peer students together for learning and play.",
       "town": "Barkhamsted",
-      "ages": "Preschool children from Colebrook,Barkhamsted,Hartland,Norfolk;special-education and tuition-peer routes differ.",
+      "ages": "Preschool children from Barkhamsted, Colebrook, Hartland and Norfolk.",
       "availability": "Contact provider for current intake and capacity.",
-      "cost": "Typically developing peer places tuition-based;ask current charges and special-education eligibility.",
+      "cost": "Ask about current peer tuition and special education eligibility.",
       "website": "https://www.sharedservicesct.com/shared-services-integrated-preschool-program-ssip",
-      "contact": "SharedServices860-379-8583",
+      "contact": "Shared Services, 860-379-8583",
       "townsServed": [
-        "Colebrook"
+        "Colebrook",
+        "Barkhamsted",
+        "Hartland",
+        "Norfolk"
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-12-13",
-      "notes": "Provider lists half-day3yearold,intensive half-day and full-day4yearold programs. Children with special needs learn with tuition-based typically developing peers. Program located at BarkhamstedElementary;94BattistoniDriveWinsted is administrative address,not confirmed preschool site. Contact for assessment,application,transport,calendar and capacity. Preschool is not guaranteed full workday childcare.",
-      "lastVerified": "2026-12-13",
-      "tags": "colebrook, barkhamsted, integrated preschool, special education, preschool peers, ages 3 4"
+      "notes": "Classes take place at Barkhamsted Elementary School. Ask about assessment, peer applications, transportation and available sessions. This program may not cover a full workday.",
+      "lastVerified": "2026-12-17",
+      "tags": "colebrook, barkhamsted, hartland, norfolk, integrated preschool, special education, preschool peers, half day, ages 3 to 5"
     },
     {
       "id": "recu1DJKbTVtTBI6T",
