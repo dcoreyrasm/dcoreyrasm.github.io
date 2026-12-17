@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-14T00:16:09.605Z",
+  "generated": "2026-12-17T11:49:52.147Z",
   "source": {
     "base": "appxUByKs5ULrDZQp",
     "table": "tbltzLo6IdBIfjkL7",
     "filter": "OR({Moderation Status} = \"Published\",AND({Submitted By} = \"Village Notes Research\",{Source Type} != \"\",{Moderation Status} != \"Flagged\",{Moderation Status} != \"Removed\"))"
   },
-  "count": 1541,
+  "count": 1554,
   "tracks": [
     "Elder Care",
     "Family & Childcare",
@@ -7208,6 +7208,24 @@
       "tags": "women, immigrant support, english classes, esl, computer skills, life skills, preschool, family literacy"
     },
     {
+      "id": "recnpdWS6WdOjKnz5",
+      "name": "Caroline T. Brooks Fund for Goshen Children",
+      "track": "Health & Dental",
+      "category": "Dental Care",
+      "specificType": "Families can ask about help with dental care for eligible Goshen children under 18. The town also lists eye, ear, nose and throat care. Call to confirm eligibility and available funds before scheduling treatment.",
+      "town": "Goshen",
+      "availability": "Confirm current service hours, access needs and availability before traveling.",
+      "website": "https://www.goshenct.gov/home/files/resource-directory-of-services-available-for-goshen-residents#page=1",
+      "contact": "860-491-2308 ext. 228",
+      "townsServed": [
+        "Goshen"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "dental care, children, financial assistance, vision, hearing"
+    },
+    {
       "id": "recP1Ha6nV2272DM1",
       "name": "Carousel Preschool",
       "track": "Family & Childcare",
@@ -8676,6 +8694,25 @@
       "notes": "Housing discrimination complaints go to the statewide Housing Discrimination Unit, 860-541-3403, chro.housing@ct.gov. Office contacts: https://portal.ct.gov/chro/about-us/contact-offices/. This agency does not provide general legal representation or routine HR advice. Call about filing requirements, deadlines, appointments, documents, language assistance and disability access.",
       "lastVerified": "2026-12-12",
       "tags": "discrimination complaints, employment discrimination, housing discrimination, civil rights, complaint intake, bridgewater"
+    },
+    {
+      "id": "recoudmDajcMIMkuE",
+      "name": "Church of Christ Congregational Food Pantry, Goshen",
+      "track": "Food & Basic Needs",
+      "category": "Food Bank / Food Pantry",
+      "specificType": "The Parish Hall pantry stocks frozen and shelf-stable foods. Ask about SYNC for children and Dinners in a Bag for families. Call for hours, eligibility and pickup details.",
+      "town": "Goshen",
+      "address": "Parish Hall at the Rotary, Goshen, CT",
+      "availability": "Confirm current service hours, access needs and availability before traveling.",
+      "website": "https://nwcares.org/food-and-nutrition/",
+      "contact": "860-491-2793",
+      "townsServed": [
+        "Goshen"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "food pantry, frozen food, family meals, children, dinners in a bag"
     },
     {
       "id": "rec797EqjtvXXXqW6",
@@ -17260,6 +17297,25 @@
       "tags": "home daycare licensed, childcare, waterbury"
     },
     {
+      "id": "recRzYfbo7rkddram",
+      "name": "Franklin Food Pantry",
+      "track": "Food & Basic Needs",
+      "category": "Food Bank / Food Pantry",
+      "specificType": "Eligible Franklin residents can request a free weekly food box using the town’s Food Pantry Assistance Form before the weekly deadline. Collect on Tuesday at Franklin Senior Center or Town Hall. Ask about seasonal boxes separately.",
+      "town": "Franklin",
+      "hours": "Tuesday pickup by advance request.",
+      "availability": "Confirm current service hours, access needs and availability before traveling.",
+      "website": "https://www.franklinct.gov/1365/Food-Pantry-and-Social-Services",
+      "contact": "Use the Food Pantry Assistance Form on the town page.",
+      "townsServed": [
+        "Franklin"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "food pantry, free groceries, food boxes, advance request, holiday food"
+    },
+    {
       "id": "reco47F4nQ7MyoS4k",
       "name": "Free Colchester Adult Education through VRABE",
       "track": "Teens & High School",
@@ -17903,6 +17959,25 @@
       "tags": "home daycare licensed, childcare, bloomfield"
     },
     {
+      "id": "rec9Fz5aHkrqpv83z",
+      "name": "Glastonbury High School",
+      "track": "Teens & High School",
+      "category": "High School (Public)",
+      "specificType": "Public high school for grades 9 through 12. Contact the school about registration and enrollment requirements.",
+      "town": "Glastonbury",
+      "address": "330 Hubbard Street, Glastonbury, CT 06033",
+      "availability": "Ask the district about enrollment and accessibility.",
+      "website": "https://www.glastonburyus.org/district-info/about-us/schooldirectory",
+      "contact": "860-652-7200 ext. 7204",
+      "townsServed": [
+        "Glastonbury"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "public high school, grades 9 to 12"
+    },
+    {
       "id": "recI9jBFlPP6Eqd7v",
       "name": "Glastonbury Second Chance Shop",
       "track": "Family & Childcare",
@@ -18169,6 +18244,114 @@
       "accessDetails": [
         "Free"
       ]
+    },
+    {
+      "id": "recdMisyYnlLSIBi1",
+      "name": "Goshen and Cornwall Senior Transit Bus",
+      "track": "Elder Care",
+      "category": "Elder Transportation",
+      "specificType": "Call Geer to request a wheelchair-accessible ride. The town advises booking at least 24 hours ahead. Confirm current operating times, eligibility, fare and destination when you call.",
+      "town": "Goshen",
+      "availability": "Confirm current service hours, access needs and availability before traveling.",
+      "website": "https://goshencommunitycare.org/the-goshen-cornwall-senior-transit-bus/",
+      "contact": "860-294-7878",
+      "townsServed": [
+        "Goshen"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "senior bus, accessible transportation, wheelchair, advance reservations"
+    },
+    {
+      "id": "recggyVJN4ZSco0Lj",
+      "name": "Goshen Community Care Medical Loan Closet",
+      "track": "Elder Care",
+      "category": "Durable Medical Equipment Loan",
+      "specificType": "Community members can borrow medical equipment at no charge. Call to ask about available walkers, pickup or possible delivery. Donations can be discussed by phone.",
+      "town": "Goshen",
+      "availability": "Confirm current service hours, access needs and availability before traveling.",
+      "website": "https://goshencommunitycare.org/medical-loan-closet/",
+      "contact": "860-491-4673",
+      "townsServed": [
+        "Goshen"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "medical equipment, walkers, free loans, equipment donations"
+    },
+    {
+      "id": "recspPwk5nsFfCNoC",
+      "name": "Goshen Community Care Tuesday Socials",
+      "track": "Elder Care",
+      "category": "Senior Center / Congregate Meals & Social Programs",
+      "specificType": "Free Tuesday games, crafts and conversation at the Congregational Church Parish Hall. Please RSVP by phone. Confirm the next date before attending.",
+      "town": "Goshen",
+      "availability": "Confirm current service hours, access needs and availability before traveling.",
+      "website": "https://goshencommunitycare.org/",
+      "contact": "860-491-4673",
+      "townsServed": [
+        "Goshen"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "senior social, free activities, games, crafts, social connection"
+    },
+    {
+      "id": "recfDCpOsVMkqGoVS",
+      "name": "Goshen Good Neighbor Fund",
+      "track": "Food & Basic Needs",
+      "category": "Utility & Heating Assistance",
+      "specificType": "Goshen residents facing a crisis such as illness or job loss can ask for short-term help with heat, utilities, medical expenses or necessities. Call to check current funding, documents and eligibility. Assistance is not guaranteed.",
+      "town": "Goshen",
+      "availability": "Confirm current service hours, access needs and availability before traveling.",
+      "website": "https://www.goshenct.gov/home/files/resource-directory-of-services-available-for-goshen-residents#page=1",
+      "contact": "860-491-2419",
+      "townsServed": [
+        "Goshen"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "heating assistance, utility help, illness, job loss, emergency assistance"
+    },
+    {
+      "id": "recwEIeYiGPnI5V09",
+      "name": "Goshen Public Library Outreach and Home Delivery",
+      "track": "Family & Childcare",
+      "category": "Literacy / Reading Program",
+      "specificType": "Library staff deliver books and materials to people who are ill or unable to drive. Call to arrange service and ask about digital reading options.",
+      "town": "Goshen",
+      "availability": "Confirm current service hours, access needs and availability before traveling.",
+      "website": "https://nwcares.org/libraries/",
+      "contact": "860-491-3234",
+      "townsServed": [
+        "Goshen"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "library, home delivery, books, reading, outreach"
+    },
+    {
+      "id": "recsWX59HSkNC5jyN",
+      "name": "Granby Memorial High School",
+      "track": "Teens & High School",
+      "category": "High School (Public)",
+      "specificType": "The district lists Granby Memorial High School and provides a New Student Registration link. Contact the district for placement and enrollment requirements.",
+      "town": "Granby",
+      "availability": "Ask the district about enrollment and accessibility.",
+      "website": "https://www.granbyschools.org/page/district-locations",
+      "contact": "Granby Public Schools district office 860-844-5250",
+      "townsServed": [
+        "Granby"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "public high school, student registration, enrollment"
     },
     {
       "id": "recHSHaE3eg9Rmuyf",
@@ -27587,6 +27770,46 @@
       "tags": "food bank / food pantry, food pantry, norwalk"
     },
     {
+      "id": "recPVd9JYS0Ahz9Nr",
+      "name": "Operation Hope Community Kitchen",
+      "track": "Food & Basic Needs",
+      "category": "Community Meals / Soup Kitchen",
+      "specificType": "Anyone who is hungry can get lunch or dinner without completing a form.",
+      "town": "Fairfield",
+      "address": "50 Nichols Street, Fairfield, CT",
+      "hours": "Monday through Friday. Lunch 11:30 am to 1 pm and dinner 5 to 6:30 pm. Closed major holidays. Call for weather changes.",
+      "availability": "Confirm current service hours, access needs and availability before traveling.",
+      "website": "https://operationhopect.org/food-assistance/",
+      "contact": "203-254-2935",
+      "townsServed": [
+        "Fairfield"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "hot meals, lunch, dinner, no form, community kitchen"
+    },
+    {
+      "id": "recmMHyzIvCEKxTI2",
+      "name": "Operation Hope of Fairfield Food Pantry",
+      "track": "Food & Basic Needs",
+      "category": "Food Bank / Food Pantry",
+      "specificType": "Bring ID. Fairfield, Southport, Easton and Weston residents may visit twice per month. Bridgeport and Norwalk residents must already be clients. No appointment during pantry hours.",
+      "town": "Fairfield",
+      "address": "636 Old Post Road, Fairfield, CT 06824",
+      "hours": "Monday, Wednesday and Friday 10 am to noon and Thursday 4 to 6 pm. Closed major holidays.",
+      "availability": "Confirm current service hours, access needs and availability before traveling.",
+      "website": "https://operationhopect.org/food-assistance/",
+      "contact": "203-292-5588",
+      "townsServed": [
+        "Fairfield"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "food pantry, groceries, identification required, evening hours"
+    },
+    {
       "id": "recBikMX9h3wH6PGw",
       "name": "Optimus Health Care WIC Breastfeeding Support",
       "track": "Family & Childcare",
@@ -28525,6 +28748,25 @@
         "Exotic Pets"
       ],
       "tags": "emergency veterinary care, pet services, middletown"
+    },
+    {
+      "id": "recvDTmHppJCrBycn",
+      "name": "Pieper Veterinary Essex",
+      "track": "Pet Care & Resources",
+      "category": "Veterinary Care",
+      "specificType": "Primary veterinary care in Essex. Call about appointments, fees and new patients. This location is listed for primary care.",
+      "town": "Essex",
+      "address": "114 Westbrook Road, Essex, CT",
+      "availability": "Confirm current service hours, access needs and availability before traveling.",
+      "website": "https://pieperveterinary.com/locations/essex/",
+      "contact": "860-767-7976",
+      "townsServed": [
+        "Essex"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "tags": "veterinary care, primary care, pets"
     },
     {
       "id": "rec0CiQQvdYzROQ9O",

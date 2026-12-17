@@ -893,7 +893,6 @@ now.
   fwc.bridgeportedu.net              3  2026-08-31   Teens & High School
   valuepetvet.com                    3  2026-08-31   Pet Care & Resources
   centralpetvet.com                  2  2026-08-31   Pet Care & Resources
-  pieperveterinary.com               2  2026-08-31   Pet Care & Resources
   prince.cttech.org                  1  2026-08-31   Teens & High School
   aitestamford.org                   1  2026-08-31   Teens & High School
   aqua.bridgeportedu.net             1  2026-08-31   Teens & High School
@@ -1555,6 +1554,14 @@ now.
   shop.woofgangbakery.com            1  2026-12-13   Pet Care & Resources
   wrtd.org                           1  2026-12-13   Elder Care
   zenpetcarect.com                   1  2026-12-13   Pet Care & Resources
+  goshencommunitycare.org            3  2026-12-17   Elder Care
+  pieperveterinary.com               3  2026-12-17   Pet Care & Resources
+  goshenct.gov                       2  2026-12-17   Food & Basic Needs, Health & Dental
+  nwcares.org                        2  2026-12-17   Family & Childcare, Food & Basic Needs
+  operationhopect.org                2  2026-12-17   Food & Basic Needs
+  franklinct.gov                     1  2026-12-17   Food & Basic Needs
+  glastonburyus.org                  1  2026-12-17   Teens & High School
+  granbyschools.org                  1  2026-12-17   Teens & High School
 
 HUBS AND DIRECTORIES — check these every run regardless of the dates above.
 
@@ -1579,7 +1586,7 @@ not have yet shows up. Most will not become a listing themselves.
 
 WHAT THIS LIST DOES NOT COVER
 
-Only 1147 of 1541 listings (74%) carry a Website, so
+Only 1160 of 1554 listings (75%) carry a Website, so
 everything above is built from that third of the directory. The other
 394 have no URL recorded at all, which means nobody -- not you,
 not Darice, not a parent -- can go back and check them. They are permanently
@@ -1589,7 +1596,7 @@ So when you deepen an existing listing, recording its Website is worth more
 than almost anything else you could add. It is what makes a listing checkable
 ever again, and it is what puts the site into this queue.
 
-22 of the 733 domains here have never had a Last Verified on
+22 of the 740 domains here have never had a Last Verified on
 any of their listings. Those sit at the top of the list for a reason: we do
 not know whether they were ever right, only that they were right once.
 
@@ -1607,17 +1614,17 @@ between sessions: read them fresh from this section each time this brief is
 given to you, and if you are working from a remembered figure you are working
 from a gap that has already moved.
 
-1541 listings across 344 Connecticut towns of 169.
+1554 listings across 344 Connecticut towns of 169.
 
 That breadth is real. The depth behind it is the problem:
 
-  a website             1147 / 1541   74%   the single most valuable gap: without a URL nobody can ever re-check the listing
-  operating hours        524 / 1541   34%   the specific promise on the front of the page
-  a real cost note       836 / 1541   54%   excludes the state-fee boilerplate
-  a real waitlist note   608 / 1541   39%   excludes the "contact the program directly" boilerplate
-  a verified date       1435 / 1541   93%   without one we cannot tell fresh from forgotten
-  a phone or email      1329 / 1541   86%
-  services tagged        773 / 1541   50%   what makes a listing findable beyond its one category
+  a website             1160 / 1554   75%   the single most valuable gap: without a URL nobody can ever re-check the listing
+  operating hours        527 / 1554   34%   the specific promise on the front of the page
+  a real cost note       836 / 1554   54%   excludes the state-fee boilerplate
+  a real waitlist note   621 / 1554   40%   excludes the "contact the program directly" boilerplate
+  a verified date       1448 / 1554   93%   without one we cannot tell fresh from forgotten
+  a phone or email      1342 / 1554   86%
+  services tagged        773 / 1554   50%   what makes a listing findable beyond its one category
 
 A listing can carry a value and still say nothing. Two boilerplate lines were
 written onto hundreds of records by the original state import -- "Contact the
@@ -1630,12 +1637,12 @@ that sounds more specific than what you actually know.
 
 WEBSITE COVERAGE BY TRACK
 
-  Family & Childcare      802 listings, 408 with a website (51%)
-  Food & Basic Needs      216 listings, 216 with a website (100%)
-  Elder Care              161 listings, 161 with a website (100%)
-  Teens & High School     156 listings, 156 with a website (100%)
-  Pet Care & Resources    136 listings, 136 with a website (100%)
-  Health & Dental          70 listings,  70 with a website (100%)
+  Family & Childcare      803 listings, 409 with a website (51%)
+  Food & Basic Needs      221 listings, 221 with a website (100%)
+  Elder Care              164 listings, 164 with a website (100%)
+  Teens & High School     158 listings, 158 with a website (100%)
+  Pet Care & Resources    137 listings, 137 with a website (100%)
+  Health & Dental          71 listings,  71 with a website (100%)
 
 WHY THE WEBSITE COLUMN COMES FIRST
 
@@ -1648,8 +1655,8 @@ AND THE GAP IS NOT WHERE IT LOOKS
 
 394 listings have no website. 394 of them -- every single one -- came from the
 one bulk import of Connecticut Office of Early Childhood childcare providers,
-which arrived without URLs. Of the 1016 records written by
-research, 1016 carry a website: 100%.
+which arrived without URLs. Of the 1029 records written by
+research, 1029 carry a website: 100%.
 
 So this is not a habit to correct. It is a bounded backfill of a known set,
 and the set is licensed childcare providers whose details came from the state.
