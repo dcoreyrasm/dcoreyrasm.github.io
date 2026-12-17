@@ -71,7 +71,7 @@ jobs:
           for attempt in 1 2 3; do
             git push && break
             echo "push rejected (attempt $attempt); rebasing on origin/main"
-            git pull --rebase origin main
+            git pull --rebase -X theirs origin main
           done
 
       # Deliberately after the commit. An option nobody recognises is a quality
