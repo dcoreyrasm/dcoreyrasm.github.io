@@ -106,7 +106,6 @@ now.
   whitney.cttech.org                 1  2026-08-31   Teens & High School
   grasso.cttech.org                  1  2026-08-31   Teens & High School
   geercares.org                      1  2026-08-31   Elder Care
-  granby-ct.gov                      1  2026-08-31   Elder Care
   wilcox.cttech.org                  1  2026-08-31   Teens & High School
   ellis.cttech.org                   1  2026-08-31   Teens & High School
   abbott.cttech.org                  1  2026-08-31   Teens & High School
@@ -199,7 +198,6 @@ now.
   orange-ct.gov                      4  2026-10-13   Family & Childcare, Food & Basic Needs
   newbritainct.gov                   3  2026-10-13   Food & Basic Needs
   milfordct.us                       3  2026-10-13   Food & Basic Needs, Pet Care & Resources
-  hamden.com                         2  2026-10-13   Elder Care, Food & Basic Needs
   ccahelping.org                     1  2026-10-13   Food & Basic Needs
   meridenct.gov                      1  2026-10-13   Food & Basic Needs
   huskyharvest.uconn.edu             1  2026-10-13   Food & Basic Needs
@@ -270,7 +268,6 @@ now.
   hartford.easterseals.com           1  2026-11-25   Family & Childcare
   elenaslight.org                    1  2026-11-25   Family & Childcare
   familyandchildrensagency.org       1  2026-11-25   Family & Childcare
-  ectcinc.org                        1  2026-11-25   Family & Childcare
   financialplanningassociation.org   1  2026-11-25   Family & Childcare
   tap.hplct.org                      1  2026-11-25   Family & Childcare
   havenlynhv.org                     1  2026-11-25   Family & Childcare
@@ -755,14 +752,30 @@ now.
   shop.woofgangbakery.com            1  2026-12-13   Pet Care & Resources
   wrtd.org                           1  2026-12-13   Elder Care
   zenpetcarect.com                   1  2026-12-13   Pet Care & Resources
+  granby-ct.gov                      4  2026-12-17   Elder Care, Food & Basic Needs
+  hamden.com                         3  2026-12-17   Elder Care, Food & Basic Needs
   goshencommunitycare.org            3  2026-12-17   Elder Care
   pieperveterinary.com               3  2026-12-17   Pet Care & Resources
   goshenct.gov                       2  2026-12-17   Food & Basic Needs, Health & Dental
   nwcares.org                        2  2026-12-17   Family & Childcare, Food & Basic Needs
+  greenwichct.gov                    2  2026-12-17   Family & Childcare, Pet Care & Resources
+  ectcinc.org                        2  2026-12-17   Elder Care, Family & Childcare
+  haddam.org                         2  2026-12-17   Food & Basic Needs
   operationhopect.org                2  2026-12-17   Food & Basic Needs
+  callaridegreenwich.org             1  2026-12-17   Elder Care
   franklinct.gov                     1  2026-12-17   Food & Basic Needs
   glastonburyus.org                  1  2026-12-17   Teens & High School
   granbyschools.org                  1  2026-12-17   Teens & High School
+  griswoldpublicschools.org          1  2026-12-17   Teens & High School
+  givct.org                          1  2026-12-17   Food & Basic Needs
+  guilfordfreelibrary.org            1  2026-12-17   Family & Childcare
+  ghs.guilfordschools.org            1  2026-12-17   Teens & High School
+  rsd17.org                          1  2026-12-17   Teens & High School
+  hamdenhigh.hamden.org              1  2026-12-17   Teens & High School
+  hamdenlibrary.org                  1  2026-12-17   Family & Childcare
+  hamptonct.org                      1  2026-12-17   Food & Basic Needs
+  ntngreenwich.org                   1  2026-12-17   Food & Basic Needs
+  fhs.grotonschools.org              1  2026-12-17   Teens & High School
 
 HUBS AND DIRECTORIES — check these every run regardless of the dates above.
 
@@ -787,7 +800,7 @@ not have yet shows up. Most will not become a listing themselves.
 
 WHAT THIS LIST DOES NOT COVER
 
-Only 1160 of 1554 listings (75%) carry a Website, so
+Only 1180 of 1574 listings (75%) carry a Website, so
 everything above is built from that third of the directory. The other
 394 have no URL recorded at all, which means nobody -- not you,
 not Darice, not a parent -- can go back and check them. They are permanently
@@ -797,7 +810,7 @@ So when you deepen an existing listing, recording its Website is worth more
 than almost anything else you could add. It is what makes a listing checkable
 ever again, and it is what puts the site into this queue.
 
-22 of the 740 domains here have never had a Last Verified on
+22 of the 753 domains here have never had a Last Verified on
 any of their listings. Those sit at the top of the list for a reason: we do
 not know whether they were ever right, only that they were right once.
 ```
