@@ -492,7 +492,6 @@ now.
   mobilefoodpantry.ctfoodshare.org   1  2026-12-05   Food & Basic Needs
   cirict.org                         1  2026-12-05   Family & Childcare
   emmec.org                          1  2026-12-05   Family & Childcare
-  gpct.org                           1  2026-12-05   Food & Basic Needs
   gogbt.com                          1  2026-12-05   Elder Care
   handtohanddcm.org                  1  2026-12-05   Food & Basic Needs
   ibewlocal488.org                   1  2026-12-05   Teens & High School
@@ -796,6 +795,7 @@ now.
   rivervalleytransit.com             1  2026-12-17   Elder Care
   fhs.grotonschools.org              1  2026-12-17   Teens & High School
   sharedservicesct.com               1  2026-12-17   Family & Childcare
+  gpct.org                           1  2026-12-18   Food & Basic Needs
 
 HUBS AND DIRECTORIES — check these every run regardless of the dates above.
 

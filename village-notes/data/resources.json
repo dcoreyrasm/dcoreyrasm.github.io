@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T06:07:37.114Z",
+  "generated": "2026-12-18T18:05:38.625Z",
   "source": {
     "base": "appxUByKs5ULrDZQp",
     "table": "tbltzLo6IdBIfjkL7",
@@ -17887,9 +17887,9 @@
       "specificType": "Emergency utility, deliverable fuel and qualifying water-bill assistance",
       "town": "Statewide Connecticut",
       "ages": "Income-eligible Connecticut households. Energy applicants must meet program-specific income and account requirements.",
-      "hours": "Emergency energy application cycle: December 1–15, 2026. Phone hours: Monday–Friday, 9:00 a.m.–12:00 p.m. Water assistance may be available year-round until funds are exhausted for customers of participating water companies.",
-      "availability": "The December 1–15, 2026 emergency energy application cycle is open. Decision letters for this cycle are expected by February 12, 2027. Applications are online only; in-person help is available through listed Application Support Centers. Submitting an application does not guarantee an award.",
-      "cost": "Eligible Cycle 2 utility and fuel grants are up to $750 per household. Awards are not guaranteed. Water-assistance amounts vary by participating water company.",
+      "hours": "Next emergency energy application window: March 1–15, 2027. Phone hours: Monday–Friday, 9:00 a.m.–noon. Water assistance is separate and may be available year-round through participating water companies while funds last.",
+      "availability": "December energy intake is closed. The next application window is March 1–15, 2027. If you applied in December, check your status with GPCT at https://cm2gpct.neworg.com/. The provider says December decisions will be emailed by February 12, 2027. In-person help is available through listed Application Support Centers.",
+      "cost": "Awards are not guaranteed. Water-assistance amounts vary by participating water company.",
       "website": "https://gpct.org/gethelp/",
       "contact": "860-243-2345, Monday–Friday 9:00 a.m.–12:00 p.m.; applications@gpct.org; in-person application help is available through listed support centers",
       "townsServed": [
@@ -17898,11 +17898,12 @@
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-12-05",
       "notes": "Generation Power CT, formerly Operation Fuel, is separate from CEAP. Energy assistance applications are online. Applicants need proof of gross income for household members age 21 and older. Utility applicants also need a past-due bill and four separate monthly payments in the prior 12 months. Assistance is limited to one energy award, fuel or utility, per 12 months. Email and phone contacts are published, and support centers offer in-person application help. Language access, disability accommodations, transportation, childcare and evening or weekend help are not confirmed.",
-      "registrationStatus": "Open",
+      "registrationStatus": "Closed",
       "financialAid": "Yes",
-      "registrationCloses": "2026-12-15",
+      "registrationOpens": "2027-03-01",
+      "registrationCloses": "2027-03-15",
       "programYear": "2026–2027",
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-18",
       "tags": "generation power ct, operation fuel, energy assistance, utility assistance, fuel assistance, water assistance, heating help, emergency grant, application help, income eligible, statewide, connecticut"
     },
     {
