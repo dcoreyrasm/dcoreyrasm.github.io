@@ -343,7 +343,6 @@ now.
   nlcommunityorchestra.org           1  2026-11-26   Family & Childcare
   musichavenct.org                   1  2026-11-26   Family & Childcare
   namict.org                         1  2026-11-26   Health & Dental
-  neccoganimalservices.org           1  2026-11-26   Pet Care & Resources
   nstudios.org                       1  2026-11-26   Teens & High School
   noanimalleftunfedinc.com           1  2026-11-26   Pet Care & Resources
   thenorwalkartspace.org             1  2026-11-26   Family & Childcare
@@ -428,7 +427,6 @@ now.
   teaminc.org                        8  2026-11-29   Elder Care, Food & Basic Needs
   hartfordhealthcare.org             5  2026-11-29   Elder Care, Health & Dental
   cityofansonia.com                  4  2026-11-29   Elder Care, Food & Basic Needs, Pet Care & Resources
-  onha.yale.edu                      4  2026-11-29   Elder Care, Family & Childcare, Teens & High School
   griffinhealth.org                  3  2026-11-29   Health & Dental
   bgc-lnv.org                        3  2026-11-29   Family & Childcare
   aarp.org                           2  2026-11-29   Elder Care
@@ -504,7 +502,6 @@ now.
   sjpcenter.org                      1  2026-12-05   Family & Childcare
   wheelitforwardusa.org              1  2026-12-05   Elder Care
   wheelsofnewmilford.org             1  2026-12-05   Elder Care
-  portal.ct.gov                     64  2026-12-12   Elder Care, Family & Childcare, Food & Basic Needs, Health & Dental, Pet Care & Resources, Teens & High School
   bristolct.gov                      9  2026-12-12   Elder Care, Food & Basic Needs, Health & Dental, Pet Care & Resources, Teens & High School
   bridgewater-ct.gov                 5  2026-12-12   Elder Care, Family & Childcare, Pet Care & Resources, Teens & High School
   burnhamlibrary.org                 4  2026-12-12   Family & Childcare
@@ -591,7 +588,6 @@ now.
   eastonct.myrec.com                 2  2026-12-13   Family & Childcare
   seniorcenter.ellington-ct.gov      2  2026-12-13   Elder Care
   kidsignmentsct.com                 2  2026-12-13   Family & Childcare
-  masterstablemeals.org              2  2026-12-13   Food & Basic Needs
   networkhumanservices.org           2  2026-12-13   Elder Care, Family & Childcare
   sandroadanimals.com                2  2026-12-13   Pet Care & Resources
   littleguild.org                    2  2026-12-13   Pet Care & Resources
@@ -760,7 +756,6 @@ now.
   haddam.org                         2  2026-12-17   Food & Basic Needs
   hartfordct.gov                     2  2026-12-17   Family & Childcare, Pet Care & Resources
   kentctcommunityfund.org            2  2026-12-17   Food & Basic Needs
-  townofkillingworth.com             2  2026-12-17   Elder Care, Pet Care & Resources
   nwcttransit.com                    2  2026-12-17   Elder Care
   operationhopect.org                2  2026-12-17   Food & Basic Needs
   callaridegreenwich.org             1  2026-12-17   Elder Care
@@ -796,6 +791,17 @@ now.
   fhs.grotonschools.org              1  2026-12-17   Teens & High School
   sharedservicesct.com               1  2026-12-17   Family & Childcare
   gpct.org                           1  2026-12-18   Food & Basic Needs
+  portal.ct.gov                     65  2026-12-19   Elder Care, Family & Childcare, Food & Basic Needs, Health & Dental, Pet Care & Resources, Teens & High School
+  lebanonct.gov                      5  2026-12-19   Elder Care, Food & Basic Needs
+  onha.yale.edu                      5  2026-12-19   Elder Care, Family & Childcare, Teens & High School
+  townofkillingworth.com             4  2026-12-19   Elder Care, Pet Care & Resources
+  lebanonct.org                      3  2026-12-19   Family & Childcare, Teens & High School
+  masterstablemeals.org              2  2026-12-19   Food & Basic Needs
+  neccoganimalservices.org           2  2026-12-19   Pet Care & Resources
+  lebanonctlibrary.org               1  2026-12-19   Family & Childcare
+  killingworthlibrary.org            1  2026-12-19   Family & Childcare
+  lebanonvh.com                      1  2026-12-19   Pet Care & Resources
+  4-h.extension.uconn.edu            1  2026-12-19   Family & Childcare
 
 HUBS AND DIRECTORIES — check these every run regardless of the dates above.
 
@@ -820,9 +826,9 @@ not have yet shows up. Most will not become a listing themselves.
 
 WHAT THIS LIST DOES NOT COVER
 
-Only 1216 of 1609 listings (76%) carry a Website, so
+Only 1233 of 1625 listings (76%) carry a Website, so
 everything above is built from that third of the directory. The other
-393 have no URL recorded at all, which means nobody -- not you,
+392 have no URL recorded at all, which means nobody -- not you,
 not Darice, not a parent -- can go back and check them. They are permanently
 unverifiable in their current state.
 
@@ -830,7 +836,7 @@ So when you deepen an existing listing, recording its Website is worth more
 than almost anything else you could add. It is what makes a listing checkable
 ever again, and it is what puts the site into this queue.
 
-22 of the 773 domains here have never had a Last Verified on
+22 of the 779 domains here have never had a Last Verified on
 any of their listings. Those sit at the top of the list for a reason: we do
 not know whether they were ever right, only that they were right once.
 ```
