@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-20T06:07:18.946Z",
+  "generated": "2026-12-20T12:06:10.570Z",
   "source": {
     "base": "appxUByKs5ULrDZQp",
     "table": "tbltzLo6IdBIfjkL7",
     "filter": "OR({Moderation Status} = \"Published\",AND({Submitted By} = \"Village Notes Research\",{Source Type} != \"\",{Moderation Status} != \"Flagged\",{Moderation Status} != \"Removed\"))"
   },
-  "count": 1625,
+  "count": 1682,
   "tracks": [
     "Elder Care",
     "Family & Childcare",
@@ -244,6 +244,12 @@
     "East Lyme",
     "East Windsor",
     "Eastern Connecticut",
+    "Eastern Connecticut, including Ledyard; regional delivery partners",
+    "Eastern Connecticut, including the Lebanon referral area; confirm delivery address.",
+    "Eastern Connecticut; ask about Lebanon routes",
+    "Eastern Connecticut; call to confirm Ledyard address",
+    "Eastern Connecticut; Lebanon and Ledyard among service area towns",
+    "Eastern Connecticut; Ledyard families may inquire",
     "Eastern Connecticut; Senior Resources serves Ashford, but provider intake must confirm exact town coverage",
     "Eastford",
     "Easton",
@@ -257,6 +263,7 @@
     "Fairfield, Hartford and New Haven counties",
     "Farmington",
     "Franklin",
+    "Gales Ferry, Ledyard",
     "Glastonbury",
     "Glastonbury; serves Andover and listed neighboring towns",
     "Goshen",
@@ -269,6 +276,9 @@
     "Greenwich",
     "Griswold",
     "Groton",
+    "Groton-based provider; lists Ledyard and Gales Ferry among areas served",
+    "Groton-based; provider explicitly lists Ledyard among towns served",
+    "Groton; nearby regional option for Ledyard residents",
     "Guilford",
     "Haddam",
     "Hamden",
@@ -296,6 +306,7 @@
     "Lakeside, Connecticut; statewide enrollment",
     "Lakeville",
     "Lebanon",
+    "Lebanon community; contact for pickup location and eligibility.",
     "Lebanon properties",
     "Lebanon Public Schools",
     "Lebanon residents",
@@ -303,6 +314,11 @@
     "Lebanon, Connecticut",
     "Lebanon, CT. Confirm trip boundaries.",
     "Ledyard",
+    "Ledyard and Gales Ferry",
+    "Ledyard and Gales Ferry library branches",
+    "Ledyard area; confirm location and intake",
+    "Ledyard High School",
+    "Ledyard Public Schools",
     "Ledyard; Gales Ferry",
     "Lisbon",
     "Listed Coastal Fairfield towns incl Bridgeport, Stratford, Fairfield, Trumbull",
@@ -334,6 +350,8 @@
     "Morris",
     "Mount Washington, Massachusetts; available to eligible Connecticut families",
     "Mystic",
+    "Mystic; nearby regional program",
+    "Mystic; regional camp option for Ledyard families",
     "National locator including Connecticut",
     "National online program; confirm CT delivery at ordering",
     "National program; confirm CT shipping and internet address coverage",
@@ -349,7 +367,13 @@
     "New Haven, New Haven County",
     "New London",
     "New London and Windham counties",
+    "New London County including Ledyard and Lebanon",
+    "New London County regional services",
+    "New London County, including Ledyard; Norwich and New London offices",
+    "New London County; check scheduled locations",
     "New London, New London County",
+    "New London; regional clinic",
+    "New London; regional support",
     "New Milford",
     "New Milford and online throughout Connecticut",
     "Newington",
@@ -362,11 +386,15 @@
     "North Haven",
     "North Haven office; serves Ansonia and South Central Connecticut",
     "North Stonington",
+    "Northeastern Connecticut service area; includes Lebanon through the state-designated local mental health authority.",
     "Northeastern Connecticut; referrals include Andover through the regional response system",
     "Northwest Connecticut",
     "Norwalk",
     "Norwalk, Fairfield County",
     "Norwich",
+    "Norwich; adult community residents including Ledyard",
+    "Norwich; New London County residents including Ledyard",
+    "Norwich; regional clinic",
     "Oakville",
     "Old Lyme",
     "Old Saybrook",
@@ -410,6 +438,8 @@
     "South Windsor",
     "Southbury",
     "Southeastern Connecticut",
+    "Southeastern Connecticut including Ledyard",
+    "Southeastern Connecticut; New London",
     "Southington",
     "Sprague",
     "Stafford",
@@ -450,6 +480,7 @@
     "Stratford",
     "Stratford; association directory lists Ansonia in service area",
     "Suffield",
+    "Telephone and online support; Connecticut residents may contact",
     "Thomaston",
     "Thompson",
     "Thompson; Pomfret; Woodstock",
@@ -458,6 +489,7 @@
     "Training and applications in Monroe; employer work within Local 488 territory, including the Bridgeport area",
     "Trips originating in or destined for Connecticut",
     "Trumbull",
+    "Uncas Health District member towns",
     "Union",
     "Varies by event",
     "Varies by location",
@@ -473,7 +505,11 @@
     "Waterbury and Naugatuck",
     "Waterbury; New Haven County and statewide service stated by official sources",
     "Waterford",
+    "Waterford and Plainfield stores; public shopping and donation drop-off",
+    "Waterford-based Southeast Connecticut home health; Ledyard residents may ask about address-level service",
     "Waterford; Connecticut residents with disabilities",
+    "Waterford; nearby clinic for Ledyard pet owners",
+    "Waterford; regional cancer care",
     "Watertown",
     "West Cornwall",
     "West Hartford",
@@ -9596,6 +9632,27 @@
       "tags": "middletown, middlesex county, primary care, dental care, behavioral health, mental health, sliding fee, uninsured, husky, medicare"
     },
     {
+      "id": "recncGRMHGl0E027r",
+      "name": "Community Health Center of New London: Medical and Sliding Fee Care",
+      "track": "Health & Dental",
+      "category": "Free / Low-Cost Medical Clinic",
+      "specificType": "Primary care for adults and children, behavioral health, dental care and other services at the New London health center.",
+      "town": "New London; regional clinic",
+      "address": "1 Shaws Cove, New London, CT 06320",
+      "availability": "Call or self-schedule; confirm services, eligibility and charges.",
+      "cost": "Sliding fee discounts for qualifying patients; not universally free.",
+      "website": "https://www.chc1.com/locations/new-london/",
+      "contact": "860-447-8304",
+      "townsServed": [
+        "New London"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Income and household-size-based fee discounts may be available, including for insured patients. See https://www.chc1.com/for-patients/resources/paying-for-care/ for application details.",
+      "lastVerified": "2026-12-20",
+      "tags": "community health center, primary care, sliding fee, uninsured, dental, behavioral health, new london"
+    },
+    {
       "id": "recwIkD7HMI6Lp80m",
       "name": "Community Health Resources Behavioral Health and Addiction Services",
       "track": "Health & Dental",
@@ -9874,6 +9931,28 @@
       "notes": "Official provider/program source verified November 8, 2026: https://portal.ct.gov/dph/cedpp/connecticut-colorectal-cancer-control-program. Dental/health services added at Darice's request. Confirm current availability directly. No suitable existing health/dental Category option; keywords stored in Tags.",
       "lastVerified": "2026-11-08",
       "tags": "colorectal cancer, colonoscopy, cancer screening, uninsured"
+    },
+    {
+      "id": "recMskPDSx2qa5p6K",
+      "name": "Connecticut Coordinated Access: Homelessness and Housing Crisis Help",
+      "track": "Food & Basic Needs",
+      "category": "Household Help",
+      "specificType": "Statewide entry point for homelessness prevention, crisis assessment and referral to a regional Coordinated Access Network.",
+      "town": "Statewide Connecticut",
+      "ages": "Individuals and families experiencing homelessness or at imminent risk.",
+      "hours": "Housing assistance line Monday–Friday, 8:30am–4pm Eastern.",
+      "availability": "If eligible, a specialist may offer a CAN appointment; shelter and housing placement are not guaranteed.",
+      "cost": "No charge stated for the information and referral line.",
+      "website": "https://portal.ct.gov/doh/knowledge-base/articles/homeless-support/access-homeless-services",
+      "contact": "Dial 2-1-1, option 3; TTY 1-800-671-0737.",
+      "townsServed": [
+        "Statewide (all of Connecticut)"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Ask about family composition, accessibility, language accommodations, safety and alternatives when shelter is full. A referral or assessment is not confirmation of an available bed.",
+      "lastVerified": "2026-12-20",
+      "tags": "homelessness, housing crisis, shelter referral, homeless prevention, coordinated access, 211, connecticut"
     },
     {
       "id": "recoaRiywudKu66Bw",
@@ -11606,6 +11685,27 @@
       "dateSubmitted": "2026-12-17",
       "lastVerified": "2026-12-17",
       "tags": "preschool, mornings, greenwich residents, early childhood"
+    },
+    {
+      "id": "recx5QdAvdRy050pa",
+      "name": "Covenant Shelter of New London: Family and Adult Shelter Referrals",
+      "track": "Food & Basic Needs",
+      "category": "Household Help",
+      "specificType": "Regional shelter for families experiencing homelessness and adult men; all referrals through the regional Coordinated Access Network.",
+      "town": "Southeastern Connecticut; New London",
+      "address": "New London, CT",
+      "availability": "Call appropriate intake contact for assessment and referral.",
+      "cost": "No fee stated on current provider page.",
+      "website": "https://www.covenantshelternl.org/about",
+      "contact": "Families with minor children: Always Home 860-245-0222 or TVCCA 860-889-1365; individuals 860-580-6800",
+      "townsServed": [
+        "New London"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Family rooms and adult dormitory beds are described; no bed availability guaranteed. Contact intake agencies first.",
+      "lastVerified": "2026-12-20",
+      "tags": "family shelter, homelessness, emergency shelter, coordinated access, new london"
     },
     {
       "id": "recAjxMNXrPrTN6Ks",
@@ -13426,6 +13526,24 @@
       "notes": "The town describes this office as the coordinating office for the Deep River Food Bank and an intake site for State Energy Assistance, Operation Fuel and Salvation Army extension assistance. Staff provide benefits information, applications, referrals and limited case management. Thursday information is inconsistent: one section lists food pantry 10:00 AM-5:00 PM and office until 6:00 PM; the contact section lists appointment hours 9:00 AM-noon, pantry noon-5:00 PM and office until 5:30 PM. Call to confirm the correct pickup or appointment time. Do not assume food inventory, grants, shelter beds, delivery or immediate assistance are available. Current income rules, documents and seasonal deadlines are not stated on this page.",
       "lastVerified": "2026-12-13",
       "tags": "Deep River, food bank, food pantry, energy assistance, Operation Fuel, benefits applications, social services, housing referrals"
+    },
+    {
+      "id": "rec4O02wF5XOf8szT",
+      "name": "Denison Pequotsepos Nature Center: Summer Nature Camp 2027",
+      "track": "Family & Childcare",
+      "category": "Nature / Outdoor Camp",
+      "specificType": "Outdoor nature camp with exploration, hiking, wildlife and habitat learning. Member registration opens January 25, 2027; general registration February 1, 2027.",
+      "town": "Mystic; regional camp option for Ledyard families",
+      "address": "109 Pequotsepos Road, Mystic, CT 06355",
+      "availability": "General registration scheduled for February 1, 2027; no current slot guarantee.",
+      "cost": "Paid; ask about current rates and financial assistance.",
+      "website": "https://dpnc.org/summer-camp-2027/",
+      "contact": "860-536-1216 ext. 0; camp questions 860-980-3732",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Camp registration requires payment and forms. Health and medication documentation due May 1. Contact the education director about individual accommodations; provider cannot offer one-to-one care. Exact session ages, fees, dates and transport must be confirmed.",
+      "lastVerified": "2026-12-20",
+      "tags": "nature camp, outdoor camp, summer camp 2027, wildlife, environmental education, mystic, registration dates"
     },
     {
       "id": "reczUdmmm4oY0HCpD",
@@ -15417,20 +15535,26 @@
       "track": "Teens & High School",
       "category": "Youth Employment Program",
       "specificType": "The Eastern Connecticut Workforce Investment Board's CT Youth Employment Program provides eligible youth ages 14-24 with approximately five weeks of paid summer work experience, generally 15-25 hours per week at minimum wage, with job-readiness and career-learning components.",
-      "town": "Franklin",
+      "town": "Eastern Connecticut, including Ledyard; regional delivery partners",
       "address": "108 New Park Avenue, Franklin, CT 06254",
+      "availability": "Seasonal work experience. Ask about next year's dates and qualification requirements; no opening guaranteed.",
       "website": "https://www.ewib.org/youth-services/ct-youth-employment-program/",
       "contact": "860-859-4100; information@ewib.org",
+      "townsServed": [
+        "Franklin",
+        "Ledyard"
+      ],
       "submittedBy": "Village Notes Research",
+      "notes": "Provider identifies New London Youth Affairs as the delivery partner serving Ledyard; call 860-440-6653 or 860-442-4994 for future cycle information. Current page describes 2026 program; 2027 applications not yet confirmed.",
       "servicesOffered": [
         "Youth Employment"
       ],
-      "lastVerified": "2026-09-01",
+      "lastVerified": "2026-12-20",
       "teenOpportunity": [
         "Paid Youth Employment",
         "Career Exploration"
       ],
-      "tags": "youth employment program, teen resources, job training, franklin"
+      "tags": "youth employment program, paid summer employment, teen resources, job training, franklin, ledyard, eastern connecticut"
     },
     {
       "id": "recISHIHP2Y5zYXJQ",
@@ -16901,6 +17025,27 @@
         "Accessibility Accommodations"
       ],
       "tags": "summer day camp, summer camp, fairfield"
+    },
+    {
+      "id": "recFegcUYACAfCQvS",
+      "name": "Fairview Healthcare Center: Post-Acute Rehabilitation",
+      "track": "Elder Care",
+      "category": "Skilled Nursing / Rehab",
+      "specificType": "Post-acute inpatient rehabilitation following surgery or a serious illness, with individualized therapy and resident supports.",
+      "town": "Groton; nearby regional option for Ledyard residents",
+      "address": "235 Lestertown Road, Groton, CT 06340",
+      "availability": "Contact admissions for current beds and assessment.",
+      "cost": "Ask about insurance, coverage and out-of-pocket expenses.",
+      "website": "https://fairviewct.org/healthcare-center/",
+      "contact": "860-445-7478",
+      "townsServed": [
+        "Groton"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Provider confirms inpatient rehabilitation; contact the Healthcare Center for nursing, admission criteria, discharge planning, accessibility and treatment needs. No bed or coverage assurance.",
+      "lastVerified": "2026-12-20",
+      "tags": "rehabilitation, post acute care, inpatient rehab, hospital discharge, senior care, groton"
     },
     {
       "id": "recQ7vVHPmtE4s7Hh",
@@ -19000,6 +19145,48 @@
       "tags": "free meals, evening meals, family meals, no id, senior rides, groton"
     },
     {
+      "id": "recBrTiXgQcCZFhoV",
+      "name": "Groton Ledyard Veterinary Hospital: Emergency Care During Office Hours",
+      "track": "Pet Care & Resources",
+      "category": "Emergency Veterinary Care",
+      "specificType": "Patients with urgent pet concerns during regular office hours are directed to call the hospital immediately.",
+      "town": "Ledyard area; confirm location and intake",
+      "address": "3 Lorenz Industrial Parkway, Ledyard, CT 06339",
+      "hours": "Open six days a week, closed Sundays; see provider hours.",
+      "availability": "Call first for triage and capacity. Not a verified 24-hour emergency hospital; after-hours instructions must be checked with provider.",
+      "cost": "Fees not stated.",
+      "website": "https://www.grotonledyardvethospital.com/emergency-care/",
+      "contact": "860-464-1045",
+      "townsServed": [
+        "Ledyard"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "lastVerified": "2026-12-20",
+      "tags": "emergency veterinary care, urgent pet care, veterinary hospital, ledyard"
+    },
+    {
+      "id": "recCtMQQCilzdkEvz",
+      "name": "Groton Ledyard Veterinary Hospital: Routine and Preventive Care",
+      "track": "Pet Care & Resources",
+      "category": "Veterinary Care",
+      "specificType": "Veterinary practice offering wellness exams, vaccinations, dental services, diagnostic tests and preventive care.",
+      "town": "Ledyard",
+      "address": "3 Lorenz Industrial Parkway, Ledyard, CT 06339",
+      "availability": "Contact practice to confirm appointment and fees.",
+      "cost": "Fees vary; not verified as discounted.",
+      "website": "https://www.grotonledyardvethospital.com/services/",
+      "contact": "860-464-1045",
+      "townsServed": [
+        "Ledyard"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Routine service is distinct from the separately listed office-hours emergency service. No low-cost program confirmed.",
+      "lastVerified": "2026-12-20",
+      "tags": "veterinary care, wellness exams, pet dental, vaccinations, preventive care, ledyard"
+    },
+    {
       "id": "recaEny2yBcOAQsh3",
       "name": "Growing Seeds Child Development Center",
       "track": "Family & Childcare",
@@ -19200,6 +19387,28 @@
       "notes": "Source checked2026-11-26. Access/identity/address/phone/internet/bank barriers, self-referral, children, paperwork help, no-stock/no-slot alternatives, languages/ASL and exact transit/holiday return routes unknown unless specified. Independently found lead Pending Review. Existing closest category; precise role in description/tags.",
       "lastVerified": "2026-11-26",
       "tags": "furniture donations, donation pickup, restore, reuse, low cost furniture"
+    },
+    {
+      "id": "recmAf9sshXK8eRFo",
+      "name": "Habitat for Humanity of Eastern Connecticut ReStores: Furniture and Household Goods",
+      "track": "Food & Basic Needs",
+      "category": "Clothing & Household Resale",
+      "specificType": "ReStores accept usable furniture and appliances and sell them at reduced prices. Both advertise donation drop-off.",
+      "town": "Waterford and Plainfield stores; public shopping and donation drop-off",
+      "address": "82 Boston Post Road, Waterford; 89 Mill Brook Road, Plainfield, CT",
+      "availability": "Stores open Wed–Sat 10am–5pm, donations 10am–4pm. Plainfield pickup suspended per provider. Confirm accepted items, pickup eligibility and stock; free furniture and delivery to recipients are not confirmed.",
+      "cost": "Resale prices vary; pickup arrangements may involve a requested donation.",
+      "website": "https://habitatect.org/",
+      "contact": "Waterford 860-437-3422; Plainfield 860-564-7507",
+      "townsServed": [
+        "Waterford",
+        "Plainfield"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "lastVerified": "2026-12-20",
+      "shoppingType": "Clothing & Household Resale",
+      "tags": "furniture donations, household goods, resale, appliances, restore, eastern connecticut"
     },
     {
       "id": "recpJL8VifweBD8x6",
@@ -20462,6 +20671,47 @@
       "notes": "Official source checked November 25, 2026: https://havenlynhv.org/pages/fellowship. Costs, current openings, detailed eligibility, transportation and accessibility require provider confirmation unless specified.",
       "lastVerified": "2026-11-25",
       "tags": "refugee support, immigrant support, women, job training, paid classes, english classes, digital literacy, financial literacy"
+    },
+    {
+      "id": "recwE2Vi2qDZxrQD5",
+      "name": "Heaven's Hands Care: New London County Nonmedical Home Care",
+      "track": "Elder Care",
+      "category": "Companion Services",
+      "specificType": "Provider advertises nonmedical in-home support for residents in New London County, explicitly including Lebanon and Ledyard.",
+      "town": "New London County including Ledyard and Lebanon",
+      "address": "Headquarters: 30C Hebron Avenue, Glastonbury, CT 06033",
+      "availability": "Contact provider about exact companion tasks, service hours, intake, qualifications, registration, pricing and openings; not a medical or emergency service.",
+      "cost": "Fees and coverage not confirmed.",
+      "website": "https://www.heavenshandscare.com/pages/locations/new-london-county",
+      "contact": "860-519-1922",
+      "townsServed": [
+        "Bozrah",
+        "Colchester",
+        "East Lyme",
+        "Franklin",
+        "Griswold",
+        "Groton",
+        "Lebanon",
+        "Ledyard",
+        "Lisbon",
+        "Lyme",
+        "Montville",
+        "New London",
+        "North Stonington",
+        "Norwich",
+        "Old Lyme",
+        "Preston",
+        "Salem",
+        "Sprague",
+        "Stonington",
+        "Voluntown",
+        "Waterford"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Provider identifies itself as a registered CT homemaker-companion agency. Verify registration and service details before signing any agreement.",
+      "lastVerified": "2026-12-20",
+      "tags": "companion services, homemaker, nonmedical home care, senior support, ledyard, lebanon"
     },
     {
       "id": "recY3ulXxxDSKWfqw",
@@ -22252,6 +22502,28 @@
       "tags": "pet sitting, dog walking, overnight care, paid pet care, bristol, plainville"
     },
     {
+      "id": "recX3fyLeGEV9KqxM",
+      "name": "Jewish Family Services: New London County Immigration and Social Services",
+      "track": "Food & Basic Needs",
+      "category": "Legal/HR Resource",
+      "specificType": "Regional program offers immigration legal services, case management, workforce development and specialized English-language learning.",
+      "town": "New London County regional services",
+      "address": "257 Main Street, 5th Floor, Norwich, CT 06360",
+      "availability": "Call for appointment and program eligibility.",
+      "cost": "Current fees and eligibility must be confirmed.",
+      "website": "https://www.jfsgreenwich.org/ar/newlondoncounty",
+      "contact": "203-622-1881 ext. 156; kmilde@jfsgreenwich.org",
+      "townsServed": [
+        "Norwich",
+        "New London"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "IASC has announced a merger with JFS; confirm current appointment site, immigration representative and fees directly. No outcome guaranteed.",
+      "lastVerified": "2026-12-20",
+      "tags": "immigration services, immigrants, legal aid, english language learning, case management, new london county"
+    },
+    {
       "id": "recbKrUwAP9tyRxCw",
       "name": "Jissel Hernandez-Batista Family Child Care Home",
       "track": "Family & Childcare",
@@ -22323,6 +22595,26 @@
       "tags": "high school public, teen resources, high school, waterbury"
     },
     {
+      "id": "recVmeLzoUlWzJZqd",
+      "name": "Jonathan Trumbull Library: Free Classes and Community Programs",
+      "track": "Family & Childcare",
+      "category": "Literacy / Reading Program",
+      "specificType": "Calendar lists programs for adults, teens and children, including chair yoga and other learning and community activities. Some classes are free.",
+      "town": "Lebanon",
+      "address": "580 Exeter Road, Lebanon, CT 06249",
+      "availability": "Check current calendar for registration, age requirements, accommodations and whether a session is offered.",
+      "cost": "Check each event for fees and eligibility.",
+      "website": "https://www.lebanonctlibrary.org/jtl-events-calendar",
+      "contact": "860-642-7763",
+      "townsServed": [
+        "Lebanon"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "lastVerified": "2026-12-20",
+      "tags": "free classes, library events, community classes, youth activities, adult programs, lebanon"
+    },
+    {
       "id": "reclBXb0d9JmnuQUa",
       "name": "Jonathan Trumbull Library: Lebanon Library Cards and Borrowing",
       "track": "Family & Childcare",
@@ -22345,6 +22637,51 @@
       "accessibility": "Confirm language or interpreter support, disability accommodations and transport before visiting. Routes, stops and return travel are unconfirmed.",
       "lastVerified": "2026-12-19",
       "tags": "library card, free library card, books, borrowing, reading, children, lebanon"
+    },
+    {
+      "id": "rechoNf31OFWMmjWB",
+      "name": "Jonathan Trumbull Library: Pre-Teen and Teen Programs",
+      "track": "Teens & High School",
+      "category": "Teen Program",
+      "specificType": "Library activities for young people include a teen book club, games and theater programs. Some require registration.",
+      "town": "Lebanon",
+      "address": "580 Exeter Road, Lebanon, CT",
+      "ages": "Pre-teens and teens; confirm program-specific age requirements.",
+      "hours": "Library: Mon, Wed, Fri 10am–6pm; Tue, Thu 1–8pm; Sat 9am–2pm; Sun closed.",
+      "availability": "Check the calendar and contact the library about registration and spaces.",
+      "cost": "Program fees not stated.",
+      "website": "https://www.lebanonctlibrary.org/preteen-teen",
+      "townsServed": [
+        "Lebanon"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Check the individual event for age, transportation, accommodations and any fee. The calendar lists a teen book club and holiday party on December 22, 2026, 4–5pm.",
+      "lastVerified": "2026-12-20",
+      "event": "Teen Book Club & Holiday Party, 4–5pm",
+      "eventDate": "2026-12-22",
+      "tags": "teen programs, book club, games, youth activities, library, lebanon"
+    },
+    {
+      "id": "recpD9SWJVCb4LutV",
+      "name": "Jonathan Trumbull Library: Public Computers and Digital Resources",
+      "track": "Food & Basic Needs",
+      "category": "Household Help",
+      "specificType": "Library cardholders can use digital books, audiobooks, films, research resources and language learning apps. The town's library computer policy also confirms free public computer and internet access.",
+      "town": "Lebanon",
+      "address": "580 Exeter Road, Lebanon, CT 06249",
+      "availability": "Check library hours, computer availability, account setup and device access. Home internet or hotspot loans are not confirmed.",
+      "cost": "Public computers and internet access are free; ask about card eligibility and app limits.",
+      "website": "https://www.lebanonctlibrary.org/free-apps-databases",
+      "contact": "860-642-7763",
+      "townsServed": [
+        "Lebanon"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Computer access policy: https://www.lebanonct.gov/sites/g/files/vyhlif4596/f/uploads/jtl_library_bylaws_revision_approved_031925.pdf#page=16",
+      "lastVerified": "2026-12-20",
+      "tags": "library, computers, internet access, wifi, ebooks, audiobooks, digital literacy, language learning, lebanon"
     },
     {
       "id": "recAMO4cIAFxcdl8T",
@@ -23156,6 +23493,28 @@
       "tags": "center-based daycare, childcare, west hartford"
     },
     {
+      "id": "rec9kcEgsQjWHh8MO",
+      "name": "Know Better Do Better Dog Training",
+      "track": "Pet Care & Resources",
+      "category": "Training & Behavior Support",
+      "specificType": "Individual and group dog training; provider lists Ledyard within its eastern Connecticut service area.",
+      "town": "Groton-based; provider explicitly lists Ledyard among towns served",
+      "address": "266 Bridge Street #12, Groton, CT 06340",
+      "availability": "Contact provider for class availability and individual eligibility.",
+      "cost": "Paid service; ask for price and travel fee.",
+      "website": "https://kbdbdogtraining.com/",
+      "contact": "860-415-3632",
+      "townsServed": [
+        "Groton",
+        "Ledyard"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Ask about classes, behavior needs, screening, vaccinations, travel, format and individual cost. Travel fee applies beyond 20 miles of Mystic. No guarantees of suitability or results.",
+      "lastVerified": "2026-12-20",
+      "tags": "dog training, pet behavior, private training, group classes, groton, ledyard"
+    },
+    {
       "id": "recc7ZCrmqioh8Jon",
       "name": "Kolbe Cathedral Preparatory School",
       "track": "Teens & High School",
@@ -23384,6 +23743,27 @@
       "tags": "preschool, pre-k, school day preschool, preschool screening, early childhood education, lebanon"
     },
     {
+      "id": "recnmhH76SC5MSLkB",
+      "name": "Lebanon Children's Clothing Wardrobe",
+      "track": "Food & Basic Needs",
+      "category": "Free Clothing Closets",
+      "specificType": "Volunteer clothing exchange distributing free children's clothing and accepting clean, gently used items. The town's October 2026 flyer lists school uniforms, maternity clothes, sports gear and select baby items among accepted donations.",
+      "town": "Lebanon community; contact for pickup location and eligibility.",
+      "ages": "Families with children; maternity and children's items accepted.",
+      "availability": "Email the organizers before visiting to confirm pickup location, availability, sizes, donation appointments and current rules.",
+      "cost": "Free items; donations welcomed. Items are not for resale.",
+      "website": "https://www.lebanonct.gov/sites/g/files/vyhlif4596/f/uploads/october_eyes_on_lebanon_2026_final_final.pdf#page=6",
+      "contact": "lebanonccw@gmail.com",
+      "townsServed": [
+        "Lebanon"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Children's clothing donations are welcomed; car seats, booster seats, bicycle helmets and stuffed animals are excluded. The donation list does not establish current inventory. Contact organizers about accommodations and alternate pickup.",
+      "lastVerified": "2026-12-20",
+      "tags": "free clothing, kids clothes, school uniforms, clothing exchange, maternity clothes, baby gear, lebanon"
+    },
+    {
       "id": "recOpdyrjefnD4GqA",
       "name": "Lebanon Housing Rehabilitation Program",
       "track": "Food & Basic Needs",
@@ -23406,6 +23786,50 @@
       "accessibility": "Confirm language or interpreter support, disability accommodations and transport before visiting. Routes, stops and return travel are unconfirmed.",
       "lastVerified": "2026-12-19",
       "tags": "home repairs, housing rehabilitation, home safety, heating repairs, plumbing, roof repairs, lebanon"
+    },
+    {
+      "id": "recCS5kTnqyIpz02i",
+      "name": "Lebanon Public Schools: School Meal Information",
+      "track": "Food & Basic Needs",
+      "category": "School / Family Food Support",
+      "specificType": "District site links to breakfast and lunch menus, meal payment and free/reduced-price meal information for 2026–27. Open the Parents food service menu.",
+      "town": "Lebanon Public Schools",
+      "address": "District central office: 891 Exeter Road, Lebanon, CT 06249",
+      "ages": "Lebanon Public Schools students and families.",
+      "availability": "School meal access and applications are governed by the district; confirm requirements.",
+      "cost": "Meal prices and household eligibility vary; contact the district for application details.",
+      "website": "https://www.lebanonct.org/",
+      "contact": "860-642-7795",
+      "townsServed": [
+        "Lebanon"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Ask the district about application help, eligibility, menus, allergies, translation, and access during school closures. The page does not guarantee free meals for all students.",
+      "lastVerified": "2026-12-20",
+      "foodType": "School / Family Food Support",
+      "tags": "school meals, school breakfast, school lunch, free reduced meals, food assistance, lebanon"
+    },
+    {
+      "id": "recG1HinqZ7ahP9RB",
+      "name": "Lebanon Recreation Department: Youth Sports and Recreation",
+      "track": "Family & Childcare",
+      "category": "Youth Development Program",
+      "specificType": "Municipal recreation programs include basketball, volleyball and links to local youth soccer, football and cheerleading.",
+      "town": "Lebanon",
+      "ages": "Program-specific age and grade requirements; youth offerings include elementary and middle-school grades.",
+      "availability": "Check current program schedule and new registration cycles. Past basketball signup closed October 28, 2026; do not assume spaces are available.",
+      "cost": "Program-specific fees apply; ask about financial assistance.",
+      "website": "https://www.lebanonct.gov/recreation-department",
+      "contact": "Contact the town Recreation Department through its official page.",
+      "townsServed": [
+        "Lebanon"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "The town lists football/cheerleading for ages 6–14 in Lebanon. Confirm registration, fees, facilities, accommodations and transportation with each organizer. Not a confirmed summer camp.",
+      "lastVerified": "2026-12-20",
+      "tags": "youth recreation, youth sports, basketball, volleyball, soccer, football, cheerleading, lebanon"
     },
     {
       "id": "receaadxhOz90LBk7",
@@ -23504,6 +23928,27 @@
       "tags": "application help, benefits assistance, paperwork, snap, wic, husky, energy assistance, food pantry, lebanon"
     },
     {
+      "id": "recZY7WGUmHqf7O4S",
+      "name": "Lebanon Veterans Affairs: Municipal Service Contact",
+      "track": "Food & Basic Needs",
+      "category": "Veterans Benefits Counseling",
+      "specificType": "Town veterans service contact and links to Connecticut veterans benefits, military relief and VA claims information.",
+      "town": "Lebanon residents",
+      "ages": "Veterans and military households; ask about specific eligibility.",
+      "availability": "Call and leave a message; appointment availability unknown.",
+      "cost": "Fees not stated.",
+      "website": "https://www.lebanonct.gov/veterans-affairs",
+      "contact": "860-537-1372; leave name and phone number.",
+      "townsServed": [
+        "Lebanon"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Ask for the appropriate benefits contact, access accommodations and referral process. Accreditation for claims representation is not established by this page.",
+      "lastVerified": "2026-12-20",
+      "tags": "veterans, military families, veteran service contact, benefits information, lebanon"
+    },
+    {
       "id": "recznuu4ve20bcuwQ",
       "name": "Lebanon Veterinary Hospital: Urgent Care by Appointment",
       "track": "Pet Care & Resources",
@@ -23528,6 +23973,28 @@
       "tags": "urgent veterinary care, emergency vet, pet care, evening appointments, lebanon"
     },
     {
+      "id": "recjEICkZSNyHIe4K",
+      "name": "Ledyard Animal Control: Pet Adoption Inquiries",
+      "track": "Pet Care & Resources",
+      "category": "Adoption & Rescue",
+      "specificType": "Town animal control shelters homeless animals, processes adoption inquiries and helps residents report lost pets. Eligible Connecticut adopters of unsterilized shelter pets receive a one-time sterilization voucher.",
+      "town": "Ledyard and Gales Ferry",
+      "address": "1 J Alfred Clark Lane, Ledyard, CT 06339",
+      "hours": "Mon–Fri 8am–4pm",
+      "availability": "Call before visiting about animals currently available, adoption process, eligibility and appointment. Office hours Mon–Fri 8am–4pm.",
+      "cost": "Town lists $50 adoption fee for unsterilized pets; voucher amounts vary by animal and sex. Ask about additional veterinary and adoption charges.",
+      "website": "https://www.ledyardct.gov/departments/animal-control/",
+      "contact": "860-464-9621",
+      "townsServed": [
+        "Ledyard"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Call the Animal Control Officer about lost pets or adoptions. Town's official source says vouchers include two presurgical vaccinations and are valid for 60 days; other veterinary costs and amounts beyond voucher remain the adopter's responsibility. Vouchers apply to eligible adopted shelter animals, not all pets. Adoption inquiries are also described by https://www.ledyardchain.org/.",
+      "lastVerified": "2026-12-20",
+      "tags": "pet adoption, animal control, rescue, shelter animals, lost pets, found pets, spay neuter voucher, ledyard, gales ferry"
+    },
+    {
       "id": "recSBkvFerE9gbzSt",
       "name": "Ledyard Boe At STARS",
       "track": "Family & Childcare",
@@ -23538,18 +24005,313 @@
       "ages": "Preschool",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
       "cost": "Reduced state-set fee for eligible families in a funded space.",
+      "website": "https://www.ledyard.net/page/stars-school-readiness-program",
       "contact": "Kolleen Callaghan | (860) 536-9477",
       "townsServed": [
         "Ledyard"
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 36 preschool. An allocation, not current openings. Licence/registry: EXEMPT; Registry 1748. Local partner: Southeast CT LGP -- Linda Allen | lallen@learn.k12.ct.us | 860-434-4800. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "FY26 state-funded spaces: 36 preschool. An allocation, not current openings. Licence/registry: EXEMPT; Registry 1748. Local partner: Southeast CT LGP, Linda Allen | lallen@learn.k12.ct.us | 860-434-4800. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed August 25, 2026. Ledyard Public Schools confirms state-funded school readiness preschool at Gallup Hill School and license-exempt status. Current openings, tuition and eligibility require direct confirmation.",
       "servicesOffered": [
         "Preschool / Pre-K"
       ],
-      "lastVerified": "2026-12-01",
-      "tags": "preschool / pre-k, childcare, ledyard"
+      "lastVerified": "2026-12-20",
+      "tags": "preschool, pre-k, childcare, school readiness, early start ct, ledyard"
+    },
+    {
+      "id": "recELx1v5hotWOpUR",
+      "name": "Ledyard Clothing Exchange at Gallup Hill Baptist Church",
+      "track": "Food & Basic Needs",
+      "category": "Clothing Swaps & Exchanges",
+      "specificType": "Community-donated clothing for children from infant sizes through boys 16/18 and girls juniors; families may choose up to five outfits per child per season.",
+      "town": "Ledyard",
+      "address": "79 Gallup Hill Road, Ledyard, CT",
+      "availability": "Contact church to arrange a Saturday appointment.",
+      "cost": "No purchase charge indicated by the program.",
+      "website": "https://www.galluphill.org/ledyard-clothing-exchange",
+      "contact": "churchoffice@galluphill.org",
+      "townsServed": [
+        "Ledyard"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Photo ID required each visit. Saturday appointments only; hours change. Contact the church about donations and volunteering.",
+      "lastVerified": "2026-12-20",
+      "tags": "children's clothing, clothing exchange, free clothing closet, clothing donations, volunteer, ledyard"
+    },
+    {
+      "id": "recCSylQR6NxyOJF0",
+      "name": "Ledyard High School: College and Career Guidance",
+      "track": "Teens & High School",
+      "category": "College Access / Readiness",
+      "specificType": "School counseling supports college research, academic planning, career information and post-high-school decisions; the guidance page lists 2026–27 counselor contacts.",
+      "town": "Ledyard High School",
+      "address": "24 Gallup Hill Road, Ledyard, CT 06339",
+      "availability": "Students should contact their assigned counselor. Ask about meetings, accessibility and family participation.",
+      "cost": "School service; fees not stated.",
+      "website": "https://lhs.ledyard.net/o/lhs/page/guidance",
+      "contact": "860-464-9600 ext 2709",
+      "townsServed": [
+        "Ledyard"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "lastVerified": "2026-12-20",
+      "tags": "college planning, career guidance, school counseling, naviance, ledyard"
+    },
+    {
+      "id": "recZKjgTPJbjAIYyt",
+      "name": "Ledyard High School: Public High School Enrollment Information",
+      "track": "Teens & High School",
+      "category": "High School (Public)",
+      "specificType": "Public grades 9–12 high school; official school website links to enrollment, curriculum, activities and agricultural science.",
+      "town": "Ledyard Public Schools",
+      "address": "24 Gallup Hill Road, Ledyard, CT 06339",
+      "ages": "Grades 9–12",
+      "availability": "Contact the school or district for registration, residency, transportation, accessibility and any specialized program criteria.",
+      "cost": "Public school; enrollment eligibility applies.",
+      "website": "https://www.ledyard.net/o/lhs",
+      "contact": "860-464-9600",
+      "townsServed": [
+        "Ledyard"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "lastVerified": "2026-12-20",
+      "schoolDistrict": "Ledyard Public Schools",
+      "tags": "public high school, enrollment, grades 9-12, ledyard"
+    },
+    {
+      "id": "rec9dPedpYTJiYCqu",
+      "name": "Ledyard Housing Authority: Kings Corner Manor Affordable Housing",
+      "track": "Elder Care",
+      "category": "Household Help",
+      "specificType": "Affordable housing for qualifying seniors aged 62+ or certified disabled people receiving Social Security Disability.",
+      "town": "Gales Ferry, Ledyard",
+      "address": "60 Kings Highway, Gales Ferry, CT",
+      "availability": "Contact housing authority for eligibility, current rents, waitlist and application.",
+      "cost": "Income and rent criteria apply.",
+      "website": "https://ledyardha.org/",
+      "contact": "860-464-7365; ledyardhousing@att.net",
+      "townsServed": [
+        "Ledyard"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Income limits differ between provider and town pages; confirm current limits and rent calculation directly. This is not emergency shelter or confirmed vacant housing.",
+      "lastVerified": "2026-12-20",
+      "tags": "affordable housing, seniors, disability housing, rental housing, ledyard, gales ferry"
+    },
+    {
+      "id": "recUgAx1wIdhDDr5d",
+      "name": "Ledyard Inter-Church Emergency Assistance Fund (LICEAF)",
+      "track": "Food & Basic Needs",
+      "category": "Utility & Heating Assistance",
+      "specificType": "Emergency grant assistance can address energy, housing, transportation and medical needs for qualifying residents.",
+      "town": "Ledyard and Gales Ferry",
+      "address": "PO Box 291, Gales Ferry, CT 06335",
+      "availability": "Contact town Social Services first; funding and approval not guaranteed.",
+      "cost": "Grant program; recipients encouraged to repay if able.",
+      "website": "https://www.liceaf.org/",
+      "contact": "Start with Ledyard Social Services 959-264-3603; LICEAF info@liceaf.org",
+      "townsServed": [
+        "Ledyard"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Requires referral by Ledyard Social Services, 60 days of town residency, one-time need and no assistance in prior 12 months. Maximum request $2,000. Confirm funding and eligible expenses.",
+      "lastVerified": "2026-12-20",
+      "tags": "emergency assistance, utility assistance, heating, housing help, medical assistance, transportation, ledyard, gales ferry"
+    },
+    {
+      "id": "recbmEi0EpiwdEb1C",
+      "name": "Ledyard Parks and Recreation: Youth Programs and Camp Scholarship Inquiries",
+      "track": "Family & Childcare",
+      "category": "Youth Development Program",
+      "specificType": "Town offers recreation programs for residents of all ages. An income-based summer recreation scholarship fund provides full or partial assistance when funding is available.",
+      "town": "Ledyard and Gales Ferry",
+      "address": "741 Colonel Ledyard Highway, Ledyard, CT 06339",
+      "availability": "Call about current programs and future scholarship application dates.",
+      "cost": "Program fees vary; scholarship eligibility and funding must be confirmed.",
+      "website": "https://www.ledyardct.gov/departments/parks-and-recreation/",
+      "contact": "860-464-9112; Social Services 959-264-3603",
+      "townsServed": [
+        "Ledyard"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "2026 summer application instructions are historical. Contact the department for the next enrollment period. No 2027 award or place confirmed.",
+      "lastVerified": "2026-12-20",
+      "tags": "youth development, recreation, summer camp, scholarships, financial assistance, ledyard"
+    },
+    {
+      "id": "rec7PH8L9xSHxdco0",
+      "name": "Ledyard Public Library: 1000 Books Before Kindergarten",
+      "track": "Family & Childcare",
+      "category": "Literacy / Reading Program",
+      "specificType": "Free early-literacy program for children from birth until kindergarten, with parent or caregiver reading, self-paced logs and milestones.",
+      "town": "Ledyard and Gales Ferry library branches",
+      "address": "718 Colonel Ledyard Highway, Ledyard; 18 Hurlbutt Road, Gales Ferry, CT",
+      "availability": "Self-paced; call for current packet and registration details.",
+      "cost": "Free program.",
+      "website": "https://ledyardlibrary.org/children/1000-books/",
+      "contact": "860-464-9912 (Bill); 860-464-6943 (Gales Ferry); sburt@ledyardlibrary.org",
+      "townsServed": [
+        "Ledyard"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Books may come from any source and repeat readings count. Paper logs or free READSquared app; ask the library how to register and obtain packets. The provider's live library page confirms the program.",
+      "lastVerified": "2026-12-20",
+      "tags": "early literacy, reading, books, preschool, kindergarten readiness, library, free, ledyard, gales ferry"
+    },
+    {
+      "id": "recAJjifhhAda9xot",
+      "name": "Ledyard Public Library: One-on-One Technology Lessons",
+      "track": "Family & Childcare",
+      "category": "Literacy / Reading Program",
+      "specificType": "Thirty-minute individual technology instruction on phones, computers, library apps, office software, video meetings and file organization.",
+      "town": "Ledyard and Gales Ferry",
+      "address": "718 Colonel Ledyard Highway, Ledyard; 18 Hurlbutt Road, Gales Ferry",
+      "availability": "Reserve a lesson by telephone, email or linked form.",
+      "cost": "No fee stated; confirm with library.",
+      "website": "https://ledyardlibrary.org/adults/techappointment/",
+      "contact": "860-464-9912; 860-464-6943; info@ledyardlibrary.org",
+      "townsServed": [
+        "Ledyard"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Book in advance; no same-day appointments. Instruction is not a repair service and does not include medical or legal advice.",
+      "lastVerified": "2026-12-20",
+      "tags": "technology instruction, digital literacy, library classes, smartphone help, computer help, ledyard, gales ferry"
+    },
+    {
+      "id": "recH93MMJqKZVCbtQ",
+      "name": "Ledyard Public Library: Public Computers, Wi-Fi and Digital Resources",
+      "track": "Food & Basic Needs",
+      "category": "Household Help",
+      "specificType": "Public computers, free Wi-Fi and scanning at both branches; library cardholders can access books, e-books and digital learning resources.",
+      "town": "Ledyard and Gales Ferry",
+      "address": "718 Colonel Ledyard Highway, Ledyard; 18 Hurlbutt Road, Gales Ferry",
+      "availability": "Check branch hours, card requirements and computer availability.",
+      "cost": "Computers, Wi-Fi and scanning free; copying and fax have fees.",
+      "website": "https://ledyardlibrary.org/services/",
+      "contact": "860-464-9912 (Bill); 860-464-6943 (Gales Ferry)",
+      "townsServed": [
+        "Ledyard"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Residents may apply for a card with proof of residency; children 14 and younger need guardian signature. Copy and fax fees may apply. Home broadband or device distribution not confirmed.",
+      "lastVerified": "2026-12-20",
+      "tags": "public library, computers, wifi, digital access, ebooks, audiobooks, scanning, ledyard, gales ferry"
+    },
+    {
+      "id": "recDzCCOm0ZWp1pcB",
+      "name": "Ledyard Public Library: Teen Space and Volunteer Opportunities",
+      "track": "Teens & High School",
+      "category": "Teen Program",
+      "specificType": "Teen space with study and research help, free Wi-Fi, library media, teen events and volunteer inquiries at both branches.",
+      "town": "Ledyard and Gales Ferry library branches",
+      "address": "718 Colonel Ledyard Highway, Ledyard; 18 Hurlbutt Road, Gales Ferry, CT",
+      "availability": "Check library schedule, volunteer openings and event calendar.",
+      "cost": "Free Wi-Fi and library access; printing or specific program fees may apply.",
+      "website": "https://ledyardlibrary.org/teens/",
+      "contact": "860-464-9912 (Bill); 860-464-6943 (Gales Ferry); sburt@ledyardlibrary.org",
+      "townsServed": [
+        "Ledyard"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Call or email youth services librarian for age requirements, volunteer roles, program registration and current events. Research help is not guaranteed formal tutoring or counselor-in-training placement.",
+      "lastVerified": "2026-12-20",
+      "tags": "teens, library, teen activities, volunteer, study space, research help, free wifi, ledyard, gales ferry"
+    },
+    {
+      "id": "recg6Wvt6aPzGhDzZ",
+      "name": "Ledyard Public Schools: School Meal Information",
+      "track": "Family & Childcare",
+      "category": "School / Family Food Support",
+      "specificType": "District provides school meal menus, pricing and free or reduced-price meal application information.",
+      "town": "Ledyard Public Schools",
+      "address": "4 Blonders Boulevard, Ledyard, CT 06339",
+      "availability": "Contact district food services for applications and current menus.",
+      "cost": "Free or reduced price for qualifying students; regular prices vary.",
+      "website": "https://www.ledyard.net/page/food-service",
+      "contact": "860-464-9600 ext. 2152",
+      "townsServed": [
+        "Ledyard"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "The 2026–27 indexed district page lists lunch prices: elementary $3, middle school $3.25, high school $3.25 base or $4.15 premium. Confirm eligibility and price with food services. Summer meal locations are not confirmed.",
+      "lastVerified": "2026-12-20",
+      "tags": "school meals, free reduced price meals, school lunch, food support, ledyard"
+    },
+    {
+      "id": "recrNbJHd7l2C9iiX",
+      "name": "Ledyard Senior Center: Community Café and Social Programs",
+      "track": "Elder Care",
+      "category": "Senior Center / Congregate Meals & Social Programs",
+      "specificType": "Municipal senior center offering activities, social programs and community meal options. Older town café flyer describes registered TVCCA hot meals and other lunches.",
+      "town": "Gales Ferry, Ledyard",
+      "address": "12 Van Tassell Drive, Gales Ferry, CT 06335",
+      "availability": "Senior Center staff page lists Mon–Thu 7:30am–4:30pm; Fri 7:30am–2:30pm. Call for meal and activity times.",
+      "cost": "Meal costs and donations vary; verify current rate and registration.",
+      "website": "https://www.ledyardct.gov/departments/parks-and-recreation/",
+      "contact": "860-464-9112",
+      "townsServed": [
+        "Ledyard"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "The town's separate café flyer lists $2.50 suggested donation and advance meal ordering; because the flyer is older, verify current menu, donation, eligibility and advance ordering before visiting. Recreation office and center contact are confirmed separately on official MyRec staff listing.",
+      "lastVerified": "2026-12-20",
+      "tags": "senior center, community cafe, congregate meals, social programs, senior nutrition, ledyard, gales ferry"
+    },
+    {
+      "id": "rec0ECGwbtFpsB2Lf",
+      "name": "Ledyard Social Services: Benefits and Household Assistance Referrals",
+      "track": "Food & Basic Needs",
+      "category": "Household Help",
+      "specificType": "Municipal Social Services provides information, referrals and TVCCA energy assistance application intake for residents. The municipal agent assists residents ages 55 and older with benefit referrals.",
+      "town": "Ledyard and Gales Ferry",
+      "address": "741 Colonel Ledyard Highway, Ledyard, CT 06339",
+      "availability": "Thursday 8:15am–4:15pm or by appointment; call first to verify hours and eligibility.",
+      "cost": "No cost stated for municipal referral; assistance and program eligibility vary.",
+      "website": "https://www.ledyardct.gov/departments/social-services/",
+      "contact": "959-264-3603",
+      "townsServed": [
+        "Ledyard"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Income and documentation requirements depend on each program. The coordinator can direct residents to services not provided by the department; this is not a confirmed handyman, cleaning or home-repair program.",
+      "lastVerified": "2026-12-20",
+      "tags": "social services, household assistance, energy assistance, benefits referrals, municipal agent, ledyard, gales ferry"
+    },
+    {
+      "id": "recLHBkyfDWk4Rs6C",
+      "name": "Ledyard Veterans Affairs: Municipal Service Contact",
+      "track": "Food & Basic Needs",
+      "category": "Veterans Benefits Counseling",
+      "specificType": "Town lists a designated veterans representative as a point of contact for veterans and their families.",
+      "town": "Ledyard and Gales Ferry",
+      "address": "741 Colonel Ledyard Highway, Ledyard, CT 06339",
+      "availability": "Call representative for available support.",
+      "cost": "No fee stated.",
+      "website": "https://www.ledyardct.gov/departments/social-services/",
+      "contact": "860-237-7933",
+      "townsServed": [
+        "Ledyard"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Specific benefits counseling, certification and appointment arrangements should be confirmed directly.",
+      "lastVerified": "2026-12-20",
+      "tags": "veterans, municipal veterans representative, benefits referrals, military families, ledyard"
     },
     {
       "id": "recCBirkhbBkNcqhP",
@@ -23558,13 +24320,17 @@
       "category": "Food Bank / Food Pantry",
       "specificType": "BlueBarnLowerTownGreen pantry for residents with financial need. Visits every14days; order at least48hours before pickup. Frozen/refrigerated options assisted by volunteer; specific stock not guaranteed.",
       "town": "Ledyard; Gales Ferry",
-      "availability": "860-464-3222; SocialServicesMon-Thu by appointment.",
+      "availability": "Contact Ledyard Social Services before first visit; confirm current appointment, pickup, documentation and holiday hours.",
       "cost": "Ledyard/GalesFerry residency and financial need; first-time application through Social Services.",
       "website": "https://www.ledyardct.gov/services/ledyard-food-pantry/",
+      "contact": "860-464-3222 (pantry application); 959-264-3603 (Social Services)",
+      "townsServed": [
+        "Ledyard"
+      ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-11-26",
       "notes": "Official provider/municipal source checked2026-11-26: https://www.ledyardct.gov/services/ledyard-food-pantry/. County: New London. Regular hours are not holiday operation confirmation.\nCan someone use it without an address, ID, phone, internet or bank account? Unknown except explicit requirements in description.\nDoes it accept self-referrals, or must an agency refer them? Confirm unless description specifies.\nCan children come along? Unknown unless description specifies.\nIs help available tonight or this weekend? Confirm; posted regular schedule is not current capacity.\nWho helps complete the paperwork? Unknown unless described.\nWhat happens if there are no beds, appointments or funds? Alternative not verified; ask provider.\nLanguage/ASL/disability accommodation and exact public-transit route/return trip unknown unless specified. Multiple service tags describe provider programs, not guaranteed intake or funds. Existing closest category retained.",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-20",
       "tags": "food pantry, household supplies, application help, ledyard, gales ferry"
     },
     {
@@ -23964,6 +24730,28 @@
       "notes": "Provider says it is accepting enrollment for two programs and offers registration packet and tours. Call to confirm child's age eligibility, remaining seats, documents, toileting/accommodation requirements and full charges. Open-to-public enrollment does not remove the program's Christian curriculum or guarantee a seat.",
       "lastVerified": "2026-12-13",
       "tags": "cheshire, preschool, pre k, christian curriculum, public enrollment, ages 3–5"
+    },
+    {
+      "id": "recerV860CSwjcbHQ",
+      "name": "Little Learners Children's Center: Ledyard",
+      "track": "Family & Childcare",
+      "category": "Center-Based Daycare",
+      "specificType": "Provider offers child care from six weeks through age five and advertises tours; its Ledyard location lists 6:30am–5:30pm.",
+      "town": "Ledyard",
+      "address": "130 Gallup Hill Road, Ledyard, CT 06339",
+      "ages": "6 weeks to 5 years",
+      "hours": "6:30am–5:30pm; confirm exact days and holiday closings.",
+      "availability": "Ask about availability, schedule, tuition, licensing status through OEC, subsidy participation, accommodations and intake. No vacancy or license status inferred.",
+      "cost": "Tuition not posted.",
+      "website": "https://littlelearnerscc.com/",
+      "contact": "860-572-4411",
+      "townsServed": [
+        "Ledyard"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "lastVerified": "2026-12-20",
+      "tags": "daycare, childcare, infants, toddlers, preschool, ledyard"
     },
     {
       "id": "recu4klW19d0mxkaE",
@@ -25241,6 +26029,23 @@
       "tags": "skilled nursing / rehab, senior services, caregiver support, wallingford"
     },
     {
+      "id": "recdATxCGkYw3B7o4",
+      "name": "Masonicare: Eastern Connecticut Hospice and Palliative Care",
+      "track": "Elder Care",
+      "category": "Hospice / Palliative Care",
+      "specificType": "Nonprofit provider offers hospice and palliative care at home, including nursing, bereavement and spiritual support.",
+      "town": "Eastern Connecticut; call to confirm Ledyard address",
+      "availability": "Call for clinical assessment, referral, coverage and address confirmation.",
+      "cost": "Insurance and out-of-pocket cost not confirmed.",
+      "website": "https://www.masonicare.org/services/home-health-hospice",
+      "contact": "860-980-2600 (Eastern Hospice)",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Current department directory lists Eastern Hospice at 860-980-2600. The Connecticut Association for Healthcare at Home member profile previously listed Ledyard among towns served; its last update was March 2023. Confirm current service area, clinical eligibility, referral and care setting directly. No admission or local visit guaranteed.",
+      "lastVerified": "2026-12-20",
+      "tags": "hospice, palliative care, home hospice, end of life care, bereavement, eastern connecticut"
+    },
+    {
       "id": "rec69LLTvdxQQLFGc",
       "name": "Master's Table Community Meals",
       "track": "Food & Basic Needs",
@@ -25427,6 +26232,28 @@
       "notes": "Official source reviewed November 25, 2026. Apply through Sound Communities/Norwalk Housing Authority, 24.5 Monroe Street, Norwalk, or published email. Household occupancy rules, pets and unit accessibility require confirmation.",
       "lastVerified": "2026-11-25",
       "tags": "affordable housing, waitlist, family housing, income limits, norwalk"
+    },
+    {
+      "id": "recyXx3t3Uwzy9XED",
+      "name": "Meadow Hill Veterinary Shoppe: Routine and Preventive Care",
+      "track": "Pet Care & Resources",
+      "category": "Veterinary Care",
+      "specificType": "Veterinary hospital offers routine visits, vaccinations, microchipping, preventive care, diagnostics and surgical services.",
+      "town": "Lebanon",
+      "address": "159 Exeter Road, Lebanon, CT 06249",
+      "hours": "Mon/Fri 8:30am–3pm; Tue–Thu 8:30am–5pm; Sat 8:30am–noon; Sun closed.",
+      "availability": "New client registration and phone/app appointment requests are available; confirm openings.",
+      "cost": "Fees not published; ask for an estimate.",
+      "website": "https://meadowhillvetshoppe.com/",
+      "contact": "860-642-3450",
+      "townsServed": [
+        "Lebanon"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Routine vaccination and microchipping are listed; no separate free or dated clinic is confirmed. Ask about animal types, accessibility, payment options and urgent-care alternatives.",
+      "lastVerified": "2026-12-20",
+      "tags": "veterinary care, pet vaccinations, microchipping, preventive pet care, lebanon"
     },
     {
       "id": "rec4acIEF5OFNesir",
@@ -28106,6 +28933,27 @@
       "tags": "preschool / pre-k, childcare, new london"
     },
     {
+      "id": "recntZxEm29XBAj4j",
+      "name": "New London Homeless Hospitality Center: Help Center and Mail Services",
+      "track": "Food & Basic Needs",
+      "category": "Household Help",
+      "specificType": "Help Center offers public mail services, phones, computers and staff assistance with barriers to housing.",
+      "town": "New London; regional support",
+      "address": "325 Huntington Street, New London, CT 06320",
+      "availability": "Call to confirm hours, receiving mail and document support.",
+      "cost": "No published charges for Help Center; confirm.",
+      "website": "https://www.nlhhc.org/services-and-programs",
+      "contact": "860-439-1573; housing hub 860-580-6800",
+      "townsServed": [
+        "New London"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Current provider lists weekdays 9 am to 3 pm for Help Center. Provider brochure also describes replacement ID assistance and safekeeping of important papers; confirm these and mail arrangements directly. Postage or shipping costs not confirmed.",
+      "lastVerified": "2026-12-20",
+      "tags": "homelessness, mail services, identification documents, public computers, daytime hospitality, new london"
+    },
+    {
       "id": "reciwHXwCgA38RbsY",
       "name": "New Milford Counseling Center: Maternal Mental Health",
       "track": "Family & Childcare",
@@ -28737,6 +29585,28 @@
       "tags": "preschool / pre-k, childcare, norwich"
     },
     {
+      "id": "recXCR7xD7GKeH2pP",
+      "name": "Norwich Regional Adult Education: Career Training and Enrichment",
+      "track": "Food & Basic Needs",
+      "category": "Job Training Program",
+      "specificType": "Adult career training and enrichment courses. The published Personal Care Assistant course runs January 5 to February 4, 2027, with 30 hours of evening instruction.",
+      "town": "Norwich; adult community residents including Ledyard",
+      "address": "191 Hickory Street, Norwich, CT 06360",
+      "availability": "Course registration link is listed; confirm remaining seats, specific schedule and enrollment deadline.",
+      "cost": "Tuition applies; cash or check payable at the office. Ask for total fee and any aid.",
+      "website": "https://adulted.norwichpublicschools.org/enrichment",
+      "contact": "860-823-4299",
+      "townsServed": [
+        "Norwich",
+        "Ledyard"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Open to adults in the community without prior diploma or English-language class enrollment. Norwich Regional Adult Education lists Ledyard as a cooperative member. Training is not a guarantee of employment or certification.",
+      "lastVerified": "2026-12-20",
+      "tags": "job training, career training, adult education, personal care assistant, workforce readiness, norwich, ledyard"
+    },
+    {
       "id": "recjZUJKnszW7S1xF",
       "name": "Norwich Technical High School",
       "track": "Teens & High School",
@@ -28864,6 +29734,24 @@
         "Public School"
       ],
       "tags": "high school public, teen resources, high school, meriden"
+    },
+    {
+      "id": "recfTRkp1lQbJX3bz",
+      "name": "Ocean Community YMCA: Camp Cove Summer Day Camp 2027",
+      "track": "Family & Childcare",
+      "category": "Summer Day Camp",
+      "specificType": "2027 summer day camp with ten weekly sessions June 21 through August 27. Activities include swimming, nature, arts, sports and boating.",
+      "town": "Mystic; nearby regional program",
+      "address": "1 Harry Austin Drive, Mystic, CT",
+      "availability": "2027 dates and registration link published; ask about spaces and start date for enrollment.",
+      "cost": "Paid camp; YCares assistance subject to individual application.",
+      "website": "https://oceancommunityymca.org/camp-cove/",
+      "contact": "860-536-3575; campcove@oceancommunityymca.org",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "The official page publishes the 2027 schedule and registration link. YMCA YCares financial assistance is available; confirm age groups, total price, start and end times, transport and available seats. The CIT application shown is from 2026; do not use it as current.",
+      "lastVerified": "2026-12-20",
+      "tags": "summer day camp, ymca, 2027 camp, swimming, outdoor activities, sports, financial assistance, mystic"
     },
     {
       "id": "rec4ecxXB060Up7M6",
@@ -29843,6 +30731,27 @@
       "notes": "Provider daycare/boarding pages require reservations, rabies/distemper-parvo/Bordetella records, negative fecal result within12months and paper town-license copy. Introduction day assesses daycare fit; individual staff play is described. Boarding accepts labeled regular food; house food is offered without added food charge. Many oral/topical medicines can be given for an additional fee with original containers and instructions; confirm pet-specific needs. First-night boarding promotion requires3nights, new-client eligibility, availability and non-blackout dates. Ask current lodging/daycare prices, deposits, hours and actual space. This is paid boarding, not emergency foster care.",
       "lastVerified": "2026-12-13",
       "tags": "cheshire, dog daycare, dog boarding, reservations, vaccine records, dog license, individual play"
+    },
+    {
+      "id": "rec5R7ok1xUGWas3i",
+      "name": "Pawsibilities Pet Services: Walking, Daycare and Sitting",
+      "track": "Pet Care & Resources",
+      "category": "Dog Daycare",
+      "specificType": "Provider lists dog walks, pet sitting, day care, overnight care and pet transportation.",
+      "town": "Groton-based provider; lists Ledyard and Gales Ferry among areas served",
+      "availability": "Confirm service address, care format, insurance, vaccination or intake requirements, schedule and availability before booking.",
+      "cost": "Ask for pricing.",
+      "website": "https://www.pawsibilitiespetservices.com/",
+      "contact": "860-449-2617; petsitter9768@gmail.com",
+      "townsServed": [
+        "Groton",
+        "Ledyard",
+        "Stonington"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "lastVerified": "2026-12-20",
+      "tags": "dog daycare, dog walking, pet sitting, pet taxi, ledyard, gales ferry, groton"
     },
     {
       "id": "recEvWmNkgG6Xk8x8",
@@ -31171,6 +32080,27 @@
       "tags": "in-home caregiver, nonmedical home care, senior care, adults with disabilities, companionship, respite care, meal preparation, transportation, live-in care, paid care, ansonia, milford, new haven county"
     },
     {
+      "id": "rec7LtPOQIFxQhyo8",
+      "name": "Right At School: Gales Ferry and Juliet Long School Programs",
+      "track": "Family & Childcare",
+      "category": "Before/After School Care",
+      "specificType": "Before- and after-school care with regular schedules and a paid, date-selected drop-in option.",
+      "town": "Gales Ferry, Ledyard",
+      "address": "1858 Route 12, Gales Ferry, CT 06335",
+      "availability": "Check current 2026–27 options, registration, school eligibility, availability, hours, accessibility and pickup. Drop-in care is not guaranteed emergency placement.",
+      "cost": "Provider lists $55 daily drop-in; regular schedules and discounts vary.",
+      "website": "https://www.rightatschool.com/school/?district=ct-ledyard&school=gales-ferry-juliet-long-school",
+      "contact": "860-287-4756",
+      "townsServed": [
+        "Ledyard"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "programYear": "2026–27 school year",
+      "lastVerified": "2026-12-20",
+      "tags": "before school, after school, school age care, drop in care, child care, ledyard, gales ferry"
+    },
+    {
       "id": "rec1w05pZwJgOLQ89",
       "name": "Right Place",
       "track": "Family & Childcare",
@@ -32474,6 +33404,27 @@
       "tags": "pediatric speech therapy, language support, free screening, paid treatment, teletherapy, andover"
     },
     {
+      "id": "recnXiNwoGLMr6x1X",
+      "name": "Smilow Cancer Hospital at Waterford: Patient and Family Support",
+      "track": "Health & Dental",
+      "category": "Caregiver Support Group",
+      "specificType": "Cancer program offers education and support for patients, family members and caregivers, including licensed clinical social workers and virtual support groups.",
+      "town": "Waterford; regional cancer care",
+      "address": "Waterford, CT",
+      "availability": "Contact oncology team for patient and caregiver support.",
+      "cost": "Cost not stated; confirm with provider.",
+      "website": "https://www.lmhospital.org/services/cancer-care",
+      "contact": "860-444-3744",
+      "townsServed": [
+        "Waterford"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Ask about participation, registration and insurance or fees. Clinical treatment and support group availability vary.",
+      "lastVerified": "2026-12-20",
+      "tags": "cancer support, caregivers, oncology social work, support groups, waterford"
+    },
+    {
       "id": "recwKNlfKvEDwYQvr",
       "name": "Smilow Cancer Screening and Prevention Program",
       "track": "Health & Dental",
@@ -32623,6 +33574,28 @@
       ],
       "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, middletown"
+    },
+    {
+      "id": "recz3HU0QXh8kysz2",
+      "name": "Southeastern Mental Health Authority: Adult Behavioral Health and Recovery",
+      "track": "Health & Dental",
+      "category": "Free / Low-Cost Medical Clinic",
+      "specificType": "State-operated agency for adults 18+ offering mental health and substance use services, case management, crisis intervention and outpatient care.",
+      "town": "Southeastern Connecticut including Ledyard",
+      "address": "401 West Thames Street, Building 301, Norwich, CT 06360",
+      "availability": "Call agency for intake and service information.",
+      "cost": "No denial due to inability to pay; Medicaid and Medicare accepted.",
+      "website": "https://portal.ct.gov/dmhas/smha/agency-files/smha---homepage",
+      "contact": "860-859-4500; 24-hour crisis 860-886-9302",
+      "townsServed": [
+        "Ledyard",
+        "Norwich"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Ledyard is explicitly listed in its service area. Contact intake for eligibility and treatment options.",
+      "lastVerified": "2026-12-20",
+      "tags": "mental health, addiction recovery, behavioral health, outpatient care, crisis support, ledyard, norwich"
     },
     {
       "id": "recYYOqhO7Ed4cQ29",
@@ -34182,6 +35155,47 @@
       "tags": "center-based daycare, childcare, plymouth"
     },
     {
+      "id": "reckHjBkHkyxXGPVr",
+      "name": "Thames Valley Council for Community Action: Program and Benefits Referrals",
+      "track": "Food & Basic Needs",
+      "category": "Household Help",
+      "specificType": "Regional community action agency offering links to food, energy, child care, senior and other support programs.",
+      "town": "Eastern Connecticut; Lebanon and Ledyard among service area towns",
+      "address": "401 W Thames Street, Unit 201, Norwich, CT 06360",
+      "availability": "Call to identify the right program, intake requirements and available appointments. Town coverage confirmed by Connecticut Association for Community Action's agency directory.",
+      "cost": "Program eligibility and fees vary.",
+      "website": "https://www.tvcca.org/",
+      "contact": "860-889-1365",
+      "townsServed": [
+        "Bozrah",
+        "Colchester",
+        "East Lyme",
+        "Franklin",
+        "Griswold",
+        "Groton",
+        "Lebanon",
+        "Ledyard",
+        "Lisbon",
+        "Lyme",
+        "Montville",
+        "New London",
+        "North Stonington",
+        "Norwich",
+        "Old Lyme",
+        "Preston",
+        "Salem",
+        "Sprague",
+        "Stonington",
+        "Voluntown",
+        "Waterford"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Service area: https://www.cafca.org/agencies/tvcca/",
+      "lastVerified": "2026-12-20",
+      "tags": "community action, nonprofit, benefits, food assistance, energy assistance, child care, senior services, lebanon, ledyard"
+    },
+    {
       "id": "rec52owidgLAt422C",
       "name": "The Academies of Danbury High School",
       "track": "Teens & High School",
@@ -35426,6 +36440,29 @@
       "tags": "child development center, infant care, toddler care, preschool, school age care, care 4 kids, enfield"
     },
     {
+      "id": "recnAuMG3aMuBLoIg",
+      "name": "Town of Lebanon Food Pantry",
+      "track": "Food & Basic Needs",
+      "category": "Food Bank / Food Pantry",
+      "specificType": "The municipal food pantry accepts requests for food assistance from Lebanon residents by appointment.",
+      "town": "Lebanon residents",
+      "address": "Town Hall, 579 Exeter Road, downstairs, Lebanon, CT 06249",
+      "ages": "Lebanon residents needing food.",
+      "availability": "Call Social Services to arrange an appointment. No walk-in, stock or emergency availability confirmed.",
+      "cost": "Ask Social Services about access requirements; fees not stated.",
+      "website": "https://www.lebanonct.gov/social-services/pages/food-assistance",
+      "contact": "860-642-4580",
+      "townsServed": [
+        "Lebanon"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "The town reports that food donations are not accepted at present, but monetary donations are welcomed. Ask about ID, income documents, dietary needs, pickup, transportation and alternatives when supplies are unavailable.",
+      "lastVerified": "2026-12-20",
+      "foodType": "Food Bank / Food Pantry",
+      "tags": "food pantry, groceries, food assistance, appointment, lebanon"
+    },
+    {
       "id": "recAkhrmQxmWtgbqv",
       "name": "Tri-Town Youth Services Volunteer Inquiries",
       "track": "Teens & High School",
@@ -35602,6 +36639,23 @@
       ]
     },
     {
+      "id": "rectAS2ddKkOzNJEl",
+      "name": "Tufts Cummings School: Pet Loss Support Helpline",
+      "track": "Pet Care & Resources",
+      "category": "Pet Loss & Grief Support",
+      "specificType": "Pet loss support helpline and grief resources, open to the wider community. Connecticut Humane Society lists the helpline as a resource.",
+      "town": "Telephone and online support; Connecticut residents may contact",
+      "availability": "Call during staffed hours or leave voicemail; check holiday changes.",
+      "cost": "No fee listed by the provider; normal phone charges may apply.",
+      "website": "https://vet.tufts.edu/pet-loss-support-helpline",
+      "contact": "508-839-7966",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Support line is staffed Monday through Thursday 6–9pm Eastern; voicemail is available around the clock, with return calls in the next staffed shift. Not clinical treatment or emergency service.",
+      "lastVerified": "2026-12-20",
+      "tags": "pet loss, pet grief, bereavement, support helpline, companion animal, remote support"
+    },
+    {
       "id": "reccBJ3eOb3NnDB0g",
       "name": "Tutor Time of West Haven",
       "track": "Family & Childcare",
@@ -35627,6 +36681,23 @@
       ],
       "lastVerified": "2026-12-01",
       "tags": "center-based daycare, tutoring, childcare, west haven"
+    },
+    {
+      "id": "recWkisLbBC6X2gb8",
+      "name": "TVCCA Alliance for Family Support: Parenting Education and Home Visiting",
+      "track": "Family & Childcare",
+      "category": "Parenting Support/Classes",
+      "specificType": "Parenting education, individual home or community visits, telephone and video support, and parenting groups for expecting and new parents.",
+      "town": "Eastern Connecticut; Ledyard families may inquire",
+      "availability": "Call or submit provider referral form; waitlist and individual location unconfirmed.",
+      "cost": "Free parenting education and Nurse-Family Partnership; ask about individual program requirements.",
+      "website": "https://www.tvcca.org/programs/alliance-for-family-support/",
+      "contact": "860-425-6549; afs-referrals@tvcca.org",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Provider offers free parenting education, including prenatal guidance and infant care; Nurse-Family Partnership is a voluntary program for women pregnant with their first baby through the child's second year. Ask about program-specific geography and eligibility; self-referral is not acceptance.",
+      "lastVerified": "2026-12-20",
+      "tags": "parenting support, new parents, home visiting, prenatal guidance, infant care, postpartum support, family education, eastern connecticut"
     },
     {
       "id": "reca54twTKnbhVVRl",
@@ -35737,6 +36808,69 @@
       "tags": "center-based daycare, childcare, new london"
     },
     {
+      "id": "recfOJuKIZj1Ouu08",
+      "name": "TVCCA Senior Nutrition: Meals on Wheels",
+      "track": "Elder Care",
+      "category": "Meal Delivery",
+      "specificType": "Home-delivered meals through the senior nutrition program. Self-referral or referral by family or care providers is accepted.",
+      "town": "Eastern Connecticut, including the Lebanon referral area; confirm delivery address.",
+      "ages": "Generally homebound residents age 60+ needing delivered meals and unable to reach a community café; additional household members may qualify.",
+      "availability": "Application and individual assessment required; delivery capacity and start date unknown.",
+      "cost": "Suggested $3 donation per meal; provider states no one is denied a meal for not donating.",
+      "website": "https://www.tvcca.org/programs/food-nutrition/senior-nutrition-program/",
+      "contact": "860-934-1006 or 860-934-1010; tvcca_nutrition@tvcca.org",
+      "townsServed": [
+        "Lebanon"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Lebanon Social Services lists referrals to TVCCA Meals on Wheels. Confirm delivery route, application documentation, dietary requirements, start date, weather contingency and accessibility.",
+      "lastVerified": "2026-12-20",
+      "tags": "meals on wheels, food delivery, senior meals, homebound seniors, nutrition assistance, lebanon"
+    },
+    {
+      "id": "recYwzglQ989HvGmp",
+      "name": "TVCCA WIC: Breastfeeding and Lactation Support",
+      "track": "Family & Childcare",
+      "category": "Lactation Support",
+      "specificType": "WIC provides nutrition education, breastfeeding support and access to certified lactation consultants for eligible pregnant, breastfeeding and postpartum people and young children.",
+      "town": "New London County, including Ledyard; Norwich and New London offices",
+      "address": "401 W. Thames Street, Unit 201, Norwich, CT 06360; 83 Huntington Street, New London, CT 06320",
+      "availability": "Call the office for referral or appointment; current appointment availability unknown.",
+      "cost": "Public WIC benefits for eligible participants; ask about coverage and any services outside WIC.",
+      "website": "https://www.tvcca.org/programs/food-nutrition/wic-program/",
+      "contact": "Norwich 860-425-6562; New London 860-425-6620",
+      "townsServed": [
+        "Ledyard",
+        "Norwich",
+        "New London"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Provider lists Connecticut residency and income eligibility (at or below 185% federal poverty level or qualifying SNAP, TANF or HUSKY A participation). Breastfeeding eligibility up to infant's first birthday, postpartum up to six months. Confirm appointment, documentation, and any accessibility needs.",
+      "lastVerified": "2026-12-20",
+      "tags": "wic, breastfeeding, lactation consultant, nutrition, postpartum, infant nutrition, low income, ledyard, norwich, new london"
+    },
+    {
+      "id": "recv4jfNoyMJCqE4P",
+      "name": "TVCCA: Meals on Wheels Volunteer Opportunities",
+      "track": "Food & Basic Needs",
+      "category": "Household Help",
+      "specificType": "Provider invites volunteers and local groups to help prepare meal components for homebound seniors in New London and Windham counties.",
+      "town": "Eastern Connecticut; ask about Lebanon routes",
+      "availability": "Ask about available projects, requirements and assignments. Direct client contact requires a background check. No specific Lebanon placement guaranteed.",
+      "cost": "Volunteer role; provider mentions training and some transportation reimbursement.",
+      "website": "https://www.tvcca.org/programs/volunteer/",
+      "contact": "860-425-6501; Meals on Wheels volunteer inquiries: 860-886-1720",
+      "townsServed": [
+        "Lebanon"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "lastVerified": "2026-12-20",
+      "tags": "volunteer opportunities, meals on wheels, senior nutrition, eastern connecticut, lebanon"
+    },
+    {
       "id": "recOYh38kBa2pp4kl",
       "name": "U-Pass CT: college student bus and rail pass",
       "track": "Teens & High School",
@@ -35751,6 +36885,49 @@
       "notes": "Official CTrides program page and https://ctrides.com/u-passct-terms/ verified. Covers participating CT bus/rail services, including GBT. Metro-North only within CT; no I-Bus Express Stamford-White Plains. Hartford Line coverage follows published schedule restrictions. Eligibility/enrollment confirmed by school.",
       "lastVerified": "2026-12-01",
       "tags": "transportation, u-pass, college students, student transit, bus pass, train pass, student fees"
+    },
+    {
+      "id": "recCUtygXz1nFV3wh",
+      "name": "UCFS Healthcare: Norwich Dental Health and Sliding Fee Assistance",
+      "track": "Health & Dental",
+      "category": "Dental Care",
+      "specificType": "Dental services for all ages at Norwich and Griswold clinics; Norwich offers accessible treatment rooms for patients with additional needs.",
+      "town": "Norwich; regional clinic",
+      "address": "Norwich, CT",
+      "availability": "Call for appointment, eligibility, fees and accepting new patients.",
+      "cost": "Insurance accepted; sliding fee scale for uninsured patients.",
+      "website": "https://www.ucfs.org/services/dental-health/dentalhealthservices/",
+      "contact": "860-892-7042 ext. 1846",
+      "townsServed": [
+        "Norwich"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Norwich services include exams, preventive care, fillings, crowns, extractions and dentures. Uninsured patients may apply for sliding fees with income documentation.",
+      "lastVerified": "2026-12-20",
+      "tags": "dental care, sliding fee, accessible dental care, uninsured, norwich"
+    },
+    {
+      "id": "recSr8NAMywwQrpXQ",
+      "name": "UCFS Ross Adult Day Center",
+      "track": "Elder Care",
+      "category": "Adult Day Program",
+      "specificType": "Adult day services for older adults and people with disabilities who need support, including personal care, meals, recreation, nursing care management and transportation.",
+      "town": "Norwich; New London County residents including Ledyard",
+      "address": "165 McKinley Avenue, Norwich, CT 06360",
+      "ages": "Older adults and adults with disabilities; individual assessment.",
+      "availability": "Contact the center for assessment, hours, transportation route and capacity. No open placement guaranteed.",
+      "cost": "Ask about private pay, funding and eligibility.",
+      "website": "https://www.ucfs.org/location/ross-adult-day-center/",
+      "contact": "860-889-1252",
+      "townsServed": [
+        "Ledyard",
+        "Norwich"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "lastVerified": "2026-12-20",
+      "tags": "adult day care, adult day services, seniors, disability, caregiver respite, norwich, ledyard"
     },
     {
       "id": "recewCuFgmUXrd7LK",
@@ -36328,6 +37505,34 @@
       "tags": "disability services, supported living, accessible housing, independent living"
     },
     {
+      "id": "recgY5sl6ZtTPYJm4",
+      "name": "Uncas Health District: Mobile Health Team",
+      "track": "Health & Dental",
+      "category": "Health Screening Program",
+      "specificType": "Mobile health team visits community locations for preventive services including blood pressure and blood sugar checks, vaccination, and testing as listed by the district.",
+      "town": "Uncas Health District member towns",
+      "availability": "Check the official mobile health calendar for the next location, date and offered services. No appointment or availability is guaranteed.",
+      "cost": "Contact the district for event-specific cost and eligibility.",
+      "website": "https://uncashd.org/mobile-health-team/",
+      "townsServed": [
+        "Bozrah",
+        "Franklin",
+        "Griswold",
+        "Lebanon",
+        "Lisbon",
+        "Montville",
+        "Norwich",
+        "Preston",
+        "Salem",
+        "Sprague",
+        "Voluntown"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "lastVerified": "2026-12-20",
+      "tags": "mobile health, health screenings, blood pressure, vaccinations, community health, lebanon"
+    },
+    {
       "id": "recXDVymTJ1neRwbK",
       "name": "United Services Youth Service Bureau: Canterbury and Nearby Towns",
       "track": "Teens & High School",
@@ -36375,6 +37580,44 @@
       "notes": "Canterbury, Brooklyn and Chaplin are explicitly served. Families can self-refer or be referred by schools, providers or agencies. A parent educator assesses needs and works one-to-one, usually in the home or an approved community setting. Programs address infants/young children, school-age behavior, teens, family transitions and developmental disabilities. Call to request services. Confirm wait times, documents, interpreter or disability support, meeting arrangements and alternatives when unavailable. This is parenting education, not guaranteed postpartum clinical care.",
       "lastVerified": "2026-12-13",
       "tags": "free parenting support, self referral, in home, english spanish, canterbury, brooklyn, chaplin"
+    },
+    {
+      "id": "rec9lMQmIVQh0xGQW",
+      "name": "United Services: Mental Health and Addiction Recovery",
+      "track": "Health & Dental",
+      "category": "Household Help",
+      "specificType": "Community behavioral health provider offering mental health and addiction recovery services, including individual and group treatment.",
+      "town": "Northeastern Connecticut service area; includes Lebanon through the state-designated local mental health authority.",
+      "ages": "Confirm program-specific age and eligibility.",
+      "availability": "Contact intake for referrals, locations, appointment availability and program-specific admissions.",
+      "cost": "Fees, insurance and assistance vary; confirm directly.",
+      "website": "https://www.unitedservicesct.org/our-services/",
+      "contact": "860-774-2020 (Dayville main contact; ask for appropriate services).",
+      "townsServed": [
+        "Lebanon"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "CT Department of Mental Health and Addiction Services lists Lebanon in this provider's service area. Not a guaranteed opening or free treatment. Ask about transportation, language and accessibility support.",
+      "lastVerified": "2026-12-20",
+      "tags": "mental health, behavioral health, addiction recovery, counseling, substance use, lebanon"
+    },
+    {
+      "id": "rece32kIG3TFdXbYG",
+      "name": "United Way of Southeastern Connecticut: Mobile Food Pantry Calendar",
+      "track": "Food & Basic Needs",
+      "category": "Mobile Food Distribution",
+      "specificType": "Regional mobile pantry distributions provide groceries while supplies last, without advance registration.",
+      "town": "New London County; check scheduled locations",
+      "availability": "Use the provider calendar and check for updates.",
+      "cost": "Free.",
+      "website": "https://www.uwsect.org/find-food-near-you",
+      "contact": "211",
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Calendar lists regional stops; no current Ledyard-specific distribution confirmed. Check dates and cancellations before travel.",
+      "lastVerified": "2026-12-20",
+      "tags": "mobile food pantry, food distribution, fresh produce, groceries, new london county"
     },
     {
       "id": "recJ9jvcn68KF4u51",
@@ -37032,6 +38275,27 @@
         "Preschool / Pre-K"
       ],
       "tags": "preschool / pre-k, childcare, vernon"
+    },
+    {
+      "id": "rec5nbv4lefo1eMMA",
+      "name": "Vetco Waterford: Vaccination and Microchip Clinic",
+      "track": "Pet Care & Resources",
+      "category": "Vaccination & Microchip Clinic",
+      "specificType": "Appointment-based clinic for routine pet vaccination, preventive tests and microchipping. Not an emergency or full-service veterinary hospital.",
+      "town": "Waterford; nearby clinic for Ledyard pet owners",
+      "address": "825 Hartford Road, Waterford, CT 06385",
+      "availability": "Appointment required; veterinarian availability varies.",
+      "cost": "Published rabies vaccine $41; microchip $38. Confirm before booking.",
+      "website": "https://stores.petco.com/ct/waterford/vaccinations-waterford-ct-949.html",
+      "contact": "860-437-0712",
+      "townsServed": [
+        "Waterford"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Official location page lists rabies vaccination $41 and microchipping $38; other packages have separate charges. Confirm current prices, vaccine history and appointment times directly.",
+      "lastVerified": "2026-12-20",
+      "tags": "pet vaccination, rabies vaccine, pet microchip, preventive veterinary care, waterford, appointment"
     },
     {
       "id": "rec4M7IaqXbG5Bcbj",
@@ -38876,6 +40140,27 @@
       "notes": "Official provider evidence checked2026-11-26; source: https://ism.yale.edu/initiatives/after-school-visual-arts-studio-pilot-program. No current opening guaranteed. Unless stated above, unknown: use without address/ID/phone/internet/bank account; self-referral rules; children accompanying adults; evening/weekend access; paperwork help; alternatives when full; language/ASL/disability accommodations; public-transit routes.",
       "lastVerified": "2026-11-26",
       "tags": "free classes, visual arts, middle school, new haven"
+    },
+    {
+      "id": "recJI88uFx6COmhsl",
+      "name": "Yale New Haven Health: Health at Home Southeast",
+      "track": "Elder Care",
+      "category": "In-Home Caregiver / Home Health Aide",
+      "specificType": "Medically certified home health agency providing skilled nursing, home health aides and rehabilitation therapy. Ask about referral and available service at the patient's address.",
+      "town": "Waterford-based Southeast Connecticut home health; Ledyard residents may ask about address-level service",
+      "address": "403 North Frontage Road, Waterford, CT 06385",
+      "availability": "Availability varies; contact the agency or discharge planner for eligibility and in-home intake.",
+      "cost": "Insurance acceptance, coverage and patient charges need confirmation.",
+      "website": "https://www.ynhhs.org/locations/waterford-403-north-frontage-road-health-at-home-southeast",
+      "contact": "860-444-1111",
+      "townsServed": [
+        "Waterford"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Provider agency directory confirms Southeast branch and core clinical services. An indexed Connecticut Association for Healthcare at Home listing updated August 17, 2026 names Ledyard, but provider's own location page does not specify service towns. Confirm address-level availability directly. Association says the Southeast agency does not directly provide hospice; ask about a separate hospice referral.",
+      "lastVerified": "2026-12-20",
+      "tags": "home health, home health aide, visiting nurse, skilled nursing, rehabilitation, hospital discharge, waterford, southeastern connecticut"
     },
     {
       "id": "recOWTF083qpsstJX",
