@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-20T12:06:10.570Z",
+  "generated": "2026-12-20T18:05:18.693Z",
   "source": {
     "base": "appxUByKs5ULrDZQp",
     "table": "tbltzLo6IdBIfjkL7",
     "filter": "OR({Moderation Status} = \"Published\",AND({Submitted By} = \"Village Notes Research\",{Source Type} != \"\",{Moderation Status} != \"Flagged\",{Moderation Status} != \"Removed\"))"
   },
-  "count": 1682,
+  "count": 1694,
   "tracks": [
     "Elder Care",
     "Family & Childcare",
@@ -119,6 +119,7 @@
     "Youth Employment Program"
   ],
   "towns": [
+    "13 participating Eastern Connecticut towns, including Griswold, Ledyard and Lisbon",
     "All of Shelton and parts of Ansonia, Derby, Stratford, Trumbull and Monroe",
     "All Shelton; parts of Ansonia, Derby, Stratford, Trumbull and Monroe",
     "Andover",
@@ -167,6 +168,7 @@
     "Bloomfield",
     "Bolton",
     "Bozrah",
+    "Bozrah/Norwich area",
     "Branford",
     "Branford; home hospice service area includes Ansonia",
     "Bridgeport",
@@ -275,6 +277,7 @@
     "Greater New Haven area, including Ansonia",
     "Greenwich",
     "Griswold",
+    "Griswold High School; Lisbon students attending designated high school",
     "Groton",
     "Groton-based provider; lists Ledyard and Gales Ferry among areas served",
     "Groton-based; provider explicitly lists Ledyard among towns served",
@@ -297,6 +300,7 @@
     "Hebron, Amston, Marlborough; selected Andover and Columbia areas",
     "Hebron; serves Andover, Hebron and Marlborough",
     "In person in New Haven. Open to anyone ages 13 to 19.",
+    "Jewett City, Griswold; library serves Lisbon residents",
     "Jewett City; Griswold/Lisbon community",
     "Kent",
     "Killingly",
@@ -321,6 +325,9 @@
     "Ledyard Public Schools",
     "Ledyard; Gales Ferry",
     "Lisbon",
+    "Lisbon residents",
+    "Lisbon residents; destinations include Norwich, Griswold, Jewett City, Plainfield and Sprague",
+    "Lisbon students; designated and vocational high school choices",
     "Listed Coastal Fairfield towns incl Bridgeport, Stratford, Fairfield, Trumbull",
     "Listed Connecticut towns, including Chester and Bridgeport; Ansonia is not currently named",
     "Litchfield",
@@ -392,9 +399,12 @@
     "Norwalk",
     "Norwalk, Fairfield County",
     "Norwich",
+    "Norwich regional hospice provider",
     "Norwich; adult community residents including Ledyard",
     "Norwich; New London County residents including Ledyard",
     "Norwich; regional clinic",
+    "Norwich; regional option",
+    "Norwich; regional service",
     "Oakville",
     "Old Lyme",
     "Old Saybrook",
@@ -435,6 +445,7 @@
     "Simsbury",
     "Somers",
     "South Windham",
+    "South Windham, Windham; regional camp",
     "South Windsor",
     "Southbury",
     "Southeastern Connecticut",
@@ -469,6 +480,7 @@
     "Statewide, including Ansonia through the regional Coordinated Access Network",
     "Statewide, participating school districts",
     "Statewide; Ansonia is assigned to CT DVA District 3 in Milford",
+    "Statewide; directory includes a New London provider",
     "Statewide; eight-county site links",
     "Statewide; local post office authorization required",
     "Statewide; offices in several Connecticut towns",
@@ -490,6 +502,7 @@
     "Trips originating in or destined for Connecticut",
     "Trumbull",
     "Uncas Health District member towns",
+    "Uncasville, Montville; regional private school",
     "Union",
     "Varies by event",
     "Varies by location",
@@ -6467,6 +6480,27 @@
       "tags": "chester, summer camp, overnight camp, school vacation care, winter 2027, extended care, meals included"
     },
     {
+      "id": "rec5BxpBnDJZ8JSGb",
+      "name": "Camp Horizons: Developmental Disabilities Summer Camp",
+      "track": "Family & Childcare",
+      "category": "Inclusive/Special Needs Camp",
+      "specificType": "Camp operator posts summer 2027 sessions for campers with developmental disabilities and weekend recreation/respite programs.",
+      "town": "South Windham, Windham; regional camp",
+      "address": "127 Babcock Hill Road, South Windham, CT 06266",
+      "availability": "No new camper approval currently; check registration updates.",
+      "cost": "Ask about camp fees and support.",
+      "website": "https://horizonsct.org/programs/camp/dates-registration",
+      "contact": "860-456-1032",
+      "townsServed": [
+        "Windham"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "New camper approvals are currently paused. The 2027 registration announcement is pending; many weekend sessions are full with waitlist options. Contact camp before making plans.",
+      "lastVerified": "2026-12-20",
+      "tags": "developmental disabilities, special needs camp, recreation, respite, 2027, waitlist"
+    },
+    {
       "id": "recpAvP5h03eah9GH",
       "name": "Camp Isola Bella: ASL and English Bilingual Camp 2027",
       "track": "Family & Childcare",
@@ -7649,6 +7683,48 @@
       ],
       "lastVerified": "2026-11-28",
       "tags": "disability services, independent living, information and referral, nursing facility transition, augmentative communication, deaf services, support groups, limited service area, ansonia"
+    },
+    {
+      "id": "recSHQOQ5qJw3vbIs",
+      "name": "Center for Hospice Care Norwich: Bereavement Services",
+      "track": "Health & Dental",
+      "category": "Grief/Bereavement Support",
+      "specificType": "Hospice center offers support for people grieving a loss, including counseling and support resources for families.",
+      "town": "Norwich; regional service",
+      "address": "227 Dunham Street, Norwich, CT",
+      "availability": "Ask about groups or counseling appointments.",
+      "cost": "Confirm costs and eligibility.",
+      "website": "https://hartfordhealthcareathome.org/services/center-for-hospice-care/bereavement-services",
+      "contact": "860-848-5699",
+      "townsServed": [
+        "Norwich"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Contact the bereavement department for eligibility, current programs, children and teen support, and whether remote participation is available.",
+      "lastVerified": "2026-12-20",
+      "tags": "grief support, bereavement, family counseling, hospice, Norwich"
+    },
+    {
+      "id": "rec8Cj2F88eHMjMSb",
+      "name": "Center for Hospice Care Norwich: Hospice Services",
+      "track": "Health & Dental",
+      "category": "Hospice / Palliative Care",
+      "specificType": "Regional hospice provider offers clinical care, counseling and family support for people facing life-limiting illness.",
+      "town": "Norwich regional hospice provider",
+      "address": "227 Dunham Street, Norwich, CT",
+      "availability": "Contact hospice intake; confirm service area and availability.",
+      "cost": "Ask about insurance and fees.",
+      "website": "https://hartfordhealthcareathome.org/services/center-for-hospice-care",
+      "contact": "860-848-5699",
+      "townsServed": [
+        "Norwich"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Ask intake about eligibility, medical referral requirements, service coverage in Lisbon and insurance. Separate bereavement support is also listed.",
+      "lastVerified": "2026-12-20",
+      "tags": "hospice, end of life care, family support, Norwich"
     },
     {
       "id": "recJdCjLx4DSO79zB",
@@ -15505,7 +15581,7 @@
       "track": "Elder Care",
       "category": "Elder Transportation",
       "specificType": "Registered residents age 60 and older and adults with disabilities in participating towns can request medical rides. Book at least two business days and up to two weeks ahead. Skilled nursing facility residents are excluded. Use Medicaid rides if eligible. Funding can run out.",
-      "town": "Griswold",
+      "town": "13 participating Eastern Connecticut towns, including Griswold, Ledyard and Lisbon",
       "availability": "Confirm current service hours, access needs and availability before traveling.",
       "website": "https://www.ectcinc.org/municipal-grant-medical-dial-a-ride",
       "contact": "860-848-5910 ext. 2",
@@ -15526,8 +15602,8 @@
       ],
       "submittedBy": "Village Notes Research",
       "dateSubmitted": "2026-12-17",
-      "lastVerified": "2026-12-17",
-      "tags": "medical rides, senior transportation, disability, advance reservations"
+      "lastVerified": "2026-12-20",
+      "tags": "medical rides, senior transportation, disability, advance reservations, Ledyard, Lisbon, Griswold"
     },
     {
       "id": "recxhSK3jeCsaenzO",
@@ -16300,6 +16376,26 @@
       "notes": "Curb-to-curb round trips support medical appointments, groceries, local errands and senior center activities. Outpatient procedures are excluded. Drivers cannot assist inside homes or destinations; riders must be independent/oriented or have an adult companion. Drivers help with the vehicle lift. Membership form and agency Form5 are required. This is not on-demand or emergency transport, and a request does not guarantee a ride. The direct center's60+ age differs from the Town Human Services65+ summary, so call before relying on eligibility.",
       "lastVerified": "2026-12-13",
       "tags": "senior rides, disability transportation, medical appointments, grocery rides, wheelchair lift"
+    },
+    {
+      "id": "recNjNj4VceLYa0gu",
+      "name": "Elmbrook Village: Assisted Living",
+      "track": "Elder Care",
+      "category": "Assisted Living",
+      "specificType": "Regional senior residential community offers assisted living; contact the community for care options and an assessment.",
+      "town": "Bozrah/Norwich area",
+      "availability": "Call for availability, care assessment and tour.",
+      "cost": "Private provider; request current rates.",
+      "website": "https://everbrookseniorliving.com/communities/elmbrook-village",
+      "contact": "860-861-9704",
+      "townsServed": [
+        "Bozrah"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Not a Lisbon facility. No room availability or subsidized cost established.",
+      "lastVerified": "2026-12-20",
+      "tags": "assisted living, senior residence, Bozrah, Norwich region"
     },
     {
       "id": "recIIiDTTO3ttm9SY",
@@ -19129,6 +19225,27 @@
       "tags": "public high school, registration, enrollment"
     },
     {
+      "id": "recnqj7IE65q6PsYf",
+      "name": "Griswold High School: Post-High School Planning",
+      "track": "Teens & High School",
+      "category": "College Access / Readiness",
+      "specificType": "School counseling provides postsecondary planning resources for students, including college and career planning.",
+      "town": "Griswold High School; Lisbon students attending designated high school",
+      "availability": "Ask school counselors about appointments and current deadlines.",
+      "cost": "School service; confirm any external application fees.",
+      "website": "https://ghs.griswoldpublicschools.org/school-counseling/post-high-school-planning",
+      "contact": "Contact school counseling through the school website.",
+      "townsServed": [
+        "Griswold",
+        "Lisbon"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Lisbon district lists Griswold High School as a designated high school. Counseling resources are for enrolled students; ask the school about access.",
+      "lastVerified": "2026-12-20",
+      "tags": "college planning, school counseling, postsecondary readiness, career planning, Griswold, Lisbon"
+    },
+    {
       "id": "recDKjkkOQsxuzS4g",
       "name": "Groton Community Meals: Free Family Dinners",
       "track": "Food & Basic Needs",
@@ -21528,6 +21645,26 @@
       "dateSubmitted": "2026-08-25",
       "notes": "Source: https://www.huskyhealthct.org/, accessed 2026-08-25.",
       "tags": "legal/hr resource, legal help"
+    },
+    {
+      "id": "recqqLNrb74FqtodQ",
+      "name": "HUSKY Maternity: Enrolled Doula Directory",
+      "track": "Health & Dental",
+      "category": "Doula Services",
+      "specificType": "Connecticut DSS lists doulas enrolled in the medical assistance program, including a provider based in New London.",
+      "town": "Statewide; directory includes a New London provider",
+      "availability": "Contact listed doulas and confirm plan coverage.",
+      "cost": "Coverage depends on program eligibility and service.",
+      "website": "https://portal.ct.gov/dss/health-and-home-care/husky-maternity-bundle/cmap-enrolled-doulas",
+      "contact": "See directory for enrolled doula contacts; New London provider 860-333-8688.",
+      "townsServed": [
+        "Statewide (all of Connecticut)"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Ask HUSKY and the doula about covered services, eligibility, availability and travel to Lisbon. Enrollment in the directory is not a promise of appointments.",
+      "lastVerified": "2026-12-20",
+      "tags": "doula, HUSKY maternity, birth support, postpartum, statewide, New London"
     },
     {
       "id": "rec9JrS3Ohl5TMpKl",
@@ -24560,27 +24697,90 @@
       "tags": "center-based daycare, childcare, stratford"
     },
     {
+      "id": "rechr8FC2jQKz2WCx",
+      "name": "Lisbon Active Aging Center: Senior Transportation",
+      "track": "Elder Care",
+      "category": "Elder Transportation",
+      "specificType": "Town center arranges rides for medical and dental visits, shopping, banking and other routine appointments in listed service destinations.",
+      "town": "Lisbon residents; destinations include Norwich, Griswold, Jewett City, Plainfield and Sprague",
+      "address": "11 Newent Road, Lisbon, CT 06351",
+      "availability": "Call to arrange a ride; no ride guaranteed.",
+      "cost": "Confirm fare or suggested contribution.",
+      "website": "https://www.lisbonct.gov/246/Active-Aging-Center",
+      "contact": "860-376-2329",
+      "townsServed": [
+        "Lisbon"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Call the center for trip policies, reservations, eligibility, accessible transport and current fare. Town office hours listed weekdays 9 a.m. to 3 p.m.",
+      "lastVerified": "2026-12-20",
+      "tags": "senior transportation, medical rides, shopping rides, Lisbon, advance reservation"
+    },
+    {
+      "id": "reccXmm7DqwnLqeK6",
+      "name": "Lisbon Public Schools: Designated High School Choices",
+      "track": "Teens & High School",
+      "category": "High School (Public)",
+      "specificType": "District identifies Griswold High School, Lyman Memorial High School and Norwich Free Academy as designated high schools, plus vocational choices.",
+      "town": "Lisbon students; designated and vocational high school choices",
+      "availability": "Ask district about enrollment timeline and bus arrangements.",
+      "cost": "Refer to district tuition policy.",
+      "website": "https://lisbonschool.org/high-school-information/",
+      "contact": "860-376-5565 or 860-376-2403 ext. 256",
+      "townsServed": [
+        "Lisbon"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Contact superintendent's office about registration, tuition policy, transportation, and school selection. Admission to a particular program is not guaranteed.",
+      "lastVerified": "2026-12-20",
+      "tags": "public high school, school selection, registration, high school transportation, vocational education, Lisbon"
+    },
+    {
+      "id": "recBWmyhKVcufXJfb",
+      "name": "Lisbon School Age Childcare",
+      "track": "Family & Childcare",
+      "category": "Before/After School Care",
+      "specificType": "Town and school-sponsored nonprofit childcare provides enrichment and care before and after school and during vacations for school-aged Lisbon residents.",
+      "town": "Lisbon residents",
+      "availability": "Ask about current registration, hours and spaces.",
+      "cost": "Confirm current fees.",
+      "website": "https://lisbonschool.org/departments/academics/lisbon-school-age-childcare/",
+      "contact": "860-608-9109 or 860-376-2403 ext. 215",
+      "townsServed": [
+        "Lisbon"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "The linked registration form is from 2024–25; contact Gillian Bath for the current form and requirements.",
+      "lastVerified": "2026-12-20",
+      "tags": "school age childcare, afterschool enrichment, before school, school vacation, Lisbon"
+    },
+    {
       "id": "reccyL8IXKe30V5Jy",
       "name": "Lisbon School Readiness",
       "track": "Family & Childcare",
       "category": "Preschool / Pre-K",
-      "specificType": "A public school program in Early Start CT, Connecticut's state-funded child care program. For 2025–26, the state funds 51 preschool spots here. These are funded spots, not current openings.",
+      "specificType": "Municipal and school-sponsored preschool childcare and enrichment during school days for Lisbon residents. The FY26 allocation was 51 preschool spaces, not current openings.",
       "town": "Lisbon",
       "address": "15 Newent Rd, Lisbon, CT, 06351",
       "ages": "Preschool",
       "availability": "Contact the program directly for current openings, schedule, eligibility, and family cost.",
       "cost": "Reduced state-set fee for eligible families in a funded space.",
-      "contact": "Janine Sullivan | (860) 376-2403",
+      "website": "https://lisbonschool.org/lisbon-school-readiness/",
+      "contact": "Daniel Burke or Sally Keating, 860-376-2403",
       "townsServed": [
         "Lisbon"
       ],
       "submittedBy": "Connecticut Office of Early Childhood (Early Start CT FY26 data)",
       "dateSubmitted": "2026-08-25",
-      "notes": "FY26 state-funded spaces: 51 preschool. An allocation, not current openings. Licence/registry: EXEMPT; Registry 1643. Local partner: Southeast CT LGP -- Linda Allen | lallen@learn.k12.ct.us | 860-434-4800. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nDirectory note (2026-11-07): An official provider website has not yet been located; the Website field remains blank.",
+      "notes": "FY26 state-funded spaces: 51 preschool. An allocation, not current openings. Licence/registry: EXEMPT; Registry 1643. Local partner: Southeast CT LGP -- Linda Allen | lallen@learn.k12.ct.us | 860-434-4800. Source: Connecticut Office of Early Childhood Early Start CT FY26 map, accessed 2026-08-25.\n\nThe school now provides an official program page, preschool pre-registration and Child Find screening information. Confirm current program details; the linked handbook is for 2024–25.",
       "servicesOffered": [
         "Preschool / Pre-K"
       ],
-      "tags": "preschool / pre-k, childcare, lisbon"
+      "lastVerified": "2026-12-20",
+      "tags": "preschool / pre-k, childcare, Lisbon, school readiness, early childhood, child find"
     },
     {
       "id": "recDyd0K8rzibIpMo",
@@ -29636,6 +29836,26 @@
       "tags": "magnet / specialty school, teen resources, high school, norwich"
     },
     {
+      "id": "recTIi5S7IyfA7g5N",
+      "name": "Norwichtown Pet Resort: Doggy Day Camp",
+      "track": "Pet Care & Resources",
+      "category": "Dog Daycare",
+      "specificType": "Commercial dog daycare provides supervised indoor and outdoor activity. Dogs must be spayed or neutered by six months of age.",
+      "town": "Norwich; regional option",
+      "availability": "Contact provider to book; no spaces guaranteed.",
+      "cost": "Paid; check current full-day and half-day rates.",
+      "website": "https://www.norwichtownpetresort.com/services/daycare",
+      "contact": "860-822-6342",
+      "townsServed": [
+        "Norwich"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Ask about vaccination, temperament, availability, and booking conditions. No Lisbon facility or pickup service confirmed.",
+      "lastVerified": "2026-12-20",
+      "tags": "dog daycare, dog day camp, pet services, Norwich"
+    },
+    {
       "id": "recK40cjRSmGlDZuF",
       "name": "Notre Dame High School: Ansonia Transportation Route",
       "track": "Teens & High School",
@@ -32558,6 +32778,27 @@
       "tags": "free medical clinic, preventive care, uninsured care, appointments, homeless health care, bridgeport"
     },
     {
+      "id": "recuK3suO589yLxjg",
+      "name": "Saint Bernard School",
+      "track": "Teens & High School",
+      "category": "High School (Private)",
+      "specificType": "Catholic coeducational college preparatory school serving grades 6–12, welcoming students of different faith backgrounds.",
+      "town": "Uncasville, Montville; regional private school",
+      "address": "1593 Norwich-New London Turnpike, Uncasville, CT 06382",
+      "availability": "Apply or contact admissions; no place guaranteed.",
+      "cost": "Tuition-based; ask about financial aid.",
+      "website": "https://www.saintbernardschool.org/about-us",
+      "contact": "860-848-1271",
+      "townsServed": [
+        "Montville"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Regional school enrolls students from New London County and nearby areas. Contact admissions to ask about enrollment, aid, and transportation.",
+      "lastVerified": "2026-12-20",
+      "tags": "private high school, middle school, Catholic school, college preparatory, Montville, Uncasville"
+    },
+    {
       "id": "rec28pP0Pw9xAIJzL",
       "name": "Saint Joseph Parenting Center: Bridgeport Parenting Classes",
       "track": "Family & Childcare",
@@ -33345,6 +33586,28 @@
       ],
       "lastVerified": "2026-12-01",
       "tags": "center-based daycare, childcare, east hartford"
+    },
+    {
+      "id": "recuwbjaFgx0TziqA",
+      "name": "Slater Library: Children's Literacy and Learning",
+      "track": "Family & Childcare",
+      "category": "Literacy / Reading Program",
+      "specificType": "Children's library offers an early literacy computer, reading activities, educational kits, playgroups and 1,000 Books Before Kindergarten.",
+      "town": "Jewett City, Griswold; library serves Lisbon residents",
+      "address": "26 Main Street, Jewett City, CT 06351",
+      "availability": "Check current library hours and program availability.",
+      "cost": "Library program; ask about any specific borrowing fees.",
+      "website": "https://www.slaterlibraryct.org/home/childrens-department",
+      "contact": "860-376-0024",
+      "townsServed": [
+        "Griswold",
+        "Lisbon"
+      ],
+      "submittedBy": "Village Notes Research",
+      "dateSubmitted": "2026-12-20",
+      "notes": "Lisbon residents age five and older may obtain library cards according to the town. Ask about caregiver cards and current hours or materials.",
+      "lastVerified": "2026-12-20",
+      "tags": "children literacy, early reading, 1000 books before kindergarten, educational kits, Slater Library, Lisbon, Griswold"
     },
     {
       "id": "recJyqzYtB8NqhsIq",

@@ -1151,7 +1151,6 @@ now.
   redrover.org                       1  2026-11-26   Pet Care & Resources
   rhs.rhamschools.org                1  2026-11-26   Teens & High School
   shermanct.gov                      1  2026-11-26   Food & Basic Needs
-  slaterlibraryct.org                1  2026-11-26   Family & Childcare
   svdpp.org                          1  2026-11-26   Food & Basic Needs
   suffieldcommunityaid.org           1  2026-11-26   Food & Basic Needs
   sunrisecafenewhaven.org            1  2026-11-26   Food & Basic Needs
@@ -1544,7 +1543,6 @@ now.
   goshenct.gov                       2  2026-12-17   Food & Basic Needs, Health & Dental
   nwcares.org                        2  2026-12-17   Family & Childcare, Food & Basic Needs
   greenwichct.gov                    2  2026-12-17   Family & Childcare, Pet Care & Resources
-  ectcinc.org                        2  2026-12-17   Elder Care, Family & Childcare
   haddam.org                         2  2026-12-17   Food & Basic Needs
   hartfordct.gov                     2  2026-12-17   Family & Childcare, Pet Care & Resources
   kentctcommunityfund.org            2  2026-12-17   Food & Basic Needs
@@ -1590,7 +1588,7 @@ now.
   killingworthlibrary.org            1  2026-12-19   Family & Childcare
   lebanonvh.com                      1  2026-12-19   Pet Care & Resources
   4-h.extension.uconn.edu            1  2026-12-19   Family & Childcare
-  portal.ct.gov                     67  2026-12-20   Elder Care, Family & Childcare, Food & Basic Needs, Health & Dental, Pet Care & Resources, Teens & High School
+  portal.ct.gov                     68  2026-12-20   Elder Care, Family & Childcare, Food & Basic Needs, Health & Dental, Pet Care & Resources, Teens & High School
   lebanonct.gov                      9  2026-12-20   Elder Care, Family & Childcare, Food & Basic Needs
   ledyardct.gov                      6  2026-12-20   Elder Care, Family & Childcare, Food & Basic Needs, Pet Care & Resources
   masonicare.org                     6  2026-12-20   Elder Care
@@ -1600,15 +1598,22 @@ now.
   lebanonct.org                      4  2026-12-20   Family & Childcare, Food & Basic Needs, Teens & High School
   ledyardlibrary.org                 4  2026-12-20   Family & Childcare, Food & Basic Needs, Teens & High School
   ledyard.net                        3  2026-12-20   Family & Childcare, Teens & High School
+  lisbonschool.org                   3  2026-12-20   Family & Childcare, Teens & High School
   unitedservicesct.org               3  2026-12-20   Family & Childcare, Health & Dental, Teens & High School
   stores.petco.com                   2  2026-12-20   Pet Care & Resources
+  hartfordhealthcareathome.org       2  2026-12-20   Health & Dental
+  ectcinc.org                        2  2026-12-20   Elder Care, Family & Childcare
   grotonledyardvethospital.com       2  2026-12-20   Pet Care & Resources
+  slaterlibraryct.org                2  2026-12-20   Family & Childcare
   ucfs.org                           2  2026-12-20   Elder Care, Health & Dental
   ynhhs.org                          2  2026-12-20   Elder Care, Health & Dental
+  horizonsct.org                     1  2026-12-20   Family & Childcare
   covenantshelternl.org              1  2026-12-20   Food & Basic Needs
   dpnc.org                           1  2026-12-20   Family & Childcare
   ewib.org                           1  2026-12-20   Teens & High School
+  everbrookseniorliving.com          1  2026-12-20   Elder Care
   fairviewct.org                     1  2026-12-20   Elder Care
+  ghs.griswoldpublicschools.org      1  2026-12-20   Teens & High School
   habitatect.org                     1  2026-12-20   Food & Basic Needs
   heavenshandscare.com               1  2026-12-20   Elder Care
   jfsgreenwich.org                   1  2026-12-20   Food & Basic Needs
@@ -1617,13 +1622,16 @@ now.
   lhs.ledyard.net                    1  2026-12-20   Teens & High School
   ledyardha.org                      1  2026-12-20   Elder Care
   liceaf.org                         1  2026-12-20   Food & Basic Needs
+  lisbonct.gov                       1  2026-12-20   Elder Care
   littlelearnerscc.com               1  2026-12-20   Family & Childcare
   meadowhillvetshoppe.com            1  2026-12-20   Pet Care & Resources
   nlhhc.org                          1  2026-12-20   Food & Basic Needs
   adulted.norwichpublicschools.org   1  2026-12-20   Food & Basic Needs
+  norwichtownpetresort.com           1  2026-12-20   Pet Care & Resources
   oceancommunityymca.org             1  2026-12-20   Family & Childcare
   pawsibilitiespetservices.com       1  2026-12-20   Pet Care & Resources
   rightatschool.com                  1  2026-12-20   Family & Childcare
+  saintbernardschool.org             1  2026-12-20   Teens & High School
   lmhospital.org                     1  2026-12-20   Health & Dental
   vet.tufts.edu                      1  2026-12-20   Pet Care & Resources
   uncashd.org                        1  2026-12-20   Health & Dental
@@ -1652,9 +1660,9 @@ not have yet shows up. Most will not become a listing themselves.
 
 WHAT THIS LIST DOES NOT COVER
 
-Only 1291 of 1682 listings (77%) carry a Website, so
+Only 1304 of 1694 listings (77%) carry a Website, so
 everything above is built from that third of the directory. The other
-391 have no URL recorded at all, which means nobody -- not you,
+390 have no URL recorded at all, which means nobody -- not you,
 not Darice, not a parent -- can go back and check them. They are permanently
 unverifiable in their current state.
 
@@ -1662,7 +1670,7 @@ So when you deepen an existing listing, recording its Website is worth more
 than almost anything else you could add. It is what makes a listing checkable
 ever again, and it is what puts the site into this queue.
 
-22 of the 806 domains here have never had a Last Verified on
+22 of the 814 domains here have never had a Last Verified on
 any of their listings. Those sit at the top of the list for a reason: we do
 not know whether they were ever right, only that they were right once.
 
@@ -1680,17 +1688,17 @@ between sessions: read them fresh from this section each time this brief is
 given to you, and if you are working from a remembered figure you are working
 from a gap that has already moved.
 
-1682 listings across 392 Connecticut towns of 169.
+1694 listings across 404 Connecticut towns of 169.
 
 That breadth is real. The depth behind it is the problem:
 
-  a website             1291 / 1682   77%   the single most valuable gap: without a URL nobody can ever re-check the listing
-  operating hours        560 / 1682   33%   the specific promise on the front of the page
-  a real cost note       919 / 1682   55%   excludes the state-fee boilerplate
-  a real waitlist note   751 / 1682   45%   excludes the "contact the program directly" boilerplate
-  a verified date       1576 / 1682   94%   without one we cannot tell fresh from forgotten
-  a phone or email      1470 / 1682   87%
-  services tagged        773 / 1682   46%   what makes a listing findable beyond its one category
+  a website             1304 / 1694   77%   the single most valuable gap: without a URL nobody can ever re-check the listing
+  operating hours        560 / 1694   33%   the specific promise on the front of the page
+  a real cost note       931 / 1694   55%   excludes the state-fee boilerplate
+  a real waitlist note   763 / 1694   45%   excludes the "contact the program directly" boilerplate
+  a verified date       1589 / 1694   94%   without one we cannot tell fresh from forgotten
+  a phone or email      1482 / 1694   87%
+  services tagged        773 / 1694   46%   what makes a listing findable beyond its one category
 
 A listing can carry a value and still say nothing. Two boilerplate lines were
 written onto hundreds of records by the original state import -- "Contact the
@@ -1703,12 +1711,12 @@ that sounds more specific than what you actually know.
 
 WEBSITE COVERAGE BY TRACK
 
-  Family & Childcare      829 listings, 438 with a website (53%)
+  Family & Childcare      832 listings, 442 with a website (53%)
   Food & Basic Needs      261 listings, 261 with a website (100%)
-  Elder Care              186 listings, 186 with a website (100%)
-  Teens & High School     173 listings, 173 with a website (100%)
-  Pet Care & Resources    154 listings, 154 with a website (100%)
-  Health & Dental          79 listings,  79 with a website (100%)
+  Elder Care              188 listings, 188 with a website (100%)
+  Teens & High School     176 listings, 176 with a website (100%)
+  Pet Care & Resources    155 listings, 155 with a website (100%)
+  Health & Dental          82 listings,  82 with a website (100%)
 
 WHY THE WEBSITE COLUMN COMES FIRST
 
@@ -1719,10 +1727,10 @@ Every other gap here can be filled later. That one compounds.
 
 AND THE GAP IS NOT WHERE IT LOOKS
 
-391 listings have no website. 391 of them -- every single one -- came from the
+390 listings have no website. 390 of them -- every single one -- came from the
 one bulk import of Connecticut Office of Early Childhood childcare providers,
-which arrived without URLs. Of the 1158 records written by
-research, 1158 carry a website: 100%.
+which arrived without URLs. Of the 1170 records written by
+research, 1170 carry a website: 100%.
 
 So this is not a habit to correct. It is a bounded backfill of a known set,
 and the set is licensed childcare providers whose details came from the state.
@@ -1731,5 +1739,5 @@ lookup has a record. Work through them by town, and record Last Verified as
 you go so the standing registry starts reaching them.
 
 That is worth more per hour than finding a new listing, because it converts
-391 permanently unverifiable rows into rows that can be maintained.
+390 permanently unverifiable rows into rows that can be maintained.
 ```
