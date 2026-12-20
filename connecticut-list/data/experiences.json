@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T18:28:15.919Z",
-  "count": 479,
+  "generated": "2026-12-20T18:24:54.427Z",
+  "count": 480,
   "regions": [
     "Central CT",
     "Connecticut Shoreline",
@@ -1196,22 +1196,6 @@
       "slug": "branford-river-spa-couples-massage-experience"
     },
     {
-      "name": "Breakfast with Santa at the Marriott Hartford 2026",
-      "town": "Hartford",
-      "categories": [
-        "Festivals & Events"
-      ],
-      "officialWebsite": "https://www.eventbrite.com/e/breakfast-with-santa-at-the-marriott-hartford-downtown-tickets-2003428928857",
-      "address": "200 Columbus Boulevard, Hartford, CT 06103",
-      "notes": "Source: user-provided @grub.couple December events screenshot.",
-      "dateAdded": "2026-11-28",
-      "eventStart": "2026-12-13",
-      "ages": [
-        "All ages"
-      ],
-      "slug": "breakfast-with-santa-at-the-marriott-hartford-2026"
-    },
-    {
       "name": "Bridgeport Treetop Ropes & Zipline",
       "town": "Bridgeport",
       "audiences": [
@@ -2148,6 +2132,10 @@
       "name": "Connecticut Trolley Museum Winterfest & Tunnel of Lights",
       "town": "East Windsor",
       "region": "Hartford Area",
+      "categories": [
+        "Trains & Scenic Rides",
+        "Festivals & Events"
+      ],
       "audiences": [
         "Date Night"
       ],
@@ -2616,10 +2604,14 @@
     {
       "name": "Edgerton Park Gardens & Greenhouses",
       "town": "New Haven",
+      "categories": [
+        "Gardens & Arboretums"
+      ],
       "audiences": [
         "Date Night"
       ],
-      "officialWebsite": "https://www.newhavenct.gov/Home/Components/FacilityDirectory/FacilityDirectory/12/664",
+      "officialWebsite": "https://www.edgertonpark.org/contact-us.html",
+      "address": "75 Cliff Street, New Haven, CT",
       "dateAdded": "2026-08-21",
       "slug": "edgerton-park-gardens-and-greenhouses"
     },
@@ -3012,6 +3004,36 @@
       "slug": "fenwick-golf-course"
     },
     {
+      "name": "Festival of Silver Lights 2026–2027",
+      "town": "Meriden",
+      "region": "Central CT",
+      "categories": [
+        "Festivals & Events",
+        "Free / Low-Cost"
+      ],
+      "whyGo": "Free holiday displays at Hubbard Park through January 3. Walk or view from a vehicle; state tourism listing describes dusk-to-dawn lights.",
+      "officialWebsite": "https://ctvisit.com/events/city-meriden-festival-silver-lights",
+      "address": "999 West Main Street, Meriden, CT 06450",
+      "dateAdded": "2026-12-20",
+      "eventStart": "2026-11-25",
+      "eventEnd": "2027-01-03",
+      "slug": "festival-of-silver-lights-2026-2027"
+    },
+    {
+      "name": "First Night Hartford 2027",
+      "town": "Hartford",
+      "region": "Hartford Area",
+      "categories": [
+        "Festivals & Events",
+        "Museums & Culture"
+      ],
+      "whyGo": "Downtown New Year's Eve celebration starting 2 PM December 31 with music, arts activities and fireworks. All ages; check organizer for tickets and individual venues.",
+      "officialWebsite": "https://firstnighthartford.org/new-page-2",
+      "dateAdded": "2026-12-20",
+      "eventStart": "2026-12-31",
+      "slug": "first-night-hartford-2027"
+    },
+    {
       "name": "Floral Notes Farm Flower Arranging Class",
       "town": "Clinton",
       "audiences": [
@@ -3224,37 +3246,6 @@
       "address": "1301 Bronson Road, Fairfield, CT 06824",
       "dateAdded": "2026-08-21",
       "slug": "fresh-flower-bar-floral-design-class"
-    },
-    {
-      "name": "Garde Arts Center: The Nutcracker 2026",
-      "town": "New London",
-      "region": "Mystic & Southeastern CT",
-      "categories": [
-        "Theater & Movies",
-        "Festivals & Events"
-      ],
-      "whyGo": "Nautical-themed ballet set in historic New London, Dec 12 at 1:30 and 7 PM and Dec 13 at 1:30 PM; tickets $26–81 plus fees. Accessible orchestra seating, restrooms, elevators and listening devices; balcony/loge not wheelchair accessible. https://gardearts.org/accessibility/",
-      "officialWebsite": "https://gardearts.org/events/the-nutcracker/",
-      "dateAdded": "2026-11-29",
-      "eventStart": "2026-12-12",
-      "eventEnd": "2026-12-13",
-      "slug": "garde-arts-center-the-nutcracker-2026"
-    },
-    {
-      "name": "Garde Arts Center: Tig Notaro 2026",
-      "town": "New London",
-      "region": "Mystic & Southeastern CT",
-      "categories": [
-        "Theater & Movies",
-        "Festivals & Events"
-      ],
-      "bestTime": "Specific event/date",
-      "whyGo": "Live comedy on December 19 at 8 PM; tickets $44.50–$79.50 plus fees.",
-      "officialWebsite": "https://gardearts.org/events/tig-notaro/",
-      "address": "325 State Street, New London, CT",
-      "dateAdded": "2026-12-13",
-      "eventStart": "2026-12-19",
-      "slug": "garde-arts-center-tig-notaro-2026"
     },
     {
       "name": "Gay City State Park Linked Hiking Trails",
@@ -3471,6 +3462,22 @@
       "tryThis": "Take the ferry to the island and see how many different views of the shoreline and Sound you can capture before returning.",
       "dateAdded": "2026-09-17",
       "slug": "great-captain-island-ferry-day"
+    },
+    {
+      "name": "Great Trains Show 2026–2027",
+      "town": "Wilton",
+      "region": "Fairfield County",
+      "categories": [
+        "Museums & Culture",
+        "Festivals & Events"
+      ],
+      "whyGo": "Interactive model railway exhibition in historic buildings; $5 nonmember children, $10 nonmember adults; members free. Organizer ends January 17, not January 27 as state tourism listing suggests.",
+      "officialWebsite": "https://wiltonhistorical.org/events/event/great-trains-show-2026-2027/",
+      "address": "224 Danbury Road, Wilton, CT 06897",
+      "dateAdded": "2026-12-20",
+      "eventStart": "2026-11-27",
+      "eventEnd": "2027-01-17",
+      "slug": "great-trains-show-2026-2027"
     },
     {
       "name": "Greenwich Audubon Center Main Sanctuary",
@@ -4055,36 +4062,6 @@
       "slug": "institute-for-american-indian-studies-museum-indigenous-led-program"
     },
     {
-      "name": "Isham-Terry House Mid-Century Christmas 2026",
-      "town": "Hartford",
-      "region": "Hartford Area",
-      "experienceTypes": [
-        "Fall & Seasonal",
-        "Music & Events",
-        "Museum & Culture"
-      ],
-      "categories": [
-        "Museums & Culture",
-        "Festivals & Events",
-        "Date Night",
-        "Something Different"
-      ],
-      "audiences": [
-        "Family",
-        "Date Night",
-        "Individual Exploration"
-      ],
-      "bestTime": "Specific event/date",
-      "whyGo": "Seasonal historic-house event with a mid-century Christmas display, live music and optional guided tours.",
-      "officialWebsite": "https://ctlandmarks.org/event/mid-century-christmas-with-the-ishams-feat-selections-from-a-charlie-brown-christmas/",
-      "address": "211 High Street, Hartford, CT 06103",
-      "tryThis": "Visit the decorated house and enjoy the live seasonal music program.",
-      "notes": "December 13, 2026, 1–4 PM. Performance starts 2 PM; optional 1 PM and 3 PM house tours cost extra and require advance reservation. Event listing gives cost range Free–$25; do not imply all tickets free.",
-      "dateAdded": "2026-11-08",
-      "eventStart": "2026-12-13",
-      "slug": "isham-terry-house-mid-century-christmas-2026"
-    },
-    {
       "name": "IT Ropes Course",
       "town": "New Haven",
       "categories": [
@@ -4314,6 +4291,22 @@
         "New Preston"
       ],
       "slug": "lake-waramaug-state-park"
+    },
+    {
+      "name": "Lantern Lights: A Mystic Holiday 2026",
+      "town": "Mystic",
+      "region": "Mystic & Southeastern CT",
+      "categories": [
+        "Museums & Culture",
+        "Festivals & Events"
+      ],
+      "whyGo": "Holiday performances, caroling, carriage rides and light displays. Remaining dates Dec 20–23, 2–8:30 PM; timed tickets, check availability.",
+      "officialWebsite": "https://mysticseaport.org/lantern-lights/",
+      "address": "75 Greenmanville Avenue, Mystic, CT 06355",
+      "dateAdded": "2026-12-20",
+      "eventStart": "2026-12-03",
+      "eventEnd": "2026-12-23",
+      "slug": "lantern-lights-a-mystic-holiday-2026"
     },
     {
       "name": "Lapsley Orchard Fall Pick-Your-Own",
@@ -4720,6 +4713,21 @@
       "slug": "machimoodus-sunrise-state-parks-salmon-river"
     },
     {
+      "name": "Magic of Lights East Hartford 2026–2027",
+      "town": "East Hartford",
+      "region": "Hartford Area",
+      "categories": [
+        "Festivals & Events",
+        "Something Different"
+      ],
+      "whyGo": "Drive-through holiday light display at Pratt & Whitney Stadium. Dec 20–Jan 2, 5–10 PM; tickets per vehicle, not per person.",
+      "officialWebsite": "https://www.rentschlerfield.com/events/detail/magic-of-lights-2027",
+      "dateAdded": "2026-12-20",
+      "eventStart": "2026-11-27",
+      "eventEnd": "2027-01-02",
+      "slug": "magic-of-lights-east-hartford-2026-2027"
+    },
+    {
       "name": "MakerspaceCT Intro to Blacksmithing",
       "town": "Hartford",
       "region": "Hartford Area",
@@ -4903,6 +4911,19 @@
       "notes": "Trail spans Wolcott, Plymouth, Thomaston, Watertown, Morris, Litchfield, Warren and Cornwall. Multiple trailheads, no single street address. CFPA reports a 2025 Wolcott relocation; follow its interactive current trail map and advisories. Conditions and hunting-season precautions apply.",
       "dateAdded": "2026-11-08",
       "slug": "mattatuck-trail-waterfalls-reservoirs-and-ridge-hikes"
+    },
+    {
+      "name": "Menunkatuck Trail",
+      "town": "Guilford",
+      "region": "Connecticut Shoreline",
+      "categories": [
+        "Longer Hikes",
+        "Scenic Views"
+      ],
+      "whyGo": "16.7-mile hiking trail linking inland preserves and the shoreline; includes road sections. Follow current relocation signage and check winter conditions.",
+      "officialWebsite": "https://ctwoodlands.org/trails/menunkatuck-trail/",
+      "dateAdded": "2026-12-20",
+      "slug": "menunkatuck-trail"
     },
     {
       "name": "Merle's Record Rack",
@@ -5721,6 +5742,19 @@
       "slug": "nipmuck-trail-mansfield-to-bigelow-hollow-sections"
     },
     {
+      "name": "No Other Book Like This",
+      "town": "Mystic",
+      "region": "Mystic & Southeastern CT",
+      "categories": [
+        "Bookstores"
+      ],
+      "whyGo": "Independent bookshop across from Mystic train station. Free parking in designated spaces; check holiday closings.",
+      "officialWebsite": "https://nootherbooklikethis.com/",
+      "address": "3 Roosevelt Avenue, Mystic, CT 06355",
+      "dateAdded": "2026-12-20",
+      "slug": "no-other-book-like-this"
+    },
+    {
       "name": "Nod Hill Brewery Biergarten & Pollinator Meadow",
       "town": "Ridgefield",
       "audiences": [
@@ -5814,32 +5848,6 @@
       "slug": "onera-foundation-america-abroad-art-architecture"
     },
     {
-      "name": "Osborne Homestead Connecticut State Symbols Holiday Tours 2026",
-      "town": "Derby",
-      "region": "New Haven Area",
-      "categories": [
-        "Museums & Culture",
-        "Festivals & Events",
-        "Free / Low-Cost",
-        "Something Different"
-      ],
-      "audiences": [
-        "Family",
-        "Date Night",
-        "Individual Exploration"
-      ],
-      "bestTime": "Specific event/date",
-      "whyGo": "Free seasonal tours of Osborne Homestead Museum decorated with Connecticut state symbols. The official CT State Parks event lists Thursday–Sunday touring November 27–December 19, 2026.",
-      "officialWebsite": "https://ctparks.com/events/connecticut-state-symbols-holiday",
-      "address": "500 Hawthorne Avenue, Derby, CT 06418",
-      "tryThis": "Find three Connecticut symbols represented in the holiday rooms.",
-      "notes": "Free admission; donations accepted. Hours: Thu–Sun 10 AM–4 PM. Friday twilight tours Dec 4/11/18 from 4–7 PM. Accessibility for this specific tour was not confirmed by the event page.",
-      "dateAdded": "2026-11-22",
-      "eventStart": "2026-11-27",
-      "eventEnd": "2026-12-19",
-      "slug": "osborne-homestead-connecticut-state-symbols-holiday-tours-2026"
-    },
-    {
       "name": "Osborne Homestead Museum",
       "town": "Derby",
       "region": "New Haven Area",
@@ -5909,6 +5917,22 @@
       "tryThis": "Take a guided theater tour or attend a show and look for one architectural detail you would not expect in a 1920s theater.",
       "dateAdded": "2026-09-17",
       "slug": "palace-theater-waterbury"
+    },
+    {
+      "name": "Palace Theater: Water for Elephants 2027",
+      "town": "Waterbury",
+      "region": "New Haven Area",
+      "categories": [
+        "Theater & Movies",
+        "Festivals & Events"
+      ],
+      "whyGo": "Broadway musical January 8 at 8 PM and January 9 at 2 and 8 PM. Open captioning January 9 at 2 PM; assistive listening available. Ticket prices vary; check box office.",
+      "officialWebsite": "https://www.palacetheaterct.org/shows-and-events/main-stage/water-for-elephants",
+      "address": "100 East Main Street, Waterbury, CT 06702",
+      "dateAdded": "2026-12-20",
+      "eventStart": "2027-01-08",
+      "eventEnd": "2027-01-09",
+      "slug": "palace-theater-water-for-elephants-2027"
     },
     {
       "name": "Palmer-Warner House Pipes & Cider Festival",
@@ -7275,23 +7299,6 @@
       "slug": "stony-creek-museum-village-history-stop"
     },
     {
-      "name": "Storytime Trolley with Santa 2026",
-      "town": "East Windsor",
-      "region": "Hartford Area",
-      "categories": [
-        "Trains & Scenic Rides",
-        "Festivals & Events"
-      ],
-      "bestTime": "Specific event/date",
-      "whyGo": "Decorated vintage trolley and Santa storytime on December 12 and 19.",
-      "officialWebsite": "https://www.ct-trolley.org/",
-      "address": "58 North Road, East Windsor, CT 06088",
-      "dateAdded": "2026-12-06",
-      "eventStart": "2026-12-12",
-      "eventEnd": "2026-12-19",
-      "slug": "storytime-trolley-with-santa-2026"
-    },
-    {
       "name": "Stowe Center for Literary Activism",
       "town": "Hartford",
       "audiences": [
@@ -8024,31 +8031,6 @@
       "address": "196-200 Yantic Street, Norwich, CT",
       "dateAdded": "2026-08-26",
       "slug": "uncas-leap-heritage-park-and-yantic-falls"
-    },
-    {
-      "name": "Valley Shakespeare Festival: A Christmas Carol at Kellogg Estate 2026",
-      "town": "Derby",
-      "region": "New Haven Area",
-      "categories": [
-        "Theater & Movies",
-        "Festivals & Events",
-        "Free / Low-Cost"
-      ],
-      "audiences": [
-        "Family",
-        "Date Night",
-        "Group Activities"
-      ],
-      "bestTime": "Specific event/date",
-      "whyGo": "Free 90-minute one-person staging of A Christmas Carol at the Kellogg Estate, with three scheduled performances and the adjacent decorated Osborne Homestead Museum.",
-      "officialWebsite": "https://ctparks.com/events/christmas-carol-2026",
-      "address": "500 Hawthorne Avenue, Derby, CT 06418",
-      "tryThis": "Attend a live one-person performance and compare it with the story you know.",
-      "notes": "Performances December 11 at 7 PM, December 12 at 4:30 PM, and December 13 at 1 PM. Free admission, registration open on official state event page. Venue accessibility for this performance not stated.",
-      "dateAdded": "2026-11-22",
-      "eventStart": "2026-12-11",
-      "eventEnd": "2026-12-13",
-      "slug": "valley-shakespeare-festival-a-christmas-carol-at-kellogg-estate-2026"
     },
     {
       "name": "Village Center for the Arts Dirty Date Night Pottery",
