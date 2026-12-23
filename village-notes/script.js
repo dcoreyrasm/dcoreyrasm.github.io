@@ -245,7 +245,7 @@
     ['Day Programs & Community', ['Adult Day Program',
       'Senior Center / Congregate Meals & Social Programs','Meal Delivery','Elder Transportation']],
     ['Health & End of Life', ['Hospice / Palliative Care','Grief/Bereavement Support']],
-    ['Caregiver Support', ['Caregiver Support Group','Geriatric Care Manager']],
+    ['Caregiver Support', ['Caregiver Support Group','Area Agency on Aging','Geriatric Care Manager']],
     ['Benefits, Legal & Money', ['Elder Law / Financial Planning','Veterans Benefits Counseling']],
 
     // Pet Care & Resources. Grouped the way an owner's problem arrives: who
