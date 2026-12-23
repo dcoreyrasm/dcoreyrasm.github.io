@@ -56,7 +56,7 @@
         <p style="font-size:1rem;color:rgba(255,255,255,.8);max-width:640px;line-height:1.75;margin-bottom:2.5rem;">Village Notes is my free, searchable directory of care resources across Connecticut. It is still a Darice Corey, LLC project. It moved to its own address, villagenotes.org, so families and caregivers can find it and get around it more easily.</p>
         <div class="hero-ctas">
           <a href="https://villagenotes.org/" class="btn-primary" onclick="if(typeof gtag==='function'){gtag('event','outbound_click',{destination:'villagenotes.org',location:'village-notes-project-page'});}">Go to villagenotes.org</a>
-          <a href="https://villagenotes.org/updates/" class="btn-ghost" style="color:#fff;border-color:rgba(255,255,255,.6);">Get Village Notes updates</a>
+          <a href="#signup" class="btn-ghost" style="color:#fff;border-color:rgba(255,255,255,.6);">Get Village Notes updates</a>
         </div>
       </div>
     </div>
@@ -111,6 +111,15 @@
           <li style="border:1px solid var(--line);border-top:4px solid var(--pop-teal);border-radius:10px;padding:1.25rem;"><a href="https://villagenotes.org/updates/" style="font-weight:600;color:var(--cream);">Get Updates</a><p style="margin:.4rem 0 0;color:var(--muted);font-size:.92rem;">Free emails about new resources and important dates.</p></li>
         </ul>
         <p style="margin-top:1.75rem;color:var(--muted);">Follow Village Notes on <a href="https://www.instagram.com/villagenotesct/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (opens in new tab)" style="color:var(--coral);">Instagram</a> and <a href="https://www.threads.com/@villagenotesct" target="_blank" rel="noopener noreferrer" aria-label="Threads (opens in new tab)" style="color:var(--coral);">Threads</a>.</p>
+      </div>
+    </section>
+
+    <section id="signup" aria-labelledby="signup-heading" style="background:var(--bg2);">
+      <div class="container">
+        <p class="section-label">Stay in the Loop</p>
+        <h2 class="section-heading" id="signup-heading">Get Village Notes updates.</h2>
+        <p class="section-sub">Every other Thursday, I'll email you new Connecticut care resources and dates coming up, like registration openings and open houses.</p>
+        {% include list-signup.html key="vnp" primary="village-notes" button="Send Me Updates" %}
       </div>
     </section>
 
