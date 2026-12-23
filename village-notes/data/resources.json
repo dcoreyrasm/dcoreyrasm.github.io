@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T06:07:54.036Z",
+  "generated": "2026-12-23T15:53:40.620Z",
   "source": {
     "base": "appxUByKs5ULrDZQp",
     "table": "tbltzLo6IdBIfjkL7",
@@ -20,6 +20,7 @@
     "Adult Day Program",
     "Afterschool Enrichment",
     "Apprenticeship",
+    "Area Agency on Aging",
     "Arts Camp",
     "Assisted Living",
     "Backup/Emergency Care",
@@ -33942,7 +33943,7 @@
       "id": "recC3CKf8Omr2QIhJ",
       "name": "Southwestern Connecticut Agency on Aging",
       "track": "Elder Care",
-      "category": "Geriatric Care Manager",
+      "category": "Area Agency on Aging",
       "specificType": "Aging Answers, Medicare and Medicaid navigation, benefits help, home-care options, and caregiver support",
       "town": "Bridgeport",
       "address": "1000 Lafayette Boulevard, 9th Floor, Bridgeport, CT 06604",
