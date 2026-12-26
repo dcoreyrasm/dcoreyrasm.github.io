@@ -1,4 +1,4 @@
-# Videos on /nova-tech-history/. Episodes are in story order.
+# Videos on /reecys-tech-history/ (Reecy's Tech History, called Nova Tech History until 2026-12-21). Episodes are in story order.
 # Add an episode or Short here only after it is public on YouTube.
 # The "Watch in order" player follows the YouTube playlist by itself.
 playlist: PLMkQN3vd3QFg
@@ -9,21 +9,21 @@ episodes:
     length: "3 minutes"
     duration: PT2M56S
     uploaded: "2026-12-12T02:17:59-08:00"
-    summary: "On September 9, 1947, a team working on the Harvard Mark II found a moth stuck in a relay and taped it into their logbook. Nova goes back to see what really happened, and why the joke on that page tells us the word \"bug\" was already around."
+    summary: "On September 9, 1947, a team working on the Harvard Mark II found a moth stuck in a relay and taped it into their logbook. Reecy goes back to see what really happened, and why the joke on that page tells us the word \"bug\" was already around."
   - number: 2
     id: B3DXLRTLWFI
     title: "They Weren't Models: The Women Who Programmed ENIAC"
     length: "6 minutes"
     duration: PT5M46S
     uploaded: "2026-12-18T17:32:50-08:00"
-    summary: "In 1946, the press photos of ENIAC named the men, and some people later assumed the women were models. They were the programmers. Nova meets the six women who learned ENIAC from diagrams and were left out of the celebration."
+    summary: "In 1946, the press photos of ENIAC named the men, and some people later assumed the women were models. They were the programmers. Reecy meets the six women who learned ENIAC from diagrams and were left out of the celebration."
   - number: 3
     id: WnJyFuO3XqI
     title: "Ten Names: What Really Happened to the West Computers"
     length: "5 minutes"
     duration: PT4M57S
     uploaded: "2026-12-18T18:29:00-08:00"
-    summary: "On May 5, 1958, a one-page memo closed the West Area Computers Unit, the office of Black women mathematicians at the Langley laboratory in Virginia. It listed ten women by name. Nova compares the movie version with the memo itself."
+    summary: "On May 5, 1958, a one-page memo closed the West Area Computers Unit, the office of Black women mathematicians at the Langley laboratory in Virginia. It listed ten women by name. Reecy compares the movie version with the memo itself."
 shorts:
   - id: iZwCeTWzSW4
     title: "What Relay 70 Teaches Every Programmer"
