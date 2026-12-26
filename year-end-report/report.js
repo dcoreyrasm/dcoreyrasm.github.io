@@ -55,42 +55,42 @@
     'quote':'<path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/>'
   };
 
-  /* ---------------- DATA (mirrors the live report; internal staff names removed) ---------------- */
+  /* ---------------- DATA ---------------- */
   const navItems = [
     ['overview','Overview'],['strategy-projects','Strategy & Projects'],['ai-ecosystem','AI Ecosystem'],
-    ['community-engagement','Community & Engagement'],['impact','Impact Stories'],['leadership-growth','Leadership & Growth'],['future','Future']
+    ['community-engagement','Community & Engagement'],['impact','Impact Stories'],['leadership-growth','Leadership & Growth'],['future','What Comes Next']
   ];
 
   const yearJourney = [
-    {date:"Q3 2024",title:"Role Assumption",desc:"Stepped into the Stretch Director role and began a broad listening tour with 48 stakeholders.",icon:"user-plus"},
+    {date:"Q3 2024",title:"Role Assumption",desc:"Stepped into the stretch role and began a listening tour with colleagues across campus.",icon:"user-plus"},
     {date:"Oct 2024",title:"IT Showcase Launch",desc:"Hosted the first cross-unit IT Showcase with OISS and SOM to strengthen collaboration and visibility.",icon:"share-2"},
-    {date:"Nov 2024",title:"OneDrive Migration",desc:"Completed the full transition from Box to OneDrive for Yale College staff.",icon:"database"},
+    {date:"Nov 2024",title:"OneDrive Migration",desc:"Helped Yale College staff move from Box to OneDrive.",icon:"database"},
     {date:"Jan 2025",title:"AI CoP Engagement",desc:"Joined the AI Community of Practice and made intentional connections and contributions that strengthened cross-unit learning, encouraged responsible use, and helped staff feel more confident exploring new tools.",icon:"cpu"},
-    {date:"Mar 2025",title:"Next Leaders Fellowship Completion",desc:"Wrapped up the EDUCAUSE Next Leaders Fellowship and applied the learning directly to cross-unit leadership work.",icon:"award"},
-    {date:"Mar 2025",title:"Slate Integration",desc:"Unified first-year onboarding data flow across five systems.",icon:"workflow"},
+    {date:"Mar 2025",title:"Next Leaders Fellowship Completion",desc:"Completed the Next Leaders Fellowship, applied the learning to cross-unit leadership work, and stay involved as an active alumni.",icon:"award"},
+    {date:"Mar 2025",title:"Slate Integration",desc:"Brought more of first-year onboarding together in one place.",icon:"workflow"},
     {date:"May 2025",title:"Digital Signage",desc:"Standardized the Appspace rollout for all 14 Residential Colleges and prepared content workflows for fall.",icon:"monitor"},
-    {date:"Jun 2025",title:"Doctoral Program Start",desc:"Began my Executive Doctorate in Business Administration, connecting research with IT strategy and equity-focused work at Yale.",icon:"graduation-cap"},
-    {date:"Sep 2025",title:"Cultural Centers",desc:"Delivered a classroom conversion proposal and moved it forward for Provost review.",icon:"landmark"},
-    {date:"Dec 2025",title:"MOR Program Completion",desc:"Completed the MOR program and incorporated those leadership tools into ongoing collaboration across Yale College IT, FAS-SEAS IT, and ITS.",icon:"user-check"}
+    {date:"Jul 2025",title:"Doctoral Program Start",desc:"Began my Executive Doctorate of Business Administration at the Fairfield University Charles F. Dolan School of Business, connecting research with practice.",icon:"graduation-cap"},
+    {date:"Sep 2025",title:"Cultural Centers",desc:"Worked with campus partners on how technology can support teaching and learning in cultural center spaces.",icon:"landmark"},
+    {date:"Dec 2025",title:"MOR Program Completion",desc:"Completed the MOR program and brought those leadership tools into my work with IT colleagues across Yale.",icon:"user-check"}
   ];
 
   const engagementData = [
-    {title:"Cross-Unit IT Forums",icon:"share-2",stats:"5 Forums | 50+ Attendees",detail:"Convened monthly 'IT Showcase & Share' sessions with OISS, SOM, and ITS. Sparked collaborative pilots like the new digital forms tool."},
-    {title:"Student Mentorship & Advising",icon:"heart",stats:"12+ Students Mentored",detail:"First-Year Academic Adviser, Pierson Fellow, and mentor to New Haven Promise interns. Provided holistic support and career guidance."},
-    {title:"Senior Leadership 1:1s",icon:"users",stats:"48 Meetings",detail:"Monthly syncs with 4 senior leaders across the College and central IT. Ensured continuous alignment on strategic priorities like AI support."},
-    {title:"IT Leadership Council (ITLC)",icon:"layers",stats:"12 Meetings | 3 Town Halls",detail:"Regular participant in monthly ITLC meetings. Co-presented AI roadmap progress at Town Halls to ~250 attendees."},
-    {title:"Project Working Groups",icon:"briefcase",stats:"40+ Planning Meetings",detail:"Led 8+ working groups (Box, Digital Signage, Slate). Delivered 100% OneDrive migration and unified First-Year onboarding."},
-    {title:"AI Workshops & Drop-Ins",icon:"cpu",stats:"100+ Attendees | 5 Sessions",detail:"Organized 3 training sessions and 2 drop-ins. Generated 25+ AI use cases fed into ITS planning. 90% confidence boost reported."}
+    {title:"Cross-Unit IT Forums",icon:"share-2",stats:"5 Forums | 50+ Attendees",detail:"Started the IT Showcase & Share forum, where IT teams from across Yale share what they are working on and learn from each other."},
+    {title:"Student Mentorship & Advising",icon:"heart",stats:"12+ Students Mentored",detail:"First-Year Academic Adviser, Pierson Fellow, and mentor to New Haven Promise interns. Provided support and career guidance."},
+    {title:"Leadership Partnerships",icon:"users",stats:"Ongoing Conversations",detail:"Met regularly with campus and IT leaders to keep our work connected to shared priorities, including AI support."},
+    {title:"IT Leadership Community",icon:"layers",stats:"University-Wide",detail:"Took part in university IT leadership discussions and helped share how AI support is growing."},
+    {title:"Project Working Groups",icon:"briefcase",stats:"Cross-Campus Teams",detail:"Worked with teams on file storage, digital signage, and first-year onboarding."},
+    {title:"AI Workshops & Drop-Ins",icon:"cpu",stats:"100+ Attendees | 5 Sessions",detail:"Organized training and drop-in sessions that surfaced more than twenty-five practical uses for AI. More than 90% of participants reported greater confidence."}
   ];
 
   const projects = [
-    {category:"Space & Culture",title:"Cultural Center Classroom Conversion",impact:"Inclusive Learning",metrics:["3 Centers Evaluated","Pending Approval","Spring 2026 Target"],description:"Led cross-dept initiative to propose repurposing spaces in AFAM, NACC, and AACC as classrooms. Completed evaluation and seeking Provost approval for technology/furniture refresh to align academic mission with cultural hubs."},
-    {category:"Talent / Web",title:"Student-Led YaleSites Migration",impact:"Workforce Dev",metrics:["20+ sites migrated","4 student devs mentored","2 interns hired"],description:"Delegated migration to New Haven Promise interns and student developers. Provided mentorship to build a pipeline of IT talent while modernizing infrastructure."},
-    {category:"Integration",title:"First-Year Onboarding (Slate)",impact:"Automation",metrics:["5 systems integrated","100% housing feed automation","3 workflows automated"],description:"Transitioned onboarding workflows into Slate, integrating data from Admissions, SIS, Housing, and Yale Health."},
-    {category:"Platform",title:"Yale College IT SharePoint Hub",impact:"Self-Service",metrics:["100% staff onboarded","40+ resources published","3 shared workflows"],description:"Built a centralized intranet for staff resources, workflows, and documentation, serving as the internal knowledge base."},
-    {category:"AI Innovation",title:"Smart Routing AI Assistant",impact:"Efficiency",metrics:["30% instant resolution","1 prototype launched","2 ITS teams engaged"],description:"Developed a Gemini-powered bot to triage support requests. Yale College is acting as an incubator for this enterprise solution."},
-    {category:"Operations",title:"Digital Signage Upgrade",impact:"Standardization",metrics:["50% rollout completed","14 Residential Colleges","1 centralized channel"],description:"Migrated residential colleges to Appspace platform with standardized Canva templates."},
-    {category:"Adoption",title:"Collaboration Tools Campaign",impact:"Adoption",metrics:["20% increase in Teams","15% reduction in file issues","5 tip sheets"],description:"Boosted adoption of Teams and OneDrive through targeted 'Tips & Tricks' campaigns."}
+    {category:"Space & Culture",title:"Cultural Center Technology Planning",impact:"Inclusive Learning",metrics:["Cross-Campus Partnership","Teaching & Learning"],description:"Worked with campus partners to look at how technology can help cultural center spaces support teaching, learning, and community."},
+    {category:"Talent / Web",title:"Student-Led YaleSites Migration",impact:"Workforce Development",metrics:["20+ sites migrated","4 student developers mentored"],description:"Delegated website migration work to student developers and New Haven Promise interns, and mentored them as they built real experience on live projects."},
+    {category:"Integration",title:"First-Year Onboarding (Slate)",impact:"Simpler Onboarding",metrics:["Built on an existing platform","Fewer manual steps"],description:"Moved onboarding steps into Slate, a platform the university already had, so new students have fewer places to go."},
+    {category:"Platform",title:"Yale College IT SharePoint Hub",impact:"Self-Service",metrics:["40+ resources published","One place for staff"],description:"Built a central place for staff to find IT resources, workflows, and how-to guides."},
+    {category:"AI Innovation",title:"Smart Routing AI Assistant",impact:"Learning by Prototyping",metrics:["1 prototype"],description:"Built a prototype to explore how AI could help send support requests to the right team. It informed conversations about improving service and was not put into use."},
+    {category:"Operations",title:"Digital Signage Upgrade",impact:"Standardization",metrics:["14 Residential Colleges","1 shared platform"],description:"Led the move to Appspace across the residential colleges, with shared templates that keep messages consistent."},
+    {category:"Adoption",title:"Collaboration Tools Campaign",impact:"Adoption",metrics:["5 tip sheets","Teams & OneDrive"],description:"Helped staff get comfortable with Teams and OneDrive through short, practical tips."}
   ];
 
   const techStack = [
@@ -102,31 +102,31 @@
 
   const roleImpacts = [
     {id:1,role:"Student",icon:"graduation-cap",impacts:[
-      {label:"Unified Onboarding Portal",project:"First-Year Onboarding (Slate)"},
-      {label:"Mentored 12+ Students",project:"Student IT Associates"},
+      {label:"Simpler Onboarding",project:"First-Year Onboarding (Slate)"},
+      {label:"Mentored 12+ Students",project:"Student Mentorship"},
       {label:"Xplore App Prototype",project:"Student Developers"}]},
     {id:2,role:"Faculty",icon:"book-open",impacts:[
-      {label:"AI Grading Assistants",project:"AI Workshops & Copilot Training"},
-      {label:"Advisory Committee Voice",project:"Yale College IT Advisory"},
-      {label:"Enhanced Classroom Tech",project:"Cultural Center Classroom Conversion"}]},
+      {label:"Hands-On AI Learning",project:"AI Workshops & Copilot Training"},
+      {label:"A Voice in Technology Planning",project:"Yale College IT Advisory"},
+      {label:"Technology for Teaching",project:"Cultural Center Technology Planning"}]},
     {id:3,role:"Staff",icon:"briefcase",impacts:[
       {label:"Automated Workflows",project:"First-Year Onboarding (Slate)"},
-      {label:"AI Community of Practice",project:"AI CoP Kickoff"},
+      {label:"AI Community of Practice",project:"Contributor & Co-Organizer"},
       {label:"SharePoint Knowledge Base",project:"Yale College IT SharePoint Hub"}]}
   ];
 
   const timelineEvents = [
-    {q:"Q4 2025",title:"BSC02 Rollout",desc:"Implementing AI support framework."},
-    {q:"Jan 2026",title:"Cultural Classrooms",desc:"Target implementation start (pending approval)."},
-    {q:"2026",title:"First-Year Portal",desc:"Full launch of unified student hub."},
-    {q:"2027",title:"ServiceNow Pilot",desc:"Unifying helpdesk ticketing."},
-    {q:"Next",title:"AI Archive Search",desc:"Natural language search for LUX collections."}
+    {q:"1",title:"AI Support",desc:"Keep growing training and practical guidance."},
+    {q:"2",title:"Onboarding",desc:"Keep making the first year simpler for students."},
+    {q:"3",title:"Student Talent",desc:"Give students real projects and good mentoring."},
+    {q:"4",title:"Partnerships",desc:"Keep sharing what works across IT teams."},
+    {q:"5",title:"Digital Archive",desc:"Explore easier ways to search photos and episodes."}
   ];
 
   const aiCycle = [
-    {stage:"Research (DBA)",icon:"graduation-cap",description:"Executive DBA research on 'Equity-Minded AI Adoption' establishes the theoretical framework.",output:"Evidence-based Playbooks"},
-    {stage:"Strategy (Governance)",icon:"layers",description:"Balanced Scorecard (BSC02) aligns research with University policy and security guardrails.",output:"AI Support Roadmap"},
-    {stage:"Practice (Community)",icon:"users",description:"Lunch & Learns and Workshops test the strategy in the real world with staff.",output:"Adoption Data"},
+    {stage:"Research (DBA)",icon:"graduation-cap",description:"Executive DBA research on AI governance in higher education shapes how I think about the work.",output:"Evidence-Based Guidance"},
+    {stage:"Strategy (Governance)",icon:"layers",description:"Planning connects AI use with university policy and security guidance.",output:"A Clear Support Model"},
+    {stage:"Practice (Community)",icon:"users",description:"Lunch & Learns and Workshops test the strategy in the real world with staff.",output:"Practical Experience"},
     {stage:"Validation (Feedback)",icon:"refresh-cw",description:"Community feedback informs new research questions, restarting the cycle.",output:"Continuous Improvement"}
   ];
 
@@ -164,8 +164,8 @@
   ];
 
   const credentials = [
-    {title:"MOR Leaders Program",issuer:"MOR Associates",date:"Nov 2025",skills:"Strategic Leadership, Change Management, Cross-Team Collaboration"},
-    {title:"Next Leaders Fellowship",issuer:"EDUCAUSE",date:"Mar 2025",skills:"Executive IT Leadership, DEI Management, Strategic Planning"},
+    {title:"MOR Leaders Program",issuer:"MOR Associates",date:"Dec 2025",skills:"Strategic Leadership, Change Management, Cross-Team Collaboration"},
+    {title:"Next Leaders Fellowship",issuer:"Next Leaders Fellowship",date:"Mar 2025",skills:"Executive IT Leadership, Inclusive Leadership, Strategic Planning"},
     {title:"Agent Explorer (Copilot)",issuer:"Founderz Business School / Microsoft",date:"Nov 26, 2025",skills:"AI Agents, Microsoft Copilot Integration, Prompt Engineering"},
     {title:"AI Skills 4 Women",issuer:"Founderz Business School",date:"Nov 26, 2025",skills:"Applied Machine Learning, Data Analysis, AI Ethics"},
     {title:"Dashboard in a Day",issuer:"Microsoft",date:"Jul 1, 2025",skills:"Power BI, Data Modeling, DAX, Visualization Best Practices"}
@@ -182,31 +182,30 @@
 
   const mentorshipFlow = {
     received:[
-      {focus:"Organizational Design"},
-      {focus:"Cross-Unit Dynamics"},
-      {focus:"Balanced Scorecard Strategy"},
-      {focus:"FAS-SEAS Alignment"}
+      {focus:"Strategic Alignment"},
+      {focus:"Leading Through Change"},
+      {focus:"Clear Communication"},
+      {focus:"Supporting a Team"}
     ],
     given:[
-      {group:"Yale ITS Mentorship",detail:"Coached Junior IT Manager (6 Sessions)"},
-      {group:"New Haven Promise",detail:"Career pathways presentations for young women"},
-      {group:"Student Developers",detail:"Mentored 4 students; 2 hired as interns"},
-      {group:"Staff AI CoP",detail:"Leading 100+ member community of practice"}
+      {group:"Yale IT Mentorship Program",detail:"Mentored IT colleagues"},
+      {group:"New Haven Promise",detail:"Talked with scholars about careers in technology"},
+      {group:"Student Developers",detail:"Mentored 4 students on live projects"},
+      {group:"AI Community of Practice",detail:"Contributor and co-organizer, 100+ members"}
     ]
   };
 
-  const testimonials = [
-    {text:"I would love to continue working as a student photographer when I come back... I am grateful for the opportunity.",author:"Student Photographer",context:"Year-End Feedback"},
-    {text:"This was one of the most helpful conversations this year. Please continue these!",author:"Staff Member",context:"AI Drop-In Feedback"},
-    {text:"Working on Xplore was the highlight of my year, applying classroom knowledge to a real project.",author:"Student Developer",context:"Project Debrief"},
-    {text:"Appreciate having an IT person who speaks our language.",author:"Head of College",context:"Strategic Planning"}
+  const themes = [
+    {title:"Students valued real work",text:"Student photographers and developers got to use what they were learning on real projects, and some wanted to keep going."},
+    {title:"Staff wanted more time to practice",text:"Staff found the AI drop-in sessions useful and asked for more of them."},
+    {title:"Plain language matters",text:"People appreciate it when IT explains things clearly and starts with what they need."}
   ];
 
   const transformations = [
-    {area:"Digital Signage",before:"14 Separate Local Solutions",after:"1 Unified Appspace Platform",impact:"Consistent messaging across all Residential Colleges."},
-    {area:"Support Pathways",before:"Unclear Roles for Cultural Centers",after:"Clear Division & Communication",impact:"Reduced frustration and improved response times."},
-    {area:"First-Year Onboarding",before:"Fragmented Manual Data Entry",after:"Slate Integration & Automation",impact:"Seamless data flow for ~1,600 incoming students."},
-    {area:"Storage",before:"Legacy Box Storage",after:"100% OneDrive Migration",impact:"Modern, integrated collaboration environment."}
+    {area:"Digital Signage",before:"Separate tools",after:"One shared platform",impact:"Consistent messages across the residential colleges."},
+    {area:"Support Pathways",before:"Several places to ask",after:"Clearer paths to help",impact:"People can find the right team more easily."},
+    {area:"First-Year Onboarding",before:"More manual steps",after:"More steps in one place",impact:"A simpler start for about 1,600 incoming students."},
+    {area:"Storage",before:"Box",after:"OneDrive",impact:"Files and collaboration tools work together."}
   ];
 
   const aiDecisionFramework = [
@@ -217,17 +216,17 @@
   ];
 
   const strategyWeb = [
-    {id:"ai",goal:"AI Innovation",icon:"cpu",relatedProjects:["Smart Routing AI Bot","Copilot Workshops","Prompt Library","ASCEND Networking"],partners:["ITS","Microsoft","Poorvu Center","HBCU Researchers"],outcome:"92% Staff Confidence Boost"},
-    {id:"ops",goal:"Operational Excellence",icon:"refresh-cw",relatedProjects:["First-Year Onboarding (Slate)","Box to OneDrive","Digital Signage"],partners:["Admissions","Housing","Facilities"],outcome:"100% Migration Success"},
-    {id:"culture",goal:"Collaborative Culture",icon:"users",relatedProjects:["IT Showcase & Share","Advisory Committee","OneIT Conference","Cultural Center Classrooms"],partners:["OISS","SOM","Architecture","Cultural Centers"],outcome:"Silo-busting 'OneIT' Model"}
+    {id:"ai",goal:"AI Innovation",icon:"cpu",relatedProjects:["Smart Routing AI Prototype","Copilot Workshops","Prompt Library","ASCEND Networking"],partners:["ITS","Microsoft","Poorvu Center","HBCU Researchers"],outcome:"90%+ Reported Greater Confidence"},
+    {id:"ops",goal:"Operational Excellence",icon:"refresh-cw",relatedProjects:["First-Year Onboarding (Slate)","Box to OneDrive","Digital Signage"],partners:["Campus Offices","Residential Colleges","ITS"],outcome:"Fewer Steps, Shared Tools"},
+    {id:"culture",goal:"Collaborative Culture",icon:"users",relatedProjects:["IT Showcase & Share","Advisory Committee","OneIT Conference","Cultural Center Technology Planning"],partners:["OISS","SOM","Architecture","Cultural Centers"],outcome:"Stronger Cross-Unit Partnerships"}
   ];
 
   const futureReasons = [
-    {title:"Sustained Alignment with University Strategy",desc:"Directly supporting the 'Community Inclusion and Excellence' university initiative by modernizing Cultural Centers. Ensuring Yale College IT remains coupled with the central 'Enabling AI' roadmap.",connection:"University: Community Inclusion | IT: Enabling AI"},
-    {title:"Momentum on Strategic Initiatives",desc:"Critical projects like AI Support structures and the ServiceNow pilot are in mid-flight. Dedicated leadership ensures they land successfully, supporting the 'Foundational' IT pillar.",connection:"IT Pillar: Foundational (Service Delivery)"},
-    {title:"Nurturing Critical Relationships",desc:"The trust recently built with Deans, Faculty, and Cultural Centers requires consistent engagement to maintain. This human layer bridges central governance with local 'Administrative Data' needs.",connection:"IT Pillar: Administrative Data at Yale"},
-    {title:"Continuous Innovation Funnel",desc:"The 'Showcase & Share' and Advisory groups have created a pipeline of ideas that needs active management. This directly validates and scales the 'Enabling AI' central initiative.",connection:"IT Pillar: Enabling AI (ask.yale.edu)"},
-    {title:"Long-Term Cultural Change",desc:"Moving from siloed operations to a 'OneIT' mindset is a multi-year cultural shift. This supports the 'Flexible Computing' goal of standardizing management across constituent groups.",connection:"IT Pillar: Foundational (Flexible Computing)"}
+    {title:"Start With People",desc:"Listening first helped me choose the work that mattered most to students, faculty, and staff.",connection:"Listening"},
+    {title:"Use What We Already Have",desc:"Several of the best improvements came from getting more out of platforms the university already had.",connection:"Good Stewardship"},
+    {title:"Build Trust Early",desc:"Projects moved faster when partners were part of the conversation from the start.",connection:"Partnership"},
+    {title:"Make Room to Try Things",desc:"Prototypes and drop-in sessions let people learn before anyone had to commit to a tool.",connection:"Learning"},
+    {title:"Share the Work",desc:"Giving students and colleagues real responsibility helped them grow and helped the projects succeed.",connection:"Mentorship"}
   ];
 
   const lunchLearnCurriculum = ["Prompt Engineering Basics","Data Analysis with Copilot","Meeting Summarization","Email & Comm Drafting","Safe AI Usage Guidelines","Document Transformation","Brainstorming Partners","Technical Troubleshooting","Presentation Building","Workflow Automation"];
@@ -235,23 +234,17 @@
   const archivingInitiative = [
     {title:"Student Photography Program",icon:"camera",metrics:"15,000+ Images | 10 Students",details:"Hired 10 student photographers and developed a Power Automate Kanban system for self-assignment. Covered high-profile events like the OneIT Annual Conference and events led by the Dean of Yale College."},
     {title:"LUX & Aviary Integration",icon:"archive",metrics:"60k+ Legacy Images | 35+ Podcast Episodes",details:"Partnering with the University Archivist to preserve content via Aviary, making it accessible through Yale's LUX Collections."},
-    {title:"AI Natural Language Search",icon:"search",metrics:"Next Level",details:"Developing AI-powered search to allow natural language queries like 'Show me fall orientation photos' across the archive."}
+    {title:"AI Natural Language Search",icon:"search",metrics:"Exploring",details:"Exploring AI-powered search that allows natural language questions like 'Show me fall orientation photos' across the archive."}
   ];
 
-  const externalMentors = [
-    {name:"Michael Cato",role:"CIO, Bowdoin College",focus:"Strategic Alignment",insight:"Make your voice heard; align IT with institutional mission.",impact:"Co-designed AI Leadership Academy; applied strategic framing to Yale College IT planning."},
-    {name:"Sherri Costanzo",role:"Deputy CIO, Bowdoin College",focus:"Operational Excellence",insight:"Empower staff; balance innovation with operations.",impact:"Delegated YaleSites migration; improved team engagement and meeting structure."},
-    {name:"Stanley McIntyre",role:"CIO, University of Richmond",focus:"Change Management",insight:"Lead with listening; build trust through transparency.",impact:"Applied advice in faculty engagement and cross-unit forums."},
-    {name:"Kimberley Jones",role:"CIO, Morehouse College",focus:"Career Advancement",insight:"Step up and be heard; overcome impostor syndrome.",impact:"Pursued higher-level opportunities; increased visibility in leadership forums."},
-    {name:"Vijay Menta",role:"CIO, WPI",focus:"Strategic Clarity",insight:"Clarity breeds momentum; celebrate wins.",impact:"Strengthened strategic communication; secured endorsement for Executive DBA program."}
-  ];
+
 
   const studentStories = [
-    {title:"College Fellow & Adviser",role:"Pierson College",icon:"book-open",description:"Serving as a First-Year Academic Adviser and Pierson Fellow to guide students through their transition to Yale. Provided holistic support on course selection and navigating academic procedures, modeling the importance of proactive engagement with faculty networks.",outcome:"Strengthened Advising Ecosystem"},
-    {title:"New Haven Promise Mentor",role:"Community Outreach",icon:"heart",description:"Supervised Promise interns on daily IT projects and was invited to speak to scholars about careers in technology. One standout intern led portions of a website migration and received a graduate school recommendation based on their performance.",outcome:"Bridge to New Haven Community"},
+    {title:"College Fellow & Adviser",role:"Pierson College",icon:"book-open",description:"Serving as a First-Year Academic Adviser and Pierson Fellow to guide students through their transition to Yale. Helped students find resources and settle in.",outcome:"Strengthened Advising Ecosystem"},
+    {title:"New Haven Promise Mentor",role:"Community Outreach",icon:"heart",description:"Supervised Promise interns on daily IT projects, including website migration, and was invited to speak to scholars about careers in technology.",outcome:"Bridge to New Haven Community"},
     {title:"Student-Led Innovation",role:"Technical Leadership",icon:"code",description:"Empowered Student Developers to drive the 'Yale College Xplore' app prototype and YaleSites migration. Adopted an 'all-win' model where students acted as project co-leads, gaining real-world product development skills while delivering critical infrastructure.",outcome:"Rapid Prototyping & Skill Building"},
-    {title:"Creative Documentation Team",role:"Student Employment",icon:"camera",description:"Expanded the Student Photography program to 10 photographers to cover high-profile events. Structured as professional development with media credentials and portfolio building, rather than just a transaction.",outcome:"15,000+ Images & High Satisfaction"},
-    {title:"ITS Peer Mentorship",role:"Staff Development",icon:"user-check",description:"Mentored a junior ITS colleague through the Staff Learning & Development program. Sponsored their participation in strategic meetings to broaden their network, reinforcing a culture of continuous learning and support beyond my own team.",outcome:"Cross-Departmental Growth"}
+    {title:"Creative Documentation Team",role:"Student Employment",icon:"camera",description:"Expanded the Student Photography program to 10 photographers to cover high-profile events. Set it up as professional development, with portfolio building along the way.",outcome:"15,000+ Images"},
+    {title:"IT Peer Mentorship",role:"Staff Development",icon:"user-check",description:"Mentored IT colleagues outside my own team and helped them build their networks and confidence.",outcome:"Cross-Departmental Growth"}
   ];
 
   const studentImpactStats = [
@@ -271,18 +264,18 @@
   /* ---------------- TAB RENDERERS ---------------- */
   function tOverview(){
     const sum=[
-      ['cpu','AI Support Structure','Built an AI support structure meeting people where they were. Created the AI Community of Practice, running workshops and drop-ins that built trust and practical skills during a period of uncertainty.'],
-      ['refresh-cw','Operational Gaps & Routing','Surfaced and fixed issues with support routing using Power Automate. Partnered to improve Dynamic Forms, ID card distribution, and the Appspace transition, strengthening cross-unit relationships.'],
-      ['workflow','First-Year Onboarding','Completed a full review of Opening Days systems and outlined the path to a unified portal. Pulled together conversations across Yale College, central IT, and Student Affairs.'],
-      ['mic','Community & Mentorship','Grew the Yale College Voices Podcast to connect stories across the college. Actively mentored students, supported the photography program, and guided junior staff through new responsibilities.']
+      ['cpu','AI Support Structure','Co-led work on an AI support model that meets people where they are. As a major contributor and co-organizer of the AI Community of Practice, I ran workshops and drop-ins that built trust and practical skills.'],
+      ['refresh-cw','Everyday Operations','Used Power Automate to help requests reach the right team. Partnered with other units on online forms and digital signage, which strengthened how we work together.'],
+      ['workflow','First-Year Onboarding','Looked at the first-year experience from start to finish and brought partners together to make it simpler for students.'],
+      ['mic','Community & Mentorship','Grew the Yale College Voices Podcast to connect stories across the college. Actively mentored students, supported the photography program, and helped staff take on new responsibilities.']
     ];
     const nav=[
       ['Engagement','IT Showcase & Share','Event summaries and examples of cross-team knowledge exchange.','community-engagement.html'],
       ['Projects','YaleSites Migration','Student-led partnership outcomes and platform adoption resources.','strategy-projects.html'],
-      ['Integration','First-Year Onboarding','Process documentation and user-journey improvements via Slate.','strategy-projects.html'],
+      ['Integration','First-Year Onboarding','Making the first year simpler for new students.','strategy-projects.html'],
       ['Innovation','AI Support & CoP','Training, trust-building, and practical skill development.','ai-ecosystem.html']
     ];
-    const stats=[['14,000%','Podcast Growth'],['100+','AI CoP Members'],['20+','Sites Migrated'],['92%','AI Confidence']];
+    const stats=[['14,000%','Growth in Podcast Reach'],['100+','AI CoP Members'],['20+','Sites Migrated'],['90%+','Reported Greater AI Confidence']];
     return `
     <div class="yer-band yer-hero" style="padding:2.5rem;position:relative;overflow:hidden;">
       <div aria-hidden="true" style="position:absolute;right:-40px;top:0;height:100%;width:38%;background:rgba(192,132,252,.12);transform:skewX(-12deg);z-index:0;"></div>
@@ -290,11 +283,11 @@
         <h1 style="font-family:var(--serif);font-size:clamp(1.7rem,4vw,2.5rem);font-weight:900;line-height:1.12;margin-bottom:.75rem;">Darice Corey, Senior Director of Web and IT Planning, Yale College</h1>
         <p style="font-size:1.15rem;color:var(--muted2);margin-bottom:1rem;">Stretch Opportunity: Year-End Report (2024–2025)</p>
         <div style="height:3px;width:80px;background:var(--yellow);margin-bottom:1.5rem;"></div>
-        <p style="max-width:760px;font-size:1.02rem;line-height:1.8;color:var(--muted2);">"I started with a blank slate and used it to build an IT foundation that strengthens Yale College and contributes to the wider Yale community. With no preset limits, I formed new partnerships, launched strategic projects, and set up systems and communities that now support work well beyond my own unit."</p>
+        <p style="max-width:760px;font-size:1.02rem;line-height:1.8;color:var(--muted2);">"I started with a blank slate and used it to build an IT foundation that strengthens Yale College and contributes to the wider Yale community. With no preset limits, I formed new partnerships, launched strategic projects, and helped build systems and communities that support work well beyond my own unit."</p>
       </div>
     </div>
 
-    <div style="margin-top:2.5rem;">${SH("Executive Summary","Expanding scope to clear barriers, strengthen communication, and improve experiences.")}
+    <div style="margin-top:2.5rem;">${SH("Executive Summary","Clearing barriers, strengthening communication, and improving experiences.")}
       <div class="yer-grid yer-g2">
         ${sum.map((s,i)=>`<div class="yer-card" style="border-left:4px solid ${i%2?'var(--yellow)':'var(--accent)'};"><h4 style="display:flex;align-items:center;gap:.5rem;font-size:1.1rem;color:var(--accent);margin-bottom:.5rem;">${I(s[0],'accent','sm')} ${s[1]}</h4><p class="yer-muted" style="font-size:.9rem;line-height:1.7;">${s[2]}</p></div>`).join('')}
       </div>
@@ -363,7 +356,7 @@
     </div>`;
     const engine=`<div class="yer-band" style="padding:2rem;">
       <h4 style="font-size:1.4rem;display:flex;align-items:center;gap:.5rem;margin-bottom:.5rem;">${I('layout-grid','yellow')} The Technology Engine</h4>
-      <p style="color:var(--muted2);margin-bottom:1.5rem;max-width:640px;">Moving from fragmented, local tools to unified enterprise platforms. This stack powers our operational efficiency and enables scalable support.</p>
+      <p style="color:var(--muted2);margin-bottom:1.5rem;max-width:640px;">Shared platforms make support simpler and more consistent. These are some of the tools I worked with.</p>
       <div class="yer-grid yer-g4">${techStack.map(st=>`<div class="yer-card" style="background:rgba(255,255,255,.07);border-color:var(--line2);"><h5 class="yer-eyebrow" style="color:var(--yellow);border-bottom:1px solid var(--line2);padding-bottom:.4rem;margin-bottom:.5rem;">${st.category}</h5><ul style="list-style:none;display:flex;flex-direction:column;gap:.35rem;">${st.tools.map(t=>`<li style="font-size:.84rem;display:flex;align-items:center;gap:.4rem;"><span style="width:4px;height:4px;border-radius:50%;background:currentColor;"></span>${t}</li>`).join('')}</ul></div>`).join('')}</div>
     </div>`;
     const portfolioCard=(p,idx,color)=>`<div class="yer-card yer-clickable" data-project="${idx}" style="border-left:3px solid ${color};display:flex;flex-direction:column;"><div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:.6rem;"><span class="yer-badge">${p.category}</span>${I('chevron-right','accent','sm')}</div><h3 style="font-size:1.05rem;margin-bottom:.6rem;line-height:1.3;">${p.title}</h3><div style="margin-top:auto;">${p.metrics.slice(0,2).map(m=>BADGE(m)).join('')}</div></div>`;
@@ -386,7 +379,7 @@
     </div>`;
     const curric=`<div class="yer-grid" style="grid-template-columns:1fr 2fr;gap:1.25rem;margin-bottom:1.5rem;">
       <div class="yer-card" style="background:var(--soft);"><h4 style="display:flex;align-items:center;gap:.5rem;margin-bottom:.6rem;">${I('file-text','accent','sm')} Practical Curriculum</h4><p class="yer-muted" style="font-size:.85rem;margin-bottom:.85rem;">Based on my "AI Tools &amp; Best Practices" presentation, we teach 10 core skills to staff:</p><ul style="list-style:none;display:flex;flex-direction:column;gap:.5rem;font-size:.82rem;">${lunchLearnCurriculum.slice(0,5).map(it=>`<li style="display:flex;gap:.5rem;align-items:center;"><span style="width:6px;height:6px;border-radius:50%;background:var(--accent);flex-shrink:0;"></span>${it}</li>`).join('')}</ul></div>
-      <div class="yer-card"><h4 style="margin-bottom:.5rem;">How It Weaves Together</h4><p class="yer-muted" style="font-size:.9rem;line-height:1.7;margin-bottom:1.25rem;">The <strong>Research</strong> (a doctoral research workshop) provides the theoretical framework. This informs the <strong>Strategy</strong> (Balanced Scorecard), which mandates the creation of support structures. These structures are validated through <strong>Community Practice</strong> (Lunch &amp; Learns), creating a continuous feedback loop.</p><div style="display:flex;gap:1.5rem;flex-wrap:wrap;"><div><div style="font-family:var(--serif);font-size:1.6rem;font-weight:800;color:var(--accent);">92%</div><div class="yer-eyebrow">Confidence Boost</div></div><div><div style="font-family:var(--serif);font-size:1.6rem;font-weight:800;color:var(--accent);">100+</div><div class="yer-eyebrow">CoP Members</div></div><div><div style="font-family:var(--serif);font-size:1.6rem;font-weight:800;color:var(--green);">New</div><div class="yer-eyebrow">HBCU Research Network</div></div></div></div>
+      <div class="yer-card"><h4 style="margin-bottom:.5rem;">How It Weaves Together</h4><p class="yer-muted" style="font-size:.9rem;line-height:1.7;margin-bottom:1.25rem;">The <strong>Research</strong> (a doctoral research workshop) provides the theoretical framework. This informs the <strong>Strategy</strong>, which shapes how support is offered. We learn what works through <strong>Community Practice</strong> (Lunch &amp; Learns), creating a continuous feedback loop.</p><div style="display:flex;gap:1.5rem;flex-wrap:wrap;"><div><div style="font-family:var(--serif);font-size:1.6rem;font-weight:800;color:var(--accent);">90%+</div><div class="yer-eyebrow">Greater Confidence</div></div><div><div style="font-family:var(--serif);font-size:1.6rem;font-weight:800;color:var(--accent);">100+</div><div class="yer-eyebrow">CoP Members</div></div><div><div style="font-family:var(--serif);font-size:1.6rem;font-weight:800;color:var(--green);">25+</div><div class="yer-eyebrow">AI Use Cases</div></div></div></div>
     </div>`;
     const pv=promptVault[state.prompt];
     const vault=`<div class="yer-card" style="background:var(--soft);margin-bottom:1.5rem;">
@@ -406,17 +399,17 @@
 
   function tCommunity(){
     const advisory=`<div class="yer-band" style="padding:2rem;display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap;">
-      <div style="flex:1;min-width:260px;"><span class="yer-badge" style="background:var(--yellow);color:#241038;border-color:var(--yellow);">Strategic Spotlight</span><h3 style="font-family:var(--serif);font-size:1.6rem;display:flex;align-items:center;gap:.5rem;margin:.5rem 0 .75rem;">${I('message-circle','yellow')} Yale College IT Advisory</h3><p style="color:var(--muted2);line-height:1.7;font-size:1.02rem;margin-bottom:1rem;">"Convening Deans, Faculty, Staff, and ITS leadership in a unified forum. This group has become the primary engine for aligning central IT services with the unique academic mission of Yale College."</p><div style="display:flex;gap:.75rem;flex-wrap:wrap;"><div style="background:rgba(255,255,255,.08);border:1px solid var(--line2);border-radius:8px;padding:.5rem .9rem;"><span style="display:block;font-size:1.1rem;font-weight:800;">Monthly</span><span class="yer-eyebrow" style="color:var(--muted2);">Cadence</span></div><div style="background:rgba(255,255,255,.08);border:1px solid var(--line2);border-radius:8px;padding:.5rem .9rem;"><span style="display:block;font-size:1.1rem;font-weight:800;">Direct</span><span class="yer-eyebrow" style="color:var(--muted2);">Provost Access</span></div></div></div>
+      <div style="flex:1;min-width:260px;"><span class="yer-badge" style="background:var(--yellow);color:#241038;border-color:var(--yellow);">Strategic Spotlight</span><h3 style="font-family:var(--serif);font-size:1.6rem;display:flex;align-items:center;gap:.5rem;margin:.5rem 0 .75rem;">${I('message-circle','yellow')} Yale College IT Advisory</h3><p style="color:var(--muted2);line-height:1.7;font-size:1.02rem;margin-bottom:1rem;">A forum that brings faculty, staff, and IT together to talk about what Yale College needs from technology and how we can work on it together.</p><div style="display:flex;gap:.75rem;flex-wrap:wrap;"><div style="background:rgba(255,255,255,.08);border:1px solid var(--line2);border-radius:8px;padding:.5rem .9rem;"><span style="display:block;font-size:1.1rem;font-weight:800;">Shared</span><span class="yer-eyebrow" style="color:var(--muted2);">Conversation</span></div><div style="background:rgba(255,255,255,.08);border:1px solid var(--line2);border-radius:8px;padding:.5rem .9rem;"><span style="display:block;font-size:1.1rem;font-weight:800;">Campus</span><span class="yer-eyebrow" style="color:var(--muted2);">Partnership</span></div></div></div>
       <span class="yer-icchip" style="width:90px;height:90px;background:rgba(255,255,255,.06);">${I('users',null,'xl')}</span>
     </div>`;
     const matrix=`<div style="margin-top:1.5rem;"><div style="display:flex;align-items:center;gap:1rem;margin-bottom:1rem;"><div style="flex:1;height:1px;background:var(--line2);"></div><h3 class="yer-eyebrow">Engagement Ecosystem</h3><div style="flex:1;height:1px;background:var(--line2);"></div></div>
       <div class="yer-grid yer-g3">${engagementData.filter(it=>it.title!=="Yale College IT Advisory").map(it=>`<div class="yer-card"><div style="display:flex;align-items:center;gap:.75rem;margin-bottom:.85rem;"><span class="yer-icchip">${I(it.icon,'accent')}</span><h4 style="font-size:.95rem;line-height:1.25;">${it.title}</h4></div><div style="margin-bottom:.75rem;"><span class="yer-chip">${it.stats}</span></div><p class="yer-muted" style="font-size:.88rem;line-height:1.6;">${it.detail}</p></div>`).join('')}</div></div>`;
-    const mentor=`<div class="yer-card" style="background:var(--soft);margin-top:1.5rem;"><div style="text-align:center;margin-bottom:1.5rem;"><span class="yer-eyebrow">Student &amp; Staff Success</span><h3 style="font-family:var(--serif);font-size:1.5rem;color:var(--accent);margin:.25rem 0;">Mentorship &amp; Talent Development</h3><p class="yer-muted" style="max-width:620px;margin:0 auto;">Strategic engagement that exemplifies innovative leadership—from advising first-year students to empowering student developers on critical IT projects.</p></div>
+    const mentor=`<div class="yer-card" style="background:var(--soft);margin-top:1.5rem;"><div style="text-align:center;margin-bottom:1.5rem;"><span class="yer-eyebrow">Student &amp; Staff Success</span><h3 style="font-family:var(--serif);font-size:1.5rem;color:var(--accent);margin:.25rem 0;">Mentorship &amp; Talent Development</h3><p class="yer-muted" style="max-width:620px;margin:0 auto;">From advising first-year students to mentoring student developers on real projects.</p></div>
       <div class="yer-grid yer-g3">${studentStories.map(s=>`<div class="yer-card" style="display:flex;flex-direction:column;"><div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:.75rem;"><span class="yer-icchip" style="width:42px;height:42px;">${I(s.icon,'accent','sm')}</span><span class="yer-eyebrow" style="font-size:.62rem;">${s.role}</span></div><h4 style="font-size:1.05rem;margin-bottom:.5rem;">${s.title}</h4><p class="yer-muted" style="font-size:.85rem;line-height:1.6;flex-grow:1;margin-bottom:.85rem;">${s.description}</p><div style="border-top:1px solid var(--line2);padding-top:.6rem;"><span style="font-size:.76rem;font-weight:700;color:var(--accent);display:flex;align-items:center;gap:.4rem;">${I('sparkles','yellow','sm')} ${s.outcome}</span></div></div>`).join('')}
         <div class="yer-card" style="display:flex;flex-direction:column;"><div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:.75rem;"><span class="yer-icchip" style="width:42px;height:42px;">${I('globe','accent','sm')}</span><span class="yer-eyebrow" style="font-size:.62rem;">Strategic Networking</span></div><h4 style="font-size:1.05rem;margin-bottom:.5rem;">ASCEND Initiative</h4><p class="yer-muted" style="font-size:.85rem;line-height:1.6;flex-grow:1;margin-bottom:.85rem;">Attended networking meetings to develop connections with HBCU researchers. Established initial contact for future collaborative opportunities.</p><div style="border-top:1px solid var(--line2);padding-top:.6rem;"><span style="font-size:.76rem;font-weight:700;color:var(--accent);display:flex;align-items:center;gap:.4rem;">${I('network','yellow','sm')} Expanded Research Network</span></div></div>
       </div></div>`;
     const podcast=`<div class="yer-band" style="--band:#15131c;background:#15131c;padding:2rem;margin-top:1.5rem;">
-      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;margin-bottom:1.5rem;"><div><span class="yer-eyebrow" style="color:var(--muted2);">Digital Community</span><h3 style="font-size:1.6rem;display:flex;align-items:center;gap:.6rem;margin-top:.2rem;">${I('mic','pink','lg')} Yale College Voices</h3><p class="yer-muted" style="margin-top:.3rem;">Hosted &amp; Produced by Darice Corey</p></div><span style="background:var(--pink);color:#fff;padding:.5rem .9rem;border-radius:8px;font-weight:700;font-size:.85rem;">${podcastMetrics.totalGrowth} Digital Growth</span></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;margin-bottom:1.5rem;"><div><span class="yer-eyebrow" style="color:var(--muted2);">Digital Community</span><h3 style="font-size:1.6rem;display:flex;align-items:center;gap:.6rem;margin-top:.2rem;">${I('mic','pink','lg')} Yale College Voices</h3><p class="yer-muted" style="margin-top:.3rem;">Hosted &amp; Produced by Darice Corey</p></div><span style="background:var(--pink);color:#fff;padding:.5rem .9rem;border-radius:8px;font-weight:700;font-size:.85rem;">${podcastMetrics.totalGrowth} Growth in Reach</span></div>
       <p class="yer-eyebrow" style="margin-bottom:.6rem;color:var(--muted2);">Available On</p>
       <div style="display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem;">${podcastMetrics.platforms.map(p=>`<a href="${p.url}" target="_blank" rel="noopener noreferrer" style="background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);padding:.3rem .75rem;border-radius:999px;font-size:.8rem;display:inline-flex;align-items:center;gap:.4rem;text-decoration:none;color:#fff;">${I(p.name==="YouTube"?'video':'headphones',p.name==="YouTube"?'red':'blue','sm')} ${p.name}</a>`).join('')}</div>
       <div class="yer-grid yer-g4">${podcastMetrics.socialBreakdown.map(s=>`<div class="yer-card" style="background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14);"><div style="display:flex;align-items:center;gap:.5rem;margin-bottom:.5rem;">${I(s.icon,null,'sm')}<span style="font-weight:700;">${s.platform}</span></div><div style="font-size:1.5rem;font-weight:800;">${s.count}</div><div class="yer-muted" style="font-size:.72rem;">Followers</div>${s.engagement!=="N/A"?`<div style="margin-top:.5rem;font-size:.72rem;font-weight:600;color:var(--green);">${s.engagement} Engagement</div>`:''}</div>`).join('')}</div>
@@ -429,29 +422,29 @@
   function tImpact(){
     const roleBox=`<div class="yer-band" style="padding:2rem;margin-bottom:1.5rem;"><h3 style="font-family:var(--serif);font-size:1.5rem;text-align:center;margin-bottom:1.5rem;">Impact by Role</h3>
       <div class="yer-grid yer-g3">${roleImpacts.map(r=>`<div class="yer-card" style="background:rgba(255,255,255,.06);border-color:var(--line2);display:flex;flex-direction:column;"><div style="text-align:center;border-bottom:1px solid var(--line2);padding-bottom:.85rem;margin-bottom:.85rem;"><span class="yer-icchip" style="background:var(--yellow);color:#241038;margin:0 auto .5rem;">${I(r.icon,null,'sm')}</span><h4 style="font-size:1.15rem;">${r.role}</h4></div><div style="display:flex;flex-direction:column;gap:.6rem;">${r.impacts.map(im=>`<div style="background:rgba(0,0,0,.18);border:1px solid var(--line2);border-radius:8px;padding:.6rem .75rem;"><div style="display:flex;gap:.5rem;align-items:flex-start;">${I('check-circle','green','sm')}<div><p style="font-weight:600;font-size:.85rem;margin-bottom:.35rem;line-height:1.3;">${im.label}</p><span style="font-size:.64rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted2);background:rgba(0,0,0,.2);border:1px solid var(--line2);padding:.15rem .4rem;border-radius:4px;display:inline-flex;align-items:center;gap:.3rem;">${I('info',null,'sm')} ${im.project}</span></div></div></div>`).join('')}</div></div>`).join('')}</div></div>`;
-    const voices=`<h3 style="display:flex;align-items:center;gap:.5rem;color:var(--accent);margin-bottom:1rem;">${I('message-circle','accent')} Voices of the Community</h3>
-      <div class="yer-grid yer-g2" style="margin-bottom:1.5rem;">${testimonials.map(t=>`<div class="yer-card" style="position:relative;overflow:hidden;"><p style="font-style:italic;line-height:1.6;margin-bottom:1rem;">"${t.text}"</p><div style="display:flex;align-items:center;gap:.5rem;"><span style="width:28px;height:3px;background:var(--accent);border-radius:2px;"></span><span style="font-size:.78rem;font-weight:700;">${t.author}</span><span class="yer-muted" style="font-size:.78rem;">• ${t.context}</span></div></div>`).join('')}</div>`;
+    const voices=`<h3 style="display:flex;align-items:center;gap:.5rem;color:var(--accent);margin-bottom:1rem;">${I('message-circle','accent')} What I Heard</h3>
+      <div class="yer-grid yer-g3" style="margin-bottom:1.5rem;">${themes.map(t=>`<div class="yer-card"><h4 style="font-size:1rem;margin-bottom:.5rem;">${t.title}</h4><p class="yer-muted" style="font-size:.88rem;line-height:1.6;">${t.text}</p></div>`).join('')}</div>`;
     const trans=`<div class="yer-card" style="background:var(--soft);margin-bottom:1.5rem;"><h3 style="display:flex;align-items:center;gap:.5rem;color:var(--accent);margin-bottom:1.25rem;">${I('refresh-cw','green')} Operational Transformation</h3><div style="display:flex;flex-direction:column;gap:1rem;">${transformations.map(tr=>`<div class="yer-card" style="display:flex;align-items:center;gap:1rem;flex-wrap:wrap;"><div style="flex:1;min-width:200px;"><h4 style="margin-bottom:.4rem;">${tr.area}</h4><span style="font-size:.74rem;font-weight:600;color:var(--red);background:rgba(248,113,113,.14);padding:.2rem .5rem;border-radius:5px;">BEFORE: ${tr.before}</span></div>${I('arrow-left-right','muted2')}<div style="flex:1;min-width:200px;"><span style="font-size:.74rem;font-weight:600;color:var(--green);background:rgba(52,211,153,.14);padding:.2rem .5rem;border-radius:5px;display:inline-block;margin-bottom:.4rem;">AFTER: ${tr.after}</span><p class="yer-muted" style="font-size:.85rem;">${tr.impact}</p></div></div>`).join('')}</div></div>`;
     const talent=`<div class="yer-card"><h3 style="display:flex;align-items:center;gap:.5rem;color:var(--accent);margin-bottom:.85rem;">${I('user-plus','accent')} Talent Development Outcomes</h3><p class="yer-muted" style="line-height:1.7;margin-bottom:1.5rem;">"My engagement with students this year has been a highlight... serving as a college fellow and adviser, mentoring interns, and spearheading student-driven initiatives modeled the values of inclusive leadership. These experiences reinforced that empowering others is a powerful catalyst for organizational success."</p><div class="yer-grid yer-g4">${studentImpactStats.map(s=>`<div class="yer-stat" style="background:var(--soft);"><div class="num">${s.value}</div><div class="lbl">${s.label}</div></div>`).join('')}</div></div>`;
-    return SH("Impact Stories","Voices of the community and the tangible difference made.")
+    return SH("Impact Stories","What changed, and what I heard along the way.")
       +roleBox+voices+trans+talent+nextBtn('leadership-growth.html','Explore Leadership & Growth');
   }
 
   function tLeadershipGrowth(){
-    // Doctoral program months completed, calculated from the start date (June 5, 2025) through today.
-    var _ds=new Date(2025,5,5), _now=new Date();
+    // Doctoral program months completed, calculated from the start date (July 2025) through today.
+    var _ds=new Date(2025,6,1), _now=new Date();
     var dbaMonths=(_now.getFullYear()-_ds.getFullYear())*12+(_now.getMonth()-_ds.getMonth());
     if(_now.getDate()<_ds.getDate()) dbaMonths--;
     if(dbaMonths<0) dbaMonths=0;
     var dbaPct=Math.min(100,Math.round(dbaMonths/36*100));
     var dbaLabel=dbaMonths+" Month"+(dbaMonths===1?"":"s")+" Completed";
     const dba=`<div class="yer-band" style="padding:2rem;margin-bottom:1.5rem;display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap;justify-content:space-between;">
-      <div style="flex:1;min-width:260px;"><div style="display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;margin-bottom:.6rem;"><span class="yer-badge" style="background:var(--yellow);color:#241038;border-color:var(--yellow);">Scholar-Practitioner</span></div><h3 style="font-family:var(--serif);font-size:1.6rem;margin-bottom:.25rem;">Doctorate of Business Administration</h3><p style="color:var(--muted2);font-size:1.05rem;">Fairfield University</p></div>
+      <div style="flex:1;min-width:260px;"><div style="display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;margin-bottom:.6rem;"><span class="yer-badge" style="background:var(--yellow);color:#241038;border-color:var(--yellow);">Scholar-Practitioner</span></div><h3 style="font-family:var(--serif);font-size:1.6rem;margin-bottom:.25rem;">Executive Doctorate of Business Administration</h3><p style="color:var(--muted2);font-size:1.05rem;">Fairfield University Charles F. Dolan School of Business</p></div>
       <div style="background:rgba(255,255,255,.08);border:1px solid var(--line2);border-radius:10px;padding:1rem;min-width:200px;"><p class="yer-eyebrow" style="color:var(--muted2);margin-bottom:.3rem;">Current Status</p><p style="font-weight:600;font-size:.9rem;">${dbaLabel}</p><div style="height:6px;background:rgba(0,0,0,.25);border-radius:999px;margin-top:.5rem;overflow:hidden;"><div style="height:100%;width:${dbaPct}%;background:var(--yellow);"></div></div><p style="font-size:.66rem;color:var(--muted2);text-align:right;margin-top:.25rem;">3-Year Program</p></div>
     </div>`;
     const ext=`<div class="yer-grid yer-g3" style="margin-bottom:1.5rem;">
       ${externalLeadership.map(it=>`<div class="yer-card"><span class="yer-eyebrow">${it.org}</span><h4 style="font-size:1.1rem;margin:.3rem 0;">${it.topic}</h4><span class="yer-badge">${it.role}</span><p class="yer-muted" style="font-size:.86rem;line-height:1.6;margin-top:.6rem;">${it.details}</p></div>`).join('')}
-      <div class="yer-band" style="padding:1.5rem;"><h4 style="font-size:1.2rem;display:flex;align-items:center;gap:.5rem;margin-bottom:1rem;">${I('award','yellow')} Fellowships</h4><ul style="list-style:none;display:flex;flex-direction:column;gap:.85rem;"><li style="border-bottom:1px solid var(--line2);padding-bottom:.75rem;"><strong style="display:block;color:var(--yellow);margin-bottom:.2rem;">EDUCAUSE Next Leaders</strong><span style="color:var(--muted2);font-size:.85rem;">Completed strategic capstone on AI support models.</span></li><li><strong style="display:block;color:var(--yellow);margin-bottom:.2rem;">Vantage CIO Lounge</strong><span style="color:var(--muted2);font-size:.85rem;">Executive insights on governance shaping IT Town Hall agendas.</span></li></ul></div>
+      <div class="yer-band" style="padding:1.5rem;"><h4 style="font-size:1.2rem;display:flex;align-items:center;gap:.5rem;margin-bottom:1rem;">${I('award','yellow')} Fellowships</h4><ul style="list-style:none;display:flex;flex-direction:column;gap:.85rem;"><li style="border-bottom:1px solid var(--line2);padding-bottom:.75rem;"><strong style="display:block;color:var(--yellow);margin-bottom:.2rem;">Next Leaders Fellowship</strong><span style="color:var(--muted2);font-size:.85rem;">Fellow, 2024-2025 cohort, and active alumni.</span></li><li><strong style="display:block;color:var(--yellow);margin-bottom:.2rem;">Vantage Leadership Lounge</strong><span style="color:var(--muted2);font-size:.85rem;">Leadership development with IT leaders in higher education.</span></li></ul></div>
     </div>`;
     const growthEngine=`<div class="yer-card" style="background:var(--soft);margin-bottom:1.5rem;"><div style="text-align:center;margin-bottom:1.5rem;"><h3 style="font-family:var(--serif);font-size:1.4rem;">The Growth Engine</h3><p class="yer-muted">The cyclical flow of mentorship: gaining wisdom to empower others.</p></div>
       <div class="yer-grid yer-g3" style="align-items:center;margin-bottom:1.75rem;">
@@ -459,7 +452,7 @@
         <div style="text-align:center;"><div class="yer-icchip" style="width:70px;height:70px;background:var(--accent);color:var(--on-accent);margin:0 auto;">${I('refresh-cw',null,'lg yer-spin')}</div><div style="margin-top:.85rem;font-weight:700;color:var(--accent);font-size:.85rem;">Knowledge Synthesis</div></div>
         <div class="yer-card" style="border-right:4px solid var(--blue);text-align:right;"><h4 style="display:flex;align-items:center;gap:.5rem;justify-content:flex-end;margin-bottom:1rem;">Impact Delivered ${I('user-plus','blue','sm')}</h4><ul style="list-style:none;display:flex;flex-direction:column;gap:.6rem;">${mentorshipFlow.given.map(m=>`<li style="border-bottom:1px solid var(--line2);padding-bottom:.5rem;"><span style="font-weight:700;display:block;font-size:.86rem;">${m.group}</span><span class="yer-muted" style="font-size:.76rem;">${m.detail}</span></li>`).join('')}</ul></div>
       </div>
-      <div style="border-top:1px solid var(--line2);padding-top:1.25rem;"><h4 style="display:flex;align-items:center;gap:.5rem;margin-bottom:1rem;">${I('users','indigo')} Strategic Mentorship Network</h4><div style="display:flex;flex-direction:column;gap:.6rem;">${externalMentors.map(m=>`<div class="yer-card" style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:center;"><div style="flex:1;min-width:220px;"><h5 style="font-size:.88rem;">${m.name}, <span style="font-weight:400;color:var(--muted2);">${m.role}</span></h5><p style="font-size:.8rem;color:var(--indigo);font-style:italic;margin-top:.2rem;">"${m.insight}"</p></div><div style="text-align:right;min-width:160px;"><span style="font-size:.7rem;font-weight:700;color:var(--indigo);background:var(--soft);padding:.2rem .5rem;border-radius:5px;display:inline-block;margin-bottom:.3rem;">${m.focus}</span><p class="yer-muted" style="font-size:.76rem;"><strong>Impact:</strong> ${m.impact}</p></div></div>`).join('')}</div></div>
+      <p class="yer-muted" style="border-top:1px solid var(--line2);padding-top:1.25rem;text-align:center;max-width:640px;margin:0 auto;">I'm grateful to the higher education IT leaders who have mentored me. Their advice shapes how I listen, communicate, and support my team.</p>
     </div>`;
     const foundation=`<div><div style="display:flex;align-items:center;gap:1rem;margin-bottom:1.25rem;"><div style="flex:1;height:1px;background:var(--line2);"></div><h3 style="font-family:var(--serif);font-size:1.4rem;">Professional Foundation</h3><div style="flex:1;height:1px;background:var(--line2);"></div></div>
       <div class="yer-grid yer-g3" style="margin-bottom:1.25rem;">${credentials.map(c=>`<div class="yer-card" style="display:flex;flex-direction:column;"><div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:.5rem;"><span class="yer-eyebrow">${c.issuer}</span>${I('check-circle','green','sm')}</div><h4 style="margin-bottom:.25rem;">${c.title}</h4><p style="font-size:.78rem;color:var(--accent);margin-bottom:.6rem;">${c.date}</p><p class="yer-muted" style="font-size:.84rem;line-height:1.5;flex-grow:1;">${c.skills}</p></div>`).join('')}
@@ -467,15 +460,14 @@
       </div>
       <div class="yer-card"><h5 class="yer-eyebrow" style="display:flex;align-items:center;gap:.4rem;margin-bottom:.75rem;">${I('file-check','teal','sm')} Research Ethics &amp; Compliance (CITI Program)</h5><div style="display:flex;flex-wrap:wrap;gap:.5rem;">${citiCerts.map(c=>`<a href="${c.link}" target="_blank" rel="noreferrer" style="display:inline-flex;align-items:center;gap:.35rem;background:var(--soft);border:1px solid var(--line2);color:var(--text);padding:.35rem .7rem;border-radius:999px;font-size:.76rem;font-weight:500;text-decoration:none;">${c.title} ${I('external-link','muted2','sm')}</a>`).join('')}</div></div>
     </div>`;
-    return `<div>${SH("Leadership & Influence","Growing talent, visibility, and influence across the University and Higher Ed community.")}${dba}${ext}</div>${growthEngine}${foundation}${nextBtn('future.html','See The Future Roadmap')}`;
+    return `<div>${SH("Leadership & Influence","Growing talent, visibility, and influence across the University and Higher Ed community.")}${dba}${ext}</div>${growthEngine}${foundation}${nextBtn('future.html','See What Comes Next')}`;
   }
 
   function tFuture(){
-    const risk=`<div class="yer-band" style="padding:2rem;margin-bottom:1.5rem;border-left:8px solid var(--yellow);"><h3 style="font-family:var(--serif);font-size:1.5rem;display:flex;align-items:center;gap:.6rem;margin-bottom:.75rem;">${I('alert-triangle','yellow')} The Risk of Reversion</h3><p style="color:var(--muted2);line-height:1.8;font-size:1.05rem;max-width:760px;">"To revert now would be to leave a story half-written. The risk of stopping is not just stagnation, but regression – silo walls could creep back up, and opportunities could be missed."</p></div>`;
-    const roadmap=`<div class="yer-card" style="margin-bottom:1.5rem;"><h3 style="display:flex;align-items:center;gap:.5rem;color:var(--accent);margin-bottom:1.5rem;">${I('clock','accent')} Strategic Roadmap: The Next Phase</h3><div class="yer-timeline">${timelineEvents.map(e=>`<div class="yer-tl-item"><div class="yer-tl-dot">${e.q}</div><h4 style="font-size:.85rem;margin:.2rem 0;">${e.title}</h4><p class="yer-muted" style="font-size:.75rem;">${e.desc}</p></div>`).join('')}</div></div>`;
-    const reasons=`<h3 style="font-size:1.2rem;margin-bottom:1rem;">Five Strategic Pillars for Continuance</h3><div style="display:flex;flex-direction:column;gap:.75rem;margin-bottom:1rem;">${futureReasons.map((r,i)=>`<div class="yer-card yer-clickable" data-future="${i}" style="border-left:4px solid ${state.future===i?'var(--accent)':'var(--line2)'};${state.future===i?'background:var(--soft);':''}"><div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;"><div style="display:flex;align-items:center;gap:1rem;"><span style="width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;flex-shrink:0;${state.future===i?'background:var(--accent);color:var(--on-accent);':'background:var(--soft);color:var(--muted2);'}">${i+1}</span><h4 style="font-size:1.05rem;color:${state.future===i?'var(--accent)':'var(--text)'};">${r.title}</h4></div><span style="transform:rotate(${state.future===i?'90':'0'}deg);transition:transform .3s;flex-shrink:0;">${I('arrow-right','muted2','sm')}</span></div>${state.future===i?`<div class="yer-reveal" style="padding-left:3rem;margin-top:.75rem;border-top:1px solid var(--line2);padding-top:.85rem;"><p class="yer-muted" style="line-height:1.7;margin-bottom:.6rem;">${r.desc}</p><span style="display:inline-flex;align-items:center;gap:.4rem;background:var(--soft);color:var(--accent);border:1px solid var(--line2);padding:.25rem .6rem;border-radius:999px;font-size:.74rem;font-weight:700;">${I('target',null,'sm')} ${r.connection}</span></div>`:''}</div>`).join('')}</div><p style="text-align:center;color:var(--muted2);font-size:.78rem;font-style:italic;margin-bottom:1.5rem;">Tap on a pillar to explore the strategic rationale.</p>`;
-    const concl=`<div class="yer-band" style="padding:2.5rem;text-align:center;"><h3 style="font-family:var(--serif);font-size:1.6rem;display:flex;align-items:center;justify-content:center;gap:.6rem;margin-bottom:1.5rem;">${I('sparkles','yellow')} Conclusion</h3><p style="font-size:1.15rem;line-height:1.8;max-width:720px;margin:0 auto 1.5rem;font-style:italic;color:var(--muted2);">"This stretch opportunity has been transformative. We turned a 'blank slate' into a year of connecting systems, people, and initiatives. The forward-thinking, partnership-driven approach clearly works. By maintaining this role, I will keep leveraging what I’ve learned to drive further positive change."</p><span style="display:inline-block;background:var(--yellow);color:#241038;padding:.85rem 2rem;border-radius:999px;font-weight:800;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;">The work is far from done.</span></div>`;
-    return SH("Why This Work Must Continue","The case for an expanded scope to maintain momentum and value.")+risk+roadmap+reasons+concl;
+    const roadmap=`<div class="yer-card" style="margin-bottom:1.5rem;"><h3 style="display:flex;align-items:center;gap:.5rem;color:var(--accent);margin-bottom:1.5rem;">${I('clock','accent')} Where I Want to Keep Growing This Work</h3><div class="yer-timeline">${timelineEvents.map(e=>`<div class="yer-tl-item"><div class="yer-tl-dot">${e.q}</div><h4 style="font-size:.85rem;margin:.2rem 0;">${e.title}</h4><p class="yer-muted" style="font-size:.75rem;">${e.desc}</p></div>`).join('')}</div></div>`;
+    const reasons=`<h3 style="font-size:1.2rem;margin-bottom:1rem;">Five Lessons I'm Carrying Forward</h3><div style="display:flex;flex-direction:column;gap:.75rem;margin-bottom:1rem;">${futureReasons.map((r,i)=>`<div class="yer-card yer-clickable" data-future="${i}" style="border-left:4px solid ${state.future===i?'var(--accent)':'var(--line2)'};${state.future===i?'background:var(--soft);':''}"><div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;"><div style="display:flex;align-items:center;gap:1rem;"><span style="width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;flex-shrink:0;${state.future===i?'background:var(--accent);color:var(--on-accent);':'background:var(--soft);color:var(--muted2);'}">${i+1}</span><h4 style="font-size:1.05rem;color:${state.future===i?'var(--accent)':'var(--text)'};">${r.title}</h4></div><span style="transform:rotate(${state.future===i?'90':'0'}deg);transition:transform .3s;flex-shrink:0;">${I('arrow-right','muted2','sm')}</span></div>${state.future===i?`<div class="yer-reveal" style="padding-left:3rem;margin-top:.75rem;border-top:1px solid var(--line2);padding-top:.85rem;"><p class="yer-muted" style="line-height:1.7;margin-bottom:.6rem;">${r.desc}</p><span style="display:inline-flex;align-items:center;gap:.4rem;background:var(--soft);color:var(--accent);border:1px solid var(--line2);padding:.25rem .6rem;border-radius:999px;font-size:.74rem;font-weight:700;">${I('target',null,'sm')} ${r.connection}</span></div>`:''}</div>`).join('')}</div><p style="text-align:center;color:var(--muted2);font-size:.78rem;font-style:italic;margin-bottom:1.5rem;">Select a lesson to read more.</p>`;
+    const concl=`<div class="yer-band" style="padding:2.5rem;text-align:center;"><h3 style="font-family:var(--serif);font-size:1.6rem;display:flex;align-items:center;justify-content:center;gap:.6rem;margin-bottom:1.5rem;">${I('sparkles','yellow')} Conclusion</h3><p style="font-size:1.15rem;line-height:1.8;max-width:720px;margin:0 auto 1.5rem;font-style:italic;color:var(--muted2);">"I started with a blank slate and spent the year connecting systems, people, and ideas. What I learned about listening and partnership goes with me into everything I do next."</p><span style="display:inline-block;background:var(--yellow);color:#241038;padding:.85rem 2rem;border-radius:999px;font-weight:800;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;">Thank you to everyone who was part of it.</span></div>`;
+    return SH("What Comes Next","Lessons from the year and the work I want to keep growing.")+roadmap+reasons+concl;
   }
 
   const RENDERERS = {
