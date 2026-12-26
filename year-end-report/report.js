@@ -64,13 +64,13 @@
   const yearJourney = [
     {date:"Q3 2024",title:"Role Assumption",desc:"Stepped into the stretch role and began a listening tour with colleagues across campus.",icon:"user-plus"},
     {date:"Oct 2024",title:"IT Showcase Launch",desc:"Hosted the first cross-unit IT Showcase with OISS and SOM to strengthen collaboration and visibility.",icon:"share-2"},
-    {date:"Nov 2024",title:"OneDrive Migration",desc:"Helped Yale College staff move from Box to OneDrive.",icon:"database"},
     {date:"Jan 2025",title:"AI CoP Engagement",desc:"Joined the AI Community of Practice and made intentional connections and contributions that strengthened cross-unit learning, encouraged responsible use, and helped staff feel more confident exploring new tools.",icon:"cpu"},
     {date:"Mar 2025",title:"Next Leaders Fellowship Completion",desc:"Completed the Next Leaders Fellowship, applied the learning to cross-unit leadership work, and stay involved as an active alumni.",icon:"award"},
     {date:"Mar 2025",title:"Slate Integration",desc:"Brought more of first-year onboarding together in one place.",icon:"workflow"},
     {date:"May 2025",title:"Digital Signage",desc:"Standardized the Appspace rollout for all 14 Residential Colleges and prepared content workflows for fall.",icon:"monitor"},
     {date:"Jul 2025",title:"Doctoral Program Start",desc:"Began my Executive Doctorate of Business Administration at the Fairfield University Charles F. Dolan School of Business, connecting research with practice.",icon:"graduation-cap"},
     {date:"Sep 2025",title:"Cultural Centers",desc:"Worked with campus partners on how technology can support teaching and learning in cultural center spaces.",icon:"landmark"},
+    {date:"Nov 2025",title:"OneDrive Migration",desc:"Helped Yale College staff move from Box to OneDrive.",icon:"database"},
     {date:"Dec 2025",title:"MOR Program Completion",desc:"Completed the MOR program and brought those leadership tools into my work with IT colleagues across Yale.",icon:"user-check"}
   ];
 
