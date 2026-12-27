@@ -145,8 +145,9 @@
       {name:"Apple Podcasts",url:"https://podcasts.apple.com/us/podcast/yale-college-voices-exploring-diverse-roles-and/id1710317630"},
       {name:"SoundCloud",url:"https://soundcloud.com/yale-college-voices"},
       {name:"iHeart",url:"https://www.iheart.com/podcast/269-yale-college-voices-explor-308577787/"},
-      {name:"Amazon Music",url:"https://music.amazon.com/es-us/podcasts/143425ec-3b40-4f8c-b3ed-988e9631e5aa/yale-college-voices-exploring-diverse-roles-and-innovative-projects-of-our-staff"},
+      {name:"Amazon Music",url:"https://music.amazon.com/podcasts/143425ec-3b40-4f8c-b3ed-988e9631e5aa/yale-college-voices-exploring-diverse-roles-and-innovative-projects-of-our-staff"},
       {name:"Audible",url:"https://www.audible.com/podcast/Yale-College-Voices-Exploring-Diverse-Roles-and-Innovative-Projects-of-Our-Staff/B0G3JY3TZ2"},
+      {name:"Substack",url:"https://yalecollegevoices.substack.com"},
       {name:"YouTube",url:"https://www.youtube.com/@YaleCollegeVoices"}
     ],
     socialBreakdown:[
