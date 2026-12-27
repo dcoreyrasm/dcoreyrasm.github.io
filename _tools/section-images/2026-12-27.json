@@ -1,0 +1,29 @@
+{
+  "outdir": "assets/blog/2026-12-27",
+  "sections": [
+    {
+      "platform": "Claude",
+      "accent": "#d97757",
+      "icon": "doc_stack",
+      "label": "Send Your Receipts Where They Belong"
+    },
+    {
+      "platform": "ChatGPT",
+      "accent": "#10a37f",
+      "icon": "doc_stack",
+      "label": "Write the Thank-You Notes in One Sitting"
+    },
+    {
+      "platform": "Copilot",
+      "accent": "#2e7df6",
+      "icon": "doc_stack",
+      "label": "Ask Your Saved Files a Question"
+    },
+    {
+      "platform": "Gemini",
+      "accent": "#9168e8",
+      "icon": "doc_stack",
+      "label": "Find the Receipts Hiding in Your Photos"
+    }
+  ]
+}
