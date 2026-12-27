@@ -119,7 +119,8 @@
             <label for="contact-consent">I understand my information is sent to Darice Corey, LLC through the Formspree form service so Darice can reply. It is not published or shared. <span class="req" aria-hidden="true">*</span></label>
           </div>
           <p class="hint" style="margin-bottom:1rem;">See the <a href="/privacy.html" style="color:var(--coral);">privacy page</a> for details.</p>
-          <button type="submit" class="btn-primary">Send Message</button>
+          <button type="submit" class="btn-primary" id="contact-send">Send Message</button>
+          <p class="hint" id="contact-status" role="status" aria-live="polite" style="margin-top:.75rem;"></p>
         </form>
         <p style="max-width:680px;margin:1.5rem auto 0;color:var(--muted);">Prefer email? Write to <a href="mailto:info@daricecorey.com?subject=Darice%20Corey%2C%20LLC%20inquiry" style="color:var(--coral);">info@daricecorey.com</a>.</p>
       </div>
@@ -222,6 +223,29 @@
       select.addEventListener('change', update);
       window.addEventListener('pageshow', update);
       update();
+
+      // Send the message in the background, then show this site's own thank-you
+      // page. If anything goes wrong (or Formspree wants a spam check), the form
+      // is sent the ordinary way, so no message is lost.
+      var send = document.getElementById('contact-send');
+      var status = document.getElementById('contact-status');
+      function ready() { send.disabled = false; status.textContent = ''; }
+      window.addEventListener('pageshow', ready);
+      form.addEventListener('submit', function (event) {
+        if (!window.fetch || !window.FormData) return;
+        event.preventDefault();
+        if (send.disabled) return;
+        var data = new FormData(form);
+        send.disabled = true;
+        status.textContent = 'Sending your message...';
+        fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } })
+          .then(function (response) {
+            if (!response.ok) throw new Error('Formspree ' + response.status);
+            form.reset();
+            window.location.assign('/contact-thank-you.html');
+          })
+          .catch(function () { HTMLFormElement.prototype.submit.call(form); });
+      });
     })();
   </script>
 </body>
