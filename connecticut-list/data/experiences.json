@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T18:24:54.427Z",
-  "count": 480,
+  "generated": "2026-12-27T18:23:58.123Z",
+  "count": 477,
   "regions": [
     "Central CT",
     "Connecticut Shoreline",
@@ -116,6 +116,7 @@
     "North Stonington",
     "Norwalk",
     "Norwich",
+    "Oakville",
     "Old Greenwich",
     "Old Lyme",
     "Old Saybrook",
@@ -155,6 +156,7 @@
     "Terryville",
     "Thomaston",
     "Thompson",
+    "Torrington",
     "Trumbull",
     "Uncasville",
     "Union",
@@ -234,6 +236,7 @@
     "Winter"
   ],
   "ages": [
+    "Adults only (18+)",
     "Adults only (21+)",
     "All ages"
   ],
@@ -1069,6 +1072,19 @@
       "slug": "book-barn"
     },
     {
+      "name": "Book Nook at Watertown Library",
+      "town": "Oakville",
+      "region": "Litchfield Hills",
+      "categories": [
+        "Bookstores"
+      ],
+      "whyGo": "Friends-run used bookstore with discounted fiction and nonfiction. Tuesday–Thursday 10 AM–4 PM and Saturday 10 AM–2 PM; confirm holiday hours.",
+      "officialWebsite": "https://www.watertownlibrary.org/BookNook/BookNook.htm",
+      "address": "55 Davis Street, Oakville, CT 06779",
+      "dateAdded": "2026-12-27",
+      "slug": "book-nook-at-watertown-library"
+    },
+    {
       "name": "Book Trader Cafe",
       "town": "New Haven",
       "region": "New Haven Area",
@@ -1310,6 +1326,25 @@
       "notes": "Current posted hours through September 7 are Monday-Friday 8 AM-5 PM and Saturday 8 AM-3 PM, closed Sunday. Seasonal hours may change after September 7, so check the farm's official site or call before driving out.",
       "dateAdded": "2026-09-07",
       "slug": "buells-orchard-fall-apple-picking-and-cider-donuts"
+    },
+    {
+      "name": "Burr Pond State Park Winter Festival 2027",
+      "town": "Torrington",
+      "region": "Litchfield Hills",
+      "categories": [
+        "Festivals & Events",
+        "Free / Low-Cost"
+      ],
+      "bestTime": "Specific event/date",
+      "whyGo": "February 6, 10 AM–3 PM. Free winter festival with ice fishing supplies, hikes, animal demonstrations, ice sculptures and marshmallow roasting; food available for purchase. All welcome.",
+      "officialWebsite": "https://ctparks.com/events/winter-festival",
+      "address": "384 Burr Mountain Road, Torrington, CT 06790",
+      "dateAdded": "2026-12-27",
+      "eventStart": "2027-02-06",
+      "ages": [
+        "All ages"
+      ],
+      "slug": "burr-pond-state-park-winter-festival-2027"
     },
     {
       "name": "Butler-McCook House & Victorian Garden",
@@ -1806,22 +1841,6 @@
       "slug": "connecticut-audubon-annual-lighthouse-cruise"
     },
     {
-      "name": "Connecticut Ballet: The Nutcracker at The Bushnell 2026",
-      "town": "Hartford",
-      "region": "Hartford Area",
-      "categories": [
-        "Theater & Movies",
-        "Festivals & Events"
-      ],
-      "bestTime": "Specific event/date",
-      "whyGo": "Holiday ballet with four public performances December 19–20.",
-      "officialWebsite": "https://www.connecticutballet.org/season/the-nutcracker-hartford",
-      "dateAdded": "2026-12-06",
-      "eventStart": "2026-12-19",
-      "eventEnd": "2026-12-20",
-      "slug": "connecticut-ballet-the-nutcracker-at-the-bushnell-2026"
-    },
-    {
       "name": "Connecticut Beekeepers Bee Yard Workshop",
       "town": "Cheshire",
       "audiences": [
@@ -1896,6 +1915,7 @@
         "Date Night"
       ],
       "officialWebsite": "https://www.conncoll.edu/the-arboretum/",
+      "address": "Approx. 830 Williams Street, New London, CT",
       "notes": "The college's free Arboretum grounds are open sunrise-sunset. Trail conditions and terrain vary; no specific accessible-trail guarantees established by the checked page.",
       "dateAdded": "2026-08-17",
       "slug": "connecticut-college-arboretum"
@@ -2360,33 +2380,6 @@
       "slug": "danbury-railway-museum-railyard-local"
     },
     {
-      "name": "Danbury Railway Museum Snow Clipper & First Gift Express 2026",
-      "town": "Danbury",
-      "region": "Fairfield County",
-      "experienceTypes": [
-        "Trains & Scenic Rides",
-        "Fall & Seasonal"
-      ],
-      "categories": [
-        "Trains & Scenic Rides",
-        "Museums & Culture",
-        "Festivals & Events"
-      ],
-      "audiences": [
-        "Family",
-        "Group Activities"
-      ],
-      "bestTime": "Specific event/date",
-      "whyGo": "Short historic railcar ride through Danbury railyard plus Santa meeting, hot chocolate and model railroad exhibits.",
-      "officialWebsite": "https://www.danburyrail.org/santa",
-      "tryThis": "Ride a classic railcar through the holiday-lit railyard and explore the museum.",
-      "notes": "Advance reservation required. Santa gift exchange is child-oriented; train and railyard access not confirmed here.",
-      "dateAdded": "2026-11-15",
-      "eventStart": "2026-11-28",
-      "eventEnd": "2026-12-21",
-      "slug": "danbury-railway-museum-snow-clipper-and-first-gift-express-2026"
-    },
-    {
       "name": "Day Pond State Park Waterfall & Picnic",
       "town": "Colchester",
       "audiences": [
@@ -2740,6 +2733,42 @@
       "slug": "essex-art-association-gallery"
     },
     {
+      "name": "Essex Clipper Winter Brunch Train 2027",
+      "town": "Essex",
+      "categories": [
+        "Trains & Scenic Rides",
+        "Food & Treats"
+      ],
+      "bestTime": "Specific event/date",
+      "whyGo": "Two-hour scenic ride with three-course brunch, Sundays February 21–April 11 at noon. $119.99, ages 12 and older; advance paid reservations required.",
+      "officialWebsite": "https://essexsteamtrain.com/brunch-train/",
+      "address": "1 Railroad Avenue, Essex, CT 06426",
+      "dateAdded": "2026-12-27",
+      "eventStart": "2027-02-21",
+      "eventEnd": "2027-04-11",
+      "slug": "essex-clipper-winter-brunch-train-2027"
+    },
+    {
+      "name": "Essex Clipper Winter Dinner Train 2027",
+      "town": "Essex",
+      "categories": [
+        "Trains & Scenic Rides",
+        "Date Night",
+        "Food & Treats"
+      ],
+      "bestTime": "Specific event/date",
+      "whyGo": "Scenic dinner train with four-course meal. Saturdays February 20–April 3 at 5 PM. Regular fare $129.99; special fares may differ. Ages 18+, advance paid reservations required. Separate Valentine's trains February 12–14 are also listed by the operator.",
+      "officialWebsite": "https://essexsteamtrain.com/dinner-train/dinner-train-schedule/",
+      "address": "1 Railroad Avenue, Essex, CT 06426",
+      "dateAdded": "2026-12-27",
+      "eventStart": "2027-02-20",
+      "eventEnd": "2027-04-03",
+      "ages": [
+        "Adults only (18+)"
+      ],
+      "slug": "essex-clipper-winter-dinner-train-2027"
+    },
+    {
       "name": "Essex Saybrook Antiques Village",
       "town": "Old Saybrook",
       "region": "Connecticut Shoreline",
@@ -2770,37 +2799,10 @@
         "Date Night"
       ],
       "officialWebsite": "https://essexsteamtrain.com/",
+      "address": "1 Railroad Avenue, Essex, CT 06426",
       "notes": "Rail rides and Connecticut River experiences have different schedules and tickets. Check the official event calendar and accessible boarding arrangements before reserving.",
       "dateAdded": "2026-08-13",
       "slug": "essex-steam-train-and-riverboat"
-    },
-    {
-      "name": "Essex Steam Train North Pole Express 2026",
-      "town": "Essex",
-      "region": "Connecticut Shoreline",
-      "experienceTypes": [
-        "Trains & Scenic Rides",
-        "Fall & Seasonal"
-      ],
-      "categories": [
-        "Trains & Scenic Rides",
-        "Festivals & Events",
-        "Something Different"
-      ],
-      "audiences": [
-        "Family",
-        "Group Activities",
-        "Date Night"
-      ],
-      "bestTime": "Specific event/date",
-      "whyGo": "Ride a decorated historic train for a seasonal 90-minute trip with Santa, hot chocolate and music.",
-      "officialWebsite": "https://essexsteamtrain.com/christmas-2025/",
-      "tryThis": "Choose a holiday train departure and bring warm clothes for the station.",
-      "notes": "Holiday trips operate on SELECT dates within November 20–December 23, not every date in the range. Tickets are online-only; posted adult/coach prices vary by date. Station street address left blank pending provider-confirmed departure address.",
-      "dateAdded": "2026-11-01",
-      "eventStart": "2026-11-20",
-      "eventEnd": "2026-12-23",
-      "slug": "essex-steam-train-north-pole-express-2026"
     },
     {
       "name": "Fairfield County Makers' Guild Workshop Experience",
@@ -3018,6 +3020,38 @@
       "eventStart": "2026-11-25",
       "eventEnd": "2027-01-03",
       "slug": "festival-of-silver-lights-2026-2027"
+    },
+    {
+      "name": "First Day Hike at Goodwin State Forest 2027",
+      "town": "Hampton",
+      "region": "Quiet Corner & Northeastern CT",
+      "categories": [
+        "Festivals & Events",
+        "Parks & Preserves"
+      ],
+      "bestTime": "Specific event/date",
+      "whyGo": "January 1, noon–2 PM. Guided 3.2-mile Brown Hill Marsh Loop; advance registration requested. Roots and slippery boardwalks possible; may not suit very small children.",
+      "officialWebsite": "https://ctparks.com/events/first-day-hike-2027-james-l-goodwin-state-forest",
+      "address": "23 Potter Road, Hampton, CT 06247",
+      "dateAdded": "2026-12-27",
+      "eventStart": "2027-01-01",
+      "slug": "first-day-hike-at-goodwin-state-forest-2027"
+    },
+    {
+      "name": "First Day Hike at Harkness Memorial State Park 2027",
+      "town": "Waterford",
+      "region": "Mystic & Southeastern CT",
+      "categories": [
+        "Easy Walks",
+        "Festivals & Events"
+      ],
+      "bestTime": "Specific event/date",
+      "whyGo": "January 1, 11 AM–noon. Approximately one mile on flat surfaces; ages 5 and older, no registration. Weather permitting; hot cider provided.",
+      "officialWebsite": "https://ctparks.com/events/first-day-hike-2027-friends-harkness-memorial-state-park",
+      "address": "275 Great Neck Road, Waterford, CT 06385",
+      "dateAdded": "2026-12-27",
+      "eventStart": "2027-01-01",
+      "slug": "first-day-hike-at-harkness-memorial-state-park-2027"
     },
     {
       "name": "First Night Hartford 2027",
@@ -3274,35 +3308,6 @@
       "slug": "gay-city-state-park-linked-hiking-trails"
     },
     {
-      "name": "Gillette Castle Holiday Castle Tours 2026",
-      "town": "East Haddam",
-      "region": "Central CT",
-      "experienceTypes": [
-        "Museum & Culture",
-        "Fall & Seasonal"
-      ],
-      "categories": [
-        "Museums & Culture",
-        "Festivals & Events",
-        "Only in Connecticut"
-      ],
-      "audiences": [
-        "Family",
-        "Date Night",
-        "Group Activities"
-      ],
-      "bestTime": "Specific event/date",
-      "whyGo": "Visit a festively decorated historic castle on a timed self-guided holiday tour above the Connecticut River.",
-      "officialWebsite": "https://ctparks.com/events/holiday-castle-tours",
-      "address": "67 River Road, East Haddam, CT 06423",
-      "tryThis": "Tour the holiday-decorated castle and notice a distinctive architectural detail.",
-      "notes": "Reservations recommended; tour access details should be confirmed with state park before visiting.",
-      "dateAdded": "2026-11-15",
-      "eventStart": "2026-11-27",
-      "eventEnd": "2026-12-20",
-      "slug": "gillette-castle-holiday-castle-tours-2026"
-    },
-    {
       "name": "Gillette Castle State Park",
       "town": "East Haddam",
       "audiences": [
@@ -3311,71 +3316,6 @@
       "officialWebsite": "https://ctparks.com/parks/gillette-castle-state-park",
       "dateAdded": "2026-08-13",
       "slug": "gillette-castle-state-park"
-    },
-    {
-      "name": "Glow Hartford Holiday Light Festival & Market 2026",
-      "town": "Hartford",
-      "region": "Hartford Area",
-      "experienceTypes": [
-        "Fall & Seasonal",
-        "Music & Events"
-      ],
-      "categories": [
-        "Festivals & Events",
-        "Date Night",
-        "Something Different"
-      ],
-      "audiences": [
-        "Family",
-        "Date Night",
-        "Group Activities",
-        "Individual Exploration"
-      ],
-      "bestTime": "Specific event/date",
-      "whyGo": "Visit a large indoor holiday light display and market with interactive illuminated areas and seasonal activities at the Connecticut Convention Center.",
-      "officialWebsite": "https://hartford.glowgardens.com/",
-      "address": "100 Columbus Boulevard, Hartford, CT 06103",
-      "tryThis": "Find an interactive light installation and visit one local market vendor.",
-      "notes": "2026 holiday festival on selected days November 20–December 23. Tickets sold by time slot; official adult price shown $34 including $4 service fee, plus applicable taxes and 3.5% processing fee; parking managed separately. Site also has a distinct older Harvest Glow experience; this is the 2026 winter holiday light event. No specific accessibility accommodations confirmed for this event.",
-      "dateAdded": "2026-10-25",
-      "eventStart": "2026-11-20",
-      "eventEnd": "2026-12-23",
-      "slug": "glow-hartford-holiday-light-festival-and-market-2026"
-    },
-    {
-      "name": "GLOW Wild 2026 at Connecticut's Beardsley Zoo",
-      "town": "Bridgeport",
-      "region": "Fairfield County",
-      "experienceTypes": [
-        "Museum & Culture",
-        "Fall & Seasonal",
-        "Date Night",
-        "Something Different"
-      ],
-      "categories": [
-        "Museums & Culture",
-        "Festivals & Events",
-        "Date Night",
-        "Something Different"
-      ],
-      "audiences": [
-        "Group Activities",
-        "Date Night",
-        "Family"
-      ],
-      "bestTime": "Specific event/date",
-      "whyGo": "Walk through the zoo after dark among more than 40 illuminated wildlife displays and hundreds of new handcrafted lanterns. The zoo specifically describes this as a good fit for families, date nights, and evenings with friends or coworkers.",
-      "officialWebsite": "https://beardsleyzoo.org/glow-wild/",
-      "address": "1875 Noble Avenue, Bridgeport, CT 06610",
-      "tryThis": "Pick a favorite lantern scene and take one nighttime photo near the display you would most like to see again.",
-      "notes": "Official provider says GLOW Wild closed Oct 31 for Halloween and opens at 6:30 p.m. on Thursday Nov 5 (one hour later than normal). Normally Thursdays–Sundays 5:30–9:30 p.m., through Dec 20. Timed ticketing, check rain/date availability. Physical access and equipment questions should use the zoo's published accessibility services, not inferred from paved paths.",
-      "dateAdded": "2026-09-13",
-      "eventStart": "2026-10-01",
-      "eventEnd": "2026-12-20",
-      "ages": [
-        "All ages"
-      ],
-      "slug": "glow-wild-2026-at-connecticuts-beardsley-zoo"
     },
     {
       "name": "Gold Rush Farms Guided Trail Ride",
@@ -3436,6 +3376,22 @@
       "notes": "Free admission. Advance registration is required. Open Tuesday through Saturday 10 AM to 5 PM and Sunday noon to 5 PM. Tea is available for purchase in the Tea Pavilion.",
       "dateAdded": "2026-08-17",
       "slug": "grace-farms"
+    },
+    {
+      "name": "Grace Farms Winter Festival with Darren Kiely 2027",
+      "town": "New Canaan",
+      "region": "Fairfield County",
+      "categories": [
+        "Festivals & Events",
+        "Coffee & Hot Chocolate"
+      ],
+      "bestTime": "Specific event/date",
+      "whyGo": "January 31, noon–5 PM. Music, festival programming, tea tastings and coffee lounge. $30 admission ($24 members); tickets sold by Grace Farms.",
+      "officialWebsite": "https://gracefarms.org/event/grace-farms-winter-festival-with-darren-kiely-2",
+      "address": "365 Lukes Wood Road, New Canaan, CT 06840",
+      "dateAdded": "2026-12-27",
+      "eventStart": "2027-01-31",
+      "slug": "grace-farms-winter-festival-with-darren-kiely-2027"
     },
     {
       "name": "Great Captain Island Ferry Day",
@@ -3538,19 +3494,6 @@
       "officialWebsite": "https://www.greenwichct.gov/2185/Greenwich-Point-Park",
       "dateAdded": "2026-09-02",
       "slug": "greenwich-point-park-shoreline-and-historic-buildings-walk"
-    },
-    {
-      "name": "Greenwich Reindeer Festival 2026",
-      "town": "Greenwich",
-      "categories": [
-        "Festivals & Events"
-      ],
-      "officialWebsite": "https://www.greenwichreindeerfestival.com/greenwich-reindeer-festival",
-      "notes": "Lead: @mommypoppinsct screenshot.",
-      "dateAdded": "2026-11-28",
-      "eventStart": "2026-11-27",
-      "eventEnd": "2026-12-24",
-      "slug": "greenwich-reindeer-festival-2026"
     },
     {
       "name": "Guilford Art Center Specialty Workshop Challenge",
@@ -3837,19 +3780,6 @@
       "slug": "hogans-cider-mill-mini-golf-cider-donut"
     },
     {
-      "name": "Holiday Wish Express 2026",
-      "town": "Stamford",
-      "categories": [
-        "Festivals & Events"
-      ],
-      "officialWebsite": "https://theholidaywish.com/",
-      "notes": "Lead: @mommypoppinsct screenshot.",
-      "dateAdded": "2026-11-28",
-      "eventStart": "2026-11-21",
-      "eventEnd": "2026-12-24",
-      "slug": "holiday-wish-express-2026"
-    },
-    {
       "name": "Hollister House Garden",
       "town": "Washington",
       "audiences": [
@@ -4126,33 +4056,6 @@
       "slug": "jessicas-garden-and-lobster-shack"
     },
     {
-      "name": "Jones Family Farms",
-      "town": "Shelton",
-      "experienceTypes": [
-        "Corn Maze",
-        "Fall & Seasonal",
-        "Food & Treats"
-      ],
-      "categories": [
-        "Orchards & Farms",
-        "Corn Mazes",
-        "Food & Treats",
-        "Date Night"
-      ],
-      "audiences": [
-        "Date Night"
-      ],
-      "bestTime": "Fall",
-      "whyGo": "Choose a fresh-cut tree or harvest your own; wreaths, gift shop, farm snacks and cider.",
-      "officialWebsite": "https://www.jonesfamilyfarms.com/tree-season-2026",
-      "address": "606 Walnut Tree Hill Road, Shelton, CT",
-      "notes": "Previous pumpkin harvest ended October 31, 2026. Current tree season: check daily farm updates and reservation requirements.",
-      "dateAdded": "2026-08-17",
-      "eventStart": "2026-11-21",
-      "eventEnd": "2026-12-24",
-      "slug": "jones-family-farms"
-    },
-    {
       "name": "Jones Winery",
       "town": "Shelton",
       "audiences": [
@@ -4291,22 +4194,6 @@
         "New Preston"
       ],
       "slug": "lake-waramaug-state-park"
-    },
-    {
-      "name": "Lantern Lights: A Mystic Holiday 2026",
-      "town": "Mystic",
-      "region": "Mystic & Southeastern CT",
-      "categories": [
-        "Museums & Culture",
-        "Festivals & Events"
-      ],
-      "whyGo": "Holiday performances, caroling, carriage rides and light displays. Remaining dates Dec 20–23, 2–8:30 PM; timed tickets, check availability.",
-      "officialWebsite": "https://mysticseaport.org/lantern-lights/",
-      "address": "75 Greenmanville Avenue, Mystic, CT 06355",
-      "dateAdded": "2026-12-20",
-      "eventStart": "2026-12-03",
-      "eventEnd": "2026-12-23",
-      "slug": "lantern-lights-a-mystic-holiday-2026"
     },
     {
       "name": "Lapsley Orchard Fall Pick-Your-Own",
@@ -4540,22 +4427,6 @@
       "tryThis": "Choose the room or design detail you would borrow for a dream house and explain why.",
       "dateAdded": "2026-08-17",
       "slug": "lockwood-mathews-mansion-museum"
-    },
-    {
-      "name": "Logee's Big Holiday Greenhouse 2026",
-      "town": "Danielson",
-      "region": "Quiet Corner & Northeastern CT",
-      "categories": [
-        "Gardens & Arboretums",
-        "Festivals & Events"
-      ],
-      "whyGo": "Holiday lights in the greenhouse, Dec 4–6, 11–13 and 18–20, 4:30–7 PM. Historic greenhouse has narrow aisles and steps and is not wheelchair accessible per https://www.logees.com/pages/plan-your-visit. Admission not stated.",
-      "officialWebsite": "https://www.logees.com/pages/retailstore",
-      "address": "141 North Street, Danielson, CT 06239",
-      "dateAdded": "2026-11-29",
-      "eventStart": "2026-12-04",
-      "eventEnd": "2026-12-20",
-      "slug": "logees-big-holiday-greenhouse-2026"
     },
     {
       "name": "Logee's Historic Greenhouses",
@@ -5649,23 +5520,6 @@
       "slug": "new-milford-historical-society-and-museum"
     },
     {
-      "name": "Next Stop, Santa! at Shore Line Trolley Museum 2026",
-      "town": "East Haven",
-      "region": "New Haven Area",
-      "categories": [
-        "Trains & Scenic Rides",
-        "Festivals & Events"
-      ],
-      "bestTime": "Specific event/date",
-      "whyGo": "Heated decorated trolley, Santa visit and hot chocolate.",
-      "officialWebsite": "https://events.humanitix.com/next-stop-santa-saturday-december-12-2026",
-      "address": "17 River Street, East Haven, CT 06512",
-      "dateAdded": "2026-12-06",
-      "eventStart": "2026-12-12",
-      "eventEnd": "2026-12-20",
-      "slug": "next-stop-santa-at-shore-line-trolley-museum-2026"
-    },
-    {
       "name": "Niantic Bay Boardwalk Sunset + Main Street",
       "town": "Niantic / East Lyme",
       "region": "Mystic & Southeastern CT",
@@ -5763,34 +5617,6 @@
       "officialWebsite": "https://www.nodhillbrewery.com/biergarten",
       "dateAdded": "2026-08-21",
       "slug": "nod-hill-brewery-biergarten-and-pollinator-meadow"
-    },
-    {
-      "name": "Northern Lights Limited Holiday Train 2026",
-      "town": "Thomaston",
-      "region": "Litchfield Hills",
-      "experienceTypes": [
-        "Trains & Scenic Rides",
-        "Fall & Seasonal"
-      ],
-      "categories": [
-        "Trains & Scenic Rides",
-        "Festivals & Events"
-      ],
-      "audiences": [
-        "Family",
-        "Group Activities",
-        "Date Night"
-      ],
-      "bestTime": "Specific event/date",
-      "whyGo": "Evening decorated rail trip departing Thomaston with a Santa visit, lights and seasonal music. Check exact operating dates and ticket inventory.",
-      "officialWebsite": "https://www.rmne.org/excursions/northern-lights-limited",
-      "address": "242 East Main Street, Thomaston, CT 06787",
-      "tryThis": "Take an evening holiday train and look for the brightest decorated railcar.",
-      "notes": "Ticket required; exact running days vary. Historic rail accessibility needs direct provider confirmation.",
-      "dateAdded": "2026-11-15",
-      "eventStart": "2026-11-21",
-      "eventEnd": "2026-12-23",
-      "slug": "northern-lights-limited-holiday-train-2026"
     },
     {
       "name": "Norwalk River Valley Trail Wilton Boardwalk Loop",
@@ -6274,6 +6100,20 @@
       "slug": "quinebaug-trail-long-hike-at-pachaug-state-forest"
     },
     {
+      "name": "Quinnipiac Trail",
+      "town": "Hamden, Cheshire, Bethany, Prospect",
+      "region": "New Haven Area",
+      "categories": [
+        "Longer Hikes",
+        "Scenic Views"
+      ],
+      "whyGo": "21-mile trail system across wooded traprock ridges, with steep and challenging terrain. Consult official maps and winter trail conditions.",
+      "officialWebsite": "https://ctwoodlands.org/trails/quinnipiac-trail/",
+      "dateAdded": "2026-12-27",
+      "towns": [],
+      "slug": "quinnipiac-trail"
+    },
+    {
       "name": "R.J. Julia Booksellers",
       "town": "Madison",
       "region": "Connecticut Shoreline",
@@ -6446,6 +6286,23 @@
       "notes": "Walk-in park with gravel parking and no restrooms. Wear sturdy shoes.",
       "dateAdded": "2026-09-04",
       "slug": "river-highlands-state-park-bluff-and-blowhole-hike"
+    },
+    {
+      "name": "Riverdance 30 at Shubert Theatre 2027",
+      "town": "New Haven",
+      "region": "New Haven Area",
+      "categories": [
+        "Theater & Movies",
+        "Festivals & Events"
+      ],
+      "bestTime": "Specific event/date",
+      "whyGo": "Irish dance and music performances January 22 at 7 PM and January 23 at 1 and 7 PM. Tickets required. Accessible seating, elevators, accessible restrooms and free assistive listening devices are documented by the theater.",
+      "officialWebsite": "https://www.shubert.com/events/detail/riverdance",
+      "address": "247 College Street, New Haven, CT 06510",
+      "dateAdded": "2026-12-27",
+      "eventStart": "2027-01-22",
+      "eventEnd": "2027-01-23",
+      "slug": "riverdance-30-at-shubert-theatre-2027"
     },
     {
       "name": "Rock Hill Farm Nehantic State Forest Trail Ride",
@@ -7020,6 +6877,21 @@
       "address": "22 Iron Horse Boulevard, Simsbury, CT 06070",
       "dateAdded": "2026-08-17",
       "slug": "simsbury-meadows-performing-arts-center"
+    },
+    {
+      "name": "Ski Sundown Winterfest 2027",
+      "town": "New Hartford",
+      "region": "Litchfield Hills",
+      "categories": [
+        "Festivals & Events"
+      ],
+      "bestTime": "Specific event/date",
+      "whyGo": "January 23, 11 AM–2 PM. Family winter celebration with ice sculpting and face painting. Included with a Ski Sundown lift ticket or pass.",
+      "officialWebsite": "https://skisundown.com/event/winterfest/",
+      "address": "126 Ratlum Road, New Hartford, CT 06057",
+      "dateAdded": "2026-12-27",
+      "eventStart": "2027-01-23",
+      "slug": "ski-sundown-winterfest-2027"
     },
     {
       "name": "Slater Memorial Museum Norwich Art & Architecture",
@@ -7644,7 +7516,8 @@
         "Date Night"
       ],
       "bestTime": "Spring",
-      "officialWebsite": "https://www.glebehousemuseum.org/",
+      "whyGo": "Self-guided visits to the Gertrude Jekyll Garden year-round, dawn to dusk, during restoration. Museum and shop closed for regular hours until May 2027; special events may be available. Contact museum about access limitations.",
+      "officialWebsite": "https://www.glebehousemuseum.org/hours",
       "address": "49 Hollow Road, Woodbury, CT 06798",
       "dateAdded": "2026-08-21",
       "slug": "the-glebe-house-museum-and-gertrude-jekyll-garden"
