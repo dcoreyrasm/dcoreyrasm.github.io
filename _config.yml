@@ -21,12 +21,18 @@ plugins:
   # pages but not a single blog post. Build-time generation is what matters here:
   # posts are often published by the CI auto-publisher, which can never run
   # anything local, so any script-maintained sitemap would silently fall behind.
+  # The template is the repo's own sitemap.xml, so all hosts build the same file.
   - jekyll-sitemap
 
 # jekyll-feed lists only the 10 newest posts by default. Raised so the feed
 # carries the full Darice on AI archive (used for the Substack import).
 feed:
   posts_limit: 500
+
+# Compress the default theme's stylesheet on every host. GitHub Pages already
+# does this on its own; Cloudflare Pages does not unless it is set here.
+sass:
+  style: compressed
 
 # Blog posts use the shared post layout and get clean /blog/<title>/ URLs.
 # Scoped to posts only, so it never touches the static top-level pages.

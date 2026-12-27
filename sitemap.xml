@@ -1,0 +1,37 @@
+---
+# Custom sitemap. jekyll-sitemap skips generating /sitemap.xml when this file
+# exists. It lists the same pages the plugin did, with two differences:
+#   1. Addresses are sorted, so every host builds the file in the same order.
+#   2. A last-updated date appears only when it is real (the post date, or a
+#      prompt's published_on). The plugin stamped some pages with the build time.
+# New pages, posts, and prompts still appear on their own. To leave a page out,
+# add "sitemap: false" to its front matter.
+layout: null
+sitemap: false
+---
+{%- capture rows -%}
+{%- for c in site.collections -%}{%- if c.output -%}{%- for d in c.docs -%}{%- unless d.sitemap == false or d.published == false -%}
+{%- if c.label == "posts" -%}{%- assign m = d.last_modified_at | default: d.date | date_to_xmlschema -%}
+{%- elsif d.published_on -%}{%- assign m = d.published_on | date: "%Y-%m-%d" -%}
+{%- else -%}{%- assign m = "" -%}{%- endif -%}
+{{ d.url | replace: "/index.html", "/" }}|{{ m }}~~
+{%- endunless -%}{%- endfor -%}{%- endif -%}{%- endfor -%}
+{%- for p in site.html_pages -%}{%- unless p.sitemap == false or p.url == "/404.html" -%}
+{{ p.url | replace: "/index.html", "/" }}|{% if p.last_modified_at %}{{ p.last_modified_at | date_to_xmlschema }}{% endif %}~~
+{%- endunless -%}{%- endfor -%}
+{%- for f in site.static_files -%}{%- if f.extname == ".html" or f.extname == ".htm" or f.extname == ".xhtml" or f.extname == ".pdf" -%}{%- unless f.sitemap == false or f.path == "/404.html" -%}
+{{ f.path | replace: "/index.html", "/" }}|~~
+{%- endunless -%}{%- endif -%}{%- endfor -%}
+{%- endcapture -%}
+{%- assign urls = rows | split: "~~" | sort | uniq -%}
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for r in urls -%}{%- assign parts = r | split: "|" %}
+<url>
+<loc>{{ parts[0] | absolute_url | xml_escape }}</loc>
+{%- if parts[1] and parts[1] != "" %}
+<lastmod>{{ parts[1] }}</lastmod>
+{%- endif %}
+</url>
+{%- endfor %}
+</urlset>
