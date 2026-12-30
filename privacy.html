@@ -18,10 +18,7 @@
   <meta name="twitter:title" content="Privacy | Darice Corey" />
   <meta name="twitter:description" content="What this site collects, why, and how to opt out in one click." />
   <meta name="twitter:image" content="https://www.daricecorey.com/darice.jpg" />
-  <script>window.__daOptOut=(function(){try{return localStorage.getItem('da-analytics-optout')==='1'}catch(e){return false}})();if(window.__daOptOut){window['ga-disable-G-725R412XD7']=true;}</script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-725R412XD7"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-725R412XD7');</script>
-  <script type="text/javascript">if(!window.__daOptOut){(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","xdrtc0i2un");}</script>
+  <script src="/consent.js"></script>
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -38,13 +35,13 @@
       <div class="container">
         <p class="section-label">Privacy</p>
         <h1 class="section-heading" id="privacy-heading">Privacy, in plain language.</h1>
-        <p class="section-sub">This is my personal website. I use two analytics tools to understand what's useful and improve the site. I don't sell your data, show ads, or ask for sensitive information. You can opt out in one click below.</p>
+        <p class="section-sub">This is the website of Darice Corey and Darice Corey, LLC. Two analytics tools help me see what's useful, and they stay off unless you accept them. I don't sell your data, show ads, or ask for sensitive information.</p>
 
         <div style="background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:1.75rem;max-width:720px;margin-bottom:1rem;">
           <h2 style="font-family:var(--serif);font-size:1.2rem;color:var(--cream);margin-bottom:.5rem;">Your choice</h2>
-          <p id="opt-status" style="color:var(--muted);line-height:1.7;margin-bottom:1.25rem;">Analytics are on for your visit.</p>
-          <button id="opt-btn" class="btn-primary" type="button">Opt out of analytics</button>
-          <p style="color:var(--muted);font-size:.82rem;line-height:1.6;margin-top:1rem;">This setting is saved in your browser, so it applies to this device and browser as you move around the site. It only works if cookies and site storage are turned on in your browser.</p>
+          <p id="opt-status" style="color:var(--muted);line-height:1.7;margin-bottom:1.25rem;">Analytics are off.</p>
+          <button id="opt-btn" class="btn-primary" type="button">Allow analytics</button>
+          <p style="color:var(--muted);font-size:.82rem;line-height:1.6;margin-top:1rem;">Your choice is saved in this browser only, and you can change it here or with "Privacy choices" at the bottom of any page that uses analytics. If your browser blocks site storage, analytics stay off unless you accept on each page.</p>
         </div>
       </div>
     </section>
@@ -56,19 +53,31 @@
         <ul style="list-style:none;max-width:760px;display:grid;gap:1.5rem;">
           <li style="display:flex;gap:1rem;align-items:flex-start;">
             <span style="color:var(--coral);font-weight:500;flex-shrink:0;">01</span>
-            <span><strong>Google Analytics 4.</strong> It collects combined visit data: which pages you view, roughly where you are (from your IP address, not a precise location), your device and browser type, and how you arrived (for example, from a search engine or a link). I use it to understand overall traffic.</span>
+            <span><strong>Google Analytics 4, only if you accept.</strong> It collects combined visit data: which pages you view, roughly where you are, your device and browser type, and how you arrived. It uses cookies.</span>
           </li>
           <li style="display:flex;gap:1rem;align-items:flex-start;">
             <span style="color:var(--coral);font-weight:500;flex-shrink:0;">02</span>
-            <span><strong>Microsoft Clarity.</strong> It creates heatmaps and anonymized session replays of how visitors use this site (clicks, scrolling, and mouse movement), so I can see what's working. Text you type is masked by default. Clarity only records activity on this site, and it can't see other browser tabs, other websites, or your browser itself.</span>
+            <span><strong>Microsoft Clarity, only if you accept.</strong> It creates heatmaps and session replays of how visitors use this site (clicks, scrolling, and mouse movement). Text you type is masked by default. It uses cookies and records activity on this site only.</span>
           </li>
           <li style="display:flex;gap:1rem;align-items:flex-start;">
             <span style="color:var(--coral);font-weight:500;flex-shrink:0;">03</span>
-            <span><strong>The contact form.</strong> If you choose to message me, the details you enter (such as your name, email, organization, and message) are sent through Formspree so I can reply. That's the only information you actively provide, and I use it only to respond to you.</span>
+            <span><strong>The contact form.</strong> The details you enter (such as your name, email, organization, and message) are sent through Formspree so I can reply.</span>
           </li>
           <li style="display:flex;gap:1rem;align-items:flex-start;">
             <span style="color:var(--coral);font-weight:500;flex-shrink:0;">04</span>
-            <span><strong>Google Translate on Village Notes.</strong> The Village Notes page has a Language / Idioma menu. Nothing is sent to Google until you pick a language. When you do, the page's text is sent to Google to be translated, and a small cookie remembers your choice until you switch back to English.</span>
+            <span><strong>Email signups.</strong> Your name and email, and the lists you choose, go to MailerLite so I can send what you asked for. You can unsubscribe from any email. Some pages link to or embed Substack, which handles its own signups.</span>
+          </li>
+          <li style="display:flex;gap:1rem;align-items:flex-start;">
+            <span style="color:var(--coral);font-weight:500;flex-shrink:0;">05</span>
+            <span><strong>Classes and bookings.</strong> Paid classes check out on Stripe, which handles your card details; I never see your full card number. Meetings and classes use Zoom.</span>
+          </li>
+          <li style="display:flex;gap:1rem;align-items:flex-start;">
+            <span style="color:var(--coral);font-weight:500;flex-shrink:0;">06</span>
+            <span><strong>Videos.</strong> Some pages show YouTube videos using YouTube's reduced-tracking player. Your browser still connects to YouTube when a page with a video loads.</span>
+          </li>
+          <li style="display:flex;gap:1rem;align-items:flex-start;">
+            <span style="color:var(--coral);font-weight:500;flex-shrink:0;">07</span>
+            <span><strong>Village Notes.</strong> Village Notes is now at villagenotes.org and has <a href="https://villagenotes.org/privacy/">its own privacy notice</a>. Older Village Notes pages here have a language menu that sends page text to Google only after you pick a language.</span>
           </li>
         </ul>
       </div>
@@ -76,9 +85,9 @@
 
     <section aria-labelledby="optout-heading">
       <div class="container">
-        <p class="section-label">Opting out</p>
-        <h2 class="section-heading" id="optout-heading">Other ways to opt out.</h2>
-        <p class="section-sub">The one-click button at the top is the easiest way. You can also opt out in your browser, which applies across all websites:</p>
+        <p class="section-label">More controls</p>
+        <h2 class="section-heading" id="optout-heading">Other ways to block tracking.</h2>
+        <p class="section-sub">The buttons above are the easiest way. Your browser can also block tracking across all websites:</p>
         <ul style="list-style:none;max-width:760px;display:grid;gap:1.25rem;">
           <li style="display:flex;gap:1rem;align-items:flex-start;"><span style="color:var(--coral);font-weight:500;flex-shrink:0;">&bull;</span><span>Install Google's <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">Analytics Opt-out Browser Add-on</a> to stop Google Analytics on every site.</span></li>
           <li style="display:flex;gap:1rem;align-items:flex-start;"><span style="color:var(--coral);font-weight:500;flex-shrink:0;">&bull;</span><span>Use a privacy-focused browser or a tracker-blocking extension, or turn on your browser's tracking-protection setting.</span></li>
@@ -90,10 +99,10 @@
     <section aria-labelledby="more-heading" style="background:var(--bg2);">
       <div class="container">
         <p class="section-label">More information</p>
-        <h2 class="section-heading" id="more-heading">Third-party policies &amp; contact.</h2>
-        <p class="section-sub" style="max-width:760px;">These tools have their own privacy policies: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>, <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener noreferrer">Microsoft Privacy Statement</a>, and <a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">Formspree Privacy Policy</a>.</p>
-        <p class="section-sub" style="max-width:760px;">Questions about privacy on this site? <a href="contact.html">Get in touch</a>.</p>
-        <p style="color:var(--muted);font-size:.82rem;margin-top:1.5rem;">Last updated: June 27, 2026.</p>
+        <h2 class="section-heading" id="more-heading">Your rights and contact.</h2>
+        <p class="section-sub" style="max-width:760px;">These companies are in the United States or process data there, and each has its own privacy policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google</a>, <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener noreferrer">Microsoft</a>, <a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">Formspree</a>, <a href="https://www.mailerlite.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">MailerLite</a>, <a href="https://substack.com/privacy" target="_blank" rel="noopener noreferrer">Substack</a>, <a href="https://stripe.com/privacy" target="_blank" rel="noopener noreferrer">Stripe</a>, <a href="https://www.zoom.com/en/trust/privacy/" target="_blank" rel="noopener noreferrer">Zoom</a>.</p>
+        <p class="section-sub" style="max-width:760px;">You can ask me to see, correct, or delete information about you, or withdraw your consent, at <a href="mailto:info@daricecorey.com">info@daricecorey.com</a>. If you are in the European Union or the United Kingdom, you can also complain to your data protection authority.</p>
+        <p style="color:var(--muted);font-size:.82rem;margin-top:1.5rem;">Last updated: December 30, 2026.</p>
       </div>
     </section>
   </main>
@@ -146,22 +155,15 @@
   </footer>
   <script>
     (function(){
-      var KEY='da-analytics-optout';
       var btn=document.getElementById('opt-btn'), st=document.getElementById('opt-status');
-      function isOut(){ try{ return localStorage.getItem(KEY)==='1'; }catch(e){ return false; } }
+      function on(){ return !!window.daConsent && window.daConsent.get()==='granted'; }
       function render(){
-        if(isOut()){
-          st.textContent='You are opted out. Analytics and session recording are turned off for you on this site.';
-          btn.textContent='Turn analytics back on';
-        } else {
-          st.textContent='Analytics are on for your visit.';
-          btn.textContent='Opt out of analytics';
-        }
+        st.textContent = on() ? 'Analytics are on because you accepted them.' : 'Analytics are off.';
+        btn.textContent = on() ? 'Turn analytics off' : 'Allow analytics';
       }
-      btn.addEventListener('click', function(){
-        try{ if(isOut()) localStorage.removeItem(KEY); else localStorage.setItem(KEY,'1'); }catch(e){}
-        location.reload();
-      });
+      btn.addEventListener('click', function(){ if(window.daConsent) window.daConsent.set(on() ? 'denied' : 'granted'); });
+      document.addEventListener('da-consent', render);
+      document.addEventListener('DOMContentLoaded', render);
       render();
     })();
   </script>
