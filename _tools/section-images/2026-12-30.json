@@ -1,0 +1,29 @@
+{
+  "outdir": "assets/blog/2026-12-30",
+  "sections": [
+    {
+      "platform": "Claude",
+      "accent": "#d97757",
+      "icon": "doc_stack",
+      "label": "Turn the Effort Down for Easy Questions"
+    },
+    {
+      "platform": "ChatGPT",
+      "accent": "#10a37f",
+      "icon": "doc_stack",
+      "label": "Ask for More Thinking Only When You Need It"
+    },
+    {
+      "platform": "Copilot",
+      "accent": "#2e7df6",
+      "icon": "doc_stack",
+      "label": "See Which Microsoft 365 Plan You're Paying For"
+    },
+    {
+      "platform": "Gemini",
+      "accent": "#9168e8",
+      "icon": "doc_stack",
+      "label": "Leave It on Auto Until You Have a Reason Not To"
+    }
+  ]
+}
