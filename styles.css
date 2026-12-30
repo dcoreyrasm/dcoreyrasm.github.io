@@ -1,7 +1,7 @@
 /* Brand fonts: Playfair Display (headlines) and Aktiv Grotesk (body, from Adobe Fonts).
    Aktiv Grotesk loads once an Adobe Fonts web project for daricecorey.com is added to each page's <head>.
    Until then, body text falls back to DM Sans. */
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap');
+@import url('/fonts/fonts.css');
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 :root {
