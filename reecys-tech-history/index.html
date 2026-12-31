@@ -51,6 +51,7 @@
     .nova-link { color:var(--coral); }
     @media (max-width:820px) { .nova-shorts { grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.25rem 1rem; } }
   </style>
+  <script src="/embeds.js" defer></script>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -78,7 +79,7 @@
         <h2 class="section-heading" id="watch-heading">Watch in order</h2>
         <p class="section-sub" style="margin-bottom:2rem;">This player starts with Episode 1 and keeps going. New episodes show up here when they come out.</p>
         <div style="max-width:820px;">
-          <div class="video-wrap"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list={{ site.data.nova_tech_history.playlist }}" title="Reecy's Tech History: Watch in Order playlist" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+          <div class="video-wrap"><iframe data-src="https://www.youtube-nocookie.com/embed/videoseries?list={{ site.data.nova_tech_history.playlist }}" title="Reecy's Tech History: Watch in Order playlist" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
         </div>
       </div>
     </section>
@@ -92,7 +93,7 @@
           <p class="post-date" style="margin-bottom:.35rem;">Episode {{ e.number }} &middot; {{ e.length }}</p>
           <h3 class="section-heading" id="ep-{{ e.number }}" style="font-size:1.5rem;">{{ e.title | escape }}</h3>
           <p>{{ e.summary | escape }}</p>
-          <div class="video-wrap"><iframe src="https://www.youtube-nocookie.com/embed/{{ e.id }}" title="Episode {{ e.number }}: {{ e.title | escape }}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+          <div class="video-wrap"><iframe data-src="https://www.youtube-nocookie.com/embed/{{ e.id }}" title="Episode {{ e.number }}: {{ e.title | escape }}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
           <p style="margin:.75rem 0 0;"><a class="nova-link" href="https://www.youtube.com/watch?v={{ e.id }}" target="_blank" rel="noopener noreferrer" aria-label="Episode {{ e.number }} sources and comments on YouTube (opens in new tab)">Sources and comments on YouTube &rarr;</a></p>
         </article>
         {% endfor %}
@@ -106,7 +107,7 @@
         <ul class="nova-shorts">
           {% for s in site.data.nova_tech_history.shorts %}
           <li>
-            <div class="video-wrap"><iframe src="https://www.youtube-nocookie.com/embed/{{ s.id }}" title="Short: {{ s.title | escape }}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+            <div class="video-wrap"><iframe data-src="https://www.youtube-nocookie.com/embed/{{ s.id }}" title="Short: {{ s.title | escape }}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
             <h3>{{ s.title | escape }}</h3>
           </li>
           {% endfor %}
