@@ -1,0 +1,46 @@
+name: Publish the January 3 drawing page
+
+# One-time job. Puts daricecorey.com/put-claude-to-work-live/ on the site on
+# Sunday, January 3, 2027 at 6:00 AM Eastern (11:00 UTC). Until then the page
+# waits in _scheduled/, which Jekyll leaves out of the built site.
+#
+# GitHub can start a scheduled job late, so the first run starts early and
+# waits for 6:00. The later runs are backups and do nothing once the page is
+# there. Works on GitHub Pages and on Cloudflare Pages: a commit to main makes
+# either one rebuild, and the job also asks GitHub Pages directly.
+#
+# Delete this file and _scheduled/put-claude-to-work-live.html after January 3.
+
+on:
+  schedule:
+    - cron: "20 10 3 1 *"   # 5:20 AM Eastern, then waits for 6:00
+    - cron: "50 10 3 1 *"   # 5:50 AM Eastern, backup
+    - cron: "15 11 3 1 *"   # 6:15 AM Eastern, backup
+    - cron: "30 13 3 1 *"   # 8:30 AM Eastern, backup
+  workflow_dispatch:        # by hand: before January 3 it only checks the files
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: publish-drawing-page
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Publish the page at 6:00 AM Eastern
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PUBLISH_AT: "2027-01-03T06:00:00-05:00"
+          STOP_AT: "2027-01-03T19:00:00-05:00"
+          SOURCE: _scheduled/put-claude-to-work-live.html
+          TARGET: put-claude-to-work-live/index.html
+        run: bash scripts/publish-scheduled-page.sh
